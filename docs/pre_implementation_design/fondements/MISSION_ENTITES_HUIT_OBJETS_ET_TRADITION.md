@@ -18,18 +18,18 @@ Un système peut comporter plusieurs Disciples et des rôles évolutifs, des arr
 
 Les objets sont **Message, Principes, Valeurs, Vertus, Capacités, Compétences, Pratique et Expérience vécue**. Plusieurs instances de chaque objet peuvent coexister, apparaître, évoluer et participer à une Mission unique.
 
-| Objet | Relation de travail possible aux schèmes — **à étudier**, non définition normative |
+| Objet | Nature et articulation computationnelles de travail — **non normatives** |
 |---|---|
-| Message | Contenu transmis susceptible d'être interprété, acquis ou exploité |
-| Principes | Contribution à l'interprétation, l'organisation ou l'orientation de certains acquis |
+| Message | Contenu que le Maître cherche à transmettre par un ou plusieurs Discours ; sa compréhension varie selon le Disciple |
+| Principes | Expression mathématique contextualisée qui peut cadrer ou guider l'interprétation des Messages et les activités |
 | Valeurs | Contribution aux appréciations et orientations de l'activité |
 | Vertus | Dispositions durables pouvant influencer les activités et l'utilisation d'acquis |
-| Capacités | Potentiels concernant l'apprentissage ou la mobilisation de contenus |
-| Compétences | Maîtrises démontrées dans des activités, sans se réduire à des scores |
-| Pratique | Activité pouvant contribuer à l'acquisition, la correction ou l'exploitation de contenus |
-| Expérience vécue | Traces et interprétation intégrée des situations et transformations vécues |
+| Capacités | Propriétés opératoires potentielles d'une unité, réalisables sous certaines conditions sans être nécessairement manifestées |
+| Compétences | Maîtrises opératoires actualisées et démontrables, non réductibles à des scores isolés |
+| Pratique | Moyen d'apprentissage configurable et réutilisable, définissant des opérations et conditions d'activité |
+| Expérience vécue | Ensemble intégré et conservé de schèmes effectivement acquis ou modifiés au cours du parcours ; les traces théoriques ne se réduisent pas à un journal |
 
-Les fonctions, relations et critères exacts de ces objets sont ceux des sources scientifiques applicables. Cette table n'instaure **aucune correspondance un-à-un avec les schèmes**, ni huit métadonnées ou huit opérateurs logiciels. Un schème n'est ni automatiquement un Principe ni automatiquement un Message reconnu.
+Les fonctions, relations et critères exacts de ces objets sont ceux des sources scientifiques applicables. Cette table n'instaure **aucune correspondance un-à-un avec les schèmes**, ni huit métadonnées ou huit opérateurs logiciels. **Message ≠ Discours ≠ schèmes du Disciple** : le Discours présente des informations (souvent à partir de Sources d'apprentissage), tandis qu'un schème exprime une partie de ce que le Disciple comprend ou se représente du Message ; l'intégration durable relève de l'Expérience vécue. Les schèmes ne sont pas automatiquement des Principes ni des copies fidèles du Message. Voir les études individuelles [Message](../conception/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md), [Principe](../conception/PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md), [Capacité](../conception/CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) et [Compétence](../conception/COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md).
 
 ## Activités, artefacts et contributions internes
 
