@@ -247,14 +247,14 @@ Les huit objets fondamentaux conservent leurs identités et leurs fonctions dist
 
 | Objet | Dimension à préserver | Exemples de moyens computationnels à examiner |
 |---|---|---|
-| Message | Contenu et signification transmis et interprétés dans la relation | Représentations symboliques ou numériques, graphes, fonctions, contenus structurés. |
-| Principes | Cohérence et orientation rationnelle/structurelle | Relations mathématiques, invariants, logique, opérateurs, contraintes ; éventuellement contenus découverts. |
+| Message | Contenu que le Maître cherche à transmettre par un ou plusieurs Discours, sans compréhension identique garantie | Contenu symbolique, numérique ou structuré, éventuellement opaque ou partiel ; à distinguer des supports de Discours et des schèmes du Disciple. |
+| Principes | Propriétés mathématiques structurantes pouvant guider ou cadrer l'interprétation des Messages | Expression formelle contextualisée (domaine et propriété réunis si pertinent), relation, invariance ou contrainte ; sans mécanisme universel de guidage imposé. |
 | Valeurs | Orientation et appréciation de l'activité | Préférences, critères d'évaluation et optimisation multi-objectifs, selon leur adéquation scientifique. |
 | Vertus | Dispositions et propriétés comportementales selon la formalisation TL | Suivi de stabilité, régulation et évaluation de comportements dans diverses situations. |
 | Capacités | Potentiel et réalisabilité | Ressources, opérateurs et possibilités d'action ; une ressource seule ne constitue pas une Capacité. |
 | Compétences | Maîtrise actualisée et manifestée | Activités, épreuves, évaluations et démonstrations de maîtrise. |
 | Pratique | Activité intégratrice et méthodologique | Exercices, apprentissage actif, interactions, simulation, activités répétées ou variées. |
-| Expérience vécue | Intégration des situations et transformations vécues selon TL | Traces, apprentissage par interaction, mémoire et mécanismes de consolidation ; un log ne suffit pas. |
+| Expérience vécue | Schèmes effectivement acquis ou modifiés, intégrés et conservés dans le parcours du Disciple | Supports de contenus internes et mémoire ; des traces peuvent aider sans qu'un log ou un checkpoint constitue l'objet. |
 
 Un objet peut mobiliser plusieurs mécanismes ; un mécanisme peut contribuer à plusieurs fonctions. Les objets ne sont ni huit métadonnées d'une feature, ni huit couches, ni huit loss terms. Leur définition scientifique ne vient pas des bibliothèques utilisées.
 
@@ -319,7 +319,7 @@ Les méthodes de multi-task learning, continual learning, multi-agent learning, 
 
 ### 8.1. Définition et limites
 
-Le terme de travail « schème » désigne un élément de contenu représentationnel interne acquis ou modifié par un modèle IA pendant son apprentissage, susceptible de contribuer à son fonctionnement. Un schème peut correspondre à une caractéristique, relation, régularité, corrélation, abstraction ou organisation. Il peut être correct, partiel ou trompeur, distribué dans plusieurs structures ou non isolable.
+Le terme de travail « schème » désigne un élément de ce qu'un **Disciple comprend et se représente d'un Message**, éventuellement partiellement ou incorrectement, sous l'effet des Pratiques, Principes, Capacités et autres conditions pertinentes. Pour une unité IA, cette compréhension peut être portée par un contenu représentationnel interne acquis ou modifié pendant l'apprentissage, susceptible de contribuer à son fonctionnement. Les caractéristiques, relations et régularités cherchées peuvent déjà exister dans les observations ; leur représentation interne n'est pas pour autant préexistante. Un schème peut être distribué ou non isolable. **Message ≠ Discours ≠ schèmes du Disciple** : le Discours présente des informations, souvent fournies par les Sources d'apprentissage, sans garantir la compréhension. Voir [Message individuel](MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md) et [Principe individuel](PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md).
 
 Le schème ne se confond pas avec son support : poids, neurone, activation, embedding, feature, état ou artefact. Il n'est pas un neuvième objet fondamental de TL. Dans certains algorithmes, il est difficile de distinguer mémorisation d'exemples et abstraction acquise ; il ne faut pas postuler un inventaire de schèmes universellement accessible.
 
@@ -334,7 +334,7 @@ Le schème ne se confond pas avec son support : poids, neurone, activation, embe
 
 L'exploitation d'un schème existant peut ne provoquer aucune acquisition durable. Une propriété imposée par une architecture peut être satisfaite sans avoir été apprise. Une règle externe appliquée en inférence peut corriger la sortie sans modifier le modèle. La conformité observable et l'assimilation sont donc différentes.
 
-Une image contenant chien, tasse et fenêtre garde les mêmes pixels ; les activités de reconnaissance peuvent faire émerger des contenus internes distincts ou partagés. Un modèle peut aussi apprendre une corrélation parasite (appareil photographique, fond d'image, couleur ou contexte) au lieu du phénomène recherché. Le score global peut rester bon tant que le parasite est corrélé à la cible.
+Une image contenant chien, tasse et fenêtre garde les mêmes pixels : ce Discours visuel peut porter plusieurs contenus, mais les Messages que le Maître cherche à transmettre et les schèmes compris ou acquis dépendent aussi des Principes, Pratiques, Capacités et conditions d'apprentissage. Les activités peuvent conduire à des contenus internes distincts ou partagés. Un modèle peut aussi apprendre une corrélation parasite (appareil photographique, fond d'image, couleur ou contexte) au lieu du phénomène recherché. Le score global peut rester bon tant que le parasite est corrélé à la cible.
 
 ### 8.3. Instruments existants
 
