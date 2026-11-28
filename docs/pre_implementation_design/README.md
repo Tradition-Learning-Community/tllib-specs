@@ -28,7 +28,7 @@ Ce répertoire conserve les idées, distinctions, hypothèses, questions ouverte
 2. Les contrats structurés de `registry/` et `handoff/` conservent leur autorité propre. **Rien dans ce dossier ne les modifie, ne les remplace ou n'ajoute une obligation.**
 3. `tllib` est la bibliothèque d'implémentation séparée. Aucune API ni opération TL nouvelle n'est décidée ici.
 4. Les six familles décrivent des **finalités opérationnelles de modèles IA** : régression, classification, clustering, génération, représentation et politique de décision. **TL n'est pas une septième famille.**
-5. Le mot « schème » est un **terme de travail** sur les contenus représentationnels internes acquis ou modifiés, et **n'est pas un neuvième objet scientifique TL**.
+5. Le mot « schème » est un **terme de travail** pour ce qu'un Disciple découvre, interprète ou retient d'un Message et se représente dans les conditions de son apprentissage. Ces contenus peuvent être acquis ou modifiés dans ses structures internes ; les structures observées ne sont pas pour autant créées par l'apprentissage. **Message ≠ Discours ≠ schèmes du Disciple**. Le schème **n'est pas un neuvième objet scientifique TL**.
 6. Les benchmarks existants étudient les mécanismes d'apprentissage **sans TL**. Leurs sondes et chiffres ne mesurent ni une maturation scientifique de Disciple ni une Tradition.
 
 Les questions et décisions futures devront suivre les circuits de revue et d'adjudication déjà en place. La simple présence de ces notes dans Git ne vaut pas validation scientifique.
