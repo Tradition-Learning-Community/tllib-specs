@@ -4,9 +4,9 @@
 
 ## 1. Définition de travail
 
-Un **schème** est un élément de **contenu représentationnel interne acquis ou modifié par un modèle IA pendant son apprentissage**, susceptible de contribuer à son fonctionnement. Il peut concerner une caractéristique, une régularité, un motif, une corrélation, une relation, une organisation ou une abstraction ; il peut être fiable, incomplet ou trompeur. Un schème peut être distribué ou non isolable.
+Un **schème** est un élément de **contenu représentationnel correspondant à ce qu'un Disciple découvre, interprète ou retient d'un Message** dans les conditions de son apprentissage. Du point de vue d'une unité IA, cette compréhension peut prendre la forme d'un contenu interne acquis ou modifié, susceptible de contribuer à son fonctionnement. Un ensemble de schèmes peut rendre compte du Message **tel que compris par ce Disciple**, sans garantir la fidélité à ce que le Maître entendait transmettre. Un schème peut concerner une caractéristique, une régularité, un motif, une corrélation, une relation, une organisation ou une abstraction ; il peut être fiable, incomplet ou trompeur, distribué ou non isolable.
 
-Cette terminologie permet de parler de **ce qui est appris**, sans réduire ce contenu à son support informatique. Elle n'est pas encore une définition normative de `tllib-specs`.
+Cette terminologie permet de parler de **ce qui est compris et représenté**, sans réduire ce contenu à son support informatique. **Message ≠ Discours ≠ schèmes du Disciple** : le Message est le contenu que le Maître cherche à transmettre ; un ou plusieurs Discours le véhiculent, proches des Sources d'apprentissage sans leur être toujours identiques ; les schèmes concernent sa compréhension individuelle, éventuellement partielle ou erronée. La Pratique, les Principes, les Capacités et les autres conditions TL influencent cette compréhension. Cette articulation est précisée dans [Message individuel](../conception/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md). Elle n'est pas une définition normative de `tllib-specs`.
 
 Le schème n'est **pas**, par définition, le pixel d'une image, une observation brute, un poids unique, une activation, un neurone, un embedding, un état temporaire, une sortie ou un artefact. Il n'est **pas un neuvième objet fondamental de TL**.
 
@@ -14,7 +14,7 @@ Le schème n'est **pas**, par définition, le pixel d'une image, une observation
 
 Une photographie contient un chien, une tasse et une fenêtre. Les pixels restent identiques. Apprendre à reconnaître le chien, la tasse ou la fenêtre peut conduire à mobiliser ou à acquérir des régularités internes distinctes. Les représentations peuvent toutefois se recouvrir, être partagées ou combinées ; une classification multilabel peut concerner simultanément plusieurs de ces catégories.
 
-Le schème désigne le **contenu représentationnel appris et exploitable**, et non un élément matériel que la donnée apporterait déjà comme tel. La finalité, les signaux d'apprentissage, les ressources et le mécanisme du modèle participent à ce qui sera acquis.
+Le schème désigne la **compréhension représentationnelle développée ou mobilisée par le Disciple**, et non un élément matériel que la donnée apporterait déjà sous forme de représentation interne. Les objets, caractéristiques et relations à découvrir peuvent préexister dans la scène observée ; leur représentation par l'unité, elle, peut être acquise ou modifiée. Le Message du Maître, les Principes, la Pratique, les Capacités, les acquis antérieurs et les autres conditions pertinentes participent à ce qui sera compris. Le seul Discours visuel ne détermine pas les schèmes obtenus.
 
 ## 3. Trois phénomènes distincts
 
