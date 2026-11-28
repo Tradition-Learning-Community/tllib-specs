@@ -92,16 +92,16 @@ La distinction **identité scientifique / rôle scientifique / ressource informa
 
 | Objet | Identité scientifique dans le parcours | Limite de l'exemple |
 |---|---|---|
-| Message | Contenu porteur de sens transmis, reçu et éventuellement transformé | Le texte d'un prompt ou d'une consigne n'est pas automatiquement tout le Message TL |
-| Principes | Structures et invariants pertinents pour les activités | Une règle numérique candidate n'est pas automatiquement un Principe de la Tradition |
+| Message | Contenu que le Maître cherche à transmettre par un ou plusieurs Discours, éventuellement révélé progressivement | La présentation d'un Discours ou d'un prompt ne garantit pas que le Disciple comprenne le Message |
+| Principes | Propriétés mathématiques contextualisées pouvant guider l'interprétation des Messages et l'activité | Une formule ou règle candidate n'est pas automatiquement un Principe mobilisé dans la Tradition |
 | Valeurs | Orientations axiologiques du système et de ses membres | Ne pas les remplacer par un coefficient de perte |
 | Vertus | Dispositions développées selon les dynamiques TL | Une hausse d'accuracy n'est pas une mesure directe de Vertu |
 | Capacités | Potentiel scientifiquement caractérisé du Disciple | Ne pas les assimiler aux capacités mémoire/GPU |
 | Compétences | Acquis effectifs contextualisés et évaluables | Une bonne prédiction ponctuelle n'est pas toute la Compétence |
 | Pratique | Objet relatif à l'activité exercée et à sa dynamique | Ce n'est pas la phase de Guidage ni uniquement une boucle `fit()` |
-| Expérience vécue | Traces et intégration scientifique des situations rencontrées | Un journal d'exécution ou un checkpoint n'en démontre pas à lui seul l'existence TL |
+| Expérience vécue | Ensemble intégré et conservé de schèmes acquis ou modifiés dans le parcours | Un journal d'exécution ou un checkpoint n'en démontre pas à lui seul l'existence TL ; les traces théoriques restent distinctes |
 
-Le terme de travail **schème** peut désigner un contenu représentationnel interne acquis ou modifié par un modèle IA. Il n'est **pas un neuvième objet TL**. Il ne faut pas non plus le confondre avec des poids, paramètres, features, activations ou états. Le document ne présume aucune méthode universelle pour identifier un schème dans une ressource ML.
+Le terme de travail **schème** désigne un élément de ce qu'un Disciple comprend et se représente d'un Message, compte tenu des Principes, Pratiques, Capacités et autres conditions scientifiques de son parcours. Dans une unité IA, cette compréhension peut être portée par des contenus représentationnels internes acquis ou modifiés. **Message ≠ Discours ≠ schèmes du Disciple** : le Discours, proche d'une présentation des Sources d'apprentissage, ne garantit aucune interprétation identique ou durable. Le schème n'est **pas un neuvième objet TL**, ni un poids, paramètre, feature, activation ou état ; aucun détecteur universel n'est présumé. Voir [Message individuel](MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md).
 
 ### 3.3. Les phases : le chemin, non le bagage
 
