@@ -16,6 +16,7 @@ Ce répertoire conserve les idées, distinctions, hypothèses, questions ouverte
 - [`conception/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md`](conception/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md) — étude de la Pratique et de l'Expérience vécue.
 - [`conception/CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md`](conception/CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) — potentiel et réalisabilité d'une Capacité individuelle.
 - [`conception/COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md`](conception/COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) — maîtrise actualisée et manifestations d'une Compétence individuelle.
+- [`conception/APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md`](conception/APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md) — étude PIML, PINNs, IML et domaines voisins ; réutilisation des mécanismes existants, cadre computationnel TL, indépendance Disciple–Modèle, schèmes, architecture et expérimentations.
 - [`conception/QUESTIONS_OUVERTES.md`](conception/QUESTIONS_OUVERTES.md) — points à approfondir avant toute proposition de contrat.
 - [`benchmarks/sans_tl/README.md`](benchmarks/sans_tl/README.md) — protocole et inventaire des six familles ; études intégrales et chronologies enregistrées.
 
