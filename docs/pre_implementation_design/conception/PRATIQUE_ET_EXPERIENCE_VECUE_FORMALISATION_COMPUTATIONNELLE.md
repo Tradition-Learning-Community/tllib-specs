@@ -21,11 +21,11 @@ Cette note fixe l'interprétation computationnelle retenue pour **Pratique** et 
 
 ### 1.3. Schème — terminologie de travail
 
-> **Un schème est un contenu représentationnel interne acquis ou modifié par un modèle IA pendant son apprentissage**, susceptible de contribuer à son fonctionnement.
+> **Un schème est un élément de contenu représentationnel correspondant à ce qu'un Disciple découvre, interprète ou retient d'un Message au cours de son apprentissage.** Un ensemble de schèmes peut rendre compte du Message tel que compris par ce Disciple, sans garantie de fidélité à l'intention du Maître. Dans une unité IA, cette compréhension peut être portée par des contenus internes acquis ou modifiés, susceptibles de contribuer à son fonctionnement.
 
 Un schème peut notamment concerner une caractéristique, une régularité, une corrélation, une relation, un motif ou une abstraction ; il peut être fiable, incomplet, trompeur, distribué ou non isolable.
 
-**Les schèmes constituent le contenu représentationnel de l'apprentissage.** L'analogie des molécules aide à raisonner sur leur rôle, sans supposer des unités physiques discrètes ou un inventaire exhaustif possible. Le schème n'est ni un neuvième objet TL, ni un synonyme de poids, de neurone, d'activation ou de dataset. Il reste une notion de travail, non normative.
+**Les schèmes concernent ce que l'unité comprend et se représente du Message**, éventuellement sous forme de contenus représentationnels acquis ou modifiés. Les structures à découvrir peuvent déjà être présentes dans les observations ; elles ne sont pas pour autant des représentations internes préinstallées. L'analogie des molécules aide à raisonner sur leur rôle, sans supposer des unités physiques discrètes ou un inventaire exhaustif possible. Le schème n'est ni un neuvième objet TL, ni un synonyme de Message, de Discours, de poids, de neurone, d'activation ou de dataset. Il reste une notion de travail, non normative. Voir [Message individuel](MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md).
 
 ## 2. Pratique : définition, instanciation et exécution
 
@@ -102,7 +102,7 @@ L'Expérience vécue répond à la question : **quels contenus représentationne
 
 Elle ne se définit ni comme la totalité du dataset, ni comme un journal exhaustif des opérations, ni comme le simple fait de disposer d'un modèle entraînable.
 
-L'Expérience vécue est un **ensemble intégré de schèmes**, et pas nécessairement une liste d'éléments individualisés. Les schèmes peuvent se recouvrir, être distribués ou rester non isolables ; leur organisation et leurs relations contribuent à l'intégration de l'expérience.
+L'Expérience vécue est un **ensemble intégré et conservé de schèmes**, correspondant à des acquis effectifs du parcours du Disciple, et pas nécessairement une liste d'éléments individualisés. Les schèmes peuvent se recouvrir, être distribués ou rester non isolables ; leur organisation et leurs relations contribuent à l'intégration de l'expérience.
 
 ### 3.2. Non-exhaustivité
 
@@ -170,7 +170,7 @@ La non-exhaustivité ne dispense pas de fidélité : ce que l'expérience repré
 
 ### 3.8. Exemple : reconnaître chien, tasse et intérieur de maison
 
-Considérons une photographie montrant simultanément **un chien, une tasse et l'intérieur d'une maison**. Ses pixels peuvent rester strictement identiques, tandis que les activités d'apprentissage et les schèmes sollicités ou développés changent :
+Considérons une photographie montrant simultanément **un chien, une tasse et l'intérieur d'une maison**. Ce Discours visuel peut porter plusieurs contenus que le Maître entend transmettre ou que le Disciple peut découvrir. Ses pixels peuvent rester strictement identiques, tandis que les Pratiques, les Principes, les Capacités mobilisables et les autres conditions d'apprentissage orientent les schèmes compris, sollicités ou développés :
 
 - reconnaître la présence du chien ;
 - reconnaître la tasse ;
