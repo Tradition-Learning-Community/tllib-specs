@@ -29,7 +29,7 @@ La doctrine aristotélicienne du juste milieu, déjà présente dans la théorie
 
 Une Vertu appartient scientifiquement **à l'unité d'apprentissage**. Un modèle, des poids, une politique, un programme de décision, un provider ou une routine peuvent la soutenir ou en manifester certains effets sans en devenir automatiquement le porteur scientifique.
 
-La théorie distingue identité, nature, fonction, structure et domaine d'une Vertu. Cette anatomie n'oblige pas à demander cinq champs à tout développeur lors de la constitution de D0. La correspondance computationnelle exacte avec la théorie reste à vérifier.
+La théorie distingue identité, nature, fonction, structure et domaine d'une Vertu. Cette anatomie n'oblige pas à demander cinq champs à tout développeur lors de la constitution de D0. **Point de conformité à vérifier :** le texte scientifique emploie explicitement un vocabulaire moral et de caractère. Notre interprétation pour des unités IA non humaines est une piste de représentation computationnelle, **pas une suppression ou une redéfinition validée de ces exigences scientifiques**. La correspondance exacte avec la théorie et les contrats reste à établir.
 
 ## 3. Juste milieu : distinguer défaut et excès dans une portée donnée
 
