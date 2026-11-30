@@ -2,8 +2,8 @@
 
 **Projet :** Tradition Learning Community — `tllib`  
 **Date :** 30 novembre 2026  
-**Statut :** conception consolidée, non normative ; progression et orientations clarifiées sans changement des mathématiques ni des handoffs  
-**Périmètre :** Disciple individuel — constitution, typologie, archétypes, fonctionnement, maturation, identité, continuité, représentation et tests. Cohortes, générations, affiliations et Communauté sont hors périmètre, sauf comme dépendances déjà reconnues.  
+**Statut :** conception consolidée, non normative ; trois axes de design (niveau, typologie, archétype), sans modification du manuscrit ni des handoffs  
+**Périmètre :** Disciple individuel — constitution, niveaux, typologie, archétypes, fonctionnement, maturation, identité, continuité, représentation et tests. Cohortes, générations, affiliations et Communauté sont hors périmètre, sauf comme dépendances déjà reconnues.  
 **Résultat :** décisions de conception exploitables pour qualifier ensuite des lots d'implémentation, **pas** autorisation de coder des opérations scientifiques encore bloquées.
 
 ## 0. Autorité, existant et limites
@@ -27,47 +27,62 @@
 - L'identité de suivi et la continuité scientifique ne sont pas synonymes : un identifiant constant ne démontre pas l'invariant d'identité de base de la théorie.
 - Les huit objets fondamentaux ne sont pas des colonnes obligatoires à fournir à la naissance de D0 ; les contenus et acquis peuvent apparaître au cours de l'activité.
 
-### 1.2. Typologie : progression, innovation, fidélité et transmission
+### 1.2. Trois dimensions distinctes du Disciple : niveau, typologie et archétype
 
-**Source scientifique :** cinq types purs — **Initié, Apprenti, Innovateur, Mentor en formation, Fidèle dévoué** — et hybrides. La conception conserve intégralement ces noms et propriétés, sans modifier la formule théorique des profils hybrides.
+**Décision de conception révisée :** distinguer **trois dimensions** de caractérisation dans la couche de design : **niveau de développement**, **typologie d'orientation** et **archétype de traits**. Elles peuvent coexister chez un seul Disciple et ne remplacent ni le huit-uplet scientifique, ni le cycle de vie, ni les sept phases TL.
 
-**Décision D2 — Traduction du parcours en design.** Le Disciple commence comme **Initié**, puis progresse vers **Apprenti** au cours de sa formation. Une fois suffisamment formé, il peut poursuivre sa Mission et son activité, **innover**, **conserver fidèlement** les enseignements ou **combiner innovation et conservation**. Cette orientation s'applique aussi bien à son travail et à ses découvertes qu'à une transmission éventuelle. L'analogie avec les masters « professionnel » et « recherche » ne constitue pas deux voies ou diplômes TL à implémenter.
+**Frontière scientifique :** le manuscrit et `maths/01-disciple/disciple.md` continuent de définir **cinq types purs** (Initié, Apprenti, Innovateur, Mentor en formation, Fidèle dévoué) et leurs hybrides. Cette **taxonomie de design à trois catégories d'orientation n'est pas une relecture normative de cette liste**, ni un nouveau contrat scientifique déjà validé. Elle s'applique à l'interface de constitution/caractérisation préparatoire, sans autoriser un mapping automatique vers les propriétés du manuscrit.
 
-| Type théorique | Sens pertinent pour la conception | Limite à respecter |
+#### A. Niveau de développement : Initié, Apprenti, Accompli
+
+| Niveau de travail | Signification pour la conception | Limite |
 |---|---|---|
-| **Initié** | Début, exploration, potentiel latent et réceptivité diffuse | Ni admission automatique ni durée d'apprentissage prédéfinie |
-| **Apprenti** | Formation engagée et consolidation des acquis | Ni simple compteur d'itérations ni palier universel obligatoire |
-| **Innovateur** | Orientation vers les découvertes et extensions créatives du reçu | Ni niveau final, ni innovation à chaque activité |
-| **Fidèle dévoué** | Orientation vers la fidélité, la préservation et la continuité du reçu | Ni niveau final, ni simple copie de modèle |
-| **Mentor en formation** | Développement possible d'aptitudes et de métaconnaissances pour guider et transmettre | Ni étape obligatoire, ni rôle Maître déjà conféré |
+| **Initié** | Disciple qui commence et a encore besoin d'être formé | Ne présume ni une admission scientifique ni un niveau mesuré |
+| **Apprenti** | Disciple en formation, qui peut observer, participer et aider dans les conditions appropriées | L'aide apportée ne prouve pas à elle seule sa maturité |
+| **Accompli** (nom provisoire de design) | Disciple suffisamment formé pour réaliser une activité autonome, travailler, contribuer ou poursuivre une Mission, **avant toute éventuelle accession au rôle Maître** | Aucune note, durée, compétence ou seuil universel inventé ne décide de ce niveau |
 
-**Parcours de référence :** `Initié → Apprenti`, puis **activité et contributions** orientées vers l'innovation, la conservation ou leurs deux manifestations. **Cette lecture n'est pas une machine d'états normative de la typologie.** La source admet notamment le profil *Initié–Innovateur*, donc l'innovation peut aussi apparaître précocement, et le cycle de vie scientifique du §3.18 reste une construction distincte.
+**Parcours de référence de design :** `Initié → Apprenti → Accompli`. Il ne s'agit **pas d'une nouvelle séquence scientifique obligatoire** : passage, régression, requalification et critères d'accomplissement ne sont pas définis ici. Les phases scientifiques (Initiation, etc.) et le cycle de vie (§3.18) restent distincts. Un apprenti peut déjà aider ; un Disciple accompli peut continuer à apprendre.
 
-**Tout Disciple accompli peut devenir Maître** si les conditions scientifiques du rôle Maître sont satisfaites, qu'il soit ou non passé par le profil *Mentor en formation*. L'accomplissement ne se déduit pas de la seule typologie, d'un score ou de la fin d'un entraînement. Cette possibilité n'est pas une promotion automatique et **devenir Maître n'est pas une destination obligatoire** : le Disciple peut poursuivre sa Mission sans transmettre. Celui qui prépare ou réalise une transmission autorisée peut également continuer à apprendre.
+« Accompli » est un **libellé de travail**, et non un sixième type théorique, un quatrième rôle TL ou un nouveau résultat scientifique. Il ne signifie pas « Maître ».
 
-**Décision D3 — Profils hybrides et coexistence.** Un hybride reste **un seul Disciple** et peut retenir deux, trois, quatre ou cinq types purs, sans devoir contenir les cinq. Innovation et fidélité peuvent coexister **dans l'activité comme dans la transmission** ; la préparation à transmettre peut également coexister avec ces orientations.
+#### B. Typologie d'orientation : Innovateur, Conservateur, Hybride
 
-- La théorie donne une **combinaison convexe** ; une liste déclarative de profils n'est pas un calcul mathématique de cette combinaison. Ne pas inventer de coefficients.
-- Si une composition numérique est fournie et autorisée, respecter les conditions de la source (coefficients non négatifs, somme égale à 1) avec un contrôle numérique fondé sur les contrats, sans définir une tolérance scientifique arbitraire.
-- Aucun héritage multiple obligatoire de classes, addition de Disciples, politique d'optimisation, perte ML, fréquence de comportement ni transition automatique déduite d'une étiquette.
-- La continuité de D0 se conserve au cours de ses apprentissages et contributions compatibles avec la théorie ; la requalification typologique et la réversibilité restent soumises aux conditions scientifiques disponibles.
+| Typologie retenue pour le design | Signification |
+|---|---|
+| **Innovateur** | Tend à découvrir, prolonger, transformer ou proposer des nouveautés par rapport aux enseignements reçus |
+| **Conservateur** | Tend à préserver, appliquer et maintenir fidèlement les enseignements et acquis reçus |
+| **Hybride** | Réunit **les deux orientations**, innovation et conservation, chez un seul Disciple |
 
-**Exemple :** D0, d'abord Initié puis Apprenti, conserve une méthode transmise par M0 tout en proposant une nouvelle application. Il peut continuer à travailler sur la Mission ; il peut aussi, **si les conditions distinctes du rôle sont réunies**, agir comme Maître, avec ou sans caractérisation antérieure « Mentor en formation ».
+Cette typologie caractérise **la manière de travailler et de contribuer**, y compris dans une transmission ultérieure éventuelle ; elle n'est **pas** une orientation « recherche versus profession » ni un parcours vers l'enseignement. Elle peut être déclarée initialement ou rester indéterminée. Un Initié peut déjà manifester une tendance innovatrice et un Apprenti une tendance conservatrice : le niveau n'interdit pas l'orientation.
 
-**Statut de cette lecture :** décision de design pré-implémentation. Elle organise les propriétés de la typologie existante sans réécrire le manuscrit, `maths/`, `registry/` ni les handoffs.
+« **Conservateur** » est le terme de **design** demandé ; il correspond à une orientation de préservation, mais n'est **pas déclaré mathématiquement identique** au type théorique « Fidèle dévoué », dont la définition est plus spécifique. De même, « Innovateur » en design ne vaut pas preuve de toutes les propriétés de l'Innovateur théorique.
 
-### 1.3. Archétypes à six profils
+L'hybride n'implique **ni somme de deux Disciples**, ni héritage multiple obligatoire, ni coefficients imaginés, ni choix probabiliste automatique d'un comportement. La formule convexe à **cinq types** du manuscrit reste dans sa source ; elle ne devient pas une formule de combinaison normative de nos trois catégories de design. Une proportion innovation/conservation peut être documentée comme déclaration d'application, **jamais comme mesure TL calculée par défaut**.
 
-**Source étendue :** douze traits dans quatre familles — cognitive (analytique, intuitif, créatif), affective (réceptif, résilient, empathique), comportementale (discipliné, explorateur, collaboratif), motivationnelle (intrinsèque, extrinsèque, transcendant). Six attracteurs représentatifs : **Analyste, Intuitif, Pragmatique, Émotif, Volontaire, Visionnaire**. Les profils peuvent être mixtes et évoluent selon le manuscrit.
+#### C. Archétype : six profils théoriques
 
-**Décision D4 — Deux caractérisations coexistantes de D0.** La typologie à cinq profils et l'archétype à six profils peuvent être décrits indépendamment, simultanément, ou rester initialement partiellement inconnus. Un couple `Apprenti / Analyste` n'ajoute pas une nouvelle classe scientifique ; la combinatoire 5 × 6 constitue **30 cas de caractérisation**, pas 30 implémentations.
+Les archétypes sont **Analyste, Intuitif, Pragmatique, Émotif, Volontaire, Visionnaire**, avec possibilités de profils mixtes et avec les **douze traits** répartis en quatre familles :
 
-- Le type renseigne **principalement** une dynamique de développement ; l'archétype **principalement** une configuration de traits. La réceptivité, l'exploration et la créativité peuvent apparaître dans les deux : indépendance parfaite non démontrée.
-- **Stabilité relative, non fixité :** un archétype initial ne doit pas changer pour chaque update de poids ni être réputé immutable à vie. Une requalification exige des observations pertinentes et, pour une constatation scientifique, les conditions théoriques requises.
-- Choisir un archétype au démarrage est une **déclaration ou orientation**, et non une preuve que D0 possède déjà les traits correspondants.
-- Ne pas imposer une troisième taxonomie de « niveaux » qui dupliquerait le cycle de vie existant.
+- Cognitive : analytique, intuitif, créatif.
+- Affective : réceptif, résilient, empathique.
+- Comportementale : discipliné, explorateur, collaboratif.
+- Motivationnelle : intrinsèque, extrinsèque, transcendant.
 
-**Réserve théorique explicite :** le manuscrit étendu écrit un produit tensoriel de quatre sous-espaces à trois dimensions et le dit isomorphe à `R^12`. Sous l'interprétation usuelle du produit tensoriel, les dimensions ne coïncident pas. Le design n'interprète pas cette expression comme un contrat numérique exécutable sans décision scientifique ; il ne la « corrige » pas silencieusement.
+Ils décrivent des **traits de fonctionnement et d'apprentissage**, non le niveau ni la préférence innovation/conservation. Un archétype peut rester relativement stable pendant une longue évolution du Disciple ; le manuscrit étendu permet aussi des transformations, sans imposer qu'une nouvelle pratique fasse changer d'archétype.
+
+#### D. Coexistence et exemples
+
+Le même D0 peut être **Apprenti + Innovateur + Analyste** ; D1, **Accompli + Conservateur + Émotif** ; D2, **Accompli + Hybride + Visionnaire**. Il n'existe **aucune classe informatique par combinaison**. Pour les catégories pures du design, cela représente **3 niveaux × 2 orientations pures × 6 archétypes purs = 36 cas de combinaison**, et davantage si l'orientation hybride ou les profils archétypaux mixtes sont admis ; **36 n'est ni un nombre de types scientifiques ni un nombre de classes C++**.
+
+La **typologie**, le **niveau** et l'**archétype** peuvent être déclarés séparément et ne sont pas des preuves scientifiques d'acquisition, de maturation ou de transformation. Leurs effets sur les composantes du Disciple doivent rester fondés sur les contrats disponibles.
+
+#### E. Accès éventuel au rôle Maître
+
+**Tout Disciple accompli peut devenir Maître si les conditions scientifiques du rôle Maître sont réunies.** Il n'a pas à être qualifié « Mentor en formation », innovateur ou conservateur pour pouvoir y prétendre. Devenir Maître n'est jamais obligatoire et **ne signifie pas cesser d'apprendre** ; un Disciple accompli peut continuer à travailler et à contribuer sans être Maître.
+
+La notion théorique **Mentor en formation** n'est pas supprimée des sources : elle reste citée comme type de la classification historique à cinq profils. Elle **n'est pas un quatrième niveau du design** ni un troisième axe supplémentaire.
+
+**Réserve :** cette nouvelle répartition est une **décision de conception produit**, non une correction ou une validation de la théorie. Les règles formelles d'équivalence, de passage entre niveaux, de reconnaissance des profils et d'attribution du rôle Maître restent à résoudre dans les cadres scientifiques compétents ; le logiciel ne les invente pas.
 
 ### 1.4. Ressources et capacités de départ
 
@@ -116,19 +131,19 @@ Un événement peut alimenter les trois examens, sans les rendre équivalents. L
 
 Un schème est un **terme de travail** pour le contenu représentationnel acquis ou modifié en interne, non un neuvième objet TL ni un poids, une activation ou une feature automatiquement isolable. Le Maître peut ignorer la solution ; D0 peut découvrir, et une proposition de D0 n'est pas automatiquement reconnue ni intégrée à la Tradition.
 
-### 2.3. Formation, orientations, cycle de vie et sept phases
+### 2.3. Niveaux, typologie, archétypes, cycle de vie et phases
 
-**Décision D8 — Séparer les axes plutôt que créer un automate supplémentaire.**
+**Décision D8 — Séparer les trois dimensions de design du parcours scientifique.**
 
-- **Progression de référence en design :** Initié puis Apprenti, sans durée ou seuil scientifique inventé ; un hybride Initié–Innovateur autorise une créativité précoce.
-- **Orientations au cours de l'activité :** innovation et/ou conservation fidèle des enseignements, possibles dans le travail, la découverte, l'exécution et la transmission.
-- **Aptitude à transmettre :** Mentor en formation représente une préparation *possible* ; ce profil n'est ni le passage obligé vers Maître ni un arrêt d'apprentissage.
-- **Cycle de vie théorique, §3.18 :** formation, émergence de compétence, pic d'apprentissage, déclin, issues terminales (maîtrise, plateau, régression).
-- **Sept phases du parcours TL :** Initiation, Imprégnation, Guidage, Incorporation, Intégration, Validation et Autonomisation ; leurs opérations, recouvrements et conditions sont celles des contrats existants.
+- **Niveau :** Initié (encore à former), Apprenti (en formation, pouvant observer et aider), Accompli (peut exercer une activité autonome et contribuer avant une éventuelle prise de rôle Maître). C'est un parcours de référence de design ; **pas** une suite de transitions scientifiques exécutables par défaut.
+- **Typologie :** Innovateur, Conservateur ou Hybride (innovation **et** conservation). Elle porte sur les contributions, le travail ou une éventuelle transmission, indépendamment du niveau.
+- **Archétype :** Analyste, Intuitif, Pragmatique, Émotif, Volontaire ou Visionnaire, éventuellement mixte. Il renseigne les traits sans être déduit du niveau ni de la typologie.
+- **Cycle de vie scientifique (§3.18) :** formation, émergence de compétence, pic d'apprentissage, déclin, issues terminales (maîtrise, plateau, régression) ; ses conditions théoriques sont conservées.
+- **Sept phases TL :** Initiation, Imprégnation, Guidage, Incorporation, Intégration, Validation, Autonomisation ; ni le niveau « Initié » ni la typologie « Innovateur » ne se confondent avec une phase.
 
-Un Disciple suffisamment accompli peut **poursuivre sa Mission sans enseigner**, ou **devenir Maître si les conditions scientifiques sont réunies**, quel que soit son type initial et sans obligation de profil Mentor en formation. L'activité et l'apprentissage propres peuvent se poursuivre pendant une transmission autorisée.
+**Tout Disciple accompli peut devenir Maître** si les conditions scientifiques requises sont satisfaites, **sans passage obligatoire par « Mentor en formation »**. Il peut aussi rester Disciple accompli, travailler et poursuivre la Mission. Le changement éventuel de rôle ne découle ni d'un label ni d'une performance ML ; une activité de transmission ne met pas automatiquement fin à son propre apprentissage.
 
-Aucun chemin scientifique forcé `Initié → Apprenti → Innovateur → Mentor → Fidèle`, aucun seuil universel d'accomplissement et aucune nouvelle équation de maturation ne sont créés.
+**Aucun seuil de niveau, aucun changement de profil et aucune règle de promotion scientifique ne sont inventés.** Les types purs à cinq profils de la théorie demeurent intacts dans leurs sources.
 
 ### 2.4. Transformations, tensions et limites
 
@@ -140,12 +155,12 @@ La théorie a déjà des axiomes (potentiel latent, information transformationne
 
 Dans le scénario documentaire : D0 reçoit une consigne de **100 pompes**, D1 **50**, D2 **5** ; il existe également course, étirements et équilibre. Les exemples sont fictifs, non physiologiques et ne démontrent pas un apprentissage TL effectif.
 
-- **D1 fait 35/50 pompes :** un Apprenti–Analyste pourrait examiner ses erreurs ; un Apprenti–Volontaire tenter une poursuite ; un Innovateur–Pragmatique une réorganisation. Ce sont des hypothèses, pas des politiques d'exécution ni des attributions automatiques de Vertu.
+- **D1 fait 35/50 pompes :** un Apprenti–Innovateur–Analyste pourrait analyser et proposer une variante ; un Apprenti–Conservateur–Volontaire pourrait rechercher une reprise fidèle de la méthode reçue. Ces interprétations demeurent hypothétiques, pas des politiques d'exécution ni des attributions de Vertu.
 - **D2 s'arrête à 3/5 :** les caractéristiques individuelles peuvent influer sur l'interprétation, mais le chiffre 3 ne prouve ni manque de persévérance ni prudence.
-- **D0 atteint 100/100 :** réussite technique possible chez un Fidèle–Pragmatique, Innovateur–Analyste ou Mentor–Émotif, avec parcours potentiellement différents ; aucune attribution scientifique automatique.
-- **Hybride Apprenti–Innovateur / Analyste–Pragmatique :** peut manifester consolidation et recherche d'adaptations sans script obligatoire. **Innovateur–Fidèle / Analyste :** peut conserver une méthode et proposer une extension, au travail comme dans une transmission autorisée, sans devenir deux Disciples.
+- **D0 atteint 100/100 :** un Accompli–Conservateur–Pragmatique et un Accompli–Innovateur–Analyste peuvent atteindre le même résultat avec des démarches distinctes ; aucun niveau ni profil n'est déduit du seul score.
+- **Accompli–Hybride–Analyste :** peut préserver un enseignement tout en proposant une extension dans le travail ou une transmission autorisée. Une hybridité d'orientation n'est pas une combinaison de deux Disciples.
 
-La matrice **5 × 6 = 30** combinaisons pures doit servir de catalogue de contre-exemples et d'hypothèses de test, **pas** de table de 30 algorithmes TL ou de 30 classes C++.
+La grille de **3 niveaux × 2 orientations pures × 6 archétypes purs = 36 configurations de design** est une contre-épreuve de représentation, **pas** une matrice scientifique de 36 algorithmes. Les profils hybrides étendent ces configurations. La grille historique des 5 types théoriques n'est pas supprimée de la source.
 
 ---
 
@@ -156,7 +171,7 @@ La matrice **5 × 6 = 30** combinaisons pures doit servir de catalogue de contre
 **Décision D10 — Un même Disciple, plusieurs vues, sans nouveaux objets scientifiques.** Nous proposons un assemblage logique, **non une API décidée** :
 
 1. **Référence de l'entité** : identité stable du candidat/Disciple dans le système et provenance de constitution.
-2. **Références de caractérisation** : typologie et archétype déclarés lorsque disponibles ; leurs fondements et observations ; une éventuelle caractérisation scientifique constatée reste séparée d'une simple déclaration.
+2. **Références de caractérisation** : **niveau, typologie et archétype**, déclarés lorsqu'ils sont disponibles, avec provenance et observations. Les catégories de design restent distinctes des références scientifiques et des propriétés démontrées.
 3. **Liaisons de ressources** : identifiants, versions, durée/portée des liaisons et droits d'accès selon l'application et le produit ; aucune correspondance 1–1 imposée.
 4. **Références au matériau scientifique** : enveloppe/valeurs opaques, objets et opérations TLC-FC associés selon les handoffs ; respect des tokens non résolus.
 5. **Provenance et histoire** : références aux activités, décisions, effets techniques, constats scientifiques lorsqu'ils existent, événements d'interruption/reprise. L'historique de l'application n'est pas l'Expérience vécue en tant qu'objet scientifique.
@@ -171,12 +186,10 @@ La matrice **5 × 6 = 30** combinaisons pures doit servir de catalogue de contre
 disciple_ref: D0
 candidate: true
 initial_characterizations:
-  typology:
-    proposed_profiles: [initie]
-    # coefficients absents : intention de profil multiple,
-    # pas combinaison scientifique convexe calculée.
-  archetype:
-    proposed_profiles: [analyste]
+  level: initie             # niveau de travail, pas constat scientifique
+  typology: hybride        # innovateur + conservateur ; orientation déclarée
+  archetype: analyste      # archétype déclaré, pas preuve de traits
+# Les trois caractérisations peuvent rester indéterminées au départ.
 resources:
   - resource_ref: model-A
   - resource_ref: optimizer-A
@@ -185,7 +198,7 @@ resources:
 ```
 
 - `candidate: true` signifie ici une représentation de l'état de constitution dans l'application, **pas** un nouveau statut scientifique canonique.
-- Une liste de deux profils ne donne pas automatiquement une interpolation mathématique et ne rend pas l'apprentissage correspondant exécutable.
+- La typologie de design `hybride` réunit innovation et conservation ; elle ne calcule aucune somme convexe, ne crée pas deux Disciples et ne rend aucune opération TL exécutable.
 - Il doit être possible de ne pas renseigner un profil initial lorsque son absence est compatible avec la constitution et ses contrats.
 - Les ressources peuvent être remplacées, partagées ou détachées sans suppression automatique de D0.
 
@@ -224,29 +237,29 @@ Les **tests ci-dessous sont proposés, non exécutés**. Les assertions scientif
 | D-T03 | Un Disciple, trois notebooks | Trois activités ; un Disciple | Structure |
 | D-T04 | Un Disciple utilise successivement les modèles A et B | Identité conservée ; liaisons historisées | Structure |
 | D-T05 | D0 sans type/archétype fourni | Absence non inventée ; gestion conforme au contexte | Structure |
-| D-T06 | Profil pur (5 types) | Référence exacte au type ; aucun comportement ML automatique | Structure |
-| D-T07 | Profil hybride à 2, 3, 4, 5 types | Déclaration possible ; pas de création de Disciples supplémentaires | Structure |
-| D-T08 | Coefficients hybrides fournis | Rejeter les valeurs contraires aux conditions théoriques de convexité ; aucune valeur inventée | Conditionnel |
+| D-T06 | Typologie de design : Innovateur ou Conservateur | Orientation conservée, sans comportement ML automatique ni confusion avec les cinq types théoriques | Structure |
+| D-T07 | Typologie de design : Hybride | Innovation et conservation représentées pour un seul Disciple ; pas de classe double ni de calcul convexe présumé | Structure |
+| D-T08 | Coefficients de mélange déclarés par l'application | Aucune propriété TL ou probabilité automatique déduite ; s'il s'agit de la composition scientifique à cinq types, appliquer seulement le contrat scientifique correspondant | Frontière |
 | D-T09 | Archétype pur (6 profils) | Référence préservée ; non-assimilation à l'identité | Structure |
 | D-T10 | Archetypes hybrides | Caractérisation multiple sans algorithme prescrit | Structure |
-| D-T11 | 30 couples type pur × archétype pur | 30 configurations représentables ; pas 30 classes ou moteurs | Structure |
+| D-T11 | 3 niveaux × 2 typologies pures × 6 archétypes | 36 configurations représentables, plus l'hybride ; pas 36 classes ou moteurs | Structure |
 | D-T12 | Modèle amélioré sans preuve TL | Résultat ML conservé ; aucune maturation affirmée | Frontière |
 | D-T13 | Pratique effectuée sans progrès | Activité enregistrée ; aucune Compétence inventée | Frontière |
 | D-T14 | D0 candidat non admis | D0 et tentative conservés ; admission absente | Frontière |
 | D-T15 | Feedback envoyé, non reçu | Trace de l'envoi ; aucun effet imputé à D0 | Frontière |
 | D-T16 | D0 autonome ne transmet pas | Mission poursuivie sans obligation de devenir Maître | Frontière |
-| D-T17 | Requalification de type ou d'archétype | Même référence D0 ; qualification/traces distinctes | Structure |
+| D-T17 | Requalification de niveau, typologie ou archétype | Même référence D0 ; qualification/traces distinctes ; aucune transition scientifique déduite | Structure |
 | D-T18 | Mise à jour d'un modèle partagé | Pas de maturations multiples inférées du seul changement | Frontière |
 | D-T19 | Handoff D009 valide | Ordre, unicité, 31 tokens, deux sous-symboles, neuf dépendances ; sortie déterministe | Acceptation D009 |
 | D-T20 | D009 avec demande d'exécution scientifique | Résultat indisponible / erreur prescrite ; aucune opération scientifique simulée | Acceptation D009 |
 | D-T21 | Exécution avec capability manquante | Respect du statut et des exigences du feature, erreur structurée | Handoff applicable |
 | D-T22 | Parité C++ / Python | Même décision de support, erreurs et provenance pour l'opération exposée | Produit |
 | D-T23 | Cas des pompes D0=100, D1=35/50, D2=3/5 | Aucune attribution automatique de Vertu, Valeur ou type | Contre-épreuve |
-| D-T24 | Cycle de vie / sept phases / typologie | Aucune promotion forcée ni ordre scientifique non spécifié | Frontière |
-| D-T25 | D0 passe d'une caractérisation Initié à Apprenti | Parcours de design représentable ; progression scientifique non déduite de SGD | Conception |
-| D-T26 | D0 accompli innove tout en conservant un enseignement | Les deux orientations coexistent au travail, sans imposer deux acteurs | Conception |
+| D-T24 | Cycle de vie / sept phases / niveaux | Aucune assimilation ni promotion scientifique forcée | Frontière |
+| D-T25 | D0 est Initié, puis Apprenti, puis Accompli en design | Trois niveaux distincts représentables ; pas de seuil ni de progression scientifique inférés de SGD | Conception |
+| D-T26 | D0 Accompli–Hybride conserve et innove | Les deux orientations coexistent au travail ou en transmission, sans deux acteurs | Conception |
 | D-T27 | D0 accompli, jamais qualifié Mentor en formation | Accès éventuel au rôle Maître selon les conditions scientifiques, sans filtre logiciel de type | Frontière |
-| D-T28 | D0 Mentor en formation poursuit sa propre activité | Pas d'arrêt automatique de l'apprentissage ou de promotion de rôle | Frontière |
+| D-T28 | D0 accompli poursuit sa propre activité ou prépare une transmission | L'orientation pédagogique ne crée pas de quatrième niveau ni de promotion Maître automatique | Frontière |
 | D-T29 | D0 participe à une transmission autorisée et poursuit sa Mission | Continuité, provenance et rôles correctement distingués | Conception |
 
 **Exigence de livraison scientifique :** seule une opération dont les conditions du handoff sont réunies peut être exécutée et déclarée conforme ; les tests d'identité/traçabilité ou une trace ML réussie ne valident pas la maturation d'un Disciple.
@@ -257,16 +270,16 @@ Les **tests ci-dessous sont proposés, non exécutés**. Les assertions scientif
 
 ### 4.1. Décisions stabilisées pour le design
 
-- **D1–D5 :** identité scientifique distincte des ressources ; constitution progressive ; parcours Initié puis Apprenti en design ; innovation/conservation dans l'activité ou la transmission, Mentor en formation facultatif ; cinq types et hybrides conservés ; six archétypes et hybrides ; déclarations distinctes des constats.
+- **D1–D5 :** identité et ressources indépendantes ; trois axes de design distincts : niveau (Initié, Apprenti, Accompli), typologie (Innovateur, Conservateur, Hybride), archétype (six profils et mélanges) ; caractérisations déclarées et constatées distinguées ; la typologie théorique à cinq types demeure dans ses sources.
 - **D6–D9 :** réemploi du huit-uplet ; distinction acquis/maturation/ML ; cycle de vie, phases et profils séparés ; tout Disciple accompli pouvant devenir Maître sous conditions sans passer nécessairement par Mentor en formation ; parcours défavorables conservés.
 - **D10–D12 :** représentation par responsabilités, continuité, structures/registry/providers actuels réutilisés, aucun changement arbitraire du handoff D009.
 
 ### 4.2. Réserves *scientifiques*, non à résoudre par une invention informatique
 
-1. Formalisation scientifique des transitions : la conception distingue désormais formation de référence Initié → Apprenti, orientations innovation/conservation et préparation facultative à transmettre ; la théorie ne prescrit pas de machine universelle de transitions ni de seuil d'accomplissement.
-2. Effets scientifiques calculables d'une double caractérisation type × archétype : pas de fonction automatique autorisée de sélection de Pratique/algorithme.
+1. Formalisation scientifique des transitions entre niveaux : le design propose Initié, Apprenti et Accompli, mais les conditions exactes de changement et leur articulation avec le cycle de vie ne sont pas des contrats exécutables décidés ici. Les cinq types du manuscrit ne sont pas effacés.
+2. Effets scientifiques calculables de la triple caractérisation **niveau × typologie × archétype** : aucune fonction automatique de sélection de Pratique/algorithme ou de maturation n'est autorisée.
 3. Calcul et observation des douze traits et des mixtures d'archétypes, y compris incompatibilité apparente de dimension du produit tensoriel dans le manuscrit étendu.
-4. Réversibilité/requalification typologique : évolution du Disciple ≠ autorisation d'une transition scientifique arbitraire.
+4. Réversibilité et requalification des niveaux, orientations et archétypes : l'évolution d'un Disciple ne constitue pas une autorisation de transitions automatiques.
 5. Exécution des opérateurs, invariants et limites du Disciple encore conditionnée par les blocages de `tllib-specs` ; pas d'oracle scientifique nouveau.
 
 Ces réserves sont **documentées**, non des raisons de recommencer la définition du Disciple.
