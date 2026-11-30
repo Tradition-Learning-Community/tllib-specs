@@ -1,17 +1,17 @@
-# Génération — représentation mathématique et computationnelle pour \`tllib\`
+# Génération — représentation mathématique et computationnelle pour `tllib`
 
 **Projet :** Tradition Learning Community — conception pré-implémentation  
 **Date :** 30 novembre 2026  
 **Statut :** étude de design non normative, construite sur les mathématiques existantes et des propositions explicitement séparées  
 **Périmètre :** appartenance générationnelle, émergence, continuité, différenciation, chevauchement, transmission, preuves, reconnaissance et représentation logicielle.  
-**Implémentation :** aucun changement de \`tllib\`, des équations ou des handoffs ; aucun test scientifique exécuté dans cette étude.
+**Implémentation :** aucun changement de `tllib`, des équations ou des handoffs ; aucun test scientifique exécuté dans cette étude.
 
 ## 0. Sources et statut des propositions
 
 1. **Manuscrit principal :** *Tradition Learning - main.pdf* ; fondements Maître, Disciple, Communauté, identité, continuité et transmission. Il ne fournit pas à lui seul un opérateur complet d'appartenance à une génération transversale.
 2. **Manuscrit développé :** *TraditionLearning.pdf*, §§3.15 (cascade), 7.1 (graphe de propagation), 14.1 (parcours et décisions de validation) et 22.2 (passage de Disciple à transmetteur).
 3. **Mathématiques de référence :** [Propagation générationnelle, domaine 29](../../../../maths/29-generational-propagation/generational-propagation.md), [Transmission en cascade, domaine 17](../../../../maths/17-cascade-transmission/cascade-transmission-system.md), [Temporalité multi-échelle](../../../../maths/22-temporality/temporality.md), [Mémoire](../../../../maths/23-memory/memory.md), [Évaluation](../../../../maths/18-evaluation/evaluation.md), [Validation communautaire](../../../../maths/34-transmission-lifecycle/validation-phase.md) et [Cohorte](../../../../maths/16-cohort/cohort.md).
-4. **Registres :** [29 — fonctionnalités](../../../../registry/domain-progress/generational-propagation/feature-inventory.yaml), [17 — fonctionnalités](../../../../registry/domain-progress/cascade-transmission/feature-inventory.yaml). Le domaine 29 comporte **28 fonctionnalités** (5 \`executable\`, 9 \`conditionally_executable\`, 14 \`structural_only\`) ; le domaine 17 comporte **64 fonctionnalités** (0 \`executable\`, 12 \`conditionally_executable\`, 52 \`structural_only\`) dans les inventaires consultés. Ces qualifications sont celles des fonctionnalités, pas d'une génération entière.
+4. **Registres :** [29 — fonctionnalités](../../../../registry/domain-progress/generational-propagation/feature-inventory.yaml), [17 — fonctionnalités](../../../../registry/domain-progress/cascade-transmission/feature-inventory.yaml). Le domaine 29 comporte **28 fonctionnalités** (5 `executable`, 9 `conditionally_executable`, 14 `structural_only`) ; le domaine 17 comporte **64 fonctionnalités** (0 `executable`, 12 `conditionally_executable`, 52 `structural_only`) dans les inventaires consultés. Ces qualifications sont celles des fonctionnalités, pas d'une génération entière.
 5. **Conception coordonnée :** [Cohorte](COHORTE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md), [entités](../entities/README.md), [objets](../objects/README.md), [constitution et frontières](../CONSTITUTION_ET_FRONTIERES.md).
 6. **Produit :** [contrat V1](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/PRODUCT-CONTRACT.md) et [architecture C++20/Python](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/ARCHITECTURE.md).
 
@@ -90,7 +90,7 @@ R(t)=\frac{\text{nouveaux transmetteurs formés entre }t\text{ et }t+\Delta t}
 
 Le domaine 22 étudie une temporalité multi-échelle, dont une échelle macro de transformation générationnelle. Le modèle théorique peut comporter des variables de temps, mais **la construction logicielle ne doit pas confondre une génération avec une année civile ou un nombre fixé d'itérations**.
 
-Les équations ci-dessus demeurent celles de leurs domaines et de leurs contrats, non des fonctionnalités scientifiques nouvellement créées pour une classe \`Generation\`.
+Les équations ci-dessus demeurent celles de leurs domaines et de leurs contrats, non des fonctionnalités scientifiques nouvellement créées pour une classe `Generation`.
 
 ## 3. Émergence d'une configuration générationnelle : hypothèse de conception
 
@@ -146,7 +146,7 @@ D1 et D8 peuvent participer à une même configuration générationnelle, si des
 - **transition/recouvrement** : un participant ou une contribution relie des configurations sans frontière nette ;
 - **relations entre branches** : influences, échanges ou recompositions, si les faits sont établis.
 
-Ces termes sont des **descriptions de liens constatés**, pas des transitions automatiques entre états scientifiques ni une succession totale unique \`G1 → G2 → G3\`. Une relation de succession demande sa justification propre ; elle ne se déduit pas de l'ordre numérique des noms.
+Ces termes sont des **descriptions de liens constatés**, pas des transitions automatiques entre états scientifiques ni une succession totale unique `G1 → G2 → G3`. Une relation de succession demande sa justification propre ; elle ne se déduit pas de l'ordre numérique des noms.
 
 **G-D7 — Ne pas imposer une partition exclusive** des participants à ce stade. Une appartenance multiple ou indéterminée doit être représentable, et révisable à la lumière de preuves nouvelles. Cette ouverture n'affirme pas qu'une règle scientifique d'appartenance multiple est déjà démontrée.
 
@@ -205,9 +205,9 @@ Ce YAML **ne prouve aucune génération**. Il montre seulement que la couche d'o
 
 ### 5.2. Exécution dans tllib
 
-Une implémentation éventuelle doit réutiliser le moteur C++20 unique, les références et contrats partagés, les résultats/erreurs structurés, le registry, les providers explicites et la façade Python existante. Ne pas créer d'API officielle \`Generation\`, de seuil d'émergence, de clusteriseur universel ni d'algorithme de segmentation sans décision scientifique et examen de l'architecture réelle.
+Une implémentation éventuelle doit réutiliser le moteur C++20 unique, les références et contrats partagés, les résultats/erreurs structurés, le registry, les providers explicites et la façade Python existante. Ne pas créer d'API officielle `Generation`, de seuil d'émergence, de clusteriseur universel ni d'algorithme de segmentation sans décision scientifique et examen de l'architecture réelle.
 
-Les fonctionnalités 29 \`executable\` ne concernent pas automatiquement l'appartenance générationnelle ; les 14 \`structural_only\` du domaine 29 et les 52 du domaine 17 ne doivent pas être exécutées comme des algorithmes. Une opération conditionnelle nécessite ses providers, opérandes et préconditions contractuels.
+Les fonctionnalités 29 `executable` ne concernent pas automatiquement l'appartenance générationnelle ; les 14 `structural_only` du domaine 29 et les 52 du domaine 17 ne doivent pas être exécutées comme des algorithmes. Une opération conditionnelle nécessite ses providers, opérandes et préconditions contractuels.
 
 ## 6. Évaluation, régulation et mémoire
 
@@ -239,7 +239,7 @@ Il ne s'agit pas d'imposer une procédure de validation communautaire nouvelle. 
 | G-T12 | Preuves absentes pour un candidat | Déclaration conservée sans qualificatif scientifique inventé |
 | G-T13 | Demande de calcul d'une génération à partir de \(G_t\) seul | Aucune inférence générationnelle automatique |
 | G-T14 | Demande d'auto-détection sans opérateur contractuel | Refus d'exécution scientifique / description de la limite |
-| G-T15 | Domaine 17 structurel déclaré exécutable | Respect de \`structural_only\`, diagnostic conforme |
+| G-T15 | Domaine 17 structurel déclaré exécutable | Respect de `structural_only`, diagnostic conforme |
 | G-T16 | Un même participant contribue à deux Traditions | Conserver les portées distinctes, sans fusion automatique |
 
 Les essais de conformité réels devront porter sur des contrats identifiés, et non sur des étiquettes G1/G2 imaginées.
