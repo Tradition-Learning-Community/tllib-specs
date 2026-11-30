@@ -7,19 +7,26 @@ Ce répertoire conserve les idées, distinctions, hypothèses, questions ouverte
 
 ## Organisation
 
+Les études de conception sont maintenant structurées en **`conception/entities/`** pour les entités fondamentales et **`conception/objects/`** pour les huit objets fondamentaux. Les autres études restent provisoirement dans `conception/`.
+
+- [Index de conception](conception/README.md) — organisation des études.
+- [Entités fondamentales](conception/entities/README.md) — Disciple maintenant ; Maître et Communauté à ajouter.
+- [Disciple — conception consolidée](conception/entities/DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) — progression Initié puis Apprenti, orientations innovation/conservation, transmission facultative et continuité.
+- [Huit objets fondamentaux](conception/objects/README.md) — sept documents couvrant huit objets, dont Pratique et Expérience vécue réunies.
+
 - [`fondements/SCHEMES_NOTES_DE_TRAVAIL.md`](fondements/SCHEMES_NOTES_DE_TRAVAIL.md) — définition de travail des schèmes, acquisition et exploitation, limites de l'observation interne.
 - [`fondements/SIX_FAMILLES_OPERATIONNELLES.md`](fondements/SIX_FAMILLES_OPERATIONNELLES.md) — classification opérationnelle des finalités des modèles IA, sans confondre architectures et paradigmes.
 - [`fondements/MISSION_ENTITES_HUIT_OBJETS_ET_TRADITION.md`](fondements/MISSION_ENTITES_HUIT_OBJETS_ET_TRADITION.md) — compréhension de travail des rôles, de la Mission, des huit objets et des contributions.
 - [`conception/MISSION_REPRESENTATION_MATHEMATIQUE_UNIFIEE.md`](conception/MISSION_REPRESENTATION_MATHEMATIQUE_UNIFIEE.md) — formalisation mathématique de conception de la Mission.
 - [`conception/MISSION_PORTEE_ET_ARTICULATION_AVEC_LES_TRAVAUX.md`](conception/MISSION_PORTEE_ET_ARTICULATION_AVEC_LES_TRAVAUX.md) — définition de la Portée comme population de référence et articulation de la Mission avec les travaux, les variables et les six exercices immobiliers.
 - [`conception/CONSTITUTION_ET_FRONTIERES.md`](conception/CONSTITUTION_ET_FRONTIERES.md) — responsabilités de constitution et séparation entre ressources et fonctionnement scientifique.
-- [`conception/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md`](conception/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md) — étude de la Pratique et de l'Expérience vécue.
-- [`conception/CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md`](conception/CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) — potentiel et réalisabilité d'une Capacité individuelle.
-- [`conception/COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md`](conception/COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) — maîtrise actualisée et manifestations d'une Compétence individuelle.
-- [`conception/PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md`](conception/PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md) — expression mathématique unifiée, domaine d'applicabilité et usage opérationnel d'un Principe individuel.
-- [`conception/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md`](conception/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md) — Message transmis, Discours, compréhension en schèmes et implications pour tllib.
-- [`conception/VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md`](conception/VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md) — orientation d'une Valeur individuelle et plusieurs Valeurs candidates chez D0, examinées sur cinq régressions.
-- [`conception/VERTU_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md`](conception/VERTU_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md) — disposition durable individuelle, distinction être/faire et étude de défaut et excès sur cinq régressions.
+- [`conception/objects/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md`](conception/objects/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md) — étude de la Pratique et de l'Expérience vécue.
+- [`conception/objects/CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md`](conception/objects/CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) — potentiel et réalisabilité d'une Capacité individuelle.
+- [`conception/objects/COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md`](conception/objects/COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) — maîtrise actualisée et manifestations d'une Compétence individuelle.
+- [`conception/objects/PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md`](conception/objects/PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md) — expression mathématique unifiée, domaine d'applicabilité et usage opérationnel d'un Principe individuel.
+- [`conception/objects/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md`](conception/objects/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md) — Message transmis, Discours, compréhension en schèmes et implications pour tllib.
+- [`conception/objects/VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md`](conception/objects/VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md) — orientation d'une Valeur individuelle et plusieurs Valeurs candidates chez D0, examinées sur cinq régressions.
+- [`conception/objects/VERTU_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md`](conception/objects/VERTU_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md) — disposition durable individuelle, distinction être/faire et étude de défaut et excès sur cinq régressions.
 - [`conception/APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md`](conception/APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md) — étude PIML, PINNs, IML et domaines voisins ; réutilisation des mécanismes existants, cadre computationnel TL, indépendance Disciple–Modèle, schèmes, architecture et expérimentations.
 - [`conception/QUESTIONS_OUVERTES.md`](conception/QUESTIONS_OUVERTES.md) — points à approfondir avant toute proposition de contrat.
 - [`benchmarks/sans_tl/README.md`](benchmarks/sans_tl/README.md) — protocole et inventaire des six familles ; études intégrales et chronologies enregistrées.

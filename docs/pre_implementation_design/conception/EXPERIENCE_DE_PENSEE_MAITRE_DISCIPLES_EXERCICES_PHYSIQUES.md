@@ -370,10 +370,10 @@ Les références ci-dessous conservent leur autorité respective ; le présent s
 - [Mathématiques des Vertus](../../../maths/10-virtues/virtues.md).
 - [Mathématiques des Capacités](../../../maths/11-capacities/capacities.md).
 - [Mathématiques des Compétences](../../../maths/12-competencies/competencies.md).
-- [Principe individuel — représentation computationnelle](PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md).
-- [Valeur individuelle — caractérisation computationnelle](VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md).
-- [Vertu individuelle — caractérisation computationnelle](VERTU_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md).
-- [Pratique et Expérience vécue — formalisation computationnelle](PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md).
+- [Principe individuel — représentation computationnelle](objects/PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md).
+- [Valeur individuelle — caractérisation computationnelle](objects/VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md).
+- [Vertu individuelle — caractérisation computationnelle](objects/VERTU_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md).
+- [Pratique et Expérience vécue — formalisation computationnelle](objects/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md).
 - [Parcours de D0 et sept phases](SEPT_PHASES_PARCOURS_D0_ET_APPRENTISSAGE_IA.md).
 
 **Statut final de cette expérience :** scénario de raisonnement documenté, réutilisable et ouvert. Il n'établit ni une formalisation scientifique nouvelle des huit objets, ni un apprentissage effectivement réalisé, ni la création d'une Tradition, ni un test exécuté de tllib.

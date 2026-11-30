@@ -12,7 +12,7 @@
 
 ## Questions sur le suivi des schèmes
 
-**Conception déjà retenue :** le Discours présente des informations, le Message est le contenu que le Maître cherche à transmettre, et les schèmes rendent compte de ce qu'un Disciple en comprend et se représente, selon les Principes, Pratiques, Capacités et autres conditions de son apprentissage. **Message ≠ Discours ≠ schèmes du Disciple.** Les questions suivantes portent sur l'observation effective et non sur une remise à zéro de ces définitions. Voir [Message individuel](MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md).
+**Conception déjà retenue :** le Discours présente des informations, le Message est le contenu que le Maître cherche à transmettre, et les schèmes rendent compte de ce qu'un Disciple en comprend et se représente, selon les Principes, Pratiques, Capacités et autres conditions de son apprentissage. **Message ≠ Discours ≠ schèmes du Disciple.** Les questions suivantes portent sur l'observation effective et non sur une remise à zéro de ces définitions. Voir [Message individuel](objects/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md).
 
 1. À chaque instant, quelles relations existent déjà dans les différentes structures du modèle, y compris les relations stables ou peu exploitées ?
 2. Quelles sondes permettent de distinguer une information simplement décodable et une information participant causalement au fonctionnement ?
