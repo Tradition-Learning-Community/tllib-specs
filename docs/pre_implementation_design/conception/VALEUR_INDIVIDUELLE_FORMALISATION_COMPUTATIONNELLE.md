@@ -1,10 +1,10 @@
 # Valeur individuelle — caractérisation computationnelle de travail
 
 > **Statut :** conception de pré-implémentation, non normative.
-> **Date :** 29 novembre 2026.
-> **Objet TL :** Valeur, considérée individuellement chez une unité d'apprentissage (D0).
-> **Nature retenue pour l'étude :** orientation appréciative propre à l'unité, susceptible de contribuer à ce qu'elle privilégie, apprécie ou recherche dans les conditions scientifiques pertinentes.
-> **Portée :** distinction avec Principe, Message, Compétence et Vertu ; examen de plusieurs Valeurs candidates sur cinq régressions déjà étudiées ; implications et limites pour `tllib`.
+> **Date :** 30 novembre 2026.
+> **Objet TL :** Valeur individuelle, définie mathématiquement sans désigner préalablement un porteur.
+> **Nature retenue pour l'étude :** orientation axiologique ; représentation de travail par une expression évaluative ordonnée.
+> **Portée :** nature mathématique et calculabilité d'une Valeur individuelle avant porteur, Pratique et attribution ; exemples existants comme contre-épreuves seulement.
 > **Réalisation :** aucun apprentissage TL, test de conformité, contrat nouveau ni modification du runtime n'est établi par cette note.
 
 ## 1. Sources et frontière
@@ -17,11 +17,11 @@
 
 Les définitions, conditions d'existence, domaines, axiomes et relations de `maths/`, `registry/` et `handoff/` conservent leur autorité. **Nous ne construisons pas ici de nouvelle équation TL, d'échelle, de seuil, de métrique, de fonction de valeur universelle ou d'opérateur d'orientation.** Les caractérisations ci-dessous sont des propositions de représentation pour le développement, non des preuves de conformité scientifique.
 
-## 2. Nature individuelle
+## 2. Nature individuelle, indépendamment d'un porteur
 
-> **Une Valeur individuelle est une orientation propre à une unité d'apprentissage, contribuant à ce qu'elle privilégie, apprécie ou recherche dans les situations pertinentes de son parcours, sans être réductible à un résultat, à un critère d'optimisation ou à une préférence ponctuelle.**
+> **Une Valeur individuelle désigne une orientation axiologique identifiable en elle-même, avant de rechercher si un Maître, un Disciple ou une Communauté la possède ou la manifeste.** Une orientation acquise chez D0 est une question d'attribution ultérieure, non une composante obligatoire de la définition de Val_i.
 
-Le mot **individuelle** signifie qu'une Valeur précise peut être examinée comme une orientation identifiable de D0. Il n'implique ni qu'elle soit indivisible, ni qu'elle doive recevoir un nom intelligible par l'humain, ni que D0 ne porte qu'une seule Valeur.
+Le mot **individuelle** signifie qu'une Valeur particulière peut être étudiée distinctement des autres, sans postuler un porteur. Il n'implique ni qu'elle soit indivisible, ni qu'elle doive recevoir un nom intelligible par l'humain, ni que D0 ne porte qu'une seule Valeur.
 
 **Plusieurs Valeurs individuelles peuvent coexister** chez D0, être compatibles, entrer en tension, être diversement mobilisées selon les situations, évoluer et participer à des transmissions. Leur hiérarchie ou leur importance éventuelle n'est pas postulée constante. Une Valeur candidate peut être proposée par un Maître avant d'être intégrée chez D0 ; la simple déclaration ne vaut pas attribution scientifique.
 
@@ -44,24 +44,57 @@ L'expression « orientation appréciative » ne suppose pas nécessairement une 
 
 **Message ≠ Discours ≠ schèmes du Disciple.** Une orientation peut intervenir dans le parcours de compréhension, mais n'en constitue ni le contenu transmis ni l'ensemble des acquis.
 
-## 3. Représentation computationnelle : raisonner sur une orientation, pas la réduire à un score
+## 3. Nature mathématique de travail : expression axiologique ordonnée
 
-L'étude de la théorie mentionne notamment noyau, hiérarchie, influence contextuelle, intégration, cohérence et transmission. Pour `tllib`, les responsabilités informatiques envisageables sont :
+### 3.1. Forme retenue pour une Valeur individuelle
 
-- **Distinguer une Valeur individuelle** des autres Valeurs éventuelles de D0, sans lui imposer un nom naturel.
-- **Préciser sa portée** : situations où l'orientation est pertinente, conditions connues et limites.
-- **Permettre la référence à son contenu ou à son support**, qui peut être symbolique, numérique, structuré ou opaque.
-- **Conserver les relations** autorisées avec d'autres Valeurs, les objets TL, les acteurs et la transmission.
-- **Distinguer déclaration, proposition, mobilisation et intégration effectivement établies**, sans fabriquer d'état scientifique supplémentaire.
-- **Étudier son influence** sur des appréciations, comparaisons ou priorisations effectivement observables, lorsque les moyens le permettent.
+Comme pour les Principes, la représentation individuelle recherchée est **une expression mathématique directement caractérisable**, et non la saisie du décuplet théorique. La famille de formes retenue est une **fonctionnelle ou application évaluative orientée**, éventuellement partielle :
 
-Ces responsabilités ne sont **ni six attributs obligatoires, ni une nouvelle signature d'API, ni un modèle mathématique de remplacement**. La représentation théorique des Valeurs en dix composantes demeure la source scientifique ; aucune équivalence avec une structure informatique simplifiée n'est ici démontrée. **Point de conformité à vérifier :** la théorie mentionne notamment une articulation explicite de la Valeur au sein de la Tradition, ainsi que des conditions d'exemplification, de cultivation et de reconnaissance. Ne pas exiger une étiquette humaine dans l'interface de développement **ne dispense pas** de ces conditions scientifiques ; la représentation non verbale qui pourrait les satisfaire reste à établir par les contrats applicables.
+\[
+Val_i:\quad \nu_i:\mathcal X_i\longrightarrow L_i,\qquad (L_i,\preceq_i),
+\]
 
-L'évaluation peut examiner des appréciations ou priorisations **dans une portée définie**. Une seule décision, une seule récompense, un coefficient positif, la réduction d'une loss ou un changement d'hyperparamètre ne prouve pas l'existence d'une Valeur individuelle. Les mesures, lorsqu'elles sont applicables, doivent provenir de la théorie et des contrats ou être clairement qualifiées d'expérimentales.
+ou \(\nu_i:\mathcal X_i\rightharpoonup L_i\) lorsque l'appréciation n'est pas définie partout.
 
-## 4. Une unité D0, cinq régressions, plusieurs orientations candidates
+- \(\mathcal X_i\) : domaine pertinent de qualités, situations, configurations, états ou trajectoires ;
+- \(L_i\) : ensemble ordonné d'appréciations, éventuellement qualitatif, numérique ou partiellement ordonné ;
+- \(\nu_i\) : expression de l'appréciation associée à l'orientation considérée ;
+- \(\preceq_i\) : sens de cette appréciation, sans imposer une échelle universelle.
 
-Nous reprenons **sans les modifier** les cinq exercices des études sur les Capacités et les Compétences. Les cinq Pratiques ci-dessous ne produisent pas chacune une Valeur par construction.
+**Ce choix représente le versant évaluatif de l'orientation ; il n'identifie pas à lui seul toute la Valeur scientifique TL.** La signature d'une application ne suffit pas à distinguer une Valeur d'un score, d'une métrique de performance ou d'une fonction de perte. Cette distinction relève de sa signification axiologique et des conditions théoriques, qui demeurent applicables.
+
+### 3.2. Expression individuelle : exemple purement mathématique
+
+Si deux grandeurs numériques \(g_1,g_2\) sont définies sur \(\mathcal X\), une expression orientant l'appréciation vers leur rapprochement pourrait être :
+
+\[
+Val_k:\quad \nu_k(x)=-|g_1(x)-g_2(x)|,\qquad L_k=\mathbb R,
+\]
+
+avec l'ordre usuel. Elle est calculable quand les données et opérations le sont. **La formule seule n'établit aucune Valeur TL** : elle pourrait aussi servir de score ou de critère technique. Elle illustre le *type de représentation*, pas une loi universelle ni une définition de sincérité, endurance, souplesse ou d'une quelconque Valeur.
+
+D'autres Valeurs individuelles peuvent exiger un ordre partiel, des appréciations non numériques, des conditions sur leur domaine ou une expression mathématique différente. Aucune correspondance obligatoire « une Valeur = une Pratique = un critère d'apprentissage » n'est admise.
+
+### 3.3. Calculabilité et frontières
+
+| Expression | Conclusion informatique |
+| --- | --- |
+| Application sur des domaines et opérations effectifs | Calculable sous ses préconditions |
+| Application partielle ou ordre partiel | Évaluable seulement là où l'expression et la comparaison sont définies |
+| Orientation qualitative sans interprétation calculatoire | Formalisable, mais calculabilité non établie |
+| Expression liée à des ressources ou procédures opaques | Éventuellement exécutable par un moyen explicite, non par la seule notation |
+
+Ne pas confondre **définition mathématique**, **évaluation de l'expression**, **intégration scientifique chez une unité** et **développement d'une Tradition**. Aucun seuil ni nouvelle échelle n'est ici inventé.
+
+### 3.4. Rapport au décuplet théorique et à la Pratique
+
+La représentation normative \(Val=(\mathcal P,\mathcal H,\mathcal W,\mathcal O,\mathcal I,\mathcal T,\mathcal C,\mathcal E,\mathcal A,\mathcal M)\), ses axiomes, conditions d'existence et relations, restent établis par [maths/09-values](../../../maths/09-values/values.md). **La réduction intégrale du décuplet à \(\nu_i\) n'est ni postulée ni démontrée.** Le passage de la forme individuelle aux exigences scientifiques complètes reste un point de conformité à résoudre.
+
+Algorithmes, opérations, configurations et critères techniques peuvent relever de la Pratique ; on ne décide pas pour autant que tout mécanisme lui appartient. L'orientation n'est pas automatiquement une loss, une récompense ou un hyperparamètre. Cette étude ne fixe ni classe, ni JSON, ni format d'API, ni opérateur scientifique nouveau.
+
+## 4. Cinq régressions : contre-épreuves, non définitions de Valeurs
+
+Nous reprenons **sans les modifier** les cinq exercices des études sur les Capacités et les Compétences. Les cinq Pratiques ci-dessous ne produisent pas chacune une Valeur par construction. **Les orientations Val1–Val5 sont des hypothèses de laboratoire, pas des formules individuelles arrêtées ni des qualités automatiquement TL.**
 
 | Pratique | Relation de l'exercice | Éléments de compréhension de D0 à examiner |
 | --- | --- | --- |
@@ -99,7 +132,7 @@ Les schèmes rendent compte de ce que D0 comprend et se représente d'un Message
 
 Les Valeurs peuvent contribuer à orienter l'interprétation, la priorisation et les activités de D0 **en relation avec** les Principes, Messages, Capacités, Compétences, Pratiques et Expériences vécues. Cela ne les transforme pas en septième métadonnée d'un schème ni en terme d'une fonction de perte commune à tous les objets.
 
-Un Maître peut proposer ou transmettre une orientation qu'il ne maîtrise pas entièrement. Un Disciple peut l'interpréter différemment, développer d'autres Valeurs candidates et contribuer à leur transmission. La Communauté intervient selon ses relations et critères propres ; une hiérarchie de Valeurs n'est pas automatiquement une hiérarchie de personnes, de modèles ou de générations.
+Un Maître peut proposer des Discours et des Pratiques susceptibles de favoriser le développement d'une orientation. **Cela n'implique pas qu'il copie une Valeur acquise chez un Disciple.** Un Disciple peut développer ses propres orientations et contribuer à leur cultivation dans d'autres générations. La Communauté intervient selon ses relations et critères propres ; une hiérarchie de Valeurs n'est pas automatiquement une hiérarchie de personnes, de modèles ou de générations.
 
 La Tradition demeure distincte d'une collection de Valeurs, de schèmes, de modèles ou de poids.
 
@@ -120,10 +153,12 @@ Les modalités exactes de représentation, de hiérarchisation, de vérification
 
 ## 7. Conclusion
 
-**Nature retenue pour la conception : une Valeur individuelle est une orientation propre à l'unité d'apprentissage, pouvant influencer ce qu'elle privilégie, apprécie ou recherche dans une portée pertinente.**
+**Nature scientifique :** une Valeur est une orientation axiologique, définissable indépendamment de son éventuel porteur.
 
-Elle ne se réduit ni à un Principe mathématique, ni à une préférence ponctuelle, ni à une fonction de coût, ni à la Compétence de réussir une tâche. D0 peut présenter **plusieurs Valeurs**, qui peuvent se manifester dans plusieurs Pratiques sans correspondance un-à-un.
+**Représentation mathématique individuelle de travail :** expression évaluative ordonnée, généralement notée \(Val_i:\nu_i:\mathcal X_i\to L_i\), avec un ordre \(\preceq_i\) explicite ou associé, et une forme partielle lorsque pertinente. Ce choix est **un support formel privilégié** et non la définition exhaustive de la Valeur TL.
 
-**Ce qui est acquis dans cette note :** la distinction de nature et des cas candidats à éprouver.
+**Calculabilité :** conditionnelle aux domaines, types, opérations et règles de comparaison effectivement définis. Une expression symbolique peut rester non exécutable. Une appréciation calculée ne prouve pas qu'une Valeur a été développée ou intégrée.
 
-**Ce qui n'est pas acquis :** l'existence scientifique de Val1–Val5 chez D0, leur indépendance mutuelle, les mesures d'orientation et les bénéfices TL sur des données rares. Aucun contrat, code ou test de conformité n'est modifié.
+**À vérifier :** correspondance scientifique avec le décuplet et les conditions de \`maths/09-values\` ; aptitude à représenter des orientations non numériques ou partiellement ordonnées sans les assimiler à des critères classiques d'apprentissage. Les cinq régressions et Val1–Val5 restent des exercices analytiques, non des preuves expérimentales.
+
+Aucun contrat, mathématique normative, code ou test de conformité n'est modifié par cette note.
