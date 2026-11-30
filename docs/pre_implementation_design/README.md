@@ -10,7 +10,8 @@ Ce répertoire conserve les idées, distinctions, hypothèses, questions ouverte
 Les études de conception sont maintenant structurées en **`conception/entities/`** pour les entités fondamentales et **`conception/objects/`** pour les huit objets fondamentaux. Les autres études restent provisoirement dans `conception/`.
 
 - [Index de conception](conception/README.md) — organisation des études.
-- [Entités fondamentales](conception/entities/README.md) — Disciple maintenant ; Maître et Communauté à ajouter.
+- [Entités fondamentales](conception/entities/README.md) — Maître et Disciple consolidés ; Communauté à ajouter.
+- [Maître — conception consolidée](conception/entities/MAITRE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) — maîtrise, guidage, distinction avec sources et onze éléments classiques, continuité et conformité.
 - [Disciple — conception consolidée](conception/entities/DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) — niveaux Initié/Apprenti/Accompli, typologie Innovateur/Conservateur/Hybride, archétypes, transmission non obligatoire et continuité.
 - [Huit objets fondamentaux](conception/objects/README.md) — sept documents couvrant huit objets, dont Pratique et Expérience vécue réunies.
 
