@@ -11,7 +11,7 @@ Les études de conception sont maintenant structurées en **`conception/entities
 
 - [Index de conception](conception/README.md) — organisation des études.
 - [Entités fondamentales](conception/entities/README.md) — Disciple maintenant ; Maître et Communauté à ajouter.
-- [Disciple — conception consolidée](conception/entities/DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) — progression Initié puis Apprenti, orientations innovation/conservation, transmission facultative et continuité.
+- [Disciple — conception consolidée](conception/entities/DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) — niveaux Initié/Apprenti/Accompli, typologie Innovateur/Conservateur/Hybride, archétypes, transmission non obligatoire et continuité.
 - [Huit objets fondamentaux](conception/objects/README.md) — sept documents couvrant huit objets, dont Pratique et Expérience vécue réunies.
 
 - [`fondements/SCHEMES_NOTES_DE_TRAVAIL.md`](fondements/SCHEMES_NOTES_DE_TRAVAIL.md) — définition de travail des schèmes, acquisition et exploitation, limites de l'observation interne.
