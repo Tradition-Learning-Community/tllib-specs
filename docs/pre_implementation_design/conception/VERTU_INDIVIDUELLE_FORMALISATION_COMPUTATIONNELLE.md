@@ -1,10 +1,10 @@
 # Vertu individuelle — caractérisation computationnelle de travail
 
 > **Statut :** conception de pré-implémentation, non normative.
-> **Date :** 29 novembre 2026.
-> **Objet TL :** Vertu, considérée individuellement chez une unité d'apprentissage (D0).
-> **Nature retenue pour l'étude :** disposition développée, intégrée, relativement durable et adaptable selon les situations pertinentes, propre à l'unité d'apprentissage ; elle relève de son **être**, distinct de la Compétence dans le **faire**.
-> **Méthode d'étude :** distinguer, lorsque pertinent, les deux dérives par défaut et par excès d'une manifestation appropriée ; éprouver plusieurs dispositions sur les cinq régressions déjà documentées.
+> **Date :** 30 novembre 2026.
+> **Objet TL :** Vertu individuelle, caractérisée mathématiquement sans présupposer un porteur.
+> **Nature retenue pour l'étude :** disposition relativement durable et contextuellement adaptable ; représentation individuelle par une expression dispositionnelle dynamique ou temporelle.
+> **Portée :** déterminer le type mathématique et la calculabilité avant de discuter de porteur, de cultivation ou d'attribution ; les cinq régressions servent de contre-épreuves.
 > **Réalisation :** aucune Vertu TL n'est attribuée scientifiquement à D0 par les exemples ; aucun code, contrat ou test de conformité n'est produit.
 
 ## 1. Sources et limites d'autorité
@@ -16,11 +16,11 @@
 
 La doctrine aristotélicienne du juste milieu, déjà présente dans la théorie des Vertus, est ici utilisée comme **outil d'examen**. Les expressions mathématiques et conditions de la théorie demeurent dans leurs sources ; nous n'inventons **aucun indice de Vertu, centre numérique, seuil, opérateur, métrique ou critère scientifique universel**. La représentation de travail n'implique aucune validation scientifique nouvelle.
 
-## 2. Nature individuelle : l'être n'est pas le faire
+## 2. Nature de la Vertu, indépendamment d'un porteur
 
-> **Une Vertu individuelle est une disposition propre à une unité d'apprentissage, développée et intégrée dans son parcours, relativement durable et susceptible de se manifester de manière adaptée dans diverses situations pertinentes.**
+> **Une Vertu individuelle désigne une disposition durable et adaptable, mathématiquement caractérisable sans nommer préalablement le Maître, le Disciple, la Pratique ni le modèle qui pourraient ensuite la manifester.** Son existence chez une unité est une question distincte de la définition de cette Vertu.
 
-- **Individuelle :** une Vertu particulière peut être étudiée séparément ; D0 peut porter **plusieurs Vertus distinctes** qui se complètent, entrent en tension ou évoluent.
+- **Individuelle :** une Vertu particulière se distingue mathématiquement des autres sans présupposer un porteur ; plusieurs Vertus pourront ensuite coexister chez une unité.
 - **Disposition :** elle caractérise une manière d'**être et de se tenir face aux situations**, non la seule performance d'une opération prescrite.
 - **Développée et intégrée :** sa simple déclaration par M0 ou le développeur, ou la présence d'une règle de calcul, ne signifie pas que D0 l'a acquise.
 - **Relativement durable :** elle n'est ni une réponse instantanée ni une propriété tenue pour immuable ; sa persistance et sa portée restent à examiner.
@@ -47,9 +47,53 @@ Pour l'étude d'une unité IA, on peut utiliser trois descriptions conceptuelles
 
 Le vice est une **disposition inappropriée**, et non simplement une erreur de prédiction. Une seule observation de comportement insuffisant ou excessif ne prouve pas que l'unité possède scientifiquement un vice. Sous-apprentissage, surapprentissage et biais sont des phénomènes d'apprentissage IA auxquels ces comportements peuvent éventuellement contribuer, **pas trois vices TL définis par correspondance automatique**.
 
-## 4. Une unité D0 et cinq régressions conservées à l'identique
 
-Les cinq Pratiques et relations sont celles des études préexistantes sur Capacité et Compétence. Aucun objet scientifique n'est supposé acquis parce qu'une Pratique peut techniquement produire un résultat.
+### 3.1. Forme mathématique individuelle retenue
+
+Comme pour les Principes, on recherche **une expression formelle particulière**, non la saisie du quintuplet complet. Le candidat retenu est une **expression dispositionnelle dynamique ou temporelle** :
+
+\[
+Vt_j:\quad \varphi_j\in\mathcal L_{\mathrm{dyn}},
+\]
+
+où \(\mathcal L_{\mathrm{dyn}}\) désigne une famille de langages ou formalismes susceptibles de décrire des propriétés de dynamiques et de trajectoires (p. ex. logique temporelle, invariants dynamiques, propriétés de stabilité). Cette notation n'instaure pas un langage TL normatif supplémentaire.
+
+Une interprétation possible est \(F\models\varphi_j\), pour une dynamique \(F\) suffisamment caractérisée : **la dynamique satisfait la propriété exprimée**, ce qui ne démontre pas automatiquement l'existence scientifique de la Vertu chez une unité. Le prédicat ou la formule est une *spécification de propriété*, et non l'algorithme de la Pratique ou l'opérateur qui transforme la dynamique.
+
+La formule particulière devra préserver les aspects pertinents de la disposition : domaine, stabilité relative, adaptabilité, rapport au défaut et à l'excès, intégration lorsque les contrats applicables l'exigent. Une règle instantanée « si situation alors action » ou une performance isolée n'est pas, en elle-même, une Vertu TL.
+
+### 3.2. Exemple de forme temporelle, non définition d'une Vertu
+
+Dans une logique temporelle où \(\mathbf G\) signifie « toujours » et \(\mathbf F\) « éventuellement dans le futur », une expression illustrative est :
+
+\[
+\varphi_k:\quad \mathbf G(p\Rightarrow\mathbf F q).
+\]
+
+Elle exige qu'une condition \(p\) soit suivie d'une condition \(q\) dans toute trajectoire pertinente. **Cette formule n'est pas la définition de patience, persévérance, sincérité ni d'une quelconque Vertu TL** : elle montre uniquement la forme d'une propriété temporelle. Une telle condition pourrait également décrire une simple obligation logicielle. Sa qualification en Vertu nécessite une véritable caractérisation dispositionnelle conforme à la théorie.
+
+D'autres expressions particulières peuvent utiliser des invariants, des contraintes sur des trajectoires ou des propriétés temporelles de types différents. Aucun formalisme temporel unique n'est imposé à toutes les Vertus.
+
+### 3.3. Calculabilité : ce que nous pouvons effectivement tester
+
+| Forme | Conclusion |
+| --- | --- |
+| Propriété temporelle décidable sur un modèle fini explicitement défini | Vérification formelle possible |
+| Propriété portant sur une trace finie | Surveillance possible selon la sémantique retenue ; conclusion parfois indéterminée |
+| Dynamique continue, non bornée ou opaque | Décidabilité et exécution non garanties |
+| Propriété verbale sans interprétation mathématique des situations ou transitions | Caractérisation insuffisante pour un calcul |
+
+On ne déduit aucune Vertu d'une formule vérifiée sur une sortie ou d'une simple politique codée. Une dynamique peut manifester un comportement parce qu'une ressource externe l'impose, sans que la disposition ait été développée et intégrée.
+
+### 3.4. Rapport au quintuplet théorique
+
+Le quintuplet \(V=(V_{\mathrm{identité}},V_{\mathrm{nature}},V_{\mathrm{fonction}},V_{\mathrm{structure}},V_{\mathrm{domaine}})\), les conditions d'existence, la dynamique et la structure défaut / Vertu / excès de [maths/10-virtues](../../../maths/10-virtues/virtues.md) demeurent les références. **La réduction exhaustive du quintuplet à \(\varphi_j\) n'est pas démontrée.** La représentation individuelle retenue est un outil de conception, pas une loi TL ajoutée.
+
+Une Vertu n'est ni le mécanisme de modification d'une Pratique, ni une fonction de perte, ni un opérateur d'apprentissage. Nous conservons à la Pratique ses algorithmes, opérations, configurations et critères techniques, sans décréter que tout mécanisme lui appartient.
+
+## 4. Cinq régressions : contre-épreuves, non définitions de Vertus
+
+Les cinq Pratiques et relations sont celles des études préexistantes sur Capacité et Compétence. **Elles ne définissent aucune Vertu individuelle à elles seules** ; leurs résultats n'établissent ni propriété dispositionnelle durable ni attribution scientifique. Aucun objet scientifique n'est supposé acquis parce qu'une Pratique peut techniquement produire un résultat.
 
 | Pratique | Relation de référence | Compétence du **faire** déjà examinée | Disposition de l'**être** à étudier |
 | --- | --- | --- | --- |
@@ -153,10 +197,12 @@ L'hypothèse TL est que les relations entre les huit objets, dont les Valeurs et
 
 ## 10. Conclusion
 
-**Nature retenue pour la conception : la Vertu individuelle est une disposition développée et intégrée de l'unité d'apprentissage, relativement durable, et dont les manifestations appropriées dépendent des situations.** Elle appartient à l'**être** de D0 ; la Compétence concerne son **faire** et la Valeur son **orientation**.
+**Nature scientifique :** une Vertu est une disposition relativement durable, intégrée et adaptable aux situations pertinentes. Elle est définissable indépendamment d'un porteur et distincte de la Compétence, de la Valeur et de la Pratique.
 
-Le couple **défaut / excès** fournit une voie pour caractériser une Vertu particulière, mais n'autorise ni une simple moyenne numérique ni l'attribution scientifique d'un vice à partir d'un échec ponctuel. Plusieurs Vertus individuelles peuvent coexister chez D0 ; il n'existe aucune obligation « une Vertu par Pratique », ni d'expression moralement intelligible par l'humain.
+**Représentation mathématique individuelle de travail :** expression dispositionnelle dynamique ou temporelle, \(Vt_j:\varphi_j\in\mathcal L_{\mathrm{dyn}}\), caractérisée sur des dynamiques ou trajectoires pertinentes. Le fait qu'un système satisfasse \(F\models\varphi_j\) constitue un examen d'une propriété formelle, **pas** une preuve automatique d'une Vertu TL intégrée. Aucune équivalence normative avec le quintuplet théorique n'est avancée.
 
-**Décision de travail :** les distinctions et cas candidats sont fixés pour préparer l'implémentation.
+**Calculabilité :** certaines expressions sont décidables ou surveillables sur des modèles et traces définis ; toutes les dispositions, notamment sur des dynamiques non bornées ou opaques, ne sont pas automatiquement calculables.
 
-**Non démontré :** que Vt1–Vt4 existent chez D0, qu'ils sont scientifiquement indépendants, qu'une méthode robuste ou un arbre développe à lui seul une Vertu, ou qu'un effet TL sur la généralisation et les biais a été mesuré. Aucun contrat ni code de `tllib` n'est modifié.
+**À vérifier :** capacité d'une expression à caractériser la disposition elle-même, sa durabilité, son adaptabilité et la distinction défaut / excès sans se limiter à un comportement observable ; conformité aux conditions de \`maths/10-virtues\`. Les dispositions Vt1–Vt4 des régressions sont des hypothèses analytiques, non des Vertus scientifiquement établies chez D0.
+
+Aucun contrat, mathématique normative, code ni test de conformité n'est modifié par cette note.
