@@ -8,8 +8,8 @@
 
 ## 1. Sources et frontière d'autorité
 
-- [Mathématiques des Principes](../../../maths/08-principle/principle.md), référence scientifique : nature structurante, domaine d'applicabilité, essence et relation de guidage.
-- [Mathématiques du Message](../../../maths/07-message/message.md), pour distinguer le contenu transmis du Principe qui peut en orienter l'interprétation.
+- [Mathématiques des Principes](../../../../maths/08-principle/principle.md), référence scientifique : nature structurante, domaine d'applicabilité, essence et relation de guidage.
+- [Mathématiques du Message](../../../../maths/07-message/message.md), pour distinguer le contenu transmis du Principe qui peut en orienter l'interprétation.
 - Manuscrits scientifiques *Tradition Learning - main.pdf* et *TraditionLearning.pdf*, notamment les développements consacrés aux Principes.
 - [Message individuel — représentation computationnelle](MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md) ; [Pratique et Expérience vécue](PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md) ; [Capacité individuelle](CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md).
 - *Tradition Learning — Addendum IndabaX DRC 2026*, démonstrations pédagogiques sur les parcelles, les images rétiniennes et l'accord grammatical ; ce document n'est pas une preuve expérimentale TL.

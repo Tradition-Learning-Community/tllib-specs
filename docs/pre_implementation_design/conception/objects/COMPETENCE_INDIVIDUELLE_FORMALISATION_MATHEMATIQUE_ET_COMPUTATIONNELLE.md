@@ -10,7 +10,7 @@
 
 1. Manuscrit *Tradition Learning - main.pdf*, § 4.2.6 (« Competencies — Operational and Effective Dimension »), page imprimée 101 : aptitudes, méthodes et maîtrises concrètes permettant d'agir efficacement.
 2. Manuscrit détaillé *TraditionLearning.pdf*, § 1.43.1 (« Definition and Ontological Status of Competencies », définition 1.48), pages imprimées 177–178 : Capacité actualisée et démontrable mobilisant des ressources intégrées ; actualisation, contextualisation, intégration, évolutivité, démontrabilité, reconnaissance.
-3. [Mathématiques des Compétences](../../../maths/12-competencies/competencies.md), source scientifique dans ce dépôt ; [Mathématiques des Capacités](../../../maths/11-capacities/capacities.md), pour l'antériorité du potentiel et les conditions d'actualisation.
+3. [Mathématiques des Compétences](../../../../maths/12-competencies/competencies.md), source scientifique dans ce dépôt ; [Mathématiques des Capacités](../../../../maths/11-capacities/capacities.md), pour l'antériorité du potentiel et les conditions d'actualisation.
 4. [Capacité individuelle — formalisation computationnelle](CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) ; [Pratique et Expérience vécue](PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md).
 
 **Autorité :** les définitions, conditions d'existence, structures mathématiques et procédures de reconnaissance issues du manuscrit et des contrats existants ne sont **ni remplacées ni amendées**. Les constructions \(\Phi_c\), \(B_{D,\omega}\) et la caractérisation ci-dessous ne sont que des **outils de conception non normatifs**.

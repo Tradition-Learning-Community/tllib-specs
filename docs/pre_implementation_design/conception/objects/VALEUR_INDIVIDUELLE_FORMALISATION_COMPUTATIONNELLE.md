@@ -9,8 +9,8 @@
 
 ## 1. Sources et frontière
 
-1. [Mathématiques des Valeurs](../../../maths/09-values/values.md) : orientation axiologique, priorisation, hiérarchie, cohérence, transmission, intégration, conditions et dynamique. La représentation théorique est multidimensionnelle.
-2. [Mathématiques des Vertus](../../../maths/10-virtues/virtues.md) : distinction entre orientation et disposition incarnée/développée.
+1. [Mathématiques des Valeurs](../../../../maths/09-values/values.md) : orientation axiologique, priorisation, hiérarchie, cohérence, transmission, intégration, conditions et dynamique. La représentation théorique est multidimensionnelle.
+2. [Mathématiques des Vertus](../../../../maths/10-virtues/virtues.md) : distinction entre orientation et disposition incarnée/développée.
 3. Manuscrits scientifiques *Tradition Learning - main.pdf* et *TraditionLearning.pdf*, qui demeurent l'autorité théorique ; cette étude n'en remplace pas les formulations.
 4. [Principe individuel](PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md), [Message individuel](MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md), [Capacité individuelle](CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md), [Compétence individuelle](COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md), [Pratique et Expérience vécue](PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md).
 5. [Vertu individuelle](VERTU_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md), étude complémentaire de pré-implémentation.
@@ -88,7 +88,7 @@ Ne pas confondre **définition mathématique**, **évaluation de l'expression**,
 
 ### 3.4. Rapport au décuplet théorique et à la Pratique
 
-La représentation normative \(Val=(\mathcal P,\mathcal H,\mathcal W,\mathcal O,\mathcal I,\mathcal T,\mathcal C,\mathcal E,\mathcal A,\mathcal M)\), ses axiomes, conditions d'existence et relations, restent établis par [maths/09-values](../../../maths/09-values/values.md). **La réduction intégrale du décuplet à \(\nu_i\) n'est ni postulée ni démontrée.** Le passage de la forme individuelle aux exigences scientifiques complètes reste un point de conformité à résoudre.
+La représentation normative \(Val=(\mathcal P,\mathcal H,\mathcal W,\mathcal O,\mathcal I,\mathcal T,\mathcal C,\mathcal E,\mathcal A,\mathcal M)\), ses axiomes, conditions d'existence et relations, restent établis par [maths/09-values](../../../../maths/09-values/values.md). **La réduction intégrale du décuplet à \(\nu_i\) n'est ni postulée ni démontrée.** Le passage de la forme individuelle aux exigences scientifiques complètes reste un point de conformité à résoudre.
 
 Algorithmes, opérations, configurations et critères techniques peuvent relever de la Pratique ; on ne décide pas pour autant que tout mécanisme lui appartient. L'orientation n'est pas automatiquement une loss, une récompense ou un hyperparamètre. Cette étude ne fixe ni classe, ni JSON, ni format d'API, ni opérateur scientifique nouveau.
 

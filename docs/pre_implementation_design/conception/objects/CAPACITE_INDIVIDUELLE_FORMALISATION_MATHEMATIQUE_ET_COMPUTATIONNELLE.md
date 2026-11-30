@@ -10,8 +10,8 @@
 
 1. Manuscrit principal *Tradition Learning - main.pdf*, § 4.2.5 (« Capacities — Potential and Latent Dimension »), page imprimée 101 : potentiels propres au Disciple, révélés, activés et cultivés plutôt que « créés » par transmission directe.
 2. Manuscrit détaillé *TraditionLearning.pdf*, § 1.42.1 (« Definition and Ontological Status of Capacities », définition 1.41), pages imprimées 170–171 : potentiel dynamique de mobilisation des ressources, latence, activabilité, structuralité, évolutivité.
-3. [Mathématiques des Capacités](../../../maths/11-capacities/capacities.md) : espace des potentiels, domaines de validité, conditions d'existence, mécanismes d'actualisation et d'évaluation.
-4. [Mathématiques des Compétences](../../../maths/12-competencies/competencies.md), pour la distinction entre potentiel et actualisation.
+3. [Mathématiques des Capacités](../../../../maths/11-capacities/capacities.md) : espace des potentiels, domaines de validité, conditions d'existence, mécanismes d'actualisation et d'évaluation.
+4. [Mathématiques des Compétences](../../../../maths/12-competencies/competencies.md), pour la distinction entre potentiel et actualisation.
 5. [Pratique et Expérience vécue — formalisation computationnelle](PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md), pour les moyens d'apprentissage et les schèmes ; [Compétence individuelle](COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md), pour l'autre objet étudié ici.
 
 **Autorité :** le manuscrit gouverne la théorie ; les mathématiques et contrats publiés dans `tllib-specs` gouvernent leurs domaines ; cette note constitue une **extension descriptive de travail** et ne modifie aucun axiome, seuil, opérateur, contrat ou classification scientifique.

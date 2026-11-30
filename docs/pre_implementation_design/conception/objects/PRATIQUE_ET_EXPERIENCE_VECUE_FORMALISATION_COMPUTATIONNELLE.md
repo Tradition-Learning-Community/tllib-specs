@@ -243,11 +243,11 @@ La représentation computationnelle proposée s'intéresse directement **au cont
 Une correspondance — voire une équivalence mathématique — entre les deux descriptions pourra être étudiée sur cette base. **Elle n'est ni démontrée ni introduite ici sous forme d'un nouvel opérateur ou d'une nouvelle équation.** Aucune condition scientifique normative n'est remplacée par la seule disponibilité d'une représentation informatique.
 
 Références directes :
-- [`maths/13-practice/practice.md`](../../../maths/13-practice/practice.md)
-- [`maths/14-lived-experience/lived-experience.md`](../../../maths/14-lived-experience/lived-experience.md)
-- [`fondements/SCHEMES_NOTES_DE_TRAVAIL.md`](../fondements/SCHEMES_NOTES_DE_TRAVAIL.md)
-- [`conception/EXERCICES_PARCELLES_SIX_FAMILLES_11_ELEMENTS.md`](EXERCICES_PARCELLES_SIX_FAMILLES_11_ELEMENTS.md)
-- [`conception/SEPT_PHASES_PARCOURS_D0_ET_APPRENTISSAGE_IA.md`](SEPT_PHASES_PARCOURS_D0_ET_APPRENTISSAGE_IA.md)
+- [`maths/13-practice/practice.md`](../../../../maths/13-practice/practice.md)
+- [`maths/14-lived-experience/lived-experience.md`](../../../../maths/14-lived-experience/lived-experience.md)
+- [`fondements/SCHEMES_NOTES_DE_TRAVAIL.md`](../../fondements/SCHEMES_NOTES_DE_TRAVAIL.md)
+- [`conception/EXERCICES_PARCELLES_SIX_FAMILLES_11_ELEMENTS.md`](../EXERCICES_PARCELLES_SIX_FAMILLES_11_ELEMENTS.md)
+- [`conception/SEPT_PHASES_PARCOURS_D0_ET_APPRENTISSAGE_IA.md`](../SEPT_PHASES_PARCOURS_D0_ET_APPRENTISSAGE_IA.md)
 
 ## 6. Frontières, état et suite
 

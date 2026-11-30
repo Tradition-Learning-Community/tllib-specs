@@ -8,11 +8,11 @@
 
 ## 1. Sources et frontière d'autorité
 
-- [Mathématiques du Message](../../../maths/07-message/message.md) : Message, expression par les Discours, dimensions du contenu, révélation, transmission et compréhension non garantie.
-- [Mathématiques des Principes](../../../maths/08-principle/principle.md) : rôle structurant des Principes dans l'interprétation des Discours et des Messages.
+- [Mathématiques du Message](../../../../maths/07-message/message.md) : Message, expression par les Discours, dimensions du contenu, révélation, transmission et compréhension non garantie.
+- [Mathématiques des Principes](../../../../maths/08-principle/principle.md) : rôle structurant des Principes dans l'interprétation des Discours et des Messages.
 - Manuscrits scientifiques *Tradition Learning - main.pdf* et *TraditionLearning.pdf*, développements sur Message, Discours et Principes.
-- [Principe individuel — représentation computationnelle](PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md) ; [Schèmes — notes de travail](../fondements/SCHEMES_NOTES_DE_TRAVAIL.md) ; [Pratique et Expérience vécue](PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md).
-- [Constitution et frontières](CONSTITUTION_ET_FRONTIERES.md) ; [Capacité individuelle](CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) ; [Compétence individuelle](COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md).
+- [Principe individuel — représentation computationnelle](PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md) ; [Schèmes — notes de travail](../../fondements/SCHEMES_NOTES_DE_TRAVAIL.md) ; [Pratique et Expérience vécue](PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md).
+- [Constitution et frontières](../CONSTITUTION_ET_FRONTIERES.md) ; [Capacité individuelle](CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) ; [Compétence individuelle](COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md).
 
 La théorie du Message, notamment sa description en contenu, symbolique, structure procédurale et contexte, demeure dans la source scientifique. **La présente note cherche une représentation informatique utilisable, sans dupliquer cette anatomie dans quatre champs obligatoires**. Elle ne modifie ni la théorie ni les contrats publiés dans registry/ et handoff/.
 

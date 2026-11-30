@@ -9,8 +9,8 @@
 
 ## 1. Sources et limites d'autorité
 
-1. [Mathématiques des Vertus](../../../maths/10-virtues/virtues.md) : définition théorique en cinq dimensions, stabilité, développabilité, flexibilité contextuelle, intégration, manifestations et **vice par défaut / vice par excès**.
-2. [Mathématiques des Valeurs](../../../maths/09-values/values.md) : la Valeur concerne l'orientation et l'appréciation, distinctes d'une disposition durable.
+1. [Mathématiques des Vertus](../../../../maths/10-virtues/virtues.md) : définition théorique en cinq dimensions, stabilité, développabilité, flexibilité contextuelle, intégration, manifestations et **vice par défaut / vice par excès**.
+2. [Mathématiques des Valeurs](../../../../maths/09-values/values.md) : la Valeur concerne l'orientation et l'appréciation, distinctes d'une disposition durable.
 3. Manuscrits scientifiques *Tradition Learning - main.pdf* et *TraditionLearning.pdf*, autorités théoriques ; la présente représentation ne les remplace pas.
 4. [Valeur individuelle](VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md), [Capacité individuelle](CAPACITE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md), [Compétence individuelle](COMPETENCE_INDIVIDUELLE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md), [Pratique et Expérience vécue](PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md), [Message individuel](MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md), [Principe individuel](PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md).
 
@@ -87,7 +87,7 @@ On ne déduit aucune Vertu d'une formule vérifiée sur une sortie ou d'une simp
 
 ### 3.4. Rapport au quintuplet théorique
 
-Le quintuplet \(V=(V_{\mathrm{identité}},V_{\mathrm{nature}},V_{\mathrm{fonction}},V_{\mathrm{structure}},V_{\mathrm{domaine}})\), les conditions d'existence, la dynamique et la structure défaut / Vertu / excès de [maths/10-virtues](../../../maths/10-virtues/virtues.md) demeurent les références. **La réduction exhaustive du quintuplet à \(\varphi_j\) n'est pas démontrée.** La représentation individuelle retenue est un outil de conception, pas une loi TL ajoutée.
+Le quintuplet \(V=(V_{\mathrm{identité}},V_{\mathrm{nature}},V_{\mathrm{fonction}},V_{\mathrm{structure}},V_{\mathrm{domaine}})\), les conditions d'existence, la dynamique et la structure défaut / Vertu / excès de [maths/10-virtues](../../../../maths/10-virtues/virtues.md) demeurent les références. **La réduction exhaustive du quintuplet à \(\varphi_j\) n'est pas démontrée.** La représentation individuelle retenue est un outil de conception, pas une loi TL ajoutée.
 
 Une Vertu n'est ni le mécanisme de modification d'une Pratique, ni une fonction de perte, ni un opérateur d'apprentissage. Nous conservons à la Pratique ses algorithmes, opérations, configurations et critères techniques, sans décréter que tout mécanisme lui appartient.
 
