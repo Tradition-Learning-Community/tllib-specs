@@ -1,19 +1,19 @@
-# Cohorte — représentation mathématique et computationnelle pour \`tllib\`
+# Cohorte — représentation mathématique et computationnelle pour `tllib`
 
 **Projet :** Tradition Learning Community — conception pré-implémentation  
 **Date :** 30 novembre 2026  
 **Statut :** étude de design non normative, sans modification des équations, contrats ou handoffs  
 **Périmètre :** constitution et évolution de cohortes, relations entre pairs, profils, opérations et métriques prévues, articulation avec Mission, Maîtres, Disciples, Communautés, générations et huit objets.  
-**Implémentation :** aucune modification de \`tllib\` ; aucun test scientifique exécuté par cette étude.
+**Implémentation :** aucune modification de `tllib` ; aucun test scientifique exécuté par cette étude.
 
 ## 0. Sources, autorité et limites
 
 1. **Manuscrit scientifique principal :** *Tradition Learning - main.pdf*, notamment les chapitres relatifs au Disciple, à la Communauté et à la transmission. Le manuscrit principal demeure l'autorité théorique ; il ne contient pas à lui seul tous les développements spécifiques des cohortes du manuscrit étendu.
 2. **Manuscrit développé :** *TraditionLearning.pdf*, §3.14, « Typologies of Disciples and Cohort Architectures », en particulier §§3.14.1 à 3.14.12. La construction de la Cohorte y est explicitement algébrique, topologique et dynamique.
-3. **Mathématiques publiées :** [\`maths/16-cohort/cohort.md\`](../../../../maths/16-cohort/cohort.md), et, pour les relations avec les acteurs et le système, [Communauté](../../../../maths/02-community/community.md), [Évaluation](../../../../maths/18-evaluation/evaluation.md), [Régulation](../../../../maths/19-regulation/regulation.md), [Transmission en cascade](../../../../maths/17-cascade-transmission/cascade-transmission-system.md).
-4. **Registre contractuel :** [inventaire du domaine Cohorte](../../../../registry/domain-progress/cohort/feature-inventory.yaml), [dépendances](../../../../registry/domain-progress/cohort/feature-dependencies.yaml) et handoffs de chaque \`TLC-FC-16-COHORT-...\`. Population actuelle : **17 fonctionnalités**, statut \`population_frozen_with_reservations\`.
+3. **Mathématiques publiées :** [`maths/16-cohort/cohort.md`](../../../../maths/16-cohort/cohort.md), et, pour les relations avec les acteurs et le système, [Communauté](../../../../maths/02-community/community.md), [Évaluation](../../../../maths/18-evaluation/evaluation.md), [Régulation](../../../../maths/19-regulation/regulation.md), [Transmission en cascade](../../../../maths/17-cascade-transmission/cascade-transmission-system.md).
+4. **Registre contractuel :** [inventaire du domaine Cohorte](../../../../registry/domain-progress/cohort/feature-inventory.yaml), [dépendances](../../../../registry/domain-progress/cohort/feature-dependencies.yaml) et handoffs de chaque `TLC-FC-16-COHORT-...`. Population actuelle : **17 fonctionnalités**, statut `population_frozen_with_reservations`.
 5. **Études voisines :** [Maître, Disciple, Communauté](../entities/README.md), [huit objets](../objects/README.md), [constitution et frontières](../CONSTITUTION_ET_FRONTIERES.md).
-6. **Produit visé :** [contrat produit](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/PRODUCT-CONTRACT.md), [architecture](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/ARCHITECTURE.md) et [fondations](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/FOUNDATION-BEFORE-DOMAINS.md) de \`tllib\`.
+6. **Produit visé :** [contrat produit](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/PRODUCT-CONTRACT.md), [architecture](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/ARCHITECTURE.md) et [fondations](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/FOUNDATION-BEFORE-DOMAINS.md) de `tllib`.
 
 Les décisions numérotées **K-D** ci-dessous sont des décisions de **conception préparatoire**, non de nouveaux axiomes. Les exemples d'activité commune ne constituent pas une condition scientifique de constitution absente des équations.
 
@@ -48,7 +48,7 @@ La source définit la Cohorte par le quintuplet :
 
 La source qualifie \((D,\circ)\) de **magma généralement non associatif** ; \(\sim\) induit des classes d'équivalence. Elle mentionne les opérations ensemblistes d'union, d'intersection et de projection temporelle sur les cohortes, mais ne livre pas ici une procédure universelle de constitution.
 
-**K-D3 — Ne pas réduire le quintuplet à une liste de membres.** Pour \`tllib\`, un descriptif logiciel peut identifier séparément la population observée, les relations, la référence à l'opération de collaboration, les classes d'équivalence et le graphe. Une référence absente n'est pas un opérateur exécuté. La validité scientifique du quintuplet ne découle pas de sa simple sérialisation.
+**K-D3 — Ne pas réduire le quintuplet à une liste de membres.** Pour `tllib`, un descriptif logiciel peut identifier séparément la population observée, les relations, la référence à l'opération de collaboration, les classes d'équivalence et le graphe. Une référence absente n'est pas un opérateur exécuté. La validité scientifique du quintuplet ne découle pas de sa simple sérialisation.
 
 La lettre \(D\) est également utilisée dans la source pour la matrice diagonale des degrés de graphe ; l'implémentation devra désambiguïser ces rôles sans changer les équations.
 
@@ -162,19 +162,19 @@ L'exemple représente une Cohorte **candidate sous connaissance partielle** et n
 
 Le registre [Cohorte](../../../../registry/domain-progress/cohort/feature-inventory.yaml) distingue notamment :
 
-- \`TLC-FC-16-COHORT-001\` : enregistrement/validation du profil à 12 coordonnées, partiellement défini ;
-- \`002\` : distances euclidienne et cosinus, définies sous leurs préconditions ;
-- \`004\` : distance typologique conservée **sans évaluateur scientifique inventé** ;
-- \`006\` : descriptif algébrique et de graphe du quintuplet ;
-- \`007\` : métriques topologiques du graphe ;
-- \`008\` : cohésion, partiellement définie ;
-- \`010\` : dynamique de distribution, conservée comme descripteur non résolu ;
-- \`015\` : robustesse fonctionnelle, non résolue ;
-- \`017\` : santé de Cohorte, avec seuils fournis et sans fausse normalisation.
+- `TLC-FC-16-COHORT-001` : enregistrement/validation du profil à 12 coordonnées, partiellement défini ;
+- `002` : distances euclidienne et cosinus, définies sous leurs préconditions ;
+- `004` : distance typologique conservée **sans évaluateur scientifique inventé** ;
+- `006` : descriptif algébrique et de graphe du quintuplet ;
+- `007` : métriques topologiques du graphe ;
+- `008` : cohésion, partiellement définie ;
+- `010` : dynamique de distribution, conservée comme descripteur non résolu ;
+- `015` : robustesse fonctionnelle, non résolue ;
+- `017` : santé de Cohorte, avec seuils fournis et sans fausse normalisation.
 
-Le statut \`scientific_status: defined\` dans un inventaire n'est **pas** une attestation de code fonctionnel ni de tests de conformité. Les autorisations d'exécution se déterminent feature par feature à partir du handoff publié, du snapshot verrouillé et des providers explicitement disponibles.
+Le statut `scientific_status: defined` dans un inventaire n'est **pas** une attestation de code fonctionnel ni de tests de conformité. Les autorisations d'exécution se déterminent feature par feature à partir du handoff publié, du snapshot verrouillé et des providers explicitement disponibles.
 
-**K-D6 — Réutiliser les fondations de \`tllib\`.** Moteur scientifique C++20 unique, façade Python sur ce moteur, références et contrats partagés, runtime et providers explicites. Les bibliothèques numériques éprouvées peuvent calculer des primitives lorsque les contrats l'autorisent ; elles ne décident pas de la sémantique TL. Ne pas inventer une nouvelle API \`Cohort\` ni un système de graphes distinct des couches existantes sans examen du code et des ADR.
+**K-D6 — Réutiliser les fondations de `tllib`.** Moteur scientifique C++20 unique, façade Python sur ce moteur, références et contrats partagés, runtime et providers explicites. Les bibliothèques numériques éprouvées peuvent calculer des primitives lorsque les contrats l'autorisent ; elles ne décident pas de la sémantique TL. Ne pas inventer une nouvelle API `Cohort` ni un système de graphes distinct des couches existantes sans examen du code et des ADR.
 
 ## 6. Articulation avec Génération et Tradition
 
@@ -212,7 +212,7 @@ Ces cas sont des attentes de **design** ; chaque test effectif devra être ratta
 - **K-D3 :** préserver \(D,R,\circ,\sim,G\) séparément.
 - **K-D4 :** constitution incrémentale et informations partielles.
 - **K-D5 :** apprentissages et évaluations non synchronisés par appartenance.
-- **K-D6 :** réemploi des contrats et de l'architecture réelle de \`tllib\`.
+- **K-D6 :** réemploi des contrats et de l'architecture réelle de `tllib`.
 - **À préciser :** sémantique des relations multi-Maîtres et multi-Communautés, modalités de chevauchement au regard des contrats, mise en œuvre de \(\circ\), géométrie typologique, domaine spectral, seuils et normalisation éventuelle laissés ouverts par la théorie.
 
 **Prochaine utilisation :** qualifier les responsabilités de représentation et les features 16 effectivement exécutables dans le snapshot retenu, puis écrire les tests C++/Python de conformité adaptés. Aucune instruction ci-dessus n'autorise à exécuter une formule scientifiquement incomplète.
