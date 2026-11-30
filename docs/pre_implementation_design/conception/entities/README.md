@@ -2,7 +2,7 @@
 
 Les entités TL fondamentales sont le **Maître**, le **Disciple** et la **Communauté**.
 
-- [Disciple — conception pré-implémentation consolidée](DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) — constitution, progression de référence Initié puis Apprenti, orientations innovation/conservation, transmission facultative, types, archétypes, maturation et continuité.
+- [Disciple — conception pré-implémentation consolidée](DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) — constitution, trois dimensions de design : niveaux (Initié, Apprenti, Accompli), typologie (Innovateur, Conservateur, Hybride) et six archétypes ; maturation, transmission non obligatoire et continuité.
 - **Maître** — étude individuelle à ajouter.
 - **Communauté** — étude individuelle à ajouter.
 
