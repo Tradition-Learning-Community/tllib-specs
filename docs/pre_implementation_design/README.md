@@ -31,6 +31,7 @@ Les études de conception sont maintenant structurées en **`conception/entities
 - [`conception/APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md`](conception/APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md) — étude PIML, PINNs, IML et domaines voisins ; réutilisation des mécanismes existants, cadre computationnel TL, indépendance Disciple–Modèle, schèmes, architecture et expérimentations.
 - [`conception/QUESTIONS_OUVERTES.md`](conception/QUESTIONS_OUVERTES.md) — points à approfondir avant toute proposition de contrat.
 - [`benchmarks/sans_tl/README.md`](benchmarks/sans_tl/README.md) — protocole et inventaire des six familles ; études intégrales et chronologies enregistrées.
+- [`benchmarks/ressources_cpu_gpu/README.md`](benchmarks/ressources_cpu_gpu/README.md) — protocole reproductible de régression CPU/GPU **sans TL**, script autonome et premiers résultats CPU ; questions d'instrumentation et conséquences possibles pour `tllib`, sans décision normative.
 
 ## Autorité et garde-fous
 
@@ -45,4 +46,4 @@ Les questions et décisions futures devront suivre les circuits de revue et d'ad
 
 ## Conservation des expérimentations
 
-Les études détaillées, leurs chronologies complètes et les inventaires SHA-256 sont conservés sous `benchmarks/sans_tl/`. Les archives et fichiers binaires bruts des expériences (NPZ, JSON, checkpoints, ZIP, scripts) restent **hors de ce dépôt**, dans l'archive autonome `ETUDE_SIX_FAMILLES_SANS_TL.zip`. Leur absence de ce répertoire est intentionnelle : cette proposition n'ajoute que des documents `.md`, conformément au périmètre retenu. Voir les limites de reproductibilité dans le README des benchmarks.
+Les études détaillées, leurs chronologies complètes et les inventaires SHA-256 sont conservés sous `benchmarks/sans_tl/`. Les archives et fichiers binaires bruts des expériences (NPZ, JSON, checkpoints, ZIP, scripts) restent **hors de ce dépôt**, dans l'archive autonome `ETUDE_SIX_FAMILLES_SANS_TL.zip`. Leur absence de ce répertoire est intentionnelle : **le chantier initial des six familles** n'ajoutait que des documents `.md`, conformément à son périmètre. Le nouveau protocole CPU/GPU possède un **script Python isolé**, sous `benchmarks/ressources_cpu_gpu/`, sans modifier les contrats ni les scripts originaux des six familles. Les résultats bruts de ce nouveau protocole demeurent des artefacts séparés. Voir les limites de reproductibilité dans les README des deux chantiers.
