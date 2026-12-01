@@ -18,6 +18,10 @@
 
 [Formalisation mathématique et computationnelle — `structures/`](structures/README.md). Partie III du manuscrit développé : typologies et Cohortes (§3.14), Cascade de transmission (§3.15), plus l'étude complémentaire de Génération. Les documents distinguent mathématiques existantes, propositions de représentation et limites d'exécution ; la reconnaissance transversale des générations demeure une question scientifique à qualifier.
 
+## Évaluation et régulation — partie IV
+
+[Conception transversale du système Évaluation–Régulation — `evaluation_regulation/`](evaluation_regulation/EVALUATION_REGULATION_CONCEPTION_PRE_IMPLEMENTATION.md). Douze composantes ER, évaluations et décisions, régulations distribuées, temporalité, raccord des résultats IA à la Mission, exercices immobiliers, contraintes TLC-FC et tests à préparer.
+
 ## Autres études
 
 Les documents transversaux (Mission, constitution, parcours de D0, apprentissage informé, exercices et questions ouvertes) restent pour l'instant ici. Leur regroupement ultérieur n'ajoutera aucun nouvel objet ou entité scientifique TL.
