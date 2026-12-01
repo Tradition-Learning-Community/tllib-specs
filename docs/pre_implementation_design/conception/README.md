@@ -10,6 +10,10 @@
 
 [Études individuelles — `objects/`](objects/README.md). Les huit objets sont documentés dans sept fichiers, Pratique et Expérience vécue étant traitées conjointement.
 
+## Relations dynamiques et interactions — partie II
+
+[Conception transversale des 30 relations — `relations/`](relations/RELATIONS_30_CONCEPTION_PRE_IMPLEMENTATION.md). Types scientifiques, instances vivantes, articulation des opérations, gestion des références et continuité ; aucune redéfinition des mathématiques ni des contrats.
+
 ## Dynamiques collectives : typologies, Cohortes et Cascade
 
 [Formalisation mathématique et computationnelle — `structures/`](structures/README.md). Partie III du manuscrit développé : typologies et Cohortes (§3.14), Cascade de transmission (§3.15), plus l'étude complémentaire de Génération. Les documents distinguent mathématiques existantes, propositions de représentation et limites d'exécution ; la reconnaissance transversale des générations demeure une question scientifique à qualifier.
