@@ -162,6 +162,14 @@ Les fondations vérifiées du produit sont `FeatureRegistry`, `Invocation`, `Exe
 
 **Décision V-08.** Réutiliser le moteur C++20, les providers explicites et la gestion des instances prévue ; pas de second moteur des dimensions, de base de données imposée, de nouvelle norme de sérialisation TL ni d'ordonnanceur global.
 
+### Représentations multiples et niveaux d'abstraction — apport de la partie VI
+
+La [Synthèse et intégration supérieure](../../../../maths/integration/synthesis-and-supreme-integration.md) étudie une hiérarchie de métamodèles, des passages entre niveaux et la compatibilité entre dimensions. **Décision V-10 — un système TL peut admettre plusieurs représentations et niveaux d'abstraction, reliés par des transformations explicites lorsque celles-ci sont définies. Leur cohérence doit être examinée sans imposer une représentation totale unique ni une hiérarchie informatique obligatoire.**
+
+Une même activité ou un même système peut ainsi être examiné sous des représentations de Pratiques, de Compétences, de transformations et d'interactions entre dimensions. La coexistence de ces représentations ne les rend ni interchangeables ni exhaustives ; chaque passage doit respecter les espaces, conditions et opérations applicables. La hiérarchie théorique \(\mathcal M_0,\mathcal M_1,\ldots\) n'est **ni** une succession de Générations, **ni** une progression synchronisée des Disciples, **ni** une obligation de classes imbriquées dans `tllib`.
+
+Les foncteurs adaptatifs, produits fibrés, métriques d'harmonie et théorèmes d'émergence de la partie VI restent sous l'autorité de leur source, avec ses réserves de construction et de preuve. Cette précision **n'ajoute aucune fonctionnalité scientifique exécutable**, aucun opérateur de conversion implicite et aucun second moteur d'intégration. Elle complète les décisions V-05 à V-08 sur la compatibilité, la composition explicite et la continuation.
+
 ## 11. Exercice de continuation : Mission immobilière à Lubumbashi
 
 Une Mission ouverte \((E,P)\) concerne les parcelles pertinentes de Lubumbashi. M0, D0, D1 et D2 constituent le système TL avec la Communauté C0. P1 est le Principe de monotonie conditionnelle ; D0 réalise une Pratique de régression, et une ressource informatique fournit un modèle.
