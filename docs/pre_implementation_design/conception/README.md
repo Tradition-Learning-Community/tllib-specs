@@ -10,9 +10,9 @@
 
 [Études individuelles — `objects/`](objects/README.md). Les huit objets sont documentés dans sept fichiers, Pratique et Expérience vécue étant traitées conjointement.
 
-## Cohortes et générations
+## Dynamiques collectives : typologies, Cohortes et Cascade
 
-[Formalisation mathématique et computationnelle — `structures/`](structures/README.md). Études distinctes de la Cohorte et de la Génération : relations, propriétés, organisation, représentations logicielles, preuves et tests proposés. La reconnaissance transversale des générations demeure une question de conception scientifique à qualifier ; aucune équation nouvelle n'est présentée comme normative.
+[Formalisation mathématique et computationnelle — `structures/`](structures/README.md). Partie III du manuscrit développé : typologies et Cohortes (§3.14), Cascade de transmission (§3.15), plus l'étude complémentaire de Génération. Les documents distinguent mathématiques existantes, propositions de représentation et limites d'exécution ; la reconnaissance transversale des générations demeure une question scientifique à qualifier.
 
 ## Autres études
 
