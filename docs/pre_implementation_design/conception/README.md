@@ -26,6 +26,10 @@
 
 [Conception mathématique et computationnelle des sept dimensions — `dimensions_complementaires/`](dimensions_complementaires/DIMENSIONS_COMPLEMENTAIRES_CONCEPTION_PRE_IMPLEMENTATION.md). Temporalité, Mémoire, Contexte, Culture, Identité, Réflexivité et Finalité : représentations génériques, opérations compatibles, continuité des instances, exercice immobilier, contrats et tests de conception. La décomposition théorique d'un espace n'est pas transformée en champs obligatoires de l'API.
 
+## Tradition — conception transversale (A–B–C)
+
+[Développement, transformations, portabilité et continuité d'une Tradition — conception pré-implémentation](TRADITION_DEVELOPPEMENT_TRANSFORMATIONS_CONTINUITE_CONCEPTION_PRE_IMPLEMENTATION.md). Étude A (organisation, provenance, `.tl`, reprise/réutilisation), étude B (transformations, codification, fidélité et intégration), étude C (diagnostic, régulation, réforme, branches et schismes), décisions préparatoires et tests à réaliser ; aucune nouvelle mathématique ni contrat scientifique.
+
 ## Autres études
 
 Les documents transversaux (Mission, constitution, parcours de D0, apprentissage informé, exercices et questions ouvertes) restent pour l'instant ici. Leur regroupement ultérieur n'ajoutera aucun nouvel objet ou entité scientifique TL.
