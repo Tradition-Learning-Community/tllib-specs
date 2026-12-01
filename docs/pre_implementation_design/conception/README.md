@@ -22,6 +22,10 @@
 
 [Conception transversale du système Évaluation–Régulation — `evaluation_regulation/`](evaluation_regulation/EVALUATION_REGULATION_CONCEPTION_PRE_IMPLEMENTATION.md). Douze composantes ER, évaluations et décisions, régulations distribuées, temporalité, raccord des résultats IA à la Mission, exercices immobiliers, contraintes TLC-FC et tests à préparer.
 
+## Dimensions complémentaires — partie V
+
+[Conception mathématique et computationnelle des sept dimensions — `dimensions_complementaires/`](dimensions_complementaires/DIMENSIONS_COMPLEMENTAIRES_CONCEPTION_PRE_IMPLEMENTATION.md). Temporalité, Mémoire, Contexte, Culture, Identité, Réflexivité et Finalité : représentations génériques, opérations compatibles, continuité des instances, exercice immobilier, contrats et tests de conception. La décomposition théorique d'un espace n'est pas transformée en champs obligatoires de l'API.
+
 ## Autres études
 
 Les documents transversaux (Mission, constitution, parcours de D0, apprentissage informé, exercices et questions ouvertes) restent pour l'instant ici. Leur regroupement ultérieur n'ajoutera aucun nouvel objet ou entité scientifique TL.
