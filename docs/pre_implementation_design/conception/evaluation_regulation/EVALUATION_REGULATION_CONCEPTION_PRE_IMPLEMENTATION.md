@@ -43,7 +43,7 @@ Ces frontières concernent aussi les modèles partagés, les systèmes multimoda
 
 ## 3. Anatomie scientifique de ER : ce qui existe déjà
 
-Le manuscrit (`3.16.2) définit le douze-uplet :
+Le manuscrit (§3.16.2) définit le douze-uplet :
 
 \[
 \mathcal{ER}=(\mathcal M,\mathcal E,\mathcal R,\mathcal A,\mathcal S,\mathcal T,\mathcal C,\mathcal I,\mathcal P,\mathcal V,\mathcal D,\mathcal F).
@@ -66,7 +66,7 @@ Le manuscrit (`3.16.2) définit le douze-uplet :
 
 Ces douze composantes ne sont **ni douze nouveaux objets TL ni douze modules C++ à imposer**. Les conditions de validité du manuscrit comprennent cohérence dimensionnelle, fiabilité des sources, réactivité, confiance, transparence et bienveillance. Le domaine de validité est contextualisé par Disciple, temps et contexte.
 
-Les quatre espaces de métriques de progression ne doivent pas être ramenés à un unique score librement inventé. Les quatre zones ER (`3.16.3 : émergence, structuration, intégration, maîtrise) sont différentes des **trois caractérisations de design** Initié, Apprenti, Accompli, et des **sept phases** de formation TL.
+Les quatre espaces de métriques de progression ne doivent pas être ramenés à un unique score librement inventé. Les quatre zones ER (§3.16.3 : émergence, structuration, intégration, maîtrise) sont différentes des **trois caractérisations de design** Initié, Apprenti, Accompli, et des **sept phases** de formation TL.
 
 L'ER du manuscrit distingue six fonctions : diagnostic, régulation, légitimation, apprentissage par retour d'information, justice et mémoire. L'évaluation ER peut intervenir pendant plusieurs phases et dans la vie communautaire ; **elle ne remplace pas la phase Validation** ni ses conditions propres d'agrégation, de légitimité et de reconnaissance.
 
@@ -125,7 +125,7 @@ Une note, un diagnostic ou un `delta` calculé ne constitue pas une décision de
 
 ## 6. Régulation distribuée : calculer, intervenir et constater séparément
 
-Le manuscrit (`3.16.5–3.16.7) définit une régulation distribuée par correction, adaptation et réconciliation ; il comporte autocorrection collective, feedback à 360 degrés, systèmes dynamiques et conditions de réactivité.
+Le manuscrit (§3.16.5–3.16.7) définit une régulation distribuée par correction, adaptation et réconciliation ; il comporte autocorrection collective, feedback à 360 degrés, systèmes dynamiques et conditions de réactivité.
 
 **Décision IV-03 — pas de mutation automatique.** Une opération de régulation ne peut modifier les objets, participants, ressources ou relations simplement parce qu'elle produit un résultat numérique. La fonctionnalité [TLC-FC-19-REGULATION-005](../../../../handoff/features/TLC-FC-19-REGULATION-005/contract.json) calcule une correction guidée `Delta X_i` sous conditions, **sans modifier l'état**.
 
@@ -280,7 +280,7 @@ Garde-fous prioritaires :
 - Le théorème de stabilité comporte une incompatibilité de signe conservée par `TLC-FC-19-REGULATION-016` ; aucune convergence n'est certifiée sans hypothèses et preuves adéquates (`TLC-FC-19-REGULATION-012`, `014` et `020`).
 - Le domaine 22 comporte des constructions temporelles incomplètes ; pas de distance ou d'opérateur temporel universel inventé.
 
-Les chapitres de Robustesse (`3.17 et domaine 20) et d'Équité (domaine 21) sont à articuler avec ER **sans les réduire** à ses métriques ni déclarer leurs bénéfices démontrés.
+Les chapitres de Robustesse (§3.17 et domaine 20) et d'Équité (domaine 21) sont à articuler avec ER **sans les réduire** à ses métriques ni déclarer leurs bénéfices démontrés.
 
 ## 12. Tests à préparer avant codage scientifique (non exécutés)
 
