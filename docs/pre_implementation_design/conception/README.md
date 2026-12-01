@@ -30,6 +30,10 @@
 
 [Développement, transformations, portabilité et continuité d'une Tradition — conception pré-implémentation](TRADITION_DEVELOPPEMENT_TRANSFORMATIONS_CONTINUITE_CONCEPTION_PRE_IMPLEMENTATION.md). Étude A (organisation, provenance, `.tl`, reprise/réutilisation), étude B (transformations, codification, fidélité et intégration), étude C (diagnostic, régulation, réforme, branches et schismes), décisions préparatoires et tests à réaliser ; aucune nouvelle mathématique ni contrat scientifique.
 
+## Robustesse, équité et observabilité scientifique — groupe 1
+
+[Conception pré-implémentation : robustesse, équité et observabilité scientifique](ROBUSTESSE_EQUITE_OBSERVABILITE_CONCEPTION_PRE_IMPLEMENTATION.md). Propriétés systémiques, biais et pluralité des perspectives, indicateurs observables des transformations, examens conditionnels, limites des contrats des domaines 20–21, raccord à Évaluation–Régulation et tests à préparer. Ne redéfinit aucune métrique.
+
 ## Autres études
 
 Les documents transversaux (Mission, constitution, parcours de D0, apprentissage informé, exercices et questions ouvertes) restent pour l'instant ici. Leur regroupement ultérieur n'ajoutera aucun nouvel objet ou entité scientifique TL.
