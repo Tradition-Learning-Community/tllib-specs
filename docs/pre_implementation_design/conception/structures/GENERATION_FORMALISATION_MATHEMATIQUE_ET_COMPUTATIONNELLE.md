@@ -92,6 +92,18 @@ Le domaine 22 étudie une temporalité multi-échelle, dont une échelle macro d
 
 Les équations ci-dessus demeurent celles de leurs domaines et de leurs contrats, non des fonctionnalités scientifiques nouvellement créées pour une classe `Generation`.
 
+### 2.5. Précisions de la partie VII : filiations multiples, réseau et Écoles
+
+Le manuscrit développé, **partie VII, transmission secondaire et cascades générationnelles (pp. 503–518)**, approfondit le domaine [29 — Propagation générationnelle](../../../../maths/29-generational-propagation/generational-propagation.md). Trois conséquences complètent le design sans modifier les décisions G-D1 à G-D8.
+
+1. **Filiations multiples.** Le graphe de transmetteurs reconnus admet un degré entrant supérieur à un : un transmetteur peut avoir reçu la formation de plusieurs Maîtres ou lignées. La représentation des arcs de transmission ne doit donc pas imposer un unique prédécesseur à chaque transmetteur. Ces filiations documentent des rapports de formation et de transmission ; elles ne prouvent pas à elles seules une fusion scientifique de Traditions ou une appartenance générationnelle.
+2. **Propriétés du réseau et nœuds d'expansion.** Degrés, centralité, densité, composantes connexes et diversité des branches peuvent être examinés comme propriétés d'un graphe de transmission **effectivement constitué**. Un nœud d'expansion est un rôle topologique ou une qualification du réseau concerné, pas une quatrième entité fondamentale ni un nouveau type de participant TL. Les valeurs topologiques ne doivent pas suffire à déclarer une École, un schisme, une qualité de transmission ou la robustesse scientifique de la Tradition.
+3. **Émergence d'Écoles.** La source décrit différenciation, stabilisation, reconnaissance, autonomisation et dialogue entre Écoles. Ces phénomènes peuvent être observés et référencés séparément lorsque leurs conditions sont établies, sans devenir un automate de cinq étapes, un calendrier obligatoire ou des critères d'apparition d'une Génération. Une Branche, une École et une Génération conservent leurs identités conceptuelles distinctes.
+
+Le passage éventuel de D0 au rôle Maître-relais, les nouvelles relations vers D3, la pluralité des prédécesseurs et la coexistence de branches doivent être compatibles avec la gestion d'instances des [30 relations](../relations/RELATIONS_30_CONCEPTION_PRE_IMPLEMENTATION.md). Les affirmations générales d'« irréversibilité » ou d'« immortalité » de la Tradition, associées dans la source à certains seuils de reproduction, **ne deviennent pas des garanties de produit** : leurs modèles et hypothèses ne permettent pas une certification universelle.
+
+**Contrôles complémentaires à prévoir :** représenter plusieurs arcs entrants vers un transmetteur sans dupliquer son identité ; calculer une propriété topologique uniquement sur le graphe pertinent ; conserver une branche après la cessation d'une autre sans déduire automatiquement un schisme ; suivre une École candidate sans générer ni reconnaître automatiquement une Génération. Aucun test n'est exécuté ici.
+
 ## 3. Émergence d'une configuration générationnelle : hypothèse de conception
 
 Une transformation individuelle peut porter sur un Principe, une Pratique, une Compétence, le Message, une Expérience vécue ou d'autres objets scientifiques, selon leurs contrats. Un simple changement de poids ou d'algorithme informatique ne prouve pas cette transformation TL.
