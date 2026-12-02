@@ -26,6 +26,8 @@ La référence mathématique définit un **12-uplet** :
 | **Dynamique couplée** | Distinguer représentations des équations, opérandes et capacités d'exécution | Aucun simulateur autonome sans contrat exécutable |
 | **Métriques de santé** | Associer résultats, sources, préconditions, providers et diagnostics aux six métriques de la théorie | Aucun score ni seuil par défaut |
 
+**Raccord communautaire.** Réutiliser la conception du [Conseil des anciens dans la Communauté, §5.3](../entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) pour les consultations, la légitimité et les décisions. La Cascade référence l'instance concernée et les actes pertinents pour la préservation, l'adaptation, les divergences et l'accompagnement des relais ; elle ne constitue pas un second conseil ni une autorité automatique sur toutes les branches. Le [parcours de transmission secondaire](../SEPT_PHASES_PARCOURS_D0_ET_APPRENTISSAGE_IA.md) précise le passage au Maître-relais. Les supports hérités peuvent faciliter une nouvelle Cascade sans que leur transfert constitue à lui seul une nouvelle filiation.
+
 **CT-2 — Préserver les distinctions scientifiques.** Les deux graphes ont des rôles différents ; la filiation ne détermine pas l'appartenance générationnelle ; la qualification d'un Disciple comme transmetteur reste soumise aux contrats existants. Une ramification n'est pas automatiquement une nouvelle Génération.
 
 **CT-3 — Réutiliser plutôt que dupliquer.** Les identités Maître/Disciple/Communauté, instances des huit objets, Cohortes, Générations, références de Mission, acquis et relations restent portées par les structures communes du système TL. La Cascade ne conserve que les liens et données qui lui sont propres.

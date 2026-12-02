@@ -191,6 +191,10 @@ Un contenu candidat peut être **conservé**, **exploité pour une activité aut
 
 Une contribution reconnue ne remplace pas automatiquement toutes les représentations antérieures ; les interprétations concurrentes, décisions et réserves doivent pouvoir coexister. L'intégration conserve une histoire traçable, pas seulement le dernier contenu.
 
+**Cristallisation et sélection canonique.** La cristallisation d'un Message (voir [Message individuel, §2.2](objects/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md)) ne suffit pas à établir son authenticité ou son appartenance au canon. Dans [l'institutionnalisation](../../../maths/31-institutionalization/institutionalization.md), la codification stabilise des expressions et Pratiques mais peut accroître la rigidité ; la sélection canonique du contrat 31-007 exige les opérandes et le seuil d'authenticité fournis. Conserver les références aux expressions, candidats, évaluations, décisions et révisions, avec leur portée, sans calculer l'authenticité ou fixer le seuil arbitrairement. Le canon et la sélection canonique ne sont pas automatiquement le Livre sacré et son intégration : cette distinction sera examinée dans l'étude dédiée au corpus des Artefacts validés. Ne pas assimiler le Livre sacré, l'ensemble des ressources numériques exportées et la Tradition vivante.
+
+**Transmission secondaire.** Le chapitre 22 du manuscrit développé relie la fidélité et la variation, la formation de nouveaux Disciples et l'extension des Cascades. Le [parcours D0, §10.5](SEPT_PHASES_PARCOURS_D0_ET_APPRENTISSAGE_IA.md) traite la continuation et les conditions du passage au relais ; l'étude présente conserve les raccords de codification, de fidélité et de continuité. Les Artefacts et le Livre sacré seront examinés distinctement avant de figer leur raccord à ces mécanismes et à la portabilité .tl. Le fichier .tl est déjà évoqué au §22.5.5 du manuscrit comme moyen de transmission du corpus validé ; son extension n'établit pas un format informatique normatif ni une identité avec toute la Tradition.
+
 ### 4.5. Décisions de conception B consolidées
 
 | Référence | Décision préparatoire |

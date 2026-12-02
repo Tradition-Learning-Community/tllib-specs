@@ -227,6 +227,8 @@ L'historique peut distinguer une contribution **proposée**, **examinée**, **re
 
 Les conflits internes, les départs, les ruptures, la fragmentation et les crises appartiennent aux dynamiques étudiées dans la théorie ; l'implémentation ne doit pas supprimer rétroactivement les identités ou observations lorsque C0 change.
 
+**Conseil des anciens.** Le manuscrit développé (§22.4.4) prévoit notamment conseil, accompagnement du nouveau Maître et feedback ; les [mathématiques de la fidélité au noyau invariant](../../../../maths/35-fidelity-to-invariant-core/fidelity-to-the-invariant-core.md) distinguent consultation des anciens, référence aux Artefacts validés, retour communautaire et auto-évaluation. Le Conseil est une instance de la Communauté concernée, pas une quatrième entité ni une copie de C0. Rattacher les personnes/unités reconnues, la portée de leurs rôles, les consultations, avis, décisions et preuves aux identités et relations existantes. Sa composition peut évoluer ; la bibliothèque ne nomme pas automatiquement des anciens à partir de l'âge, de l'ancienneté d'un modèle ou d'un score. La consultation d'un ancien n'est pas à elle seule une validation communautaire ou un arbitrage autorisé. Conserver les avis divergents et les conditions propres aux opérations. Si le Conseil est absent ou vide, ne pas produire une valeur neutre fictive pour un calcul qui exige ses membres (la source signale le dénominateur nul). Pas de quorum ou de mode de vote inventé. Voir aussi [Cascade](../structures/CASCADE_TRANSMISSION_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) pour le rôle dans la filiation et la régulation des branches.
+
 ## 6. Cohortes, générations, branches et traversées communautaires
 
 ### 6.1. Scénario de filiation

@@ -57,6 +57,8 @@ Ces distinctions sont des responsabilités d'ingénierie, pas de nouvelles entit
 
 **Exercice D0.** D0 peut réutiliser un checkpoint ou des données antérieures pour poursuivre sa Pratique sans que le domaine 23 ait nécessairement été exécuté. Si une opération mnésique est invoquée ensuite, ses histoires, noyaux et contributions doivent satisfaire ses conditions propres.
 
+**Mémoire implicite et explicite dans l'Imprégnation.** La [source du domaine 34, §4](../../../../maths/34-transmission-lifecycle/impregnation-phase.md) décrit deux dynamiques distinctes. Un contenu représentationnel peut contribuer au fonctionnement sans être explicitable individuellement ; une représentation accessible ou rappelable peut soutenir d'autres activités. Cette distinction de travail ne qualifie pas automatiquement les poids ou un checkpoint de mémoire implicite, ni un dataset, registre ou fichier de mémoire explicite. Préserver les opérandes, temporalités, références aux observations et conditions de rappel de chaque occurrence lorsque disponibles ; ne pas identifier les deux dynamiques au domaine 23 par le seul nom « mémoire ». Le terme de rappel explicite demeure non défini dans la source, et les notations d'observation de la mémoire implicite restent à distinguer. Ne pas fabriquer un opérateur de rappel, une conversion implicite-explicite ni un stockage scientifique obligatoire. Voir [le parcours d'Imprégnation, §7.2](../SEPT_PHASES_PARCOURS_D0_ET_APPRENTISSAGE_IA.md).
+
 **Décision V-M.** Mémoire = mécanisme scientifique opérant sur des histoires ; historique et supports = moyens potentiels, sans identité automatique.
 
 ## 4. Contexte — représentation générique de conditions évolutives

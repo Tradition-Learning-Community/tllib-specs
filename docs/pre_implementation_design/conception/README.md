@@ -42,6 +42,10 @@
 
 [Tradition Learning — Qualité de l'apprentissage, vitesse et efficacité des ressources](FAIBLES_RESSOURCES_LOW_DATA_CALIBRATION_CONCEPTION_PRE_IMPLEMENTATION.md). Universalité de TL, onze éléments IA, contributions des concepts scientifiques, axes A–E, exemple des 1 000 éléments, surcoûts, architecture, comparaisons CPU/GPU sans TL, 32 handoffs du domaine 33 et calibration ; décisions LD-01 à LD-20 conservées, 28 cas de design à préparer.
 
+## Compléments ciblés de conception
+
+Les raccords concernant les Discours/sources et supports de transmission, le Conseil des anciens, le contrat pédagogique, les mémoires d'Imprégnation, la cristallisation/sélection canonique et la transmission secondaire sont intégrés aux études existantes. Les [quatre périmètres réservés](QUESTIONS_OUVERTES.md#compléments-ciblés-de-conception-à-traiter-séparément) restent à étudier : Artefact (dont son cycle), Livre sacré et corpus validé, Cadre pratique (pertinence à examiner), rites et rituels.
+
 ## Autres études
 
 Les documents transversaux (Mission, constitution, parcours de D0, apprentissage informé, exercices et questions ouvertes) restent pour l'instant ici. Leur regroupement ultérieur n'ajoutera aucun nouvel objet ou entité scientifique TL.

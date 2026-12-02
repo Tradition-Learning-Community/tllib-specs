@@ -20,6 +20,19 @@
 4. Quand une association est moins influente en sortie, quelles traces internes persistent éventuellement ?
 5. Pour quels algorithmes et conditions peut-on étayer l'acquisition, la modification ou l'exploitation d'un schème sans confondre contenus représentés, exemples mémorisés, supports informatiques et abstraction éventuellement acquise ?
 
+## Compléments ciblés de conception à traiter séparément
+
+La revue des manuscrits et des études existantes a identifié quatre périmètres à approfondir avant leur conception finale. Les autres raccords (Discours et sources d'apprentissage, supports, Conseil des anciens, contrat pédagogique, cristallisation/sélection canonique, mémoires d'Imprégnation et transmission secondaire) sont traités dans les documents déjà concernés ; ne pas créer une étude indépendante pour chacun.
+
+| Périmètre réservé | Sources et questions à examiner |
+| --- | --- |
+| Artefact | Manuscrit développé, chapitre 22 : nature, production, matérialisation de la compréhension, création, soumission, validation, intégration, usages ; distinguer une contribution, son support, sa reconnaissance et ses effets |
+| Livre sacré et corpus validé | §22.4.5, §22.5.5 et définition 22.18 : nature et périmètre propres, rapport au canon, à la mémoire et à la Tradition, transmission du corpus et fichier .tl ; ne pas assimiler le corpus à la Tradition |
+| Cadre pratique (CP) | §16.2.1 : douze composantes et conditions ; examiner la pertinence de sa représentation computationnelle et les raccords aux ressources et à la Pratique avant de décider d'une structure |
+| Rites et rituels | Accueil, passage, transmission, investiture, rappel et ritualisation ; examiner leurs fonctions et conditions distinctes des répétitions numériques et des transitions techniques |
+
+Les quatre études sont ouvertes, non réalisées par ce complément. Aucune nouvelle entité fondamentale, aucun objet supplémentaire, opérateur, seuil ou API scientifique n'est décidé.
+
 ## Travail technique ultérieur
 
 - Conserver les **mêmes jeux synthétiques, modèles simples, scripts, états et sondes** des six références sans TL pour des comparaisons ultérieures.
