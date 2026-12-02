@@ -100,7 +100,7 @@ Le script **refuse** `--devices cuda` si CUDA est absent. En mode auto, il lance
 
 ## Étude complémentaire : qualité sous budget de temps identique
 
-Le [protocole TL-RSRC-BUDGET-REG-002](budget_temps/README.md) est désormais préparé. Contrairement à la présente expérience (mêmes 150 mises à jour, temps comparés), il fixe des **budgets de 2 et 8 secondes** et compare le **nombre de mises à jour réalisées ainsi que l'erreur de prédiction**. Un notebook autonome Kaggle/Colab a été remis à l'expérimentateur ; ses résultats CPU/GPU complets ne sont pas encore disponibles. **Aucun apprentissage TL n'y est implémenté.**
+Le [protocole TL-RSRC-BUDGET-REG-002](budget_temps/README.md) est désormais préparé. Contrairement à la présente expérience (mêmes 150 mises à jour, temps comparés), il fixe des **budgets de 2 et 8 secondes** et compare le **nombre de mises à jour réalisées ainsi que l'erreur de prédiction**. Le notebook autonome Kaggle/Colab a été exécuté sur CPU et GPU Tesla T4 ; les **24 exécutions** de cette seconde expérience sont analysées dans [l'étude 002](budget_temps/ANALYSE_KAGGLE_2026-12-02.md) et les **12 paires** sont conservées dans [son CSV](budget_temps/PAIRES_KAGGLE_2026-12-02.csv). **Aucun apprentissage TL n'y est implémenté.**
 
 ## 7. Articulation conditionnelle avec l'architecture de tllib
 
