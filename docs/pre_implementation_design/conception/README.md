@@ -48,9 +48,9 @@ L'[étude de l'apprentissage informé, PIML, PINN et SciML](APPRENTISSAGE_INFORM
 
 ## Compléments ciblés de conception
 
-Les raccords concernant les Discours/sources et supports de transmission, le Conseil des anciens, le contrat pédagogique, les mémoires d'Imprégnation, la cristallisation/sélection canonique et la transmission secondaire sont intégrés aux études existantes. Les [quatre périmètres réservés](QUESTIONS_OUVERTES.md#compléments-ciblés-de-conception-à-traiter-séparément) restent à étudier : Artefact (dont son cycle), Livre sacré et corpus validé, Cadre pratique (pertinence à examiner), rites et rituels.
+Les raccords concernant les Discours/sources et supports de transmission, le Conseil des anciens, le contrat pédagogique, les mémoires d'Imprégnation, la cristallisation/sélection canonique et la transmission secondaire sont intégrés aux études existantes. [Artefacts, Livre sacré et corpus validé](ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md) : production numérique attribuée, exploitation comme Discours, composition, reconnaissance communautaire, corpus adressable, vue développeur facultative et portabilité .tl. Les [deux périmètres restants](QUESTIONS_OUVERTES.md#compléments-ciblés-de-conception-à-traiter-séparément) sont le Cadre pratique (pertinence à examiner) et les rites/rituels.
 
-Le [design opérationnel des instances communautaires et interventions ponctuelles](entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), §5.4, précise les contenus exécutables ou référencés, la circulation entre générations, les instances composées par références, la connaissance partielle et les frontières d'autorité. Les quatre études spécifiques restent ouvertes.
+Le [design opérationnel des instances communautaires et interventions ponctuelles](entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), §5.4, précise les contenus exécutables ou référencés, la circulation entre générations, les instances composées par références, la connaissance partielle et les frontières d'autorité. Les deux études spécifiques restantes sont recensées ci-dessus.
 
 ## Autres études
 

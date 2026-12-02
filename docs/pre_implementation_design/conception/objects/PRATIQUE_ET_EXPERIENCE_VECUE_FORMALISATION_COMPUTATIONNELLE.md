@@ -128,6 +128,8 @@ Ces supports peuvent porter des schèmes. **Ils ne constituent pas des catégori
 
 Par conséquent, **rien n'interdit d'utiliser des poids, exemples mémorisés, états persistants ou d'autres structures pour représenter concrètement une Expérience vécue**. La bibliothèque ne doit pas enfermer cette représentation dans la seule famille des réseaux neuronaux.
 
+**Raccord Artefact.** Une production numérique attribuée peut porter des schèmes issus des acquis sans être l'Expérience vécue de l'auteur. Elle devient exploitable comme Discours ; ne pas confondre production transmissible, poids ou checkpoint. Voir [Artefacts, Livre sacré et corpus validé](../ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md).
+
 ### 3.4. Conservation sans utilité obligatoire
 
 Un schème conservé peut être pertinent, erroné, latent ou ne jamais servir à nouveau. Sa contribution à une Expérience vécue ne dépend donc pas d'une amélioration de score, d'une utilisation ultérieure ou d'une preuve de généralisation.

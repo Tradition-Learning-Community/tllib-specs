@@ -7,7 +7,7 @@
 1. Pour un système TL donné, comment plusieurs **Messages, Principes, Valeurs, Vertus, Capacités, Compétences, Pratiques et Expériences vécues** interagissent-ils pendant des apprentissages simultanés ou successifs ?
 2. Quels éléments des relations internes entre plusieurs Disciples, Maîtres-relais et Communauté sont observables ou évaluables suivant les contrats existants ?
 3. Comment distinguer la modification de schèmes, leur exploitation, la transformation scientifique du Disciple et l'évolution de la Tradition ?
-4. Comment distinguer la contribution d'un Disciple, son artefact, son éventuelle reconnaissance et l'autorité des contenus transmis ?
+4. Comment établir effectivement les acquisitions et reconnaissances dans les contrats applicables ? Les distinctions et représentations générales sont consolidées dans [Artefacts, Livre sacré et corpus validé](ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md).
 5. Quels critères de développement de Tradition sont déjà autorisés par les sources, et quelles questions demandent encore une adjudication scientifique ?
 
 ## Questions sur le suivi des schèmes
@@ -22,16 +22,14 @@
 
 ## Compléments ciblés de conception à traiter séparément
 
-La revue des manuscrits et des études existantes a identifié quatre périmètres à approfondir avant leur conception finale. Les autres raccords (Discours et sources d'apprentissage, supports, Conseil des anciens, contrat pédagogique, cristallisation/sélection canonique, mémoires d'Imprégnation et transmission secondaire) sont traités dans les documents déjà concernés ; ne pas créer une étude indépendante pour chacun.
+La revue a identifié quatre périmètres. Les deux études liées, Artefact et Livre sacré, sont consolidées conjointement dans [Artefacts, Livre sacré et corpus validé](ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md). Deux périmètres restent à approfondir. Les autres raccords (Discours et sources d'apprentissage, supports, Conseil des anciens, contrat pédagogique, cristallisation/sélection canonique, mémoires d'Imprégnation et transmission secondaire) sont traités dans les documents déjà concernés ; ne pas créer une étude indépendante pour chacun.
 
 | Périmètre réservé | Sources et questions à examiner |
 | --- | --- |
-| Artefact | Manuscrit développé, chapitre 22 : nature, production, matérialisation de la compréhension, création, soumission, validation, intégration, usages ; distinguer une contribution, son support, sa reconnaissance et ses effets |
-| Livre sacré et corpus validé | §22.4.5, §22.5.5 et définition 22.18 : nature et périmètre propres, rapport au canon, à la mémoire et à la Tradition, transmission du corpus et fichier .tl ; ne pas assimiler le corpus à la Tradition |
 | Cadre pratique (CP) | §16.2.1 : douze composantes et conditions ; examiner la pertinence de sa représentation computationnelle et les raccords aux ressources et à la Pratique avant de décider d'une structure |
 | Rites et rituels | Accueil, passage, transmission, investiture, rappel et ritualisation ; examiner leurs fonctions et conditions distinctes des répétitions numériques et des transitions techniques |
 
-Les quatre études sont ouvertes, non réalisées par ce complément. Aucune nouvelle entité fondamentale, aucun objet supplémentaire, opérateur, seuil ou API scientifique n'est décidé.
+Le Cadre pratique et les rites/rituels restent ouverts. Les frontières contractuelles et tests du corpus restent à traiter lors de l'implémentation. Aucune nouvelle entité fondamentale, aucun objet supplémentaire, opérateur, seuil ou API scientifique n'est décidé.
 
 ## Travail technique ultérieur
 
