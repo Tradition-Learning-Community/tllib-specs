@@ -322,6 +322,8 @@ Le feature `TLC-FC-17-CASCADE-TRANSMISSION-036` (Elders-council signature no-pro
 
 **Raccord produit.** Une seule source d'identité, de relations et de suivi des activités ; moteur scientifique C++20 et providers explicites. Les callables et ressources classiques sont des moyens d'exécution, pas un second moteur. Les règles de concurrence et d'accès aux ressources mutables s'appliquent aux contributions directes ; les conditions et la provenance de chaque opération scientifique restent nécessaires. La validation des Artefacts et leur intégration au corpus reconnu sont raccordées dans [Artefacts, Livre sacré et corpus validé](../ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md) ; les décisions portent sur les productions et révisions effectivement examinées, sans procédure de validation inventée.
 
+**Raccord Cadre pratique.** Le [Cadre pratique — conception pré-implémentation](../CADRE_PRATIQUE_CONCEPTION_PRE_IMPLEMENTATION.md) peut accueillir plusieurs Cohortes et générations, servir de point d'accès aux participants et productions, et conserver la provenance de leurs travaux. Une association à un CP n'établit pas l'appartenance communautaire, la filiation, la maîtrise ou l'autorité d'une instance. Plusieurs cadres peuvent se recouvrir.
+
 ## 6. Cohortes, générations, branches et traversées communautaires
 
 ### 6.1. Scénario de filiation

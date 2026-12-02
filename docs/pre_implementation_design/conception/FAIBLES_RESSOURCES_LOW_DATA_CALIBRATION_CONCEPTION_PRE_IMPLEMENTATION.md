@@ -298,6 +298,8 @@ Le §12.1.2 place le Maître comme support primaire ; §12.1.3–12.1.4 insisten
 
 **LD-10 — Bruit et pluralité.** Préserver l'indépendance comme hypothèse explicite avant la relation de réduction de variance ; ne pas normaliser silencieusement les proportions chevauchantes de H_dist. Réutiliser l'Évaluation–Régulation et les examens du groupe 1. Aucun mécanisme universel de suppression du biais ne découle de la redondance.
 
+**Accès par Cadre pratique.** Le [Cadre pratique — conception pré-implémentation](CADRE_PRATIQUE_CONCEPTION_PRE_IMPLEMENTATION.md) réutilise les associations et ressources communes pour accéder aux activités, participants et Artefacts pertinents sans parcourir systématiquement tous les Disciples. Mesurer le coût de constitution, d'entretien et d'utilisation des index, ainsi que l'exactitude de l'accès ; ne pas transformer un gain de recherche ou de configuration en gain d'apprentissage démontré. Les cinq axes et les références classiques informées restent les mêmes.
+
 ## 7. Raccordement aux 32 handoffs du domaine 33
 
 Le gel scientifique recense 163 objets *occurrence-scoped* de registre (pas 163 objets fondamentaux TL), 64 relations scientifiques de source, 146 frontières provider/non résolues et 17 groupes de collisions de symboles. Il fixe 32 fonctionnalités : 21 conditionnellement exécutables, 11 structurelles, aucune inconditionnellement exécutable.

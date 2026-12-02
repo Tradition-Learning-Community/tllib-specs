@@ -22,14 +22,13 @@
 
 ## Compléments ciblés de conception à traiter séparément
 
-La revue a identifié quatre périmètres. Les deux études liées, Artefact et Livre sacré, sont consolidées conjointement dans [Artefacts, Livre sacré et corpus validé](ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md). Deux périmètres restent à approfondir. Les autres raccords (Discours et sources d'apprentissage, supports, Conseil des anciens, contrat pédagogique, cristallisation/sélection canonique, mémoires d'Imprégnation et transmission secondaire) sont traités dans les documents déjà concernés ; ne pas créer une étude indépendante pour chacun.
+La revue a identifié quatre périmètres. Les deux études liées, Artefact et Livre sacré, sont consolidées conjointement dans [Artefacts, Livre sacré et corpus validé](ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md). Le [Cadre pratique — conception pré-implémentation](CADRE_PRATIQUE_CONCEPTION_PRE_IMPLEMENTATION.md) est également consolidé : composition, identité, provenance et accès collectif. Un périmètre général reste à approfondir. Les autres raccords (Discours et sources d'apprentissage, supports, Conseil des anciens, contrat pédagogique, cristallisation/sélection canonique, mémoires d'Imprégnation et transmission secondaire) sont traités dans les documents déjà concernés ; ne pas créer une étude indépendante pour chacun.
 
 | Périmètre réservé | Sources et questions à examiner |
 | --- | --- |
-| Cadre pratique (CP) | §16.2.1 : douze composantes et conditions ; examiner la pertinence de sa représentation computationnelle et les raccords aux ressources et à la Pratique avant de décider d'une structure |
 | Rites et rituels | Accueil, passage, transmission, investiture, rappel et ritualisation ; examiner leurs fonctions et conditions distinctes des répétitions numériques et des transitions techniques |
 
-Le Cadre pratique et les rites/rituels restent ouverts. Les frontières contractuelles et tests du corpus restent à traiter lors de l'implémentation. Aucune nouvelle entité fondamentale, aucun objet supplémentaire, opérateur, seuil ou API scientifique n'est décidé.
+Les rites/rituels restent ouverts. Les frontières contractuelles et tests du corpus et du Cadre pratique restent à traiter lors de l'implémentation. Aucune nouvelle entité fondamentale, aucun objet supplémentaire, opérateur, seuil ou API scientifique n'est décidé.
 
 ## Travail technique ultérieur
 

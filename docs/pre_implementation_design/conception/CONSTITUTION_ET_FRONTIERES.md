@@ -13,6 +13,8 @@
 
 Il ne s'agit pas nécessairement de six étapes strictement séquentielles. Le développeur doit pouvoir fournir formulation, ressources, capacités et conditions nécessaires, tandis que le système reste ouvert à l'arrivée de participants, aux nouvelles ressources, aux acquis et aux contenus des huit objets au cours de la vie du système.
 
+Le [Cadre pratique — conception pré-implémentation](CADRE_PRATIQUE_CONCEPTION_PRE_IMPLEMENTATION.md) peut être constitué explicitement ou par composition des ressources et conditions fournies, puis évoluer. Il constitue un point d'accès identifiable et partageable entre activités ; pas de septième responsabilité de constitution ni de douze champs obligatoires.
+
 ## Distinctions opérationnelles
 
 - Système **structurellement constitué** : structures et rôles présents, sans preuve d'exécution scientifique.

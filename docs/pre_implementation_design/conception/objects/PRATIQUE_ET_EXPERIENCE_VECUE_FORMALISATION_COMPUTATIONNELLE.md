@@ -94,6 +94,10 @@ L'algorithme, le critère, le mécanisme, la configuration et les ressources ne 
 
 La conception peut prévoir des moyens de définir, configurer, instancier, associer, mobiliser et poursuivre une Pratique. L'API, le cycle de vie exact, le partage des ressources, les providers et les preuves d'exécution seront déterminés **à partir du code existant et des contrats applicables**, sans promesse d'une interface déjà implémentée.
 
+### 2.8. Raccord au Cadre pratique
+
+Le [Cadre pratique — conception pré-implémentation](../CADRE_PRATIQUE_CONCEPTION_PRE_IMPLEMENTATION.md) distingue la définition de Pratique, sa réalisation et le cadre où elle se déroule. Un CP composé et identifiable peut accueillir plusieurs Pratiques, Cohortes et générations ; une même Pratique peut être réalisée dans plusieurs CP. Réutiliser les références aux ressources et conditions, conserver la provenance de la réalisation et les conditions scientifiques d'adéquation.
+
 ## 3. Expérience vécue : contenu, intégration et représentation
 
 ### 3.1. Nature
