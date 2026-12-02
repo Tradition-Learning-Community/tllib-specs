@@ -1,6 +1,6 @@
 # TL-RSRC-CPU-GPU-REG-001 — Analyse appariée Kaggle CPU / NVIDIA Tesla T4
 
-**Statut : analyse de mesures effectivement exécutées le 2 décembre 2026 ; étude informatique **sans TL**, non normative.**  
+**Statut :** analyse de mesures effectivement exécutées le 2 décembre 2026 ; étude informatique **sans TL**, non normative.  
 **Protocole de référence :** [README.md](README.md) · **Mesures individuelles :** [RUNS_KAGGLE_2026-12-02.csv](RUNS_KAGGLE_2026-12-02.csv) · **Programme :** [experiment.py](experiment.py).  
 **Source :** archive `TL_RSRC_CPU_GPU_COLAB_RESULTATS.zip` fournie par l'expérimentateur après exécution sous **Kaggle**. La copie binaire complète et son JSON brut demeurent hors du dépôt ; le CSV exact des 20 observations est publié ici.
 
