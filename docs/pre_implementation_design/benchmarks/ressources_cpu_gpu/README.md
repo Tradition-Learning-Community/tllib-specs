@@ -98,6 +98,10 @@ Le script **refuse** `--devices cuda` si CUDA est absent. En mode auto, il lance
 - **Toujours non mesuré :** énergie, vrai pic RAM CPU, consommation électrique, temps bout-en-bout à froid, essais sur du matériel modeste local en RDC.
 - **Suite :** approfondir les tailles intermédiaires et les charges d'inférence dans une nouvelle étude versionnée, puis ajouter, séparément, instrumentation énergétique, pic RSS CPU et temps de démarrage à froid. Une étude de variabilité des threads CPU, de la précision ou des batchs doit être **distincte** pour ne pas modifier silencieusement le protocole.
 
+## Étude complémentaire : qualité sous budget de temps identique
+
+Le [protocole TL-RSRC-BUDGET-REG-002](budget_temps/README.md) est désormais préparé. Contrairement à la présente expérience (mêmes 150 mises à jour, temps comparés), il fixe des **budgets de 2 et 8 secondes** et compare le **nombre de mises à jour réalisées ainsi que l'erreur de prédiction**. Un notebook autonome Kaggle/Colab a été remis à l'expérimentateur ; ses résultats CPU/GPU complets ne sont pas encore disponibles. **Aucun apprentissage TL n'y est implémenté.**
+
 ## 7. Articulation conditionnelle avec l'architecture de tllib
 
 | Observation à rechercher | Question de conception | Décision éventuelle **après preuve**, pas maintenant |
