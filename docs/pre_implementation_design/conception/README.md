@@ -38,6 +38,10 @@
 
 [Conception pré-implémentation : interactions, composition et simulation TL](INTERACTIONS_COMPOSITION_SIMULATION_CONCEPTION_PRE_IMPLEMENTATION.md). Métamodélisation, compatibilité et interactions entre dimensions, opérations scientifiquement composables, sous-systèmes simulés, cohortes synthétiques, limites des sources d'intégration, décisions IC-01 à IC-19 et tests à préparer ; pas de solveur universel ni de nouveaux contrats.
 
+## Fonctionnement à faibles ressources et calibration — groupe 3
+
+[Conception pré-implémentation : faibles ressources, low-data et calibration TL](FAIBLES_RESSOURCES_LOW_DATA_CALIBRATION_CONCEPTION_PRE_IMPLEMENTATION.md). Noyaux minimal et invariant, transmission frugale, compression, pratique, redondance, amplification, 32 handoffs du domaine 33, huit paramètres structurels du chapitre 25, raccord au runtime et protocole de preuve des gains ; décisions LD-01 à LD-20 et cas d'acceptation à préparer.
+
 ## Autres études
 
 Les documents transversaux (Mission, constitution, parcours de D0, apprentissage informé, exercices et questions ouvertes) restent pour l'instant ici. Leur regroupement ultérieur n'ajoutera aucun nouvel objet ou entité scientifique TL.
