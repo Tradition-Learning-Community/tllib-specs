@@ -1,6 +1,6 @@
 # TL-RSRC-BUDGET-REG-002 — Qualité de régression à budget de temps identique, CPU/GPU
 
-**Statut :** protocole préparatoire, non normatif, sans TL. **Notebook Kaggle/Colab préparé et testé en mode CPU réduit ; comparaison CPU/GPU complète non exécutée.**  
+**Statut :** protocole préparatoire, non normatif, sans TL. **Notebook Kaggle/Colab exécuté en CPU/Tesla T4 : 24 exécutions et 12 paires analysées le 2 décembre 2026.**  
 **Date :** 2 décembre 2026.  
 **Étude antérieure :** [TL-RSRC-CPU-GPU-REG-001](../README.md) et [analyse des mesures Kaggle](../ANALYSE_KAGGLE_2026-12-02.md).
 
@@ -49,9 +49,20 @@ Analyser les **paires CPU/GPU** graine par graine, puis médianes et dispersion.
 
 ## Exécution et archivage
 
-Un **notebook Python autonome Kaggle/Colab** implémente le protocole, affiche les comparaisons, et exporte un ZIP `TL_RSRC_BUDGET_002_RESULTATS.zip` contenant `resultats_complets.json`, `mesures_individuelles.csv`, `paires_cpu_gpu.csv`, `programme_experience.py` et `README.txt`. Le notebook est remis comme artefact téléchargeable à l'expérimentateur ; **il n'est pas encore versionné dans le dépôt au moment de cette rédaction**. La source exécutable complète et les empreintes seront conservées avec les résultats reçus avant toute validation comparative.
+Un **notebook Python autonome Kaggle/Colab** implémente le protocole, affiche les comparaisons, et exporte un ZIP `TL_RSRC_BUDGET_002_RESULTATS.zip` contenant `resultats_complets.json`, `mesures_individuelles.csv`, `paires_cpu_gpu.csv`, `programme_experience.py` et `README.txt`. Le notebook est remis comme artefact téléchargeable à l'expérimentateur ; **il n'a pas été versionné dans le dépôt lors de la préparation initiale**. La source exécutable complète et les empreintes seront conservées avec les résultats reçus avant toute validation comparative.
 
-**Vérification locale effectivement réalisée :** contrôle de syntaxe de toutes les cellules ; test de bout en bout du notebook avec N=80, budget 0,1 seconde et CPU uniquement, jusqu'à la création de l'archive ZIP. **Ce test réduit ne constitue pas une exécution du protocole préenregistré.** Aucune exécution CUDA de l'étude 002 n'est revendiquée.
+**Contrôles :** la préparation a comporté un essai CPU réduit (N=80, budget 0,1 seconde). Une exécution distincte du **protocole préenregistré** a ensuite été réalisée sur Kaggle en CPU/T4 et vérifiée sur les 12 paires, avec les limites précisées dans l'analyse.
+
+## Résultats observés le 2 décembre 2026
+
+L'expérience complète a été exécutée dans Kaggle sur CPU et NVIDIA Tesla T4, puis analysée dans [ANALYSE_KAGGLE_2026-12-02.md](ANALYSE_KAGGLE_2026-12-02.md). Le relevé apparié original exact est [PAIRES_KAGGLE_2026-12-02.csv](PAIRES_KAGGLE_2026-12-02.csv) (12 paires sur 24 exécutions).
+
+- Pour N=1 600, le CPU effectue davantage de mises à jour ; la qualité de prédiction reste proche dans l'essai court, mais varie dans l'essai de 8 secondes.
+- Pour N=32 768 et **2 secondes**, le GPU réalise environ 17,6 fois plus de mises à jour et atteint une RMSE nettement plus faible sur les trois paires.
+- Pour N=32 768 et **8 secondes**, le GPU réalise également beaucoup plus de mises à jour mais l'amélioration de qualité **n'est pas systématique** (2 paires gagnantes sur 3).
+- Des dégradations de RMSE malgré plus de calcul imposent une étude des trajectoires d'optimisation, sans les qualifier automatiquement de surapprentissage.
+
+Le ZIP original (JSON brut, 24 lignes, 12 paires et source exécutée) est conservé hors dépôt. Cette analyse ne prétend ni implémenter ni évaluer TL.
 
 ## Conséquences architecturales pour tllib — seulement après mesures
 
