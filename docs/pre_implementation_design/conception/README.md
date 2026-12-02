@@ -42,6 +42,10 @@
 
 [Tradition Learning — Qualité de l'apprentissage, vitesse et efficacité des ressources](FAIBLES_RESSOURCES_LOW_DATA_CALIBRATION_CONCEPTION_PRE_IMPLEMENTATION.md). Universalité de TL, onze éléments IA, contributions des concepts scientifiques, axes A–E, exemple des 1 000 éléments, surcoûts, architecture, comparaisons CPU/GPU sans TL, 32 handoffs du domaine 33 et calibration ; décisions LD-01 à LD-20 conservées, 28 cas de design à préparer.
 
+## Réemploi des recherches existantes — apprentissage informé et efficacité des ressources
+
+L'[étude de l'apprentissage informé, PIML, PINN et SciML](APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md) précise la réutilisation des connaissances et méthodes numériques sans réduire les huit objets TL à des mécanismes ML. La [revue des travaux sur l'apprentissage efficace et les faibles ressources](REEMPLOI_TRAVAUX_APPRENTISSAGE_EFFICACE_FAIBLES_RESSOURCES.md) complète ce travail par les recherches antérieures sur l'enseignement, la sélection des données et des calculs, la continuité, le transfert, l'apprentissage collectif et DeepSeek : stratégie, résultats, limites, codes publiés, licences et critères de réemploi. Ces deux études sont **non normatives** et s'articulent avec la consolidation du groupe 3 ; elles ne créent pas de dépendances obligatoires ni de fonctionnalités scientifiques TL.
+
 ## Compléments ciblés de conception
 
 Les raccords concernant les Discours/sources et supports de transmission, le Conseil des anciens, le contrat pédagogique, les mémoires d'Imprégnation, la cristallisation/sélection canonique et la transmission secondaire sont intégrés aux études existantes. Les [quatre périmètres réservés](QUESTIONS_OUVERTES.md#compléments-ciblés-de-conception-à-traiter-séparément) restent à étudier : Artefact (dont son cycle), Livre sacré et corpus validé, Cadre pratique (pertinence à examiner), rites et rituels.
