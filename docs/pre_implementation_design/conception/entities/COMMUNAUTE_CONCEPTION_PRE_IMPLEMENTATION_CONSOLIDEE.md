@@ -229,6 +229,99 @@ Les conflits internes, les départs, les ruptures, la fragmentation et les crise
 
 **Conseil des anciens.** Le manuscrit développé (§22.4.4) prévoit notamment conseil, accompagnement du nouveau Maître et feedback ; les [mathématiques de la fidélité au noyau invariant](../../../../maths/35-fidelity-to-invariant-core/fidelity-to-the-invariant-core.md) distinguent consultation des anciens, référence aux Artefacts validés, retour communautaire et auto-évaluation. Le Conseil est une instance de la Communauté concernée, pas une quatrième entité ni une copie de C0. Rattacher les personnes/unités reconnues, la portée de leurs rôles, les consultations, avis, décisions et preuves aux identités et relations existantes. Sa composition peut évoluer ; la bibliothèque ne nomme pas automatiquement des anciens à partir de l'âge, de l'ancienneté d'un modèle ou d'un score. La consultation d'un ancien n'est pas à elle seule une validation communautaire ou un arbitrage autorisé. Conserver les avis divergents et les conditions propres aux opérations. Si le Conseil est absent ou vide, ne pas produire une valeur neutre fictive pour un calcul qui exige ses membres (la source signale le dénominateur nul). Pas de quorum ou de mode de vote inventé. Voir aussi [Cascade](../structures/CASCADE_TRANSMISSION_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) pour le rôle dans la filiation et la régulation des branches.
 
+### 5.4. Interventions ponctuelles et instances communautaires — design computationnel
+
+**Fondement.** Le manuscrit développé (§§1.24.1 et 1.24.3, pp. 84–85 imprimées) distingue rôles fonctionnels (Master, Senior Disciple, Junior Disciple, Novice, Elder, Administrator, Supporter), sous-communautés aux appartenances éventuellement chevauchantes et sous-graphes d'enseignement, de soutien et d'amitié. Les §§3.15.2 et 3.15.6 (pp. 418–421) distinguent le Conseil des anciens du système de régulation de la Cascade ; §20.3.1 (p. 664) distingue pairs, anciens, jury et assemblée ; §22.4.4 (p. 692) décrit conseil, accompagnement, feedback et ressources. Voir [domaine 02](../../../../maths/02-community/community.md) et [domaine 17](../../../../maths/17-cascade-transmission/cascade-transmission-system.md). Le design suivant concrétise ces possibilités sans redéfinir les rôles.
+
+#### 5.4.1. Entraide et transmission transversale
+
+**Décision C-D18 — Une intervention pédagogique n'impose pas une filiation.** D0, Disciple expérimenté de première génération, peut aider D4, Disciple de troisième génération formé par M2, dans un domaine qu'il maîtrise. D0 conserve son rôle ; D4 reste Disciple de M2. La réciproque est possible : la génération ne détermine pas une supériorité universelle. Le Conseil n'est pas un passage obligé pour un échange local. Le système doit permettre de faire circuler les acquis, et non seulement d'enregistrer des relations.
+
+| Activité | Réalisation informatique candidate |
+| --- | --- |
+| Conseil sur une propriété | Expression mathématique ou référence vers un Principe contextualisé |
+| Présentation de connaissances | Discours mobilisant les sources classiques, exemples ou résultats |
+| Démonstration | Fonction, modèle ou opération observable |
+| Orientation vers des observations | Sélection, vue ou itérateur sur une source existante |
+| Proposition de méthode | Fonction, référence à une Pratique ou configuration exploitable |
+| Contribution à un travail commun | Activité et accès autorisé aux ressources partagées |
+| Consultation d'un ancien | Demande adressée à l'acteur et réponse contextualisée |
+| Arbitrage ou reconnaissance institutionnelle | Instance, question, éléments examinés, décision et conditions applicables |
+
+Une intervention n'exige pas huit objets renseignés ni un modèle par intervenant. Comme dans le [design du Principe](../objects/PRINCIPE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md), préférer le contenu effectivement exploitable à la transcription littérale de toute l'anatomie en champs obligatoires. Une fonction peut porter un moyen d'apprendre, une expression ou une proposition ; elle n'est pas automatiquement un Maître, un Disciple ou un opérateur scientifique.
+
+#### 5.4.2. Composition informatique minimale
+
+Le contenu (expression, fonction, données, résultat ou référence à une Pratique) est la partie opératoire. Une enveloppe légère rattache ce contenu à son usage ; elle n'est pas un objet scientifique supplémentaire.
+
+| Responsabilité | Forme privilégiée |
+| --- | --- |
+| Auteur et destinataires | Références vers les acteurs connus ; rôle/appartenance seulement si établis |
+| Sujet | Référence à l'activité, difficulté, Mission ou ressource pertinente |
+| Contenu | Callable, expression ou référence vers un moyen existant |
+| Contexte et provenance | Conditions d'utilisation, activité d'origine et versions nécessaires |
+| Autorité éventuelle | Référence à une relation, décision ou instance compétente, seulement si nécessaire |
+| Effets | Références aux réceptions, réalisations et observations effectivement disponibles |
+
+Utiliser les fonctions Python/C++, les références de ressources et les activités existantes. Une interaction locale synchrone peut être un appel de fonction contextualisé ; un échange différé peut nécessiter un descripteur et des références persistantes. Le JSON, une structure C++, un dictionnaire ou un handle sont des formes de réalisation possibles, pas une définition scientifique. Pas de hiérarchie de classes obligatoire par type de conseil ni de bus distribué imposé.
+
+#### 5.4.3. Exemple concret : D0 aide D4 sur les parcelles
+
+Dans notre expérience synthétique, accès routier R et indice parasite P sont initialement confondus. D0 a découvert que les cas où R diffère de P peuvent contribuer à les distinguer. Il transmet une méthode de sélection, plutôt que d'entraîner un second modèle ou de donner toutes les réponses.
+
+```python
+def observations_discriminantes(observations):
+    return observations[observations["route"] != observations["proxy"]]
+
+# D4 reçoit cette fonction et dispose d'une table compatible.
+candidats = observations_discriminantes(pool_accessible_a_D4)
+# Il peut ensuite mobiliser les candidats dans une Pratique,
+# en utilisant les labels et les moyens d'apprentissage disponibles.
+```
+
+Cet exemple Python ordinaire (non exécuté ici) illustre une proposition effectivement exploitable. Les colonnes et observations doivent être accessibles ; les labels ne sont pas créés par la sélection. D4 peut comparer les résultats, compléter la sélection, réexaminer le conseil ou ne pas l'utiliser. La méthode est contextualisée et ne garantit ni causalité ni gain. D0 peut contribuer directement à un calcul partagé si les droits et conditions le permettent.
+
+Pseudocode d'interfaces candidates, **non API publiée** :
+
+```text
+conseil = proposer(D0, D4, contenu=ref(observations_discriminantes),
+                  contexte=ref(investigation_route_proxy))
+activite = D4.mobiliser(conseil, ressource=ref(pool_accessible))
+realiser(activite, moyens_existants_de_D4)
+```
+
+Ce ne sont pas trois nouveaux opérateurs TL. Le premier rend le contenu accessible ; le deuxième le rattache à une activité ; le troisième mobilise les moyens classiques et les opérations TL applicables. L'auteur peut aussi présenter une expression de monotonie contextualisée, une démonstration ou une Pratique. Conseil, présentation, exécution et acquisition sont distincts. Une directive obligatoire ou une modification directe exige une autorité établie ; la compétence ne donne pas automatiquement un droit de mutation.
+
+#### 5.4.4. Fonctionnement lorsque la Communauté est inconnue
+
+**Décision C-D19 — Les activités locales ne dépendent pas d'un inventaire communautaire exhaustif.** Réutiliser C-D2, C-D4, C-D5 et C-D8. La Communauté peut être connue par ses propriétés, une référence externe, une partie de ses acteurs, ou ne pas être identifiée par le développeur. Ne confondre ni inconnu et vide, ni existence et qualification.
+
+| Situation | Comportement |
+| --- | --- |
+| D0 et D4 connus, population de C0 inconnue | Échange et activité locale sous conditions ; pas de population fictive |
+| Appartenance de D0 non établie | Provenance locale conservée ; ne pas attribuer son avis à C0 |
+| Expert d'un autre système, sans rôle TL établi | Contribution exploitable sous conditions ; pas de rôle ou filiation fabriqué |
+| Auteur inconnu | Source accessible utilisable si permise ; aucune autorité scientifique imputée |
+| Opération requérant une instance qualifiée | Exiger les opérandes et preuves de la portée requise ; sinon conserver la frontière |
+
+Des identités, appartenances et qualifications peuvent être renseignées ultérieurement. Une référence externe n'impose aucun service réseau. L'activité locale possible n'établit pas la constitution complète d'un système TL ni une exécution scientifique. Le design ne force pas le développeur à fabriquer un Conseil pour pouvoir commencer un apprentissage.
+
+#### 5.4.5. Composition du Conseil et des instances
+
+**Décision C-D20 — Représenter une instance par les acteurs concernés, son cadre d'exercice et les moyens d'intervention mobilisables.** Un Conseil stable, un jury temporaire, une assemblée ou un sous-groupe de soutien/spécialisation peuvent être représentés à partir des mêmes identités d'acteurs. Les exemples de groupes de soutien ne deviennent pas des types scientifiques normatifs ; une Cohorte garde ses conditions propres.
+
+La forme technique privilégiée est une référence d'instance avec une collection ou vue des acteurs concernés (ensemble, requête ou référence externe), leurs rôles disponibles, la portée d'exercice, les références de légitimité et les fonctions/activités accessibles. Les appartenances peuvent se chevaucher et évoluer ; aucun modèle dupliqué. Une collection partiellement accessible n'autorise pas un calcul qui exige sa totalité. La composition historique, contemporaine et émergente du Conseil (§20.3.1) peut être portée par des références ou vues lorsqu'elle est caractérisée, sans imposer trois comités disjoints ni trois champs obligatoires.
+
+Exemple de réalisation : une fonction de consultation peut solliciter des membres pertinents pour une question donnée, recueillir et restituer leurs avis avec leur provenance. Un conseil individuel peut se réaliser sans convoquer le collectif. Une instance de soutien peut proposer des moyens de formation sans valider quoi que ce soit. Pour une décision formelle, utiliser le mécanisme applicable et ses conditions, sans remplacer la légitimité par le nombre de membres. L'adressage direct est suffisant au premier cas ; une recherche par compétences ou contenus connus pourra réutiliser les index et références existants, sans score universel ni communication tous-à-tous. Pas de convocation à chaque lot ou itération.
+
+#### 5.4.6. Autorité et raccordement aux opérations
+
+**Décision C-D21 — L'instance est distincte des opérations qu'elle exerce.** Un conseil individuel, une proposition, une directive autorisée et une décision engageant le collectif ne sont pas équivalents. Une intervention peut mobiliser les relations Disciple–Disciple, Maître–Maître, Disciple–Communauté, Maître–Communauté ou rester une contribution d'acteur dont le rôle n'est pas qualifié. Une activité peut mobiliser plusieurs relations avec une provenance commune. Les fonctions de soutien, formation et consultation peuvent fonctionner sans ER ; les évaluations peuvent aussi éclairer des décisions, puis des régulations autorisées. Une consultation ne crée pas automatiquement une validation, une reconnaissance ou une transformation.
+
+Le feature `TLC-FC-17-CASCADE-TRANSMISSION-036` (Elders-council signature no-procedure guard) est `structural_only`, `partially_defined`. Les échanges et la représentation de l'instance sont réalisables techniquement sans déclarer ce feature exécuté. La signature et les conditions scientifiques demeurent celles des sources. Une procédure fournie par le développeur ou externe peut être référencée, mais sa présence ne prouve pas sa légitimité ni ne rend le feature exécutable. Les consultations du domaine 35 et validations du domaine 34 conservent leurs exigences propres. Aucun résultat neutre de Conseil vide, calcul universel de légitimité ou vote automatique inventé.
+
+**Raccord produit.** Une seule source d'identité, de relations et de suivi des activités ; moteur scientifique C++20 et providers explicites. Les callables et ressources classiques sont des moyens d'exécution, pas un second moteur. Les règles de concurrence et d'accès aux ressources mutables s'appliquent aux contributions directes ; les conditions et la provenance de chaque opération scientifique restent nécessaires. La validation des Artefacts et leur intégration au Livre sacré seront traitées dans les études spécifiques réservées.
+
 ## 6. Cohortes, générations, branches et traversées communautaires
 
 ### 6.1. Scénario de filiation
@@ -458,6 +551,15 @@ Les scénarios ci-dessous sont des **critères de conception**. Les tests de con
 | C-T28 | Changement de modèle final | Ni Communauté nouvelle, ni Tradition, ni transformation TL inventées | Frontière |
 | C-T29 | Départ de plusieurs membres | Pas de suppression rétrospective des identités et contributions | Structure |
 | C-T30 | Plusieurs cohortes dans C0 | Aucune assimilation automatique cohorte = Communauté | Structure |
+| C-T31 | D0 conseille D4 d'une autre génération | Contenu exploitable sans nouvelle filiation ; rôles préservés | Structure/activité |
+| C-T32 | Conseil porté par une fonction de sélection | Ressource classique réutilisée ; exécution distincte d'acquisition | Produit |
+| C-T33 | Population ou appartenance inconnue | Activité locale possible sous conditions ; aucune qualification inventée | Frontière |
+| C-T34 | Auteur externe ou non identifié | Source exploitable sous conditions, provenance limitée, pas d'autorité fictive | Frontière |
+| C-T35 | Instances partageant des acteurs | Références communes, portées distinctes, aucun modèle dupliqué | Structure |
+| C-T36 | Conseil, directive et arbitrage | Effets distincts ; modification seulement autorisée | Frontière |
+| C-T37 | Conseil vide ou exécution de 17-036 demandée | Pas de résultat scientifique fictif | Conformité |
+| C-T38 | Avis contradictoires ou contenu inapplicable | Contributions conservées, réexamen possible | Activité |
+| C-T39 | Activités indépendantes, conseil partagé | Pas de synchronisation globale ou recalcul imposé | Produit |
 
 **Règle d'acceptation :** un test de structure ne prouve ni la validité scientifique de CC1–CC4 ni les fonctions de reconnaissance, transmission ou mémoire. L'exécution scientifique ne sera revendiquée que pour des features et des contrats l'autorisant effectivement.
 
@@ -470,6 +572,7 @@ Les scénarios ci-dessous sont des **critères de conception**. Les tests de con
 - **C-D7 à C-D9 :** huit-uplet et graphe relationnel conservés ; qualification scientifiquement distincte de la constitution structurelle, preuve de portée appropriée obligatoire.
 - **C-D10 à C-D14 :** rôles et interactions non passives, membres non Disciples, cohortes, générations, branches, huit objets et Tradition sans équivalence à des modèles ou agents IA.
 - **C-D15 à C-D17 :** responsabilités informatiques réutilisables, moteur C++20 unique, huit handoffs structurels et refus d'exécution conforme.
+- **C-D18 à C-D21 :** interventions transversales exploitables sans filiation automatique ; fonctionnement local sous connaissance partielle ; instances composées par références et moyens mobilisables ; séparation entre conseil, autorité et opérations (§5.4).
 
 ### 12.2. Réserves scientifiques précises, non résolues dans le design
 

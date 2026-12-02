@@ -46,6 +46,8 @@
 
 Les raccords concernant les Discours/sources et supports de transmission, le Conseil des anciens, le contrat pédagogique, les mémoires d'Imprégnation, la cristallisation/sélection canonique et la transmission secondaire sont intégrés aux études existantes. Les [quatre périmètres réservés](QUESTIONS_OUVERTES.md#compléments-ciblés-de-conception-à-traiter-séparément) restent à étudier : Artefact (dont son cycle), Livre sacré et corpus validé, Cadre pratique (pertinence à examiner), rites et rituels.
 
+Le [design opérationnel des instances communautaires et interventions ponctuelles](entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), §5.4, précise les contenus exécutables ou référencés, la circulation entre générations, les instances composées par références, la connaissance partielle et les frontières d'autorité. Les quatre études spécifiques restent ouvertes.
+
 ## Autres études
 
 Les documents transversaux (Mission, constitution, parcours de D0, apprentissage informé, exercices et questions ouvertes) restent pour l'instant ici. Leur regroupement ultérieur n'ajoutera aucun nouvel objet ou entité scientifique TL.

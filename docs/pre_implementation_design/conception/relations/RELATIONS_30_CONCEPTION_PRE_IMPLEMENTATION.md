@@ -100,6 +100,8 @@ L'intervention reçue par D0 peut concerner M0–D0, M0–Pratique et D0–Prati
 
 Un résultat peut être utilisable comme preuve dans plusieurs examens, sans devenir plusieurs preuves indépendantes et sans garantir leur conclusion.
 
+**Interventions transversales.** Un Disciple expérimenté peut proposer un contenu ou une Pratique à un Disciple d'une autre Cohorte ou Génération sans devenir son Maître. Réutiliser les références d'acteurs, activités et ressources ; le contenu peut être une fonction ou une expression. Une appartenance inconnue n'interdit pas l'exploitation locale d'une contribution accessible sous conditions. Qualifier les relations et l'autorité seulement lorsque leurs conditions sont établies. Voir [Communauté, §5.4](../entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md). Aucun nouvel élément du catalogue des trente relations.
+
 ## 7. Cohérence locale, concurrence et effets externes
 
 **Décision R-04 — cohérence locale.** Lorsque plusieurs modifications **internes au même système TL** constituent un résultat indivisible, les vérifier avant de les rendre visibles et les publier de façon cohérente. Une mise à jour partielle ne doit pas présenter une opération complète comme réussie. Cette atomicité est une exigence de conception du stockage/gestionnaire, **pas une propriété déjà fournie par le runtime actuel**.

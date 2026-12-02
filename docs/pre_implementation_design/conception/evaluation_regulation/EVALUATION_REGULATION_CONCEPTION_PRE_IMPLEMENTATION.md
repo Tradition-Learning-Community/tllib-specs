@@ -123,6 +123,8 @@ Distinguer opérationnellement : **observation ; mesure contractuelle ; évaluat
 
 Une note, un diagnostic ou un `delta` calculé ne constitue pas une décision de Validation. Les conditions de la phase Validation du Disciple et celles de régulation restent scientifiquement distinctes, même lorsqu'elles exploitent certaines informations communes.
 
+**Instance et activité.** Conseil des anciens, jury et assemblée sont des instances communautaires, non des alias de l'ER. Un participant peut conseiller ou contribuer à une Pratique sans ER ; une instance peut exploiter les évaluations, puis décider dans sa portée. Référencer l'auteur et l'instance lorsque connus ; ne pas imputer un avis individuel à toute la Communauté. Voir [Communauté, §5.4](../entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md). Une mesure ne déclenche pas automatiquement une décision, et la connaissance partielle ne permet pas de compléter une agrégation scientifique.
+
 ## 6. Régulation distribuée : calculer, intervenir et constater séparément
 
 Le manuscrit (§3.16.5–3.16.7) définit une régulation distribuée par correction, adaptation et réconciliation ; il comporte autocorrection collective, feedback à 360 degrés, systèmes dynamiques et conditions de réactivité.
