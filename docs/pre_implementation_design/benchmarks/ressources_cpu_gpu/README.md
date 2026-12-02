@@ -1,6 +1,6 @@
 # TL-RSRC-CPU-GPU-REG-001 — Régression sur CPU et GPU, sans TL
 
-**Statut :** protocole de pré-implémentation, non normatif ; script expérimental autonome ; **première exécution CPU réalisée, comparaison CPU/GPU non réalisée**.  
+**Statut :** protocole de pré-implémentation, non normatif ; script expérimental autonome ; **première exécution CPU puis comparaison Kaggle CPU/T4 réalisées ; analyse publiée, portée limitée au prototype sans TL**.  
 **Date :** 2 décembre 2026.  
 **Dépôt :** `tllib-specs`, branche `docs/pre-implementation-design-additions`.
 
@@ -94,8 +94,9 @@ Le script **refuse** `--devices cuda` si CUDA est absent. En mode auto, il lance
 ## 6. Ce qui a été exécuté et ce qui manque
 
 - **Exécuté :** CPU, deux tailles, trois graines, 150 mises à jour, observations consignées dans [RESULTATS_INITIAUX.md](RESULTATS_INITIAUX.md).
-- **Non exécuté :** GPU CUDA, mesure comparative CPU/GPU, énergie, vrai pic RAM, consommation électrique, essais sur du matériel modeste local en RDC.
-- **Suite :** exécuter sur un même hôte CPU+GPU (5 graines), mesurer la dispersion et enregistrer la configuration exacte. Ajouter ensuite, séparément, instrumentation énergétique, pic RSS CPU et temps de démarrage à froid. Une étude de variabilité des threads CPU, de la précision ou des batchs doit être **distincte** pour ne pas modifier silencieusement le protocole.
+- **Comparaison supplémentaire exécutée :** CPU et GPU Tesla T4 sur **le même hôte Kaggle**, deux tailles, cinq graines appariées, 150 mises à jour par répétition ; les vingt observations sont conservées dans [RUNS_KAGGLE_2026-12-02.csv](RUNS_KAGGLE_2026-12-02.csv) et analysées dans [ANALYSE_KAGGLE_2026-12-02.md](ANALYSE_KAGGLE_2026-12-02.md). Pour N=1 600, médianes CPU 0,300 s et GPU 0,312 s ; pour N=32 768, CPU 6,026 s et GPU 0,321 s (rapport des médianes 18,80). **Aucun essai TL ni tllib n'a été effectué.**
+- **Toujours non mesuré :** énergie, vrai pic RAM CPU, consommation électrique, temps bout-en-bout à froid, essais sur du matériel modeste local en RDC.
+- **Suite :** approfondir les tailles intermédiaires et les charges d'inférence dans une nouvelle étude versionnée, puis ajouter, séparément, instrumentation énergétique, pic RSS CPU et temps de démarrage à froid. Une étude de variabilité des threads CPU, de la précision ou des batchs doit être **distincte** pour ne pas modifier silencieusement le protocole.
 
 ## 7. Articulation conditionnelle avec l'architecture de tllib
 
