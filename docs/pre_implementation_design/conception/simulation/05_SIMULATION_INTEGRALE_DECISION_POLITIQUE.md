@@ -258,3 +258,102 @@ Retour ordinaire actualisé avec `γ=0,92` : `−0,20 + 0,92×0,15 + 0,92²×(�
 | Robustesse, équité, efficacité TL | [N] **aucun gain ou coût TL comparatif mesuré** |
 
 La simulation démontre **la possibilité de mettre à l'épreuve les frontières fonctionnelles du design**, pas la naissance réelle d'un système scientifiquement actif. Aucune prédiction ou politique S5 n'a été calculée ici ; les valeurs [R] viennent uniquement du benchmark historique exécuté **sans TL**.
+
+
+## 6. Couverture TL : trois entités, huit objets et trente types de relations
+
+Cette matrice indique **les situations où chaque type a été examiné**, et non des instances qualifiées. Le catalogue 30 est établi dans [RELATIONS_30_CONCEPTION_PRE_IMPLEMENTATION.md](../relations/RELATIONS_30_CONCEPTION_PRE_IMPLEMENTATION.md) ; les six Entité–Entité et les vingt-quatre Entité–Objet possèdent **des compositions différentes**, non une classe « relation » uniforme réalisant tout.
+
+### 6.1. Huit objets et 24 relations Entité–Objet
+
+| Objet scientifique TL | Maître–Objet | Disciple–Objet | Communauté–Objet |
+|---|---|---|---|
+| **Message** | M0 propose la sonde `marker` (E24) et peut recourir à un Discours | D0/D1 acceptent/reçoivent différemment la proposition (E25) | C0 peut examiner les propositions, sans réception ou reconnaissance automatique |
+| **Principes** | M0 peut expliciter un lien contextuel action→conséquence différée, si scientifiquement admissible | Les relations observées récompense/transition ne deviennent pas automatiquement des Principes scientifiques TL | C0 peut examiner une proposition sans la déclarer loi générale |
+| **Valeurs** | Orientations scientifiques de M0 à qualifier | Récompense RL et maximisation de retour ≠ Valeur du Disciple | C0 possède une problématique propre de valeurs partagées ; `reward=+5` n'en donne pas la mesure |
+| **Vertus** | Exemplarité de M0 relève de sa constitution scientifique | Refuser une action risquée une seule fois ≠ Vertu acquise | Appréciation collective de dispositions selon conditions, pas score d'accord |
+| **Capacités** | Conditions de transmission et d'intervention du Maître | CPU, Q-table, replay et aptitude du policy `act()` ne constituent pas automatiquement des Capacités TL | Capacité scientifique collective ≠ nombre de modèles RL |
+| **Compétences** | Maîtrise scientifique de M0 non déduite de l'optimum du simulateur | Accord avec politique d'audit=1 ≠ Compétence scientifiquement reconnue | Validation/Compétence demandent des preuves et opérateurs adéquats |
+| **Pratique** | M0 peut proposer une investigation des états opposés | Apprentissage tabulaire, Dyna, DQN, sonde et évaluation classique mobilisés distinctement | C0 peut coordonner ou examiner des Pratiques si habilitée |
+| **Expérience vécue** | Acquis antérieurs de M0 seulement s'ils sont établis | Représentations de coûts/retours/transitions peuvent être acquises ; tables Q/états du réseau ne suffisent pas à l'Expérience vécue TL | Mémoire collective et transmission vivante ≠ concaténation de replay buffers |
+
+**Total 24 relations Entité–Objet :** trois colonnes pour chaque objet ; les entités scientifiques ont les mêmes types de rattachement mais pas les mêmes opérations. **Aucune ligne n'est un calcul scientifique TL accompli.** Les schèmes restent des contenus représentationnels internes possibles, fiables ou trompeurs, parfois distribués, non un neuvième objet ni des cellules individuelles de Q.
+
+### 6.2. Six relations Entité–Entité
+
+| Type exact | Épisode S5 | Condition / risque |
+|---|---|---|
+| **Maître–Disciple** | M0 propose à D0/D1 ; M1→D4 sous H6 | Admission/maîtrise sous H1/H2/H4/H6 ; émission de sonde ≠ Guidage valide |
+| **Maître–plusieurs Disciples** | Même proposition M0 à D0 et D1, réactions divergentes | Relation collective spécifique, ni somme de deux M–D ni Cohorte automatique |
+| **Maître–Maître** | M0 et D1/M1 sous H6 | Relations possibles entre Maîtres qualifiés, pas entre deux algorithmes tabulaires |
+| **Disciple–Disciple** | D2 transmet une fonction de planification à D0 | Intervention entre pairs ≠ promotion ou filiation |
+| **Maître–Communauté** | M0 peut participer à l'examen des propositions | Son avis ≠ Validation communautaire automatique |
+| **Disciple–Communauté** | D1 propose une contribution ; D3 conteste une politique | Contribution et reconnaissance restent deux opérations distinctes |
+
+**Total catalogue examiné : 6 + 24 = 30 types.** Le scénario n'a pas établi 30 instances relationnelles scientifiques. Une « politique multiagents » serait un autre outil informatique possible, **pas une création d'une quatrième entité TL**.
+
+## 7. Sept phases scientifiques, sept dimensions et compléments
+
+### 7.1. Phases, distinctes des checkpoints et épisodes
+
+| Phase TL | Épreuve dans S5 | Statut |
+|---|---|---|
+| **Initiation** | E05–E06 : M0/C0 et Apôtres candidats | Contrat `34-034 structural_only`, admission H2 uniquement |
+| **Imprégnation** | E07–E19 : exposition aux transitions, propositions, données historiques | Ni état visité ni table remplie ne démontre Imprégnation scientifique |
+| **Guidage** | E24–E26 : enquête proposée et réactions divergentes | Contrat `34-053 structural_only`, effet scientifique non exécuté |
+| **Incorporation** | E10–E23 : exercice de Pratiques, valeurs Q, modèles de transition | Apprentissage ML ordinaire possible, transformation TL non déduite |
+| **Intégration** | E20–E32 : articulation de représentations et contexte, mémoire d'activité | Schèmes et Expérience vécue scientifiquement intégrés non attestés |
+| **Validation** | E27, E33, E35 : mesure, jugement, contribution candidate | Contrats conditionnels, preuves manquantes, H5 pour Artefact |
+| **Autonomisation** | E37–E38 : autonomie et éventuel M1 | H6 uniquement, pas de promotion depuis reward/accuracy |
+
+**Les épisodes d'un environnement RL ne sont pas les sept phases TL.** Les phases ne sont pas un calendrier obligatoire par tranche de 400 transitions ni un entraînement commun à toutes les Cohortes.
+
+### 7.2. Sept dimensions complémentaires
+
+| Dimension | Épreuve sur politique séquentielle | Limite |
+|---|---|---|
+| **Temporalité** | Transition t→t+1, retard de récompense, checkpoints, interventions et filiation | Temps RL des pas, durée de la Mission et temps générationnel distincts |
+| **Mémoire** | Replay buffer, tables, modèle Dyna, logs et états d'activité | Buffer d'expérience RL ≠ Mémoire scientifique ou Expérience vécue du Disciple |
+| **Contexte** | Régime marker=dry puis indépendant ; validité locale des politiques | « Politique optimale » pour huit états synthétiques ≠ Principe universel |
+| **Culture** | Dialogue sur critères, droits de décision, fidélité et héritage des Pratiques | Valeur de reward et adoption par les pairs ≠ fidélité culturelle TL |
+| **Identité** | D1 continue malgré changement de méthode/rôle éventuel | Même Q-table partagée ≠ même Disciple ; nom d'action ≠ identité |
+| **Réflexivité** | Comparaison entre actions prédites, visites et conséquences, réexamen d'une proposition | Mettre à jour TD/error n'est pas automatiquement Réflexivité TL |
+| **Finalité** | Mission ouverte, évolution de l'environnement et nouveaux travaux | Maximiser la récompense de cet épisode n'est pas résoudre toute la Mission |
+
+### 7.3. Autres mécanismes
+
+| Domaine | Épreuve | Verdict strict |
+|---|---|---|
+| **Cohortes** | K0 avec quatre Disciples candidats | Pas de Cohorte scientifiquement qualifiée ; relations non synchronisées |
+| **Générations et Cascade** | M0→D1/M1→D4 sous H6 | Filiations conditionnelles ; pas de Génération ni Cascade reconnue |
+| **Artefact et Livre sacré** | Fonction d'audit, méthode de sonde, révision versionnée | Contribution ≠ Artefact reconnu (H5) ≠ Tradition |
+| **Cadre pratique** | Environnement, politiques, modèle Dyna, fonctions de sonde, coûts | Organisation des Pratiques sans nouvelle entité |
+| **Rites et ritualisation** | Appels répétitifs aux diagnostics après checkpoints | Rappel/épisode/`reset()` n'est pas un rite scientifique |
+| **Interactions et composition** | Environnement, données et modèles couplés, providers séparés | Simuler un futur état dans Dyna n'est pas exécuter une relation TL |
+| **Évaluation–Régulation** | Mesures de politique, retour, coût, sécurité, débat de C0 | Aucune agrégation scientifique TL fabriquée depuis les récompenses |
+| **Robustesse et biais** | Marker parasite, états inobservés, politique hors distribution | Aucune supériorité TL ou sécurité universelle démontrée |
+| **Équité** | Plusieurs participants et sources de jugement | Pas de métrique ou résultat d'équité scientifiquement établi |
+| **Efficacité des ressources** | Dyna 5 plans/transitions, DQN replay, tabulaires légers | Aucun coût CPU/énergie mémoire comparatif TL mesuré |
+| **Continuité** | Interruption, concurrence, environnement externe, S5 conservé et S6 possible | Infrastructure et décisions fonctionnelles prévues ; pas de conformité scientifique exécutée |
+
+## 8. Contrats normatifs : structure, conditions et interdits
+
+Statuts **vérifiés dans les manifestes** de `tllib-specs/main/handoff/features/`. L'exécution contractuellement admissible **n'implique pas** qu'un handler correspondant soit présent dans le produit `tllib/main`.
+
+| Contrat | Statut d'exécution | Incidence sur SIM-005 |
+|---|---|---|
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-034` | `structural_only` | Initiation non exécutable avec sa seule signature |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-053` | `structural_only` | Famille de Guidage représentable ; pas d'opérateur d'investigation ou politique RL créé arbitrairement |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-061` | `structural_only` | Feedback causal non calculable sans les opérateurs et moyens requis |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-091` | `conditionally_executable` | Validation exige évaluateurs, poids, mesures et reconnaissance applicables |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-098` | `conditionally_executable` | Verdict final sous double condition de seuil pertinent, non fourni |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-108` | `structural_only` | Propagation intergénérationnelle non réalisée dans cette simulation |
+| `TLC-FC-18-EVALUATION-011` | `conditionally_executable` | Agrégation des pairs refuse ensemble admissible vide |
+| `TLC-FC-18-EVALUATION-013` | `conditionally_executable` | Agrégation multisource exige quatre sources et contraintes applicables |
+| `TLC-FC-19-REGULATION-005` | `conditionally_executable` | Résultat de correction sous conditions, **pas** application automatique à une politique ou Q-table |
+| `TLC-FC-16-COHORT-001` | `structural_only` | Profil de Cohorte reste partiellement défini, non inventé depuis groupes de RL |
+| `TLC-FC-25-CULTURE-007` | `conditionally_executable` | Fidélité culturelle requiert les quatre catégories de preuves applicables |
+
+La bibliothèque possède un runtime C++20, des providers/registries explicites et des mécanismes de concurrence/cancellation, **mais aucun provider scientifique par défaut n'est enregistré dans l'infrastructure commune** ; les domaines complets restent à implémenter et tester. Les fonctions `step` et `update` sont des moyens **ordinaires** de l'application, pas des handlers TLC-FC reconnus par leur seul nom.
+
+**Réalité contraignante :** sans H1/H2, S5 ne dispose pas d'une première interaction TL scientifiquement qualifiée démontrée. Même sous ces hypothèses, la reconnaissance d'acquis et les générations ne sont pas obtenues ; la matrice de couverture ci-dessus n'est pas une matrice de tests passés.
