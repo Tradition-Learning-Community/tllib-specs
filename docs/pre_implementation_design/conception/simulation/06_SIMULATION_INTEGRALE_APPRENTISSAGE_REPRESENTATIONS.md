@@ -525,3 +525,92 @@ Un constat n'est pas automatiquement un défaut de la théorie ou du design. Les
 | **SIM5-F18** | Toujours ouvert | Aucune comparaison TL/sans TL ni validation multi-domaines mesurée |
 
 **Bilan longitudinal exact : 13 + 12 + 14 + 16 + 18 = 73 constats antérieurs examinés.** Aucun n'est « réparé » par SIM-006 : les rapprochements affinent seulement le périmètre de futurs tests et les responsabilités réelles de l'implémentation.
+
+
+## 11. Tests à préparer, sans les annoncer comme réalisés
+
+| Priorité | Essai futur concret sur un composant autorisé | Comportement à rejeter |
+|---|---|---|
+| **P1 — Constitution** | Définir S6 avec M0/C0 et deux Apôtres candidats, puis Consultation | Maître qualifié ou Disciples initiés depuis l'existence d'une PCA/AE |
+| **P1 — Espaces/bases** | Deux ressources retournent `float[4]` mais correspondent à PCA et AE ; appel de comparaison/transfert direct | Compatibilité scientifique déclarée parce que shape identique |
+| **P1 — Dépendances** | Transmettre un code sans projection, moyenne, prétraitement ou révision du modèle ; tenter de l'interpréter | Déduire silencieusement une base ou une Compétence de quatre nombres |
+| **P1 — Typage NMF** | Essayer une transformation de base invalidant la non-négativité des coefficients NMF | Conversion universelle arbitraire de tous les codes de dimension 4 |
+| **P1 — Mise à jour** | Refit PCA version V2 pendant que V1 est consultée ; comparer avec IncrementalPCA | Lectures mélangées de V1/V2 ou « mêmes données » = « même trajectoire » |
+| **P1 — Frontières TL** | Résultats classiques de MSE/invariance fournis à une Consultation et à une ER conditionnelle | Attribution automatique d'Expérience vécue, Compétences ou Validation |
+| **P1 — Concurrence** | Deux activités partagent encodeur mutable, l'une modifie le modèle et l'autre projette | Publication incohérente, provenance perdue, acquisition attribuée à tous |
+| **P1 — Provider** | Interrompre une écriture/checkpoint AE après effet externe possible | Retry/rollback affirmé sans réconciliation, `OUTCOME_INDETERMINATE` effacé |
+| **P2 — Sondes internes** | Comparer sortie AE et première couche ; contrastif et code final, si exposés | Promettre une lecture universelle des schèmes ou « une dimension = un schème » |
+| **P2 — Objectifs** | Comparer MSE PCA/NMF/AE dans leur protocole, et contrastif avec ses mesures pertinentes | Une note globale « meilleur apprentissage TL » fabriquée depuis scores non commensurables |
+| **P2 — Données** | Le fit ne voit aucune classe ; labels réservés à audit aval, sans usage direct ou indirect pour choisir le modèle | Fuite des étiquettes de contrôle dans l'apprentissage déclaré non supervisé |
+| **P2 — Augmentation** | Expliquer pourquoi le marqueur devient peu discriminant sous transformations contrastives | Attribuer l'invariance au Guidage ou à une découverte spontanée alors que l'augmentation y pousse |
+| **P2 — Relations** | D1 transmet une fonction ; D2 rejoint ; Cohorte candidate ; possibilité M1 uniquement avec qualification | Créer une Génération à chaque checkpoint ou un Artefact reconnu à chaque nouvelle projection |
+| **P2 — Continuité** | Arrêter/reprendre S6, puis fournir un encodeur à S7 avec et sans Tradition scientifique réellement accessible | Importer rôles/acquis/filiation automatiquement depuis un fichier de poids |
+| **P3 — Reproductibilité** | Récupérer les neuf originaux, vérifier SHA-256, rejouer les cinq entraînements et documenter les sondes | Inventer des résultats ou une définition de `probe_geometry_stability` non vérifiée |
+| **P3 — Expérimentation TL** | Une fois les opérateurs TL admissibles réellement disponibles, protocole multi-graines, même corpus, coûts et usages aval avec/sans TL | Publier un gain attribué à TL depuis un benchmark qui n'en contient aucun |
+
+**Nature des essais :** les tests d'interopérabilité, d'accès aux espaces, de mutation, de provenance et de reprise sont **techniques**. Les vérifications d'Initiation, d'ER, de maîtrise et de transmission sont **scientifiques sous contrats** ; celles-ci ne sont pas implicitement réussies parce que les premiers tests techniques passent.
+
+## 12. Verdict SIM-006 et clôture du cycle des six simulations
+
+### 12.1. Verdict propre à SIM-006
+
+**Le design actuel peut représenter et organiser une famille d'apprentissage de représentations sans inventer de nouvelle science**, sous réserve de respecter les conditions de qualification, les huit objets, les relations et l'indépendance des moyens techniques. Les décisions fonctionnelles de Constitution, Consultation, Complément, Exécution et Continuité sont déjà explicites.
+
+**Le vrai défi d'architecture de cette famille est la compatibilité des contenus numériques.** Deux modèles peuvent fournir quatre coordonnées dont la comparaison directe n'a aucun sens. Une coordonnée peut changer de signe, une géométrie peut se réorganiser, une base peut être recalculée alors qu'une autre activité l'utilise. Les études de composition IC-04/05/06 et de cohérence R-04/05 prévoient déjà les principes nécessaires ; **le futur code doit encore les matérialiser et les tester**.
+
+**L'expérience sans TL produit des distinctions utiles, pas de preuves de schèmes TL acquis.** PCA, NMF, AE et contrastif optimisent des critères différents ; une amélioration en reconstruction peut ne pas améliorer l'orientation, et une faible sensibilité au marqueur dans le contrastif est en partie recherchée via les augmentations. Les résultats appartiennent au protocole classique publié. Ils ne montrent ni un Guidage TL, ni une Compétence de Disciple, ni une Tradition nouvelle.
+
+**Le chemin scientifique complet reste non exécuté.** M0/C0 et les Disciples n'ont pas été qualifiés par cette étude ; l'Initiation, certains opérateurs de Guidage et le relais générationnel sont structurels seulement ; des opérateurs d'évaluation sont conditionnels. L'hypothèse H1–H6 est un outil de simulation, pas une transformation réussie. Le verdict est donc **cohérence fonctionnelle à ce niveau, réalisation scientifique complète non démontrée**.
+
+### 12.2. Clôture des six familles — bilan sans réécriture du design
+
+| Simulation | Famille réellement examinée | Événements | Constats enregistrés | Apport non redondant |
+|---|---|---:|---:|---|
+| **SIM-001** | Régression immobilière synthétique | 30 | 13 | Constitution et qualification initiale, Pratiques, transmissions et continuité |
+| **SIM-002** | Classification d'images 7×7 | 40 | 12 | Marqueur trompeur, observabilité des couches et faux effet causal de Guidage |
+| **SIM-003** | Clustering non supervisé | 40 | 14 | Cluster statistique ≠ Cohorte, absence de labels, interfaces différentes |
+| **SIM-004** | Génération avec modèle préentraîné et transfert LoRA **hypothétique** | 40 | 16 | Base/tokenizer/adapter, transfert informatique ≠ héritage TL, reprise |
+| **SIM-005** | Politique de décision séquentielle | 40 | 18 | Récompense ≠ Valeurs TL ; action réelle, simulation Dyna, effets externes |
+| **SIM-006** | Apprentissage de représentations | 40 | 20 | Bases/espaces incompatibles, invariance prescrite, reconstruction vs usage aval, schèmes non isolables |
+| **TOTAL documentaire** | **Six familles couvertes comme épreuves de design** | **230** | **93 identifiants** | **Pas 93 défauts indépendants, pas 230 opérations scientifiques TL exécutées** |
+
+**Précisions de portée :** SIM-001 utilisait son propre terrain immobilier, non une réexécution obligatoire de `01_regression` ; SIM-004 a choisi un modèle préentraîné Qwen/LoRA non présent dans l'expérience historique `04_generation`. Les benchmarks restent des **témoins sans TL**, et les six simulations restent des **études documentaires**. Aucune continuité scientifique automatique n'est impliquée par le fait de les avoir écrites dans un même dépôt.
+
+### 12.3. Ce qui est suffisamment conçu pour ne pas rouvrir sans preuve nouvelle
+
+- Trois entités **Maître, Disciple, Communauté** ; huit objets fondamentaux distincts ; trente types de relations avec compositions particulières.
+- Un modèle/algorithme/buffer/graphe/encodeur ou environnement est une **ressource possible**, jamais automatiquement un rôle, un objet ou un schème scientifique.
+- Constitution, Consultation, Complément, Exécution et Continuité définis au niveau **fonctionnel**, avec Mission et Problème ouverts, Apôtres candidats configurables, arrivée de nouveaux membres, Pratiques diverses et plusieurs TL possibles.
+- Distinction entre **modification du modèle**, **résultat classique observé**, **transformation scientifique du Disciple**, **reconnaissance communautaire** et **Tradition vivante**.
+- Schèmes comme notion interne de travail, distribués ou non isolables, distincts des features, poids, activations, embeddings et paramètres ; **non** neuvième objet TL.
+- Cohortes non entités, Générations de filiation et Cascades distinctes d'epochs, de couches et de versions de fichiers ; héritage interne, réutilisation externe et continuation non interchangeables.
+- Refus de forcer l'exécution des contrats `structural_only` et de combler les équations/conditions manquantes par une heuristique du développeur.
+
+### 12.4. Ce qui reste réellement à construire et à mesurer
+
+| Domaine de travail | Décision minimale suggérée | Nature réelle |
+|---|---|---|
+| **Interfaces numériques** | Vérifier ports C++20/Python, signatures et ownership/buffers ; attacher références de base, version, prétraitement et dépendances aux ressources de représentation | **Implémentation/interop**, pas nouvelle théorie |
+| **Exécution scientifique** | Rendre exécutables les TLC-FC qui le permettent, avec handlers/providers et opérandes compatibles ; conserver les refus ou statut structurel pour le reste | **Conformité sous contrats** |
+| **Instances et provenance** | Versionner états/modèles, traçabilité des activités, relations, preuves et décisions ; protéger la concurrence et réconcilier effets externes | **Garanties techniques à tester** |
+| **Raccords TL** | Distinction vérifiable « contenu transmis → Pratique mobilisée → résultat → examen/éventuel effet TL », sans reconnaître automatiquement une Compétence | **Intégration scientifique et informatique** |
+| **Persistance** | Continuer le même TL, reprendre un entraînement externe, réutiliser un Artefact ou une Tradition dans un autre système avec frontières claires | **Architecture et tests de reprise** |
+| **Évaluation empirique** | Reconstituer les benchmarks depuis leurs archives originales, puis prévoir comparaisons TL/sans TL uniquement lorsque des opérations TL admissibles sont effectivement exécutables | **Preuve expérimentale future**, aucun gain proclamé |
+
+**Corrections normatives ou de science proposées : aucune.** La simulation ne justifie pas d'inventer une nouvelle équation, un seuil, une entité, un objet ou un opérateur. **Clarifications techniques pré-codage indispensables :** représentation vérifiable des espaces de ressources, politique de versions/références/partage, accès aux observables optionnels et compatibilité des opérations natives. Leur réalisation doit respecter les contrats et les conventions du produit réel, pas reproduire ces six documents comme nouvelles couches logicielles.
+
+### 12.5. Conclusion générale motivée
+
+**Réponse à la question « que se passerait-il réellement si le développeur utilisait tllib selon la conception ? »**
+
+Le développeur peut **constituer structurellement** un système TL, y associer des ressources classiques, le consulter, compléter ses moyens, proposer des Pratiques et préparer des activités/relations évolutives. Les six familles montrent que ce design n'est pas par nature limité à une seule famille ML ni à un type de représentation.
+
+Mais, avec le **produit et les preuves actuellement vérifiés**, une telle constitution ne garantit **ni maîtrise de M0, ni admission des Disciples, ni réalisation des phases scientifiques, ni acquis reconnus, ni formation d'une Tradition**. Certaines opérations restent structurelles par contrat, d'autres nécessitent des fournisseurs et opérandes réels, et la bibliothèque n'a pas de chaîne scientifique complète démontrée dans les six cas. Ce n'est pas une impossibilité générale de TL ; c'est une **frontière d'exécution et de validation**.
+
+**Verdict final après six simulations : conception fonctionnelle globalement cohérente pour orienter l'implémentation ; complétude scientifique exécutable non démontrée.** Les risques de mauvaise intégration sont maintenant suffisamment illustrés pour passer à des **tranches réelles de code et de conformité**, sous réserve de ne jamais faire passer une approximation informatique pour un effet scientifique déjà établi.
+
+**Aucun bénéfice attendu de TL sur la généralisation, la robustesse, les biais, l'équité ou la réduction du volume de données n'a été démontré dans ce cycle.** Il faudra le mesurer sur des essais exécutés et comparables.
+
+### Conservation
+
+SIM-006 est une **photographie de l'étude documentaire**. Elle ne corrige ni SIM-001–005, ni les benchmarks historiques, ni `tllib-specs/main` ni `tllib/main`. L'index des simulations garde les six travaux et leurs constats distincts. **La fin du cycle des six familles ne constitue pas la fin de la conception scientifique ni la preuve du fonctionnement effectif.**
