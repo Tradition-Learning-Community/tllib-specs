@@ -152,3 +152,74 @@ La comparaison montre comment une frontière **géométrique peut changer** mêm
 ### E16 — DBSCAN n'a pas la même forme de `predict` que K-Means [C,R]
 
 **D :** tente d'attribuer une nouvelle observation hors entraînement. Un K-Means muni de ses centres sait proposer un groupe par distance ; dans l'implémentation du benchmark, DBSCAN n'a pas de `predict` standard. Pour examiner des sondes, l'application emploie des voisinages/états adaptés, pas un « score de classification » universel. **L :** doit préserver cette **hétérogénéité des interfaces** et autoriser des activités pertinentes pour chaque ressource, plutôt que d'exiger `predict` pour tous les modèles. **S :** absence d'un `predict` standard n'invalide ni le modèle ni un Disciple. **Résultat :** test d'interopérabilité impératif : *fit/predict*, *partial_fit*, *predict_proba*, *fit_predict*, voisinage et refit ne sont pas interchangeables.
+
+
+## 3. Deuxième période : changement de distribution, Guidage et résultats
+
+### E17 — À partir de l'observation 401, le marqueur cesse d'être fiable [R,C]
+
+**D :** la source historique produit désormais des valeurs Z moins liées aux régions spatiales ; le développeur peut compléter S3 en autorisant l'accès aux observations suivantes sans reformuler la Mission. **L :** traite les nouvelles données comme ressources d'activité ; conserve moment, provenance et portée du changement, sans inventer un Principe selon lequel Z est toujours inutile. **S :** les parcours sous H2 peuvent diverger ; leurs représentations antérieures deviennent éventuellement trompeuses. **Résultat :** le simple changement d'un jeu de données est un facteur **externe** à toute intervention TL.
+
+### E18 — Le Maître ne reçoit pas une vérité cachée gratuitement [C,H1]
+
+**D :** fournit à M0 des observations accessibles et des moyens d'examen, **pas** les étiquettes cachées d'audit ni le mécanisme générateur comme une révélation certaine. **L :** la maîtrise de M0, posée seulement sous H1, n'est pas l'omniscience. **S :** M0 peut proposer de vérifier l'influence de Z à X,Y fixés ou de comparer l'organisation avec/sans Z. **Résultat :** proposition d'investigation admissible comme scénario, pas opération de Guidage scientifique déjà exécutée.
+
+### E19 — Proposition de M0, réponses divergentes de D0 et D1 [C,H1,H2]
+
+**D :** peut mettre à disposition une fonction de sonde et une fonction de comparaison d'ajustements. **L :** distingue Message, Discours, proposition émise, réception, refus, acceptation, Pratique, observation et éventuelle acquisition. Le contrat `34-053` conserve la famille d'opérateurs pédagogiques sans réaliser un opérateur concret ; `34-061` ne fournit pas le noyau causal manquant. **S :** D0 continue d'abord sa Pratique de refit complet ; D1 accepte d'étudier des contre-exemples. **Résultat :** aucune transformation scientifique automatique ni politique centrale prescrivant l'attitude de tous les Disciples.
+
+### E20 — Sonde à X,Y fixes et Z variable [R,C]
+
+**D :** les sondes historiques mesurent un changement d'affectation K-Means quand Z varie à X,Y fixes : ~60 % des comparaisons à 400 observations contre ~13,3 % à 3 200. Ce sont des mesures du benchmark **sans TL**. Pour S3, une fonction ordinaire peut construire des paires où seul Z change et faire calculer distances ou appartenances ; **aucun résultat de S3 n'est fourni**. **L :** peut mobiliser cette fonction sous une Pratique avec version, opérandes, entrée/sortie et provenance ; ne transforme pas la sensibilité en schème quantifié. **S :** D1 peut recevoir une Pratique, pas son succès présumé. **Résultat :** la sonde est une méthode d'observation utile, **pas** une validation scientifique TL.
+
+### E21 — Comment une fonction est-elle effectivement transmise ? [C,H3]
+
+D1 propose une fonction numérique ordinaire `probe_z(model_or_state, fixed_xy, z_values)`, dont la réalisation informatique dépend du type de modèle : calcul de distances, responsabilités GMM ou examen de voisinages DBSCAN. Il ne s'agit **pas** d'un nouvel opérateur TLC-FC ni d'une seule signature universelle déjà disponible.
+
+**D :** fournit ou référence la fonction et les ressources compatibles ; elle peut retourner tableaux de distances, probabilités ou états de voisinage selon la méthode, et non toujours un `cluster_id`. **L :** association d'un contenu exécutable, résolution de références, contrôles de portée, compatibilité et durée de vie ; le registre TLC-FC gelé demeure séparé des contenus disponibles dans les activités. **S :** D1 peut transmettre le moyen à D2 par une relation entre pairs plus tard, **sans transmettre automatiquement sa Compétence ni ses schèmes internes**. **Résultat :** le design a déjà le bon principe fonctionnel ; l'interface C++/Python et ses adaptateurs concrets ne sont pas testés.
+
+### E22 — L'ablation de Z n'est pas un théorème TL [C,H3]
+
+**D :** peut proposer deux appels classiques comparables, sur `(X,Y,Z)` et sur `(X,Y)`, avec mêmes tranches de données lorsque les méthodes le permettent. C'est une contre-épreuve statistique de l'influence de Z, non une procédure TL universelle ; les paramètres, distances, modèles et protocoles sont propres à chaque méthode. **L :** l'activité peut être référencée sous une Pratique sous ses conditions, mais aucun contrat ne garantit que retirer Z soit toujours correct. **S :** D1 peut comparer les résultats ; aucune acquisition scientifique n'est reconnue sans l'examen applicable. **Résultat :** ne pas fabriquer des valeurs de performance, des poids corrigés ou une règle « TL supprime Z ».
+
+### E23 — L'affaiblissement de Z est mesuré **sans TL** [R]
+
+**D :** l'écart des centres K-Means selon Z tombe de 2,545 à 400 à 1,880 à 560, 1,243 à 800, 0,259 à 3 200 ; le GMM voit croître la variance Z dans chaque composante. **L :** sépare chronologie du benchmark, interventions hypothétiques de M0 et résultats réels de S3. **S :** aucune preuve que le Guidage a provoqué l'affaiblissement ; la distribution source a changé. **Résultat :** même erreur causale possible que dans SIM-002 ; l'explication par les données **préexiste à toute opération TL**.
+
+### E24 — Une « bonne » note d'audit peut être trompeuse [R,C]
+
+**D :** le CSV présente `ari_audit_not_used_in_fit = 1.0` pour K-Means, MiniBatch et GMM à plusieurs checkpoints (dans la chronologie publiée, sur l'ensemble des 10 checkpoints pour ces méthodes). Ce score compare des groupes aux **étiquettes cachées de la génération** après l'ajustement. Ce n'est pas un apprentissage supervisé tant qu'aucune étiquette cachée ne pénètre le fit. **L :** doit conserver le statut « audit externe avec vérité synthétique », différent d'un critère d'apprentissage, d'une décision collective et d'une Validation TL. **S :** ni Maître ni Disciple ne devient qualifié à cause d'un ARI égal à 1. **Résultat :** premier risque spécifiquement non supervisé : **fuite d'étiquettes d'audit**, si un développeur réinjecte sans déclaration ces étiquettes dans la construction ou le choix des groupes.
+
+### E25 — Les observations de DBSCAN sont incomplètement comparables [R]
+
+**D :** pour une sonde dans la région gauche à Z=0, l'étude détaillée annonce **5** points centraux dans le voisinage à 400 et **327** à 3 200 ; la colonne `probe_center_core_count` de la chronologie vaut **0** aux checkpoints pour DBSCAN. **L :** ces chiffres ne doivent pas être déclarés contradictoires sans connaître **l'identité exacte des sondes et la définition de chaque colonne** ; les fichiers bruts/manifeste détaillé ne sont pas accessibles dans ce dépôt. **S :** aucune conclusion sur l'efficacité du Guidage ou l'acquisition d'un Disciple. **Résultat :** **ambiguïté de traçabilité documentaire à vérifier** : sonde de région gauche et « probe_center » sont-elles différentes, et leurs décomptes portent-ils sur la même population et le même rayon ? Ne pas corriger les chiffres ni inventer leur correspondance.
+
+### E26 — Une Évaluation–Régulation ne peut pas fusionner des métriques hétérogènes [C]
+
+**D :** dispose d'inertie K-Means, variance/répartition GMM, bruit DBSCAN, ARI d'audit et sondes. **L :** l'étude Évaluation–Régulation distingue observation/mesure/diagnostic/décision/intervention/effet ; une moyenne de ces nombres serait **sans unité ni contrat scientifique commun**. Les règles et pondérations de `18-013` ne sont pas inventées. **S :** des avis concurrents peuvent être conservés ; aucune note communautaire globale calculable avec ce seul tableau. **Résultat :** nécessité d'évaluer **ce que chaque mesure signifie**, son accès, ses limitations et ses préconditions.
+
+## 4. Troisième période : les Disciples se croisent, sans que les points deviennent Cohorte
+
+### E27 — D2 rejoint S3 avec le mélange gaussien [C,H4]
+
+**D :** complète les participants et rend une ressource GMM disponible ; les moyennes, covariances et responsabilités peuvent soutenir des Pratiques distinctes. **L :** Complément du système existant, pas nouvelle Constitution ; conditions d'admission conservées et non devinées. **S :** D2 candidat, Disciple scientifique seulement sous H4. Une composante gaussienne n'est pas une Cohorte ni un type de Disciple. **Résultat :** absence de classes-cibles ne justifie pas une nouvelle entité TL.
+
+### E28 — D3 rejoint S3 avec DBSCAN [C,H4]
+
+**D :** ajoute une ressource DBSCAN et des fonctions d'accès aux voisins/points centraux/bruit, sans exiger d'elle une prédiction sur observation nouvelle. **L :** accepte la diversité des surfaces d'exécution lorsque les conditions sont satisfaites, et expose une indisponibilité au lieu d'inventer `predict`. **S :** D3 peut étudier la densité, mais ni ses résultats ni un nombre de groupes ne suffisent à établir une Compétence. **Résultat :** conception générique confirmée ; **contrats de ressources propres à chaque famille** à implémenter.
+
+### E29 — D1 transmet une sonde à D2 et D3 [C,H4]
+
+**D :** rend les fonctions/adaptateurs accessibles, par version et provenance, avec les opérandes pertinents. **L :** une activité peut mobiliser plusieurs relations (R-03) avec provenance commune, sans multiplier artificiellement les preuves ; un Disciple peut intervenir auprès d'un autre sans devenir son Maître. **S :** D2 accepte une représentation de l'investigation ; D3 doit l'adapter à une méthode par densité, ou refuser si incompatible. Aucune filiation automatique. **Résultat :** **transmission de contenu réutilisable ≠ transfert de paramètres ≠ transmission de schèmes déjà intégrés**.
+
+### E30 — Deux Disciples modifient une ressource commune [C]
+
+**D :** associe à D0/D1 une ressource mutable `R_shared` ou des centres de travail partagés ; D0 réajuste tandis que D1 lit l'état antérieur. **L :** R-04/R-05 imposent cohérence locale, détection ou prévention des modifications incompatibles d'une instance/ressource, en préservant les autres activités indépendantes ; pas de fusion automatique de centres. **S :** les deux participants n'ont pas « appris ensemble » parce que l'un a modifié le modèle commun. **Résultat :** versions, accès, propriété et attribution des effets restent à implémenter.
+
+### E31 — Des regroupements de points ne constituent pas K0, une Cohorte TL [C,H4]
+
+**D :** des acteurs proposent deux rassemblements : (i) les « deux clusters » de parcelles, (ii) un groupe de Disciples D0,D1,D2,D3 qui travaillent sur les mêmes observations. **L :** (i) est une sortie ML portant sur des **observations** ; (ii) est un regroupement candidat de **Disciples**. Le second n'est pas automatiquement une Cohorte scientifique ; sa qualification dépend du quintuplet théorique du domaine 16 et des contrats. **S :** `K0` peut être proposée comme Cohorte candidate, sans que les points « gauche/droite » deviennent des membres. **Résultat :** **confusion de niveaux la plus grave propre à SIM-003 : cluster statistique ≠ Cohorte ≠ Communauté ≠ Génération**.
+
+### E32 — Une Communauté étudie des interprétations concurrentes [C,H1,H4]
+
+**D :** reçoit plusieurs propositions : D0 décrit deux régions, D2 relève des responsabilités graduelles aux frontières, D3 souligne les points considérés comme bruit, A0 apporte éventuellement une description de la provenance des données. **L :** conserve la pluralité des avis, l'autorité de chacun et les résultats partiels ; ne crée ni vote universel ni valeur morale à partir d'un label « bruit ». `18-011` refuse moyenne des pairs si ensemble admissible vide ; `18-013` requiert quatre sources et contraintes ; `34-091/098` nécessitent leurs propres opérandes/seuils. **S :** une reconnaissance peut être discutée, pas calculée depuis ARI ou nombre de groupes. **Résultat :** les divergences sont légitimes et les conditions de décision peuvent laisser le résultat **non établi**.
