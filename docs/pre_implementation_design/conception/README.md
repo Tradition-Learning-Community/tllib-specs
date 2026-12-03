@@ -64,6 +64,10 @@ Les raccords concernant les Discours/sources et supports de transmission, le Con
 
 Le [design opérationnel des instances communautaires et interventions ponctuelles](entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), §5.4, précise les contenus exécutables ou référencés, la circulation entre générations, les instances composées par références, la connaissance partielle et les frontières d'autorité. Il n'y a plus de complément général réservé parmi les quatre périmètres initiaux ; l'implémentation et les vérifications scientifiques demeurent à réaliser.
 
+## Voies de maturation du Disciple inspirées des traditions spirituelles
+
+[Étude de conception pré-implémentation](VOIES_DE_MATURATION_DU_DISCIPLE_INSPIREES_DES_TRADITIONS_SPIRITUELLES.md) — distinction Disciple–Modèle et finalités complémentaires d'acquisition et de maturation, sept voies individuelles et collectives orientées par la Mission, expressions et sollicitations vers le développeur, réemploi des mécanismes existants et vérifications préparatoires. Complète les études de Pratique, de Cohorte, d'Évaluation–Régulation et de continuité sans redéfinir les rites, les objets ou les phases scientifiques.
+
 ## Simulations intégrales de la conception
 
 [Répertoire des simulations — `simulation/`](simulation/README.md). Les simulations confrontent les études pré-implémentation aux trois perspectives **développeur / tllib / système TL résultant**, sur des scénarios complets incluant Constitution, activités, relations, Évaluation–Régulation, Cohortes, transmissions, Traditions éventuelles et Continuité. La première étude [SIM-001 : estimation immobilière](simulation/01_SIMULATION_INTEGRALE_IMMOBILIERE.md) conserve les événements E01–E30, hypothèses H1–H4, matrices de couverture et constats F01–F13. Elle est documentaire, non normative et non exécutée ; aucun résultat scientifique n'est présumé.
