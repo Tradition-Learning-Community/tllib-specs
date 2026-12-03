@@ -6,6 +6,14 @@
 
 [Périmètre de l'alpha, trajectoire bêta et version stable](PERIMETRE_ALPHA_BETA_STABLE_TLLIB.md) — orientation produit du 3 décembre 2026 : pas de MVP séparé, cœur scientifique et parcours intégrés à préserver, fondations architecturales durables, couverture initiale classification/régression, reports admissibles, preuves expérimentales et critères de qualification. Ne modifie ni les contrats scientifiques ni l'exigence de couverture intégrale de la V1 stable.
 
+## Parcours d'utilisation du système TL — vue extérieure
+
+Les cinq responsabilités fonctionnelles **Constituer → Consulter → Compléter → Exécuter → Continuité** sont consolidées dans trois études complémentaires : [Constitution](parcours_systeme_tl/01_CONSTITUTION.md), [Consultation](parcours_systeme_tl/02_CONSULTATION.md) et [Complément, Exécution et Continuité](parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md).
+
+Elles définissent la frontière **développeur (informations, ressources et sollicitations) → `tllib` (organisation, consultation, opérations autorisées et suivi) → système TL résultant (instances, activités, résultats et continuité)**. La Constitution ne garantit pas l'exécution scientifique ; la Consultation n'en déclenche aucune ; les évolutions et résultats sont établis uniquement selon les contrats applicables. Les responsabilités se réutilisent pendant la vie du même système, sans imposer cinq étapes strictement successives.
+
+**État :** parcours fonctionnel consolidé, conception non normative. Les signatures C++/Python, la persistance, l'intégration numérique et les tests de conformité relèvent du produit et ne sont pas décidés par cet index. Les [simulations intégrales](simulation/README.md) examinent déjà ce parcours sous les trois perspectives, sans attester une exécution scientifique.
+
 ## Entités fondamentales
 
 [Disciple, Maître et Communauté — études dans `entities/`](entities/README.md). Les trois entités disposent de documents de conception consolidés.
