@@ -26,10 +26,15 @@ Chaque étude conserve : scénario et ressources ; déroulement événementiel ;
 | --- | --- | --- | --- | --- |
 | **SIM-001** | 2026-12-03 | [Estimation immobilière : S0 de la Constitution à la Continuité](01_SIMULATION_INTEGRALE_IMMOBILIERE.md) | 30 événements E01–E30 ; H1–H4 ; 30 relations examinées ; 7 phases et 7 dimensions ; 13 constats F01–F13 ; priorités F01, F02–F03, F04–F05, F09–F11 | Étude documentaire achevée ; aucune correction ni implémentation annoncée |
 | **SIM-002** | 2026-12-03 | [Classification d'images 7×7 : S2, repère trompeur et continuité](02_SIMULATION_INTEGRALE_CLASSIFICATION_IMAGES.md) | 40 événements E01–E40 ; H1–H6 ; 30 relations et 8 objets examinés ; 12 constats SIM2-F01–F12 ; comparaison complète avec F01–F13 ; résultats sans TL non réattribués | Étude documentaire achevée ; aucune exécution TL ni correction de code revendiquée |
+| **SIM-003** | 2026-12-03 | [Clustering non supervisé : S3, organisations évolutives et transmission](03_SIMULATION_INTEGRALE_CLUSTERING.md) | 40 événements E01–E40 ; H1–H6 ; couverture des 30 relations, 8 objets, 7 phases ; 14 constats SIM3-F01–F14 ; comparaison avec SIM-001 F01–F13 et SIM-002 SIM2-F01–F12 | Étude documentaire achevée ; aucun entraînement TL ou gain de performance revendiqué |
 
 ### Apport différentiel de SIM-002
 
 SIM-002 examine des classifications binaires de 7×7 pixels déjà étudiées **sans TL**. Elle met en évidence l'observabilité partielle des représentations internes, le **risque d'attribution causale fallacieuse** des améliorations après changement de distribution, les fonctions numériques partagées, la concurrence, les frontières des contrats structurels et la non-reproductibilité de l'expérience depuis les seuls Markdown du dépôt (archive brute séparée). Les cinq responsabilités fonctionnelles du parcours restent consolidées ; une prise en charge scientifique TL complète et des gains de robustesse/efficacité **ne sont pas démontrés**. Les 13 constats de SIM-001 sont réexaminés sans être déclarés résolus à tort.
+
+### Apport différentiel de SIM-003
+
+SIM-003 examine le regroupement non supervisé de 3 200 observations synthétiques, à partir du [benchmark existant sans TL](../../benchmarks/sans_tl/03_clustering/ETUDE_DETAILLEE.md). Elle distingue **cluster statistique, Cohorte TL, sous-communauté, Génération et coefficient de clustering du graphe communautaire**. Elle met à l'épreuve la différence entre *k* prescrit et nombre de groupes découvert, les labels de clusters arbitraires, les fonctions disponibles selon l'algorithme (K-Means, MiniBatch, GMM, DBSCAN sans `predict` standard), les étiquettes d'audit exclues de l'apprentissage, les indicateurs incompatibles et le changement de distribution. Un **point documentaire à vérifier** concerne les décomptes de deux sondes DBSCAN, sans contradiction prouvée. Les 14 constats `SIM3-F01` à `SIM3-F14` sont classés ; F01–F13 et SIM2-F01–F12 sont réexaminés sans prétendre à une résolution expérimentale. Aucun gain TL ni nouvelle qualification scientifique n'a été démontré.
 
 ## Suivi de l'évolution
 
