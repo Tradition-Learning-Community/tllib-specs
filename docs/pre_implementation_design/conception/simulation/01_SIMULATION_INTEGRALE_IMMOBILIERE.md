@@ -179,7 +179,7 @@ H1 n'est pas une réussite calculée. Elle nous permet de poursuivre l'examen de
 ### Événement E05 — Admission envisagée de D0 et D1
 Sous H1, M0 et C0 sont qualifiés.
 
-Le développeur ne doit pas pouvoir déclarer que D0 et D1 deviennent Disciples simplement parce qu'il les a inscrits dans une configuration. Le choix de **deux Apôtres candidats** à la Constitution est un défaut configurable de produit, non un raccourci d'admission ni un seuil scientifique.
+Le développeur ne doit pas pouvoir déclarer que D0 et D1 deviennent Disciples simplement parce qu'il les a inscrits dans une configuration. Le choix de **deux Apôtres candidats** à la Constitution est un choix par défaut configurable du produit, non un raccourci d'admission ni un seuil scientifique.
 
 Le domaine 34 prévoit une admission avec ses propres conditions et opérandes. La transformation rituelle d'initiation `TLC-FC-34-TRANSMISSION-LIFECYCLE-034` reste `structural_only`.
 
@@ -372,7 +372,7 @@ Le modèle peut être partagé sans que les identités scientifiques des deux Di
 
 Une situation défavorable est possible : D1 lit un état qui n'est plus celui sur lequel son activité a commencé.
 
-Le document des relations prévoit déjà, avec R-04 à R-06, la cohérence des modifications locales, le contrôle des ressources partagées et la gestion des effets externes. [03_COMPLEMENT_EXECUTION_CONTINUITE.md](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md) classe aussi l'association/évolution des ressources dans le Complément et exige que les changements liés soient cohérents ; il ne préscrit pas le verrou, la transaction ou la stratégie de versionnement concrets.
+Le document des relations prévoit déjà, avec R-04 à R-06, la cohérence des modifications locales, le contrôle des ressources partagées et la gestion des effets externes. [03_COMPLEMENT_EXECUTION_CONTINUITE.md](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md) classe aussi l'association/évolution des ressources dans le Complément et exige que les changements liés soient cohérents ; il ne prescrit pas le verrou, la transaction ou la stratégie de versionnement concrets.
 
 Mais il reste à choisir et réaliser les garanties nécessaires au moment du code.
 
