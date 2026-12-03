@@ -2,7 +2,7 @@
 
 > **Statut :** étude de conception pré-implémentation, non normative.
 > **Date :** 3 décembre 2026.
-> **Périmètre :** formation et maturation individuelle et collective du Disciple ; articulation avec ses travaux, la Mission, les Pratiques, les ressources et les interventions extérieures.
+> **Périmètre :** formation et maturation individuelle et collective du Disciple, avec extension au Maître qui continue d'apprendre et d'évoluer ; articulation avec leurs travaux, la Mission, les Pratiques, les ressources et les interventions extérieures.
 > **Produit :** tllib. Réemploi des méthodes mathématiques, algorithmiques et informatiques existantes ; conception propre de leur articulation dans un système TL.
 > **Réalisation :** aucun nouveau contrat scientifique, aucune équation normative, aucune modification du moteur ni exécution scientifique ou test effectué.
 
@@ -126,6 +126,24 @@ Le Maître peut demander à un Disciple de réaliser une activité formatrice ad
 
 Une Cohorte organise des Disciples et leurs relations ; elle n'est ni une quatrième entité, ni un Disciple géant. Une expression collective doit pouvoir être rattachée à ses participants et à son mode de constitution, sans présumer unanimité ou inventer un vote obligatoire. Une activité commune n'atteste pas une maturation identique de tous. Les générations et branches peuvent réemployer des Pratiques formatrices, sans entraînement synchronisé ni transmission garantie.
 
+### 5.1. Le Maître peut également suivre ces voies
+
+L'intitulé conserve le Disciple comme point de départ de l'étude, mais les voies ne lui sont pas exclusives. La [conception du Maître](entities/MAITRE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), §2.3, reconnaît déjà que le Maître apprend et évolue en transmettant. Il peut donc entreprendre des activités de maturation pour lui-même et contribuer à celles des autres, dans la poursuite de la Mission, sans devoir changer de rôle.
+
+| Voie | Exemple concernant M0 |
+| --- | --- |
+| Retrait et renoncement | Suspendre temporairement une assistance ou une modalité habituelle de ses propres travaux, sans négliger les responsabilités de guidage applicables |
+| Intériorisation | Réexaminer ses acquis, les contributions reçues et ses propres manières de guider |
+| Communion et expression | Exprimer au développeur un besoin propre, une reconnaissance ou une demande concernant un Disciple, une Cohorte ou la Mission (analogie de la prière et de l'intercession) |
+| Consécration | Orienter ses activités et ressources vers une contribution à la Mission, individuellement ou avec les participants concernés |
+| Conversion et purification | Réexaminer et, si les conditions le permettent, corriger une orientation ou une disposition inadéquate |
+| Discipline et épreuve | Entreprendre une activité formatrice ou éprouver ses acquis dans des conditions nouvelles |
+| Service et responsabilisation | Accompagner, soutenir d'autres participants et apprendre de leurs contributions |
+
+Une sollicitation pour autrui ne vaut pas automatiquement mandat de représentation : distinguer son auteur, les personnes ou activités concernées, le besoin observé et les autorisations applicables. Les expressions du Maître peuvent emprunter les mêmes moyens techniques que celles du Disciple, sans confondre leurs rôles scientifiques. Une activité commune du Maître et des Disciples reste distincte de la maturation individuelle de chacun ; le Maître ne devient pas membre d'une Cohorte de Disciples du seul fait de sa participation.
+
+Ces exemples sont non normatifs. Ils ne définissent pas de nouvelles conditions de maîtrise ni d'opérateurs de maturation ; la participation et ses effets doivent être établis selon les fonctions et contrats effectivement disponibles.
+
 ## 6. Concrétisation des expressions vers le développeur
 
 ### 6.1. De l'observation à l'expression
@@ -136,7 +154,7 @@ Une couche neuronale instrumentée peut fournir des observations sur ses activat
 
 Exemples de moyens à réutiliser, sans les imposer : [PyTorch hooks](https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html), [Keras callbacks](https://keras.io/api/callbacks/), [TensorBoard](https://www.tensorflow.org/tensorboard), méthodes de validation, apprentissage actif et analyse de représentations. Ces références illustrent des supports techniques, non des fonctionnalités TL déjà implémentées.
 
-Un Disciple disposant des capacités requises pourrait mobiliser ces observations, les examiner et produire une expression contextualisée : constat, incertitude, besoin, demande, proposition, vœu ou reconnaissance. Un simple événement produit par une couche, une bibliothèque ou un programme externe reste attribué à cette source tant qu'une activité du Disciple n'est pas établie.
+Un Disciple ou un Maître disposant des capacités requises pourrait mobiliser ces observations, les examiner et produire une expression contextualisée : constat, incertitude, besoin, demande, proposition, vœu ou reconnaissance. Un simple événement produit par une couche, une bibliothèque ou un programme externe reste attribué à cette source tant qu'une activité du Disciple n'est pas établie.
 
 ### 6.2. Exemple illustratif
 
@@ -197,11 +215,12 @@ Ce scénario n'est pas une simulation exécutée. Il n'impose ni ordre des activ
 | VM-11 : activité sans effet, défavorable ou non calculable | Ne pas inventer un succès ; possibilité de correction, arrêt ou reprise selon conditions |
 | VM-12 : réemploi dans plusieurs travaux et générations | Conservation des références et conditions ; aucune preuve automatique de transmission ou formation de Tradition |
 | VM-13 : fonctionnalité scientifique indisponible | Ne pas remplacer une sémantique non exécutable par une approximation non autorisée |
+| VM-14 : M0 entreprend une activité de maturation ou exprime une demande pour autrui | Préserver rôle, auteur, bénéficiaire, Mission et conditions applicables ; ne présumer ni mandat ni transformation |
 
 Ces cas sont des vérifications préparatoires, non des tests exécutés ni des oracles TLC-FC. Aucune nouvelle métrique, équation ou règle de passage entre niveaux n'est arrêtée. Les questions de formalisation détaillée, d'autorisation des activités, de représentation des expressions et de qualification scientifique des effets restent ouvertes.
 
 ## 10. Orientation retenue
 
-Les voies de maturation constituent un complément transversal aux conceptions de formation, de Pratique et de fonctionnement du système TL. Leur intérêt est de permettre au Disciple, individuellement ou avec sa Cohorte, d'entreprendre des activités visant ce qu'il devient, et non seulement ce qu'il acquiert ou produit. Le Maître peut les proposer ; les participants peuvent prendre des initiatives dans leurs conditions ; le développeur peut recevoir des expressions pertinentes et intervenir sans devenir le superviseur permanent de chaque Disciple.
+Les voies de maturation constituent un complément transversal aux conceptions de formation, de Pratique et de fonctionnement du système TL. Leur intérêt est de permettre au Disciple, individuellement ou avec sa Cohorte, d'entreprendre des activités visant ce qu'il devient, et non seulement ce qu'il acquiert ou produit. Le Maître peut les proposer et également les entreprendre pour sa propre maturation ; les participants peuvent prendre des initiatives dans leurs conditions ; le développeur peut recevoir des expressions pertinentes et intervenir sans devenir le superviseur permanent de chaque Disciple.
 
 La Mission reste la référence de ces activités, des travaux et de leurs contributions. Réutiliser les moyens existants, les recomposer selon les relations et mécanismes TL, puis qualifier ce qui est véritablement nouveau et ce qui peut effectivement être réalisé. L'étude prépare la formalisation et l'implémentation ultérieures ; elle ne les anticipe pas par des obligations scientifiques inventées.

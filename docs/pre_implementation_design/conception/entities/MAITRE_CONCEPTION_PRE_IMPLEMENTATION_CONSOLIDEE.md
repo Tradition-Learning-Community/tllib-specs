@@ -306,3 +306,7 @@ Les scénarios suivants sont **des critères de conception**, non des tests scie
 La suite utile dans `tllib` est de choisir une fonctionnalité réellement admissible et ses acceptations, examiner les interfaces existantes, puis réaliser une implémentation ciblée et ses tests **sur demande**, sans nouvel audit général ni modification ordinaire de `tllib-specs`.
 
 **Aucune opération scientifique TL, aucun entraînement TL et aucun test logiciel ne sont exécutés par ce seul document.**
+
+### 5.4. Raccord aux voies de maturation
+
+Dans le prolongement du §2.3 (« Le Maître apprend également »), le Maître peut lui-même mobiliser les voies étudiées dans [Voies de maturation du Disciple inspirées des traditions spirituelles](../VOIES_DE_MATURATION_DU_DISCIPLE_INSPIREES_DES_TRADITIONS_SPIRITUELLES.md), selon ses fonctions, Capacités et conditions scientifiques. Il peut notamment se consacrer à une contribution à la Mission, se retirer temporairement de certaines activités, réexaminer ses acquis ou orientations, entreprendre une activité formatrice, servir d'autres participants et exprimer au développeur ses propres besoins ou des sollicitations pour autrui (inspiration de la prière et de l'intercession). Ces activités ne sont pas réservées au Disciple et ne supposent ni abandon du rôle Maître, ni nouvelle entité, ni garantie de transformation. Elles réutilisent les mécanismes existants ; les preuves d'effets et autorisations demeurent propres aux contrats applicables.

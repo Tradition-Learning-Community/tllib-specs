@@ -66,7 +66,7 @@ Le [design opérationnel des instances communautaires et interventions ponctuell
 
 ## Voies de maturation du Disciple inspirées des traditions spirituelles
 
-[Étude de conception pré-implémentation](VOIES_DE_MATURATION_DU_DISCIPLE_INSPIREES_DES_TRADITIONS_SPIRITUELLES.md) — distinction Disciple–Modèle et finalités complémentaires d'acquisition et de maturation, sept voies individuelles et collectives orientées par la Mission, expressions et sollicitations vers le développeur, réemploi des mécanismes existants et vérifications préparatoires. Complète les études de Pratique, de Cohorte, d'Évaluation–Régulation et de continuité sans redéfinir les rites, les objets ou les phases scientifiques.
+[Étude de conception pré-implémentation](VOIES_DE_MATURATION_DU_DISCIPLE_INSPIREES_DES_TRADITIONS_SPIRITUELLES.md) — distinction Disciple–Modèle et finalités complémentaires d'acquisition et de maturation, sept voies individuelles et collectives orientées par la Mission, également mobilisables par le Maître, expressions et sollicitations vers le développeur, réemploi des mécanismes existants et vérifications préparatoires. Complète les études de Pratique, de Cohorte, d'Évaluation–Régulation et de continuité sans redéfinir les rites, les objets ou les phases scientifiques.
 
 ## Simulations intégrales de la conception
 

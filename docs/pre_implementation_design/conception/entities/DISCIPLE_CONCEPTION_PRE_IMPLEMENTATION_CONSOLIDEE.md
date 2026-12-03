@@ -297,3 +297,7 @@ Ces réserves sont **documentées**, non des raisons de recommencer la définiti
 5. **Périmètre futur :** les relations d'affiliation, cohortes, générations et Communauté seront étudiées séparément, sans revenir modifier artificiellement la définition du Disciple individuel.
 
 **Aucun entraînement TL, test scientifique ni modification de `tllib` ou `tllib-specs` n'est effectué par cette consolidation.**
+
+### 4.4. Raccord aux voies de maturation
+
+L'étude [Voies de maturation du Disciple inspirées des traditions spirituelles](../VOIES_DE_MATURATION_DU_DISCIPLE_INSPIREES_DES_TRADITIONS_SPIRITUELLES.md) complète le §2.2 : le Disciple peut entreprendre, individuellement ou avec sa Cohorte, des activités de retrait, intériorisation, expression, consécration, conversion, épreuve et service, proposées par le Maître ou initiées selon ses Capacités et les conditions applicables. Ces activités sont complémentaires de l'acquisition et des travaux IA, toutes orientées par la Mission. Leur réalisation n'atteste pas à elle seule une maturation, un passage de niveau ou une amélioration de modèle. Réutiliser les Pratiques, relations, Cadres pratiques et opérations existants ; la formalisation et les tests restent à qualifier lors de l'implémentation.
