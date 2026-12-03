@@ -306,6 +306,8 @@ Pour chaque bande `k`, la dynamique de résonance est :
 
 **Chronologie de D0.** M0 rend observable la prédiction `ŷ(2)=0,4` et l'observation `y=4`. D0 peut être exposé à la situation **sans corriger immédiatement le modèle** : `w` reste `0,2`.
 
+**Exposition sans consigne individualisée — raccord transversal.** D0 peut observer les démonstrations et comportements de M0, des activités de C0 ou des Pratiques et formes ritualisées déjà accessibles dans un Cadre pratique, sans que M0 émette une nouvelle instruction individuelle. Ces situations peuvent fournir des occasions d'immersion, d'observation et de rencontre de Discours ; elles ne constituent pas trois nouvelles voies scientifiques d'apprentissage. L'**exemplarité** de M0 reste la cohérence entre Valeurs et actions selon les conditions du Maître, non un score déduit d'une seule scène observée. Une forme répétée ou ritualisée ne prouve ni résonance, ni mémoire intégrée, ni acquisition de D0 ; l'observation ne se confond pas avec l'imitation, que la source de la phase encadre explicitement. Réutiliser les mécanismes du [Maître](entities/MAITRE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), de la [Communauté](entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), des [Rites et rituels](RITES_ET_RITUELS_CONCEPTION_PRE_IMPLEMENTATION.md) et du [Cadre pratique](CADRE_PRATIQUE_CONCEPTION_PRE_IMPLEMENTATION.md), sans opérateur ni objet TL supplémentaire.
+
 **Responsabilités pré-implémentation.**
 
 - Conserver la source d'exposition, son contexte, son temps, les objets/bandes référencés et les mesures disponibles.
