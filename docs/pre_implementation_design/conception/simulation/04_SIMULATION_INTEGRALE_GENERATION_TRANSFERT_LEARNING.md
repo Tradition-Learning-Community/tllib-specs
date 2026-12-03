@@ -400,3 +400,94 @@ Statuts ci-dessous vérifiés dans les `manifest.json` des handoffs de `tllib-sp
 
 **Frontière de réalisabilité :** S4 ne possède ni toutes les preuves initiales ni les opérations scientifiques exécutables pour devenir un système TL complet. Un modèle causal adaptatif ordinaire peut fonctionner sans la science TL ; l'inverse — une initiation, une Validation ou une transmission scientifiques obtenues par simple chargement de modèle — serait faux. Cette réserve est déjà connue dans les contrats ; il ne faut pas la corriger en inventant des équations.
 
+
+
+## 9. Registre propre à SIM-004 : problèmes, incohérences, reliquats
+
+| ID | Constat et conséquence dans S4 | Qualification **après vérification** | Suite minimale justifiée |
+|---|---|---|---|
+| **SIM4-F01** | Assimiler le **modèle préentraîné** à M0 ou les poids reçus à une Tradition ferait naître un faux Maître et une fausse filiation | **Risque de contresens scientifique**, pas contradiction du design actuel | Vérifier les types d'entités et objets dans les APIs et la documentation |
+| **SIM4-F02** | Un adapter LoRA seul ne permet pas toujours de reconstruire un modèle : dépendance à la bonne base B, au tokenizer T_B, à la config et à la version | **Raccord technique critique** | Résoudre graphe des dépendances, revisions, empreintes, licences et compatibilités |
+| **SIM4-F03** | Le base model peut être partagé tandis que deux adaptations A0/A1 restent indépendantes et peuvent être activées successivement | **Identité/attribution/concurrence** | Tester activation d'adapter par invocation, immuabilité de B, isolation des mutants et traçabilité des sorties |
+| **SIM4-F04** | Une action cible peut occuper plusieurs sub-tokens : un seul logit ne constitue pas la probabilité d'une action écrite | **Erreur de protocole de génération** | Scorer les séquences complètes, définir le traitement du délimiteur, des longueurs et des formats |
+| **SIM4-F05** | Comparer directement les probabilités du vieux réseau 11 tokens aux logits Qwen/BPE serait invalide | **Incommensurabilité des sorties et historiques** | Standardiser les évaluations sur le même domaine et documenter les protocoles ; ne pas recycler les scores sans TL |
+| **SIM4-F06** | Le changement de distribution après 400 exemples peut expliquer un changement de comportement même sans Guidage TL | **Risque de fausse causalité** | Séparer effet du corpus, fine-tuning, base préentraînée et effet de l'organisation TL par contrôles appropriés |
+| **SIM4-F07** | L'exemple `chat,jardin,rouge` est absent au début ; sa génération ultérieure peut venir du préentraînement, d'une régularité déjà présente, de l'adaptation ou du hasard du décodage | **Attribution d'acquis non démontrée** | Comparer B, B+A0/B+A1, contextes vus/inédits, sorties contrôlées et historique de données |
+| **SIM4-F08** | Une amélioration dans le domaine cible peut coexister avec un transfert négatif ou une dégradation hors domaine | **Risque empirique non mesuré** | Évaluer données cibles et tests de rétention hors domaine, sans inventer « oubli » ou « gain » |
+| **SIM4-F09** | Checkpoint d'adapter pour inférence ≠ état complet permettant **reprise exacte de l'entraînement** | **Persistance technique**, déjà prévue dans la conception de la Continuité | Conserver/référencer optimizer, scheduler, RNG, étape, itérateur de données, versions et état externe selon usage |
+| **SIM4-F10** | Fusion d'adapter, quantification ou changement de base peut altérer un modèle partagé et toutes les comparaisons | **Cohérence/interopérabilité** | Versionner états, isoler copies, contrôler compatibilité, prévenir ou réconcilier mutations externes |
+| **SIM4-F11** | La provenance, la licence et la configuration exacte du modèle préentraîné n'ont **pas** été fixées dans un artefact téléchargé | **Réserve d'entrée du scénario**, pas défaut de TL | Exiger informations réelles lors d'un essai pratique et ne pas prétendre connaître le checkpoint utilisé |
+| **SIM4-F12** | Les schèmes peuvent être distribués dans B et dans l'effet de A0/A1 ; ni un poids LoRA ni une activation ne les inventorie | **Frontière d'observation scientifique**, déjà reconnue | Accès sélectif aux sondes/états si disponibles, sans convertir les poids en objets TL |
+| **SIM4-F13** | Aucun apprentissage TL, Initiation, Guidage causal, Validation, Maître-relais ou Cascade scientifiquement exécuté n'est établi | **Limite de contrats et preuves**, non simplement « manque d'API » | Exposer les conditions non satisfaites, ne jamais transformer les H1–H6 en réussites |
+| **SIM4-F14** | Une fonction de comparaison, un adapter ou un dépôt d'objets n'est pas une contribution reconnue, un Livre sacré ou une Tradition vivante | **Frontière patrimoine/relations**, correctement conçue | Conserver attribution, décisions, preuves et portée de reconnaissance séparées |
+| **SIM4-F15** | La mémoire utilisée par un adapter LoRA peut être moindre qu'un fine-tuning intégral, mais l'ensemble B/activation/contrôles/stockage a un coût réel | **Performance/efficacité non prouvées** | Instrumenter mémoire, durée, CPU/GPU, données, évaluation, sauvegarde, coût d'intervention ; aucun gain TL proclamé |
+| **SIM4-F16** | Le benchmark `04_generation` n'a **aucun modèle préentraîné Qwen ni transfert LoRA**, et les originaux/checkpoints sont conservés hors des seuls Markdown du dépôt | **Limite de référence/reproduction** | Ne pas baptiser l'ancien benchmark « transfert learning » ; acquérir les originaux et exécuter un protocole distinct pour mesurer |
+
+### 9.1. Ce qui constitue vraiment un problème de conception
+
+**Aucune contradiction générale nouvelle démontrée** entre les trois entités, huit objets et trente relations. Les cinq responsabilités fonctionnelles `Constituer → Consulter → Compléter → Exécuter → Continuité` existent déjà. Les études du Maître, Disciple, Pratique, Tradition et composition couvrent expressément l'indépendance entre identités scientifiques, modèle, ressources, Pratiques et héritage. **Une interface Python qui confondrait B et M0 serait un bug de conception/implémentation de l'interface, pas la preuve d'une équation TL fausse.**
+
+**Risques techniques réellement aggravés par le transfert** : dépendances du modèle source et tokenizer (F02), sélection d'adaptateur actif sur base partagée (F03), adaptation/hypothèses d'évaluation à une autre tokenisation (F04–F05), sources d'acquisition (F07), reprise des états d'optimisation (F09), fusion et versionnement (F10).
+
+**Frontière scientifique toujours sévère** : les contrats structurels ne suffisent pas à produire les transformations désirées (F13), et les autres contrats conditionnels exigent des opérandes et providers réels. L'existence du modèle Qwen et de LoRA ne change rien aux conditions de Maîtrise, Initiation, Guidage, acquis, Communauté, Génération et Tradition.
+
+**Reliquats documentaires** : aucun défaut de contenu normatif nouvellement localisé dans la théorie ou les mathématiques. Les scripts et checkpoints du benchmark sans TL sont référencés mais non inspectables depuis le dépôt ; l'absence de téléchargement effectif de Qwen dans cette étude est **une limitation honnêtement déclarée du scénario**, pas une anomalie de ses modèles publiés.
+
+## 10. Confrontation complète à SIM-001, SIM-002 et SIM-003
+
+### 10.1. Les 13 constats de SIM-001
+
+| Constat | Statut dans SIM-004 | Apport du transfert |
+|---|---|---|
+| **F01** M0/C0 | **Précisé ; non résolu scientifiquement** | B préentraîné ne dispense d'aucune qualification des rôles |
+| **F02** contenu → Pratique | **Confirmé comme raccord technique à tester** | Fonction contrastive, tokenizer et adaptateur doivent être réellement invocables |
+| **F03** contenu dynamique vs registry TL | **Confirmé comme frontière d'architecture** | Charger un nouvel adapter ne doit pas créer une feature TLC-FC normative |
+| **F04** ressources partagées | **Renforcé** | Base B immuable, deux adaptateurs actifs/mutables selon invocation |
+| **F05** résultat informatique vs acquis | **Renforcé** | Sortie générée et réduction de loss ne prouvent aucune transformation TL |
+| **F06** acquisition/Expérience vécue | **Toujours ouvert** | Préentraînement et schèmes du modèle externe ne sont pas d'emblée les acquis de D0 |
+| **F07** validation communautaire | **Toujours ouvert** | Les mesures de génération ne fournissent pas les évaluateurs/poids et conditions requis |
+| **F08** Cohortes/Générations/relais | **Toujours ouvert** | « Version 2 d'adapter » ≠ Génération ; M1 seulement H6 |
+| **F09** sollicitations et orchestration | **Implémentation restante** | Adapter chargé/sollicitation ciblée, interventions et effets à contrôler |
+| **F10** patrimoine et Tradition | **Précisé** | Modèle de base, adapter, Artefact et Tradition ont quatre statuts différents |
+| **F11** persistance/reprise | **Renforcé** | Poids d'adapter seuls insuffisants pour reprise exacte d'entraînement |
+| **F12** portabilité `.tl` | **Toujours ouvert** | Package modèle, reprise S4 et réutilisation scientifique dans S5 ne sont pas équivalents |
+| **F13** robustesse/biais/coûts | **Non démontré** | Coûts LoRA et bénéfices TL ne peuvent être inférés d'une fiche de modèle |
+
+### 10.2. Les 12 constats de SIM-002
+
+| Constat | Statut après SIM-004 | Apport nouveau |
+|---|---|---|
+| **SIM2-F01** observation des schèmes | **Précisé** | Base préentraînée et adaptateurs possèdent des supports représentationnels différents |
+| **SIM2-F02** fausse attribution causale | **Renforcé** | Effet corpus + source préentraînée + adapter + intervention TL, au moins quatre facteurs à séparer |
+| **SIM2-F03** archive du benchmark | **Toujours ouvert dans le dépôt** | Origines historiques 04_generation pareillement conservées séparément |
+| **SIM2-F04** transfert de fonction | **Renforcé** | Tokénisation, base, adapters et protocole sont des dépendances supplémentaires |
+| **SIM2-F05** partage de ressources | **Renforcé** | Base partagée et changement d'adapter actif peuvent fausser les sorties |
+| **SIM2-F06** poids/sondes ≠ schèmes | **Confirmé** | Paramètres LoRA/embeddings/activations ne deviennent pas des unités TL |
+| **SIM2-F07** contrats structurels | **Toujours ouvert scientifiquement** | Aucune opération scientifique TL rendue exécutable par le modèle externe |
+| **SIM2-F08** preuves d'évaluation | **Toujours ouvert** | Perplexité/validité de sortie ne remplacent pas sources d'évaluation et reconnaissance |
+| **SIM2-F09** provenance/temps | **Renforcé** | Histoire du préentraînement externe distincte des événements D0/D1 |
+| **SIM2-F10** artefact/Tradition | **Confirmé comme distinction** | Un adapter peut être utile et portable sans être Tradition |
+| **SIM2-F11** provider/reprise | **Renforcé** | Optimizer/scheduler/RNG et état externe nécessaire après interruption |
+| **SIM2-F12** pas de bénéfice TL mesuré | **Toujours ouvert** | Modèle réel existant mais **aucune** adaptation réellement exécutée |
+
+### 10.3. Les 14 constats de SIM-003
+
+| Constat | Statut après SIM-004 | Différence propre à la génération |
+|---|---|---|
+| **SIM3-F01** clusters ≠ Cohortes | **Préservé** | Clusters d'adapters ou lots de séquences ne deviennent pas Cohortes TL |
+| **SIM3-F02** nombre de groupes prescrit | **Sans équivalent direct** | Ici la cible est une complétion conditionnelle, mais un nombre d'actions imposé reste un choix de protocole |
+| **SIM3-F03** labels de clusters arbitraires | **Sans équivalent direct** | Un ID d'adapter reste technique, pas l'identité scientifique du Disciple |
+| **SIM3-F04** API de modèles hétérogènes | **Renforcé** | Base causal LM, tokenizer BPE, adapters PEFT et scores de réponses diffèrent du `predict` classique |
+| **SIM3-F05** labels d'audit | **Précisé** | Vérification indépendante et sondes ne doivent pas contaminer la Pratique d'entraînement |
+| **SIM3-F06** mesures incompatibles | **Renforcé** | Perplexité, logprobs, complétion valide, loss et mesures TL ne se somment pas librement |
+| **SIM3-F07** dérive source vs effet TL | **Confirmé** | Changement après 400 exemples demeure une cause explicative concurrente |
+| **SIM3-F08** observabilité des organisations | **Précisé** | Effets préexistants dans B et adaptations A0/A1 difficiles à isoler |
+| **SIM3-F09** sonde DBSCAN | **Hors périmètre, non résolu** | SIM-004 ne vérifie pas les originaux DBSCAN et ne prétend pas effacer l'ancienne réserve |
+| **SIM3-F10** originaux séparés | **Confirmé dans le dépôt** | Corpus 04_generation/checkpoints décrits hors des seuls Markdown |
+| **SIM3-F11** concurrence/attribution | **Renforcé** | Partage B, activation d'adapter, fusion et état mutable externe |
+| **SIM3-F12** limites des contrats | **Toujours ouvert scientifiquement** | Conditions TL inchangées même si LoRA est exécutable par PyTorch |
+| **SIM3-F13** patrimoine/Tradition | **Renforcé** | Modèles/poids/adapters ne sont pas Traditions par leur seule origine |
+| **SIM3-F14** coûts et bénéfices | **Toujours non mesuré** | PEFT a des économies techniques possibles, sans résultat de coût TL |
+
+**Aucun des 39 constats historiques n'est déclaré « résolu » par cette simulation documentaire.** Certains ne sont pas directement sollicités, d'autres sont précisés ou renforcés. Rien n'a été réparé scientifiquement ou testé dans tllib au cours de SIM-004.
+
