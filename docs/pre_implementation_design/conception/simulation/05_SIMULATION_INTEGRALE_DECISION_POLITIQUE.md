@@ -182,3 +182,79 @@ Retour ordinaire actualisé avec `γ=0,92` : `−0,20 + 0,92×0,15 + 0,92²×(�
 ### E28 — L'environnement réel ne se laisse pas annuler par un rollback TL [C]
 
 **D :** l'application **simule** une décision `récolter` avant maturité, dont la conséquence est `−2` et la fin de l'épisode. Cette action, si elle est effectivement appliquée à un environnement externe, peut produire un effet irréversible (dans ce benchmark seulement, fin d'épisode). **L :** le runtime n'impose aucun rollback de ressources externes, aucune garantie de sécurité ou de contrôle de l'environnement et aucun « bouton annuler » scientifique universel. **S :** un épisode terminé ne prouve pas réussite/échec du Disciple scientifique ; responsabilité, autorité et prévention des actions dangereuses relèvent des conditions de l'application. **Constat :** dans une décision séquentielle, **l'effet d'action peut modifier les futures observations**, ce qui rend plus important le contrôle avant exécution que dans la classification passive.
+
+
+## 4. Vie collective, patrimoine et continuation
+
+### E29 — D2 arrive avec Dyna-Q ; D3 arrive avec DQN [C,H4]
+
+**D :** complète S5 en proposant D2/D3, et associe à l'un un modèle empirique de transitions/planification, à l'autre un DQN avec replay/réseau cible. **L :** Complément dynamique du système existant, sans nouvelle Constitution ; admissions sous H4, jamais issues de l'instanciation d'algorithmes. **S :** deux nouveaux Disciples potentiels aux moyens différents, non deux nouveaux objets fondamentaux. **Constat :** plusieurs types de politiques et d'états de modèles doivent coexister, sans spécialiser les Disciples par famille.
+
+### E30 — Dyna-Q représente deux sources de connaissance informatique différentes [R,C]
+
+**D :** l'étude historique rapporte que l'action irriguer dans l'état sec/en croissance/marqueur présent a été vue **151 fois** ; après elle, le marqueur de l'état suivant vaut 0 dans **90** occurrences et 1 dans **61**. La dynamique physique « irriguer rend humide » est stable, le marqueur peut varier. **L :** doit distinguer comptes observés et contenu simulé ultérieurement à partir du modèle empirique, et conserver leur état/version. **S :** ces données peuvent soutenir des schèmes représentationnels sur la dynamique, sans prouver une Compétence ou une Expérience vécue du Disciple. **Constat :** un modèle de transitions et une table de valeurs sont deux supports informatiques distincts, **pas deux nouveaux objets TL**.
+
+### E31 — D2 transmet une fonction de planification, pas une Génération [C,H4]
+
+**D :** D2 partage avec D0 une fonction de sélection de transitions du modèle empirique et de mise à jour Q, avec dépendances et provenance des transitions réelles. **L :** peut associer le contenu à une Pratique disponible, mais n'inscrit pas un nouvel opérateur TLC-FC scientifique pour chaque callback ni ne suppose la compatibilité entre table et réseau neuronal. **S :** l'assistance entre Disciples n'implique ni promotion de D2 ni acquisition automatique de D0. **Constat :** fonctionnalité de partage conçue ; adaptation de signature, validation des opérandes et autorité scientifiques restent des raccords d'implémentation.
+
+### E32 — Le modèle empirique de Dyna-Q peut se tromper [C]
+
+**D :** un modèle issu du premier régime peut ne pas connaître les combinaisons marker≠dry ; planifier sur ce modèle avant mise à jour peut propager des valeurs biaisées, même si chaque mise à jour numérique est correcte. **L :** ne transforme pas les transitions simulées en observations du monde ; doit permettre de retrouver quel modèle et quelle population d'observations les ont générées. **S :** erreur de représentation, Guidage éventuellement utile, et réexamen sont possibles, sans diagnostic TL automatique. **Constat :** une **simulation d'environnement** ne garantit ni vérité ni apprentissage scientifique effectif, et son influence sur Q demande une provenance explicite.
+
+### E33 — Désaccord communautaire : politique recommandée et décision scientifique [C,H1,H4]
+
+**D :** D0 veut choisir l'action au plus grand Q ; D1 préfère une exploration epsilon-greedy pour certains travaux ; D3 demande une vérification de sûreté des actions hors distribution ; A_ext fournit les règles de l'environnement. **L :** conserve les avis, droits, sources et objets concernés sans réduire une décision habilitée de C0 à `argmax Q`, ni convertir un vote sans conditions en Validation. **S :** la Communauté candidate peut examiner les propositions sous H1, mais sa décision scientifique n'est pas obtenue par le seul tableau RL. **Constat :** **le mot « décision » désigne deux activités différentes** : sélection d'action par politique informatique et évaluation/régulation par une Communauté TL.
+
+### E34 — Cohorte K0 candidate, et relations simultanées [C,H4]
+
+**D :** regroupe D0/D1/D2/D3 pour discuter des stratégies, avec périodes et participations possiblement chevauchantes. **L :** Cohorte candidate représentée par références à des Disciples, non par les huit états de l'environnement, les trois actions ou les « agents » numériques. `TLC-FC-16-COHORT-001` est `structural_only` ; des réserves subsistent sur le profil mathématique. **S :** K0 n'est pas qualifiée scientifiquement par l'inscription de quatre noms ; Générations ne se déduisent pas des checkpoints. **Constat :** cohabitation des participants, politiques et ressources n'implique pas cohésion de Cohorte.
+
+### E35 — Production de D1 : une fonction et un protocole d'audit [C,H5]
+
+**D :** D1 produit une Pratique candidate combinant sonde marker/dry, comptage de visites, audit de politique hors apprentissage et séparation des transitions simulées/réelles. **L :** références vers fonction, données, versions, auteur, contrôles et résultats ; une reconnaissance habilitée serait nécessaire à la qualification d'Artefact. **S :** sous H5 uniquement, une révision pourrait devenir un Artefact reconnu puis entrer éventuellement dans un corpus/Livre sacré ; **aucune Tradition n'est engendrée** par le seul fichier. **Constat :** Artefact, validation communautaire, livre/corpus et Tradition doivent demeurer des phénomènes distincts.
+
+### E36 — Cadre pratique, activités répétées et rites [C]
+
+**D :** configure environnement synthétique, journal, générateur de transitions, tables, réseau DQN, buffers et sondes ; les contrôles reviennent à chaque checkpoint, certains sont sollicités après une activité. **L :** Cadre pratique organise les moyens de plusieurs Pratiques ; l'Exécution peut être globale, orientée ou ciblée, avec occasions internes documentées ; répétition ≠ rituel scientifique automatiquement effectué. **S :** aucune ritualisation établie ni nouvelle Vertu née du simple rythme des essais. **Constat :** les reprises et déclenchements ne doivent pas appliquer plusieurs fois une action externe ni confondre expérience simulée et activité TL.
+
+### E37 — D1 pourrait devenir autonome sans être Maître [C,H6]
+
+**D :** constate une capacité informatique de D1 à proposer des tests, choisir des politiques et évaluer un système RL ; les preuves de maîtrise et transmission scientifiques restent absentes. **L :** autonomie du travail informatique ≠ statut scientifique ; `34-108` est `structural_only` pour la propagation générationnelle. **S :** D1 demeure candidat Maître-relais ; **sous H6 seulement**, il peut être suivi comme M1, même acteur, rôle supplémentaire. **Constat :** produire de meilleures actions ou savoir faire tourner Dyna-Q n'autorise aucune promotion TL.
+
+### E38 — Filiation, Générations, Cascades et branches [H4,H6]
+
+**D :** un nouveau candidat D4 reçoit sous H6 de M1 des contenus, moyens de sonde, principes ou Pratiques, et peut utiliser un algorithme différent. **L :** distingue filiation scientifique M0→D1/M1→D4, Cohortes, changements de ressource, groupes de politiques et **Génération** selon ses conditions. Le domaine Cascade conserve ses réserves de mathématiques partiellement construites. **S :** branches concurrentes de travaux (approche tabulaire, simulation Dyna, DQN) peuvent coexister ; elles ne sont ni branches reconnues de Tradition ni Cascades validées par défaut. **Constat :** la profondeur d'un arbre de décisions n'est pas la profondeur d'une lignée TL.
+
+### E39 — Concurrence, interruption et effet extérieur indéterminé [C]
+
+**D :** deux participants consultent/modifient un `R_shared` (table Q ou replay partagé) ; une action d'environnement ou une écriture peut avoir eu lieu avant qu'un provider ne signale erreur/délai. **L :** runtime documenté synchrone, providers explicites, garde de concurrence selon propriétés déclarées ; après effet externe possible, `OUTCOME_INDETERMINATE`, aucun rollback/retry aveugle. Le propriétaire de l'environnement doit réconcilier état réel, transition, action et éventuelles récompenses avant une reprise. **S :** ni double décision, ni double Pratique, ni double Compétence, ni succès TL fictifs ne doivent être écrits dans l'histoire. **Constat :** en décision séquentielle l'ordre des effets change les observations futures ; l'idempotence logique d'une requête n'efface pas une récolte déjà effectuée.
+
+### E40 — S5 continue ; un autre S6 peut réutiliser des ressources ou une Tradition accessible [C]
+
+**D :** poursuit S5 avec des variations d'environnement, d'autres travaux ou de nouveaux participants sans recréer les rôles historiques ; peut constituer indépendamment S6 pour un autre problème en réutilisant une politique, des tests ou une Tradition **seulement si elle est effectivement constituée et accessible**. **L :** distingue Complément de S5, nouvelle Exécution, reprise informatique, continuation scientifique du même S5 et réutilisation d'héritage dans S6 ; le format `.tl` n'est pas une norme de sauvegarde prête. **S :** identités/relations réellement établies de S5 conservées ; aucune migration automatique de Maître, Disciples, acquis ou Tradition vers S6. **Constat :** **la sixième simulation future** sur les représentations sera **une étude documentaire indépendante**, pas nécessairement ce système S6 réutilisateur.
+
+## 5. État final de S5 : établi, simulé, conditionnel et absent
+
+| Sujet | État exact à l'issue de l'épreuve |
+|---|---|
+| Mission/Problème | [C] définis ; S5 structurellement constituable/consultable |
+| M0 et C0 | [N] qualifications non démontrées ; H1 pour la suite |
+| D0/D1 | [C] deux Apôtres candidats ; H2 pour les admissions |
+| D2/D3/D4 | [C] candidats ultérieurs ; H4 pour admission si nécessaire |
+| Ressources Q-learning/Expected SARSA/Dyna-Q/DQN | [R] méthodes et résultats documentés **sans TL** ; [H3] ressources propres à S5 supposées exécutables, pas testées ici |
+| Journal fixe 3 200 transitions | [R] collecte historique par politique exploratoire uniforme, non par les Disciples |
+| Visites état–action | [R] 12/24 à t=400, 24/24 à t=550 dans le témoin |
+| Contrastes marker et accord avec politique d'audit | [R] observables historiques sans TL ; **aucun score S5 produit** |
+| Retour `3,66216` | [CALC] calcul ordinaire illustratif à 4 décisions, non valeur Q issue d'un entraînement |
+| Schèmes et Expérience vécue des Disciples | [N] pas d'inventaire ou d'acquisition TL prouvés |
+| Message, Principes, Valeurs, Vertus, Capacités, Compétences, Pratique | [C] représentations/activités à distinguer ; aucun effet scientifique obtenu par la seule simulation |
+| ER et décisions de C0 | [N] opérandes/évaluateurs/seuils manquants, aucune Validation ou régulation TL effective |
+| K0 et activités communautaires | [C] collectif/candidature cohérente ; qualification scientifique non démontrée |
+| Contribution/Artefact de D1 | [C] contenu proposé ; reconnaissance **seulement H5** |
+| M1, filiation, Génération, Cascade | [H6,H4] trajectoires conditionnelles ; aucune promotion/génération validée |
+| Tradition développée | [N] non établie |
+| Suspension/reprise du système | [C] scénario de test ; non exécuté dans tllib |
+| Robustesse, équité, efficacité TL | [N] **aucun gain ou coût TL comparatif mesuré** |
+
+La simulation démontre **la possibilité de mettre à l'épreuve les frontières fonctionnelles du design**, pas la naissance réelle d'un système scientifiquement actif. Aucune prédiction ou politique S5 n'a été calculée ici ; les valeurs [R] viennent uniquement du benchmark historique exécuté **sans TL**.
