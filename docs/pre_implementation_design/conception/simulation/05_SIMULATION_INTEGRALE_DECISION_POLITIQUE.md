@@ -357,3 +357,117 @@ Statuts **vérifiés dans les manifestes** de `tllib-specs/main/handoff/features
 La bibliothèque possède un runtime C++20, des providers/registries explicites et des mécanismes de concurrence/cancellation, **mais aucun provider scientifique par défaut n'est enregistré dans l'infrastructure commune** ; les domaines complets restent à implémenter et tester. Les fonctions `step` et `update` sont des moyens **ordinaires** de l'application, pas des handlers TLC-FC reconnus par leur seul nom.
 
 **Réalité contraignante :** sans H1/H2, S5 ne dispose pas d'une première interaction TL scientifiquement qualifiée démontrée. Même sous ces hypothèses, la reconnaissance d'acquis et les générations ne sont pas obtenues ; la matrice de couverture ci-dessus n'est pas une matrice de tests passés.
+
+## 9. Registre des constats propres à SIM-005
+
+**Chaque constat est qualifié après relecture des décisions de conception et des contrats.** « Risque » ne signifie pas contradiction démontrée ; « opération non exécutable » peut résulter d'un contrat scientifique structurel intentionnel.
+
+| ID | Fait ou risque mis en évidence | Qualification exacte | Vérification ou correction minimale justifiée |
+|---|---|---|---|
+| **SIM5-F01** | Récompense RL, valeur Q et retour actualisé pourraient être confondus avec les **Valeurs** scientifiques TL | **Risque de contresens scientifique** déjà prévenu par les définitions, pas contradiction du design | Typage et restitution séparés des métriques RL et objets TL ; aucune Valeur auto-calculée depuis `reward` |
+| **SIM5-F02** | `argmax Q` ou choix de politique pourrait être confondu avec une décision habilitée de la Communauté C0 | **Frontière entre décision informatique et décision scientifique** | Séparer opérateur d'action/politique et processus communautaire ER ; droits et preuve de décision |
+| **SIM5-F03** | Les quatre modèles ont appris sur **un journal uniforme externe**, pas chacun sur ses propres décisions interactives | **Provenance des trajectoires / défaut de conclusion possible** | Conserver politique comportementale, politique cible, politique évaluée et activité de déploiement distinctes |
+| **SIM5-F04** | Expected SARSA emploie une cible ε-greedy alors que le comportement collecteur est uniforme | **Précision expérimentale nécessaire**, off-policy explicitement documenté | Ne pas annoncer un SARSA ordinaire on-policy ; définir les ports de probabilités/espérance selon la méthode |
+| **SIM5-F05** | Dyna-Q effectue cinq mises à jour à partir de transitions **simulées** pour chaque transition réelle | **Confusion de provenances et de notion de Simulation** | Distinguer modèle empirique, échantillons simulés, traces réelles et activités TL ; ne pas compter des observations inventées |
+| **SIM5-F06** | Même nombre de transitions ≠ même quantité de calculs/optimisations pour tabulaires, Dyna-Q et DQN | **Comparabilité empirique insuffisante** | Mesurer opérations, coût CPU/mémoire/latence/énergie par méthode ; éviter toute « efficience TL » présumée |
+| **SIM5-F07** | À t=400, quatre états contradictoires marker≠dry et 12 couples état–action sont absents | **Limite de couverture causant une interprétation biaisée des sondes** | Distinguer non visité, valeur par défaut, valeur apprise, version de ressource et état interpolé |
+| **SIM5-F08** | Le contraste marker s'effondre après t=400 lorsque les nouveaux états apparaissent **sans TL** | **Fausse causalité possible** | Isoler effets du changement de données, planification Dyna, modèle cible et interventions TL |
+| **SIM5-F09** | Accord avec politique optimale **du simulateur sur huit états** peut être pris pour une politique sûre et efficace en environnement ouvert | **Risque de survalidation** | Tester retours en ligne et robustesse hors régime, sans réutiliser la référence optimale pendant le fit |
+| **SIM5-F10** | Tables Q, activations DQN, replay buffers et écarts de sondes ne dénombrent ni Compétences ni schèmes | **Frontière de représentation scientifique** | Observabilité optionnelle par provider ; ne pas créer de neuvième objet ni de cellule Q « schème » |
+| **SIM5-F11** | Interfaces RL varient : `reset/step/update/plan/act`, état terminal, replay, modèle probabiliste, politique cible | **Raccord technique à réaliser**, pas nouvel opérateur TL | Ports, types et contrats de ressources adaptés aux méthodes, y compris conséquences terminales |
+| **SIM5-F12** | Une action réelle peut modifier l'environnement irréversiblement avant qu'un provider ne retourne une issue | **Risque d'effets externes et de sûreté**, plus critique qu'en lecture passive | Autorité d'action, préconditions, rapprochement après `OUTCOME_INDETERMINATE`, pas de retry ni rollback fictifs |
+| **SIM5-F13** | Une table Q/replay mutable partagée crée des versions incompatibles et de faux auteurs d'apprentissage | **Concurrence/provenance** | Détection/refus des mutations incompatibles, snapshots/versions d'activités et attribution correcte |
+| **SIM5-F14** | Initiation, Guidage et propagation générationnelle restent structurels ; évaluations conditionnelles sans opérandes complets | **Frontière scientifique contractuelle réelle** | Refuser qualification/validation illégitime ; préparer handlers/providers seulement selon contrat |
+| **SIM5-F15** | Une fonction de planification, une Cohorte candidate ou une branche de politique n'est pas une Tradition, ni une filiation reconnue | **Frontière patrimoine/collectif déjà décidée** | Reconnaissance, mémoire et conditions séparées de l'exécution RL |
+| **SIM5-F16** | Deux réalisations expérimentales distinctes sont conservées ; les originaux ne sont pas accessibles depuis le seul dépôt | **Réserve de reproductibilité/documentation**, pas contradiction TL | Ne pas fusionner les deux exécutions ; obtenir l'archive et vérifier empreintes avant reproduction |
+| **SIM5-F17** | La table de l'état sec/en croissance dans l'étude détaillée comporte un **artefact de formatage** près de la ligne `t=550` : `|+|` fusionne avec la ligne `t=800` | **Reliquat éditorial confirmé** dans le benchmark Markdown, pas anomalie scientifique démontrée | Corriger ultérieurement uniquement le formatage après autorisation, sans changer les valeurs ni éditer les contrats |
+| **SIM5-F18** | Aucune confrontation avec un TL scientifiquement exécutable ni évaluation sur plusieurs environnements/graines n'est fournie | **Absence de preuve empirique des bénéfices TL** | Tests contrôlés ultérieurs, avec politique de collecte/évaluation, environnements, budget et incertitudes documentés |
+
+### 9.1. Ce qui est une incohérence réelle, ce qui ne l'est pas
+
+- **Aucune contradiction nouvelle démontrée** entre la théorie des trois entités, les huit objets et le parcours logiciel. Les confusions `reward=Valeur`, `Q=Compétence`, `Dyna simulation=Expérience vécue` sont des **erreurs possibles d'implémentation**, contraires aux distinctions **déjà inscrites** dans le design.
+- **Risques techniques réellement plus forts en Décision :** interfaces hétérogènes de politiques, action terminale, politique comportementale vs cible, planification simulée, version d'un environnement/replay mutable, conséquences externes non annulables (SIM5-F03 à F06, F11 à F13).
+- **Frontières scientifiques persistantes :** aucune admission, maîtrise, Évaluation–Régulation, reconnaissance de Cohorte, Maître-relais, Cascade ou Tradition scientifiquement démontrée (SIM5-F14/F15). Ce ne sont **pas** des « opérations que l'on peut fabriquer » en choisissant une récompense.
+- **Reliquat effectivement localisé :** un défaut de présentation d'une ligne de tableau (SIM5-F17), limité aux documents du benchmark. Il ne justifie ni une correction des chiffres ni une modification des mathématiques et contrats.
+- **Réserves déjà préservées :** profil de Cohorte, certains opérateurs de Génération/Cascade et critères de reconnaissance conditionnels ou structurels. Aucun de ces points n'est devenu soluble grâce au protocole RL.
+
+## 10. Comparaison avec les quatre simulations antérieures
+
+Les statuts décrivent **l'évolution de notre compréhension**, non la résolution d'un défaut par le code. Aucun ancien constat n'est déclaré « résolu » par ce cinquième exercice mental.
+
+### 10.1. SIM-001 : F01 à F13
+
+| Constat | Statut après SIM-005 | Apport de Décision |
+|---|---|---|
+| **F01** | Précisé, ouvert scientifiquement | Maître/Communauté non qualifiés par la présence d'une politique optimale |
+| **F02** | Raccord technique renforcé | Pratique mobilisant fonctions `step/update/plan`, ressources séquentielles |
+| **F03** | Frontière d'architecture confirmée | Nouveaux algorithmes ne créent pas de nouveaux handlers TLC-FC |
+| **F04** | Risque technique renforcé | Tables Q/replay partagés et attribution concurrente |
+| **F05** | Précisé | Retour estimé, action et évolution des poids ≠ acquisition TL |
+| **F06** | Toujours ouvert | Schèmes de dynamique/retour possibles, Compétence non prouvée |
+| **F07** | Toujours ouvert | ER ne se calcule pas depuis reward ni action agreement |
+| **F08** | Toujours ouvert | Cohorte, maître relais, Génération, Cascade conditionnels |
+| **F09** | Raccord d'orchestration confirmé | Sollicitations et événements d'environnement à coordonner |
+| **F10** | Distinction confirmée | Fonction d'audit utile ≠ Artefact reconnu ≠ Tradition |
+| **F11** | Risque technique renforcé | Effet d'action extérieure et reprise non annulables par transaction |
+| **F12** | Toujours ouvert | Reprise S5 différente d'un système S6 réutilisateur |
+| **F13** | Non démontré | Aucun gain TL ni robustesse hors environnement synthétique |
+
+### 10.2. SIM-002 : SIM2-F01 à SIM2-F12
+
+| Constat | Statut après SIM-005 | Apport de Décision |
+|---|---|---|
+| **SIM2-F01** | Précisé | Q-table, modèle Dyna et activations DQN, observabilité partielle |
+| **SIM2-F02** | Renforcé | Régime de données et planification sont causes concurrentes du Guidage |
+| **SIM2-F03** | Toujours ouvert | Archive RL séparée ; rien de rejoué depuis le dépôt |
+| **SIM2-F04** | Renforcé | Fonction de sonde sur vecteur Q, API typées des politiques |
+| **SIM2-F05** | Renforcé | Replay mutable commun et attribution des mises à jour |
+| **SIM2-F06** | Confirmé | Activation, cellule Q et schème ne sont pas équivalents |
+| **SIM2-F07** | Toujours ouvert | Contrats d'Initiation/Guidage/génération structurels |
+| **SIM2-F08** | Toujours ouvert | Pas de sources, poids, seuils ni autorité de validation produits |
+| **SIM2-F09** | Renforcé | Distinguer politique collectrice, étapes simulées et actions déployées |
+| **SIM2-F10** | Toujours ouvert | Corpus de Pratiques ne prouve pas Tradition |
+| **SIM2-F11** | Renforcé | Décision réelle ne se rollback pas toujours |
+| **SIM2-F12** | Toujours ouvert | Aucune expérimentation TL comparative |
+
+### 10.3. SIM-003 : SIM3-F01 à SIM3-F14
+
+| Constat | Statut après SIM-005 | Apport de Décision |
+|---|---|---|
+| **SIM3-F01** | Distinction confirmée | Groupes de politiques et agents RL ≠ Cohortes |
+| **SIM3-F02** | Propre au clustering, ouvert | Choisir γ/ε en RL est aussi un choix de méthode, pas une découverte scientifique |
+| **SIM3-F03** | Distinction d'identité confirmée | ID de politique/état ≠ identité de Disciple |
+| **SIM3-F04** | Renforcé | Pas de signature unique `predict` ; `act/step/plan` selon ressources |
+| **SIM3-F05** | Renforcé | Politique optimale d'audit ne doit pas alimenter le fit |
+| **SIM3-F06** | Renforcé | Q, reward, action agreement et métriques TL non commensurables |
+| **SIM3-F07** | Confirmé | marker change sans TL ; fausse causalité possible |
+| **SIM3-F08** | Précisé | Plusieurs contenus coexistent dans tables et modèles de transition |
+| **SIM3-F09** | Hors périmètre, non résolu | Les sondes DBSCAN des sources précédentes ne sont pas réexaminées |
+| **SIM3-F10** | Confirmé dans le dépôt | Originaux RL distincts, inventoriés mais séparés |
+| **SIM3-F11** | Renforcé | R_shared et replay mutable |
+| **SIM3-F12** | Toujours ouvert scientifiquement | Handoffs structurels inchangés |
+| **SIM3-F13** | Distinction confirmée | Politique, Artefact et Tradition séparés |
+| **SIM3-F14** | Non mesuré | Coût de planification Dyna plus élevé non quantifié ici |
+
+### 10.4. SIM-004 : SIM4-F01 à SIM4-F16
+
+| Constat | Statut après SIM-005 | Apport de Décision |
+|---|---|---|
+| **SIM4-F01** | Distinction confirmée | Politique optimale ou DQN n'est pas Maître scientifique |
+| **SIM4-F02** | Spécifique au transfert, non résolu | Équivalent de dépendances explicites : politique, environnement, transitions, versions |
+| **SIM4-F03** | Renforcé | Ressources partagées, politique active, identité et attribution |
+| **SIM4-F04** | Spécifique à la tokenisation | Aucune équivalence aux tokens ici ; nécessité de ports adaptés |
+| **SIM4-F05** | Confirmé dans son principe | Scores/critères propres aux méthodes non directement comparables |
+| **SIM4-F06** | Renforcé | Données sous autre politique vs Guidage TL : causalité à isoler |
+| **SIM4-F07** | Précisé | Un état non observé puis connu n'est pas automatiquement une découverte de Disciple |
+| **SIM4-F08** | Toujours à tester | Politique correcte en huit états ne garantit pas généralisation |
+| **SIM4-F09** | Renforcé | Reprendre DQN/replay/optimizer ≠ recharger poids pour simple inference |
+| **SIM4-F10** | Renforcé | Concurrence et mutation d'état de modèle empirique ou Q-table |
+| **SIM4-F11** | Spécifique au modèle préentraîné | Ici provenance du journal de collecte et simulateur à fixer |
+| **SIM4-F12** | Confirmé | Contenus distribués sans identification exhaustive |
+| **SIM4-F13** | Toujours ouvert scientifiquement | Opérations TL essentielles non exécutées |
+| **SIM4-F14** | Distinction confirmée | Fonction/Artefact/Tradition non interchangeables |
+| **SIM4-F15** | Non mesuré | Même journal mais coût Dyna/DQN différent |
+| **SIM4-F16** | Référence distincte, même réserve | Benchmark RL sans TL, deux réalisations non à fusionner |
+
+**Bilan de comparaison :** 13 + 12 + 14 + 16 = **55 constats antérieurs** confrontés à SIM-005, **sans en déclarer artificiellement aucun résolu**. Les nouveaux constats SIM5-F01…F18 appartiennent au registre évolutif de conception ; seuls les points réellement confirmés comme manques de design logiciel devront en justifier une modification.
