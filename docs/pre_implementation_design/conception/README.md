@@ -2,6 +2,10 @@
 
 **Statut :** préparation de l'implémentation, non normative. Les manuscrits scientifiques, les mathématiques, les spécifications et les handoffs de `tllib-specs/main` conservent leur autorité.
 
+## Stratégie de livraison de tllib — alpha, bêta et stable
+
+[Périmètre de l'alpha, trajectoire bêta et version stable](PERIMETRE_ALPHA_BETA_STABLE_TLLIB.md) — orientation produit du 3 décembre 2026 : pas de MVP séparé, cœur scientifique et parcours intégrés à préserver, fondations architecturales durables, couverture initiale classification/régression, reports admissibles, preuves expérimentales et critères de qualification. Ne modifie ni les contrats scientifiques ni l'exigence de couverture intégrale de la V1 stable.
+
 ## Entités fondamentales
 
 [Disciple, Maître et Communauté — études dans `entities/`](entities/README.md). Les trois entités disposent de documents de conception consolidés.
