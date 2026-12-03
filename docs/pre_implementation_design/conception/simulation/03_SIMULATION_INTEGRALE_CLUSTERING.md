@@ -344,3 +344,131 @@ Les checkpoints 80, 400, 800, 3 200 ne sont ni des phases TL ni quatre générat
 **Autres objets d'étude :** Cadre pratique comme contexte partagé de plusieurs Pratiques (E35) ; Artefacts/Livre sacré (E33–E34) ; rites/ritualisation (E35) ; Cohortes (E31) ; Générations et Cascade (E37–E38) ; branches et Tradition (E38) ; composition numérique et interopérabilité hétérogène (E11–E16, E20–E22) ; faible coût et robustesse **à mesurer** ; concurrence/reprise (E30/E39) ; réutilisation dans un autre système (E40).
 
 **Non démontrés :** équité, robustesse supérieure, économie de ressources ou gain de généralisation. Un MiniBatch incrémental peut être moins coûteux qu'un refit complet dans certains contextes, mais les coûts comparatifs réels de S3, du Guidage et des examens TL n'ont pas été mesurés. Un résultat « deux groupes » ne certifie aucune qualité de regroupement applicable en dehors du protocole.
+
+
+## 8. Contrats TLC-FC vérifiés : limites d'exécution du scénario
+
+**Les statuts ci-dessous concernent les handoffs de `tllib-specs/main`, non des fonctionnalités actuellement exécutées et testées par `tllib`.**
+
+| Contrat | Exécution annoncée | Ce qu'il autorise ou interdit dans S3 |
+|---|---|---|
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-034` | `structural_only` | Signature d'Initiation ; aucune procédure initiatique ou transformation inventée |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-053` | `structural_only` | Famille de Guidage conservée, pas de fonction `Φθ` choisie automatiquement à partir de Z |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-061` | `structural_only` | Composition et noyau de feedback conservés ; pas de calcul causal reconstruit librement |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-091` | `conditionally_executable` | Matrice de Validation si évaluateurs, pondérations, évaluations, reconnaissance et lambda réellement fournis |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-098` | `conditionally_executable` | Validation finale uniquement selon les deux seuils simultanés applicables ; aucune valeur choisie ici |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-108` | `structural_only` | Lien entre Autonomisation et propagation générationnelle ; pas de génération produite |
+| `TLC-FC-18-EVALUATION-011` | `conditionally_executable` | Ensemble de pairs admissibles non vide requis ; pas de moyenne inventée sur ensemble vide |
+| `TLC-FC-18-EVALUATION-013` | `conditionally_executable` | Quatre sources et contraintes effectives ; pas de normalisation ou source communautaire inventée |
+| `TLC-FC-19-REGULATION-005` | `conditionally_executable` | Correction calculée seulement avec opérandes/providers requis ; **ne mute pas** l'état par elle-même |
+| `TLC-FC-16-COHORT-001` | `structural_only` | Profil de Cohorte à douze coordonnées conservé ; ambiguïtés théoriques non résolues par le code |
+| `TLC-FC-25-CULTURE-007` | `conditionally_executable` | Fidélité culturelle conditionnée à quatre catégories de preuves externes, non ARI ou proximité des centres |
+
+**Frontière réelle :** ces contrats montrent qu'une **partie importante des transitions** du scénario ne peut pas être exécutée scientifiquement sur la seule base des ressources présentes. Des contrats conditionnels ne sont pas « exécutés » tant que leur handler conforme, leurs opérandes et éventuellement leurs providers ne sont pas effectivement disponibles. Des fonctions K-Means/GMM/DBSCAN ordinaires ne constituent pas leur implémentation TL cachée.
+
+## 9. Constats propres à SIM-003 : problèmes, reliquats et risques documentés
+
+| ID | Observation vérifiable issue de cette simulation | Nature, pas d'amalgame | Correction ou test minimal à prévoir |
+|---|---|---|---|
+| **SIM3-F01** | Un **cluster de données** pourrait être pris à tort pour une Cohorte TL, une sous-communauté ou une branche | **Risque de confusion scientifique majeur**, pas contradiction prouvée des études | Tests de rôles/identités : cluster ≠ Disciple ≠ Cohorte ≠ Communauté ; source théorique du clustering relationnel distincte |
+| **SIM3-F02** | K-Means/GMM reçoivent `k=2` ; un rapport « deux groupes découverts sans hypothèse » serait faux | **Risque de présentation/observabilité** du travail IA | Consulter paramétrage, méthodes, données et résultats séparément ; ne pas qualifier un algorithme de découvreur universel |
+| **SIM3-F03** | Permuter les labels de clusters ou changer une frontière ne correspond pas à une transformation scientifique ni à une Génération | **Identité technique des regroupements** | Historiser centres, versions, affectations et éventuelle correspondance des résultats sans transformer labels en IDs TL |
+| **SIM3-F04** | K-Means, MiniBatch, GMM, DBSCAN n'ont pas les mêmes entrées/sorties et méthodes d'inférence | **Raccord technique non trivial**, élargissement de F02/F03 | Interopérabilité par ports/ressources compatibles, sans `predict` artificiel ni nouvel opérateur scientifique par méthode |
+| **SIM3-F05** | `ARI` calculé avec labels cachés reste un **audit externe**, dont une réutilisation dans la sélection/entraînement peut introduire une fuite d'information | **Frontière des données et risque méthodologique**, aucune fuite prouvée du benchmark original | Préserver séparation ajustement/audit, provenance des labels, accès et usage permis |
+| **SIM3-F06** | Inertie, ARI, variance, densité, part de bruit, écart de centres et métriques TL ont des significations et dimensions différentes | **Incompatibilité d'agrégation automatique** | Exposer les mesures séparées et n'utiliser que les opérateurs scientifiques dont les conditions sont remplies |
+| **SIM3-F07** | La corrélation Z/X s'effondre naturellement, même **sans TL**, donc un bénéfice imputé à M0 serait non démontré | **Causalité expérimentale**, similaire à SIM2-F02 | Comparaison de trajectoires avec/sans TL et facteurs confondants, seulement quand exécution TL admissible |
+| **SIM3-F08** | Même `k=2` constant, centres, responsabilités, covariances, voisins et états de bruit évoluent fortement ; ce ne sont pas des comptages de schèmes | **Observabilité des supports internes**, similaire à SIM2-F01/F06 | Accès optionnel aux structures natives et sondes ; ne pas imposer « un cluster = un schème » |
+| **SIM3-F09** | Deux passages du benchmark DBSCAN semblent citer des compteurs de voisinage différents (5→327 versus `probe_center_core_count=0`) dont la correspondance n'est pas expliquée dans les Markdown | **Réserve de traçabilité du benchmark**, contradiction **non** démontrée | Inspecter l'identité des sondes, le code/JSON originaux et les colonnes avant de qualifier une anomalie ; ne corriger aucun chiffre arbitrairement |
+| **SIM3-F10** | Le benchmark existe en Markdown et empreintes, mais pas ses fichiers de données/états originaux dans le dépôt consulté | **Limite de reproduction** de l'expérience sans TL | Obtenir l'archive conservée et vérifier les SHA-256 avant tout rerun ou audit de l'écart SIM3-F09 |
+| **SIM3-F11** | D0/D1 peuvent utiliser/modifier la même ressource ; le changement d'un centre ne prouve pas un acquis des deux | **Cohérence, concurrence, provenance**, déjà conçues | Tests de versions, accès, annulation, effets externes, refus de doubles effets et rattachement exact aux activités |
+| **SIM3-F12** | Initialisations/admissions, Guidage, validations et relais ne sont pas établis avec les opérandes et contrats disponibles | **Limite scientifique contractuelle**, pas simple API manquante | Exposer « non exécutable/non qualifié », poursuivre les examens conditionnels sans fabriquer de réussite |
+| **SIM3-F13** | Artefact de sonde, corpus et branches de travaux ne suffisent pas à établir une Tradition vivante | **Frontière patrimoine/science**, déjà prévue au design | Traçabilité de reconnaissance, mémoire, filiation et preuve scientifique séparée de la sauvegarde |
+| **SIM3-F14** | Un MiniBatch ou la réutilisation de sondes peut paraître économiser du calcul mais aucun coût TL global n'a été mesuré | **Validation empirique manquante**, pas gain démontré | Mesurer CPU, mémoire, volume de données, coût des vérifications/Guidages, et robustesse sur protocole contrôlé |
+
+### 9.1. Qu'est-ce qui est réellement nouveau ?
+
+Les constats **F01, F02, F03, F04, F05, F06, F08 et F09** sont les plus spécifiques au clustering : groupes de données versus groupes d'acteurs ; nombre de groupes fixé ; identités arbitraires ; API DBSCAN ; étiquettes cachées d'audit ; métriques non commensurables ; coexistence d'organisations ; compteurs de sondes à relier précisément. Ils sont **des risques ou besoins de vérification**, **pas huit contradictions scientifiques démontrées**.
+
+**F09 est le seul reliquat directement localisable dans deux passages documentaires du benchmark** et mérite une vérification des originaux. Il peut parfaitement s'agir de **deux sondes distinctes** ; on ne peut ni affirmer une contradiction, ni conclure à une erreur scientifique sans cette vérification.
+
+**F04 et F06** testent vraiment la généralité de tllib : il ne serait pas acceptable d'implémenter une interface pensée uniquement pour la classification supervisée puis de considérer DBSCAN non conforme parce qu'il n'a pas de `predict` standard ; pas davantage acceptable d'inventer un méta-score TL en additionnant ARI, inertie et bruit.
+
+### 9.2. Incohérences scientifiques et frontières non résolues
+
+**Aucune contradiction générale nouvelle n'est démontrée** entre les trois entités, huit objets, relations et cinq responsabilités de fonctionnement. **Cela ne démontre pas la complétude exécutable** de ces mécanismes.
+
+Les réserves **déjà connues**, non modifiées ici, comprennent : le profil de Cohorte (`TLC-FC-16-COHORT-001`) et ses ambiguïtés de domaine/dimension, les conditions de reconnaissance de Génération, et les opérateurs non entièrement construits de Cascade. Elles ne peuvent pas être « réparées » dans une simulation de clustering. Les contrats structurels de l'Initiation, du Guidage et du relais générationnel empêchent de revendiquer les effets correspondants ; les préconditions d'Évaluation–Régulation empêchent les quorums et métriques inventés.
+
+Un système informatique qui sait représenter Maître, Disciple et Communauté mais ne peut encore réaliser les opérations nécessaires ne constitue **pas** une réussite scientifique TL. Les hypothèses H1–H6 sont donc **explicitement exclues** des éléments prouvés par SIM-003.
+
+## 10. Comparaison : SIM-001 et SIM-002
+
+### 10.1. Les treize constats de SIM-001, revus un à un
+
+| SIM-001 | Résultat après SIM-003 | Confrontation particulière au clustering |
+|---|---|---|
+| **F01** constitution/qualification M0,C0 | **Précisé ; ouvert scientifiquement** | Deux Apôtres candidats sont configurables, mais M0/C0 ne sont pas qualifiés par les centres ni les données |
+| **F02** intervention→Pratique | **Confirmé comme raccord technique à tester** | Sonde Z, refit, EM et voisinages requièrent opérations concrètes hétérogènes |
+| **F03** fonctions dynamiques/registre TLC-FC | **Confirmé comme frontière d'architecture** | Les différents algorithmes restent des ressources, pas de nouveaux handlers normatifs |
+| **F04** modèle partagé | **Confirmé comme risque technique** | Deux participants peuvent accéder à des centres mutables, sans fusion des acquisitions |
+| **F05** résultat numérique→effet TL | **Précisé : confusion supplémentaire** | Deux groupes/ARI=1 ne permettent pas davantage qu'une bonne accuracy de conclure à une transformation |
+| **F06** acquisition Compétences/Expérience | **Toujours ouvert** | Centres, covariances et états de densité ne dénombrent pas les schèmes |
+| **F07** Validation communautaire | **Toujours ouvert** | Absence d'étiquettes d'apprentissage ne dispense pas de sources/pondérations/autorités TL |
+| **F08** Cohortes/générations/relais | **Précisé ; non résolu** | Cluster de points n'est jamais une Cohorte ni une filiation |
+| **F09** sollicitations et orchestration | **Confirmé comme implémentation restante** | Refit, incrémental et densité doivent coexister sans ordonnanceur scientifique inventé |
+| **F10** patrimoine/Tradition | **Toujours ouvert** | Fonction de sonde et réemploi ne sont pas canonisation ni Tradition développée |
+| **F11** cohérence et reprise | **Confirmé comme exigence technique** | Refit sur une ressource commune et reprise après provider ambigu |
+| **F12** portabilité `.tl` | **Toujours ouvert** | Continuer S3 ≠ constituer S4 depuis une ressource ou une Tradition réutilisable |
+| **F13** économie/robustesse/équité | **Non démontré** | Pas de mesure TL ; le benchmark sans TL ne peut fournir un bénéfice TL |
+
+### 10.2. Les douze constats de SIM-002, revus un à un
+
+| SIM-002 | Résultat après SIM-003 | Nouvel éclairage |
+|---|---|---|
+| **SIM2-F01** observabilité des schèmes | **Précisé** | Structures de centres/distributions/densité ; aucune observation exhaustive |
+| **SIM2-F02** attribution causale après changement | **Confirmé comme risque méthodologique** | Corrélation Z/X décroît fortement **sans TL** |
+| **SIM2-F03** archive brute absente du dépôt | **Confirmé dans ce périmètre** | Originaux de clustering décrits, mais non déposés sur cette branche |
+| **SIM2-F04** transmission de fonction | **Précisé** | API par famille : distance, responsabilités probabilistes, voisinages DBSCAN |
+| **SIM2-F05** ressource partagée | **Toujours à tester** | État de centres partagé et versions concurrentes |
+| **SIM2-F06** poids/sondes ≠ schèmes | **Précisé** | Centroïdes, covariances, points centraux ne sont pas des unités de schèmes |
+| **SIM2-F07** signatures structurelles | **Toujours ouvert scientifiquement** | Initiation/Guidage/relai non devenus exécutables grâce au clustering |
+| **SIM2-F08** évaluations sources/poids | **Toujours ouvert** | Aucun ARI, silhouette ou accord de participants ne fournit les opérandes TL manquants |
+| **SIM2-F09** provenance et temporalité | **Renforcé** | Fit sans labels mais audit avec labels ; préfixes vs apprentissage par lots |
+| **SIM2-F10** patrimoine/branche/Tradition | **Toujours ouvert** | Clusters, fonctions de sondes et branches de travaux ne sont pas une Tradition |
+| **SIM2-F11** provider et reprise | **Toujours à tester** | Reprise sur état externe incertain : `OUTCOME_INDETERMINATE` |
+| **SIM2-F12** pas de bénéfice TL mesuré | **Toujours ouvert** | Aucun protocole TL comparatif réalisé |
+
+**Aucun constat historique n'est déclaré « résolu » par la simulation documentaire seule.** Les documents fonctionnels de Constitution, Consultation, Complément, Exécution et Continuité restent consolidés ; leur non-implémentation n'est pas une absence de décision conceptuelle.
+
+## 11. Épreuves d'implémentation ciblées à préparer
+
+| Priorité | Essai technique ou scientifique futur | Erreur à empêcher |
+|---|---|---|
+| **P1** | Constituer S3 avec 2 Apôtres candidats, M0/C0 non présumés qualifiés ; consulter l'état | Attribuer maîtrise/Compétence parce qu'un algorithme retourne deux clusters |
+| **P1** | Brancher K-Means, MiniBatch, GMM, DBSCAN aux Pratiques via données natives et ports explicites | Exiger `predict` standard ou JSON obligatoire pour tout modèle |
+| **P1** | Conserver k, graines, transformations de variables, méthodes, labels audit et moment des observations | Appeler « découverte libre » une valeur k fournie ; laisser les labels d'audit contaminer le fit |
+| **P1** | Exposer sondes, états et références avec versions, sans inventer des schèmes identifiables partout | Réduire une Expérience vécue à `cluster_count` ou une covariance |
+| **P1** | Vérifier que les identités des clusters statistiques sont indépendantes de M0/D0/C0/K0 | Créer des Cohortes par regroupement des lignes du dataset |
+| **P1** | Tester partage et mutation concurrente de `R_shared` puis échec post-effet du provider | Mauvaise version lue, double modification, faux acquis ou faux rollback |
+| **P2** | Tester Évaluation–Régulation avec pairs absents et sources non comparables | Produire une moyenne de sources vides ou additionner ARI/inertie/bruit sans contrat |
+| **P2** | Rechercher l'origine de la différence des deux compteurs de sondes DBSCAN | Affirmer une contradiction non prouvée ; reproduire un chiffre sans ses identifiants |
+| **P2** | Examiner filiation et continuation sous qualifications explicitement valides, Cohorte K0 seulement candidate | Confondre deuxième lot, nouvelle variante de cluster et Génération scientifique |
+| **P3** | Lorsque le système TL scientifiquement exécutable existe, mesurer avec/sans TL sur mêmes données et audit préservé | Annoncer gain de robustesse, de coût ou de généralisation depuis le benchmark historique |
+
+Ce sont des **tests candidats**, non des tests exécutés par la présente étude. Les modifications de `tllib` doivent suivre les conventions et contrats vérifiés avant d'être entreprises.
+
+## 12. Verdict sans complaisance
+
+1. **Ce qui tient :** le design distingue correctement système TL, participants, ressources, Pratiques, objets, relations et environnements ; les cinq responsabilités du parcours sont déjà consolidées. Il peut accueillir conceptuellement des algorithmes non supervisés différents sans en faire de nouvelles entités ou objets.
+2. **Ce qui ne tient pas si on le simplifie :** une interface universelle exigeant des labels de classe, `predict`, un nombre de clusters « découvert », ou assimilant les groupes statistiques à des Cohortes ferait échouer un système pourtant compatible avec le design. Ce serait **un défaut d'implémentation**, pas une nouvelle définition de TL.
+3. **Ce qui n'est pas démontré scientifiquement :** Maître initial, admissions, Guidage causal, acquisition de Compétences, reconnaissance d'une Cohorte, validation collective, Maître-relais, Génération, Cascade pleinement opérée et développement d'une Tradition ; les contrats structurels et preuves absentes interdisent d'annoncer ces résultats.
+4. **Ce qui est factuellement fragile dans les sources préparatoires :** l'identification des sondes DBSCAN dans deux résumés numériques (SIM3-F09). C'est un **reliquat de traçabilité à élucider**, non une contradiction admise ni une justification pour corriger la théorie.
+5. **Ce que l'expérience historique prouve réellement :** quatre méthodes classiques peuvent produire des organisations différentes sur des observations non étiquetées avec un indice parasite évolutif. **Elle ne mesure ni efficacité, ni supériorité, ni même exécution de Tradition Learning**.
+
+**Conclusion opérationnelle :** SIM-003 montre que la réutilisation d'algorithmes ordinaires est compatible avec la conception TL, mais que l'absence d'étiquettes oblige à soigner davantage les interfaces, la signification des évaluations et l'identité des regroupements. Le défi prioritaire est de rendre ces interactions effectivement exécutables sans fabriquer de science : **ressources/provenance → Pratique → résultat classique → observations → décision scientifique sous contrat → éventuelle transformation reconnue**.
+
+Une exécution réussie de K-Means, MiniBatch, GMM ou DBSCAN ne remplace **aucune** de ces transitions scientifiques. L'examen conserve sa portée de **simulation mentale documentaire**, sans prétendre avoir fait fonctionner tllib ni démontré l'apparition d'une Tradition.
+
+### Conservation et progression
+
+SIM-003 est conservée à côté de SIM-001 et SIM-002 ; ses 14 constats `SIM3-F01` à `SIM3-F14` s'ajoutent au registre d'évolution, sans réécriture des études précédentes. Aucun manuscrit, contrat normatif, handoff, fichier de code ni test de tllib n'est modifié.
