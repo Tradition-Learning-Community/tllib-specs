@@ -203,3 +203,80 @@ Deux codes **illustratifs, hors benchmark**, sont `u=(1,0)` et `v=(0,1)` ; leur 
 
 **D :** D0 propose de comparer des sous-espaces avec sondes communes ; D1 répond qu'une reconstruction utile peut tolérer des différences de sensibilité. **L :** conserve deux positions distinctes, sans imposer les sept phases au même moment ni un choix de représentation universel. **S :** réception, désaccord, Pratiques candidates ; aucune Valeur ou Vertu acquise automatiquement. **Constat :** divergence de jugement scientifique possible, sans que la Communauté soit déjà qualifiée pour arbitrer.
 
+
+
+## 4. Événements E29–E40 : transmission, collectifs et continuité
+
+### E29 — Une fonction transmise doit transporter son espace de référence [C,H2]
+
+**D :** D0 propose à D1 une fonction de comparaison de deux images par distance dans l'espace PCA, avec encodeur ajusté, moyenne, composantes, types/buffers et révision ; D1 veut comparer à son propre code latent AE. **L :** le design de Pratique et de composition IC-04/IC-06 permet des références à ces moyens, mais l'application doit **fournir une adaptation explicite** si elle veut une comparaison entre espaces ; une conversion « 4D vers 4D » automatique serait erronée. **S :** transmission d'un outil possible, aucune identité de schèmes ni nouvelle Compétence reconnue. **Constat :** **le moyen transmis dépend de sa base, de sa version et du prétraitement** ; copier seulement quatre nombres détruit la possibilité d'interpréter le résultat.
+
+### E30 — D2 entre avec IncrementalPCA [C,H4]
+
+**D :** ajoute D2 et une ressource IncrementalPCA utilisant des lots de 40 ; elle peut évoluer sans réajuster tout le corpus. **L :** Complément de S6, admission scientifique sous H4, pas nouvelle Constitution ; garde méthode de mise à jour et versions. **S :** D2 suit un parcours différent de D0, éventuellement proche en géométrie finale, sans partager ses schèmes ou Expérience vécue. **Constat :** proximité des représentations finales ne prouve pas égalité des histoires d'apprentissage ou des coûts.
+
+### E31 — D3 entre avec NMF, D4 avec le contrastif [C,H4]
+
+**D :** associe NMF à D3, encodeur contrastif à D4, avec conditions de données non négatives et fonction d'augmentation qui varie le marqueur. **L :** distingue ressources, Pratiques, contraintes d'entrée, objectifs et leur provenance ; aucune découverte automatique de nouveaux opérateurs TLC-FC ou de qualifications de rôle. **S :** D3/D4 sont scientifiquement admis seulement sous H4 ; cinq méthodes sont désormais **disponibles comme moyens**, pas cinq Disciples forcément mûrs. **Constat :** une même Mission peut mobiliser des modèles de projection, reconstruction et contraste aux critères incompatibles.
+
+### E32 — Un usage en aval est demandé, mais pas supposé réussir [C]
+
+**D :** veut utiliser les codes issus des cinq méthodes pour rechercher des images proches ou entraîner plus tard un classificateur. Ce sont **des travaux nouveaux** dont les données et critères doivent être définis, sans réinjecter les étiquettes cachées dans le fit de représentation. **L :** le Complément rend possible un nouveau travail et de nouvelles Pratiques sans reconstituer S6, mais ne déduit pas de l'orientation contrast une accuracy de classification. **S :** aucune Compétence de classification, généralisation ou reconnaissance d'objet n'est démontrée ; plusieurs usages peuvent coexister. **Constat :** **utilité aval ≠ optimisation de représentation ≠ acquisition TL**. Les résultats de SIM-002 ne sont pas des prédictions de ces encodeurs.
+
+### E33 — Ressource partagée mutable et consultation concurrente [C]
+
+**D :** D0 recalcule des composantes PCA pendant que D2 consulte un espace référencé comme « représentation du checkpoint courant » ; D1 veut figer une projection pour comparer ses sondes. **L :** R-04/R-05 exigent cohérence locale et prévention/détection des modifications incompatibles ; une référence vers une composante doit conduire à la **bonne version**, pas seulement à un tableau 4×49 de même forme. **S :** mise à jour de ressources ≠ acquisition commune, et un résultat mixant deux bases est scientifiquement ininterprétable. **Constat :** risque d'erreur silencieuse important même lorsque types/dimensions des tableaux sont compatibles.
+
+### E34 — La Communauté reçoit des recommandations contradictoires [C,H1,H4]
+
+**D :** D0 recommande PCA pour la reconstruction selon les MSE du témoin ; D1 propose l'AE pour un usage dont la reconstruction n'est qu'un aspect ; D4 propose les invariances contrastives au marqueur. **L :** stocke les évaluations et leur périmètre, sans voter une métrique universelle ni sommer MSE et contrastes ; `18-011/013` et `34-091/098` demandent les sources, pondérations et préconditions effectives. **S :** C0 peut examiner les divergences sous H1, mais aucune décision TL qualifiée n'est atteinte par le tableau historique. **Constat :** un choix de modèle pour un objectif informatique n'équivaut pas à une Validation communautaire ou à une transformation du Disciple.
+
+### E35 — Cohorte K0 candidate, et relations non synchronisées [C,H4]
+
+**D :** rassemble D0–D4 sur un travail partagé, avec arrivées tardives et plusieurs Pratiques simultanées. **L :** représente un collectif de Disciples candidats, mais le contrat `16-001 structural_only` ne donne pas une cohésion scientifiquement reconnue par simple appartenance ; l'espace latent n'est pas une Cohorte. **S :** K0 candidate, parcours et relations chevauchants, générations non imposées par le checkpoint ou le numéro de couche. **Constat :** cinq modèles, quatre dimensions et cinq participants ne constituent ni quatre Cohortes ni cinq Générations.
+
+### E36 — Contribution et éventuel Artefact reconnu [C,H5]
+
+**D :** D1 propose une Pratique de sonde intermodèles avec notice des limites : provenance des données, modèles/états, bases, signes et prétraitements, changements de géométrie, contrôles en aval. **L :** peut référencer fonction et contenu réels, auteur, dépendances, versions et décision si une autorité scientifique valide existe ; H5 seul permet d'explorer un Artefact reconnu puis un corpus/Livre sacré pertinent. **S :** dans les faits de l'étude, contribution candidate seulement ; une fonction utile n'est ni Compétence reconnue ni Tradition. **Constat :** le référentiel d'Artefacts peut conserver les moyens sans que leur simple présence prouve l'héritage scientifique.
+
+### E37 — Cadre pratique, mémoire, rites et ritualisation [C]
+
+**D :** organise un environnement partagé de tableaux d'images, fonctions de projection, encodeurs, sondes, tests et checkpoints ; certaines sondes sont répétées ou sollicitées en conséquence d'une activité. **L :** distingue environnement/Cadre pratique, définition de Pratique, réalisation, observations d'audit, mémoire scientifique éventuelle, et sollicitations déjà prévues dans la conception. Ne déduit pas un rite TL d'un `fit_transform` répété ou d'un scheduler Python. **S :** occurrences de Pratique possibles, intégration/ritualisation scientifique non prouvées. **Constat :** sauvegarder toutes les projections n'est pas constituer une Mémoire TL ni une pratique rituelle.
+
+### E38 — Maître-relais, Génération et Cascade, uniquement sous H6 [H4,H5,H6]
+
+**D :** D1 développe éventuellement une capacité de transmission sur les représentations et propose à un candidat D5 un contenu et des moyens (sonde, procédure, encodeur), mais sans preuve de toutes les conditions de maîtrise. **L :** sous H6 uniquement, même identité D1 avec rôle supplémentaire M1 ; sous H4 admission de D5 ; filiation hypothétique M0→D1/M1→D5 ; reconnaissance de Génération et Cascade demeure distincte des versions de modèle et dépend de contrats parfois structurels ou non pleinement construits. **S :** branches de travaux PCA/AE/contrastif possibles, **aucune Branche de Tradition ni Génération qualifiée démontrée**. **Constat :** transmettre un embedding, les poids d'un encodeur ou une fonction n'est pas transmettre automatiquement une Tradition vivante.
+
+### E39 — Interruption d'un provider et reprise de représentation partielle [C]
+
+**D :** pendant l'ajustement d'un autoencodeur externe, le provider signale une erreur après une possible mutation d'optimizer ou écriture de checkpoint ; une autre activité tente de réutiliser le dernier code latent. **L :** runtime C++20 avec providers explicites, concurrence déclarée, cancellation et `OUTCOME_INDETERMINATE` lorsqu'un effet externe est possible ; ne promet pas rollback ou reprise exacte sans données nécessaires. Le développeur doit réconcilier version des poids, optimizer, RNG, entrées et états conservés. **S :** aucun acquis TL ni double transformation inféré de l'appel ambigu. **Constat :** produire un code latent valide en inférence, reprendre le training de l'AE et continuer scientifiquement S6 sont **trois garanties différentes**.
+
+### E40 — Continuer S6 et réutiliser une représentation ailleurs [C]
+
+**D :** complète S6 avec un nouveau domaine d'images et un travail aval, tout en préservant la Mission et les participants applicables ; pourrait créer un système distinct S7 avec accès à un encodeur, ou avec une Tradition **si celle-ci existe réellement et est réutilisable**. **L :** distingue Complément, nouvelle Exécution, continuation du même S6, import d'une ressource informatique et réutilisation scientifique d'une Tradition ; un format `.tl` reste piste de portabilité, non restaurateur normatif. **S :** S6 conserve ses identités/relations scientifiquement établies ; S7 n'hérite automatiquement ni de M0, ni de D0–D5, ni de leurs acquis, ni d'une Tradition non démontrée. **Constat :** le sixième exercice boucle le **cycle documentaire**, pas la démonstration que TL fonctionne scientifiquement de bout en bout.
+
+## 5. État final de S6, sans succès artificiel
+
+| Composant | État établi, hypothétique ou absent |
+|---|---|
+| Mission et premier Problème | [C] formalisés, distincts du dataset et de l'objectif d'un seul encodeur |
+| S6 | [C] structure constituable, consultable et complétable selon design ; non instanciée ici dans tllib |
+| M0/C0 | [N] qualification scientifique non démontrée ; H1 pour parcourir la suite |
+| D0/D1 | [C] Apôtres candidats ; [H2] admissions scientifiques seulement supposées |
+| D2/D3/D4/D5 | [C] candidats ultérieurs ; [H4] admissions conditionnelles |
+| PCA, IncrementalPCA, NMF, AE, contrastif | [R] entraînés et mesurés **sans TL** dans l'expérience de référence ; [H3] opérations dans S6 seulement supposées |
+| Représentations de 4 dimensions | [R] espaces et sondes historiques ; [N] pas de codes latents exécutés par S6 |
+| Contrastes orientation/position/marqueur et MSE | [R] données publiées sans TL ; aucune attribution à une pratique S6 |
+| Calcul de rotation E13 | [CALC] illustration correcte de non-identité des coordonnées, hors benchmark |
+| Messages, Principes, Valeurs, Vertus, Capacités | [C] objets et relations concernés ; qualification scientifique non produite |
+| Pratiques et Expérience vécue | [C] moyens et activités candidates ; [N] aucune Expérience vécue scientifiquement reconnue |
+| Schèmes des Disciples | [N] contenus possibles, non identifiés exhaustivement ni attribués scientifiquement |
+| C0, Cohorte K0, désaccords | [C] organisation candidate ; [N] cohésion/décision communautaire non qualifiées |
+| Évaluation–Régulation | [N] pas d'opération scientifique intégrale exécutée selon contrats |
+| Contribution de D1, Artefact/Livre sacré | [C] contenu proposé ; [H5] reconnaissance uniquement conditionnelle |
+| Maître-relais M1, filiation, génération, Cascade | [H6,H4] scénarios de continuation ; aucune transition scientifique prouvée |
+| Tradition | [N] non scientifiquement développée ni reconnue |
+| Interruption, reprise, S7 réutilisateur | [C] cas d'examen ; pas de tests d'exécution ni de portabilité |
+| Robustesse/économie/équité avec TL | [N] aucune amélioration attribuable à TL mesurée |
+
+**Seuls les chiffres des modèles historiques sans TL et l'exemple de calcul de coordonnées constituent ici des résultats numériques fondés.** Les qualifications, activités et effets du S6 scientifique demeurent hypothétiques et ne doivent pas devenir « tests réussis » lors d'une future intégration.
