@@ -89,6 +89,12 @@ La théorie distingue des Communautés **de transmission, rituelles, d'apprentis
 
 L'espace scientifique des acteurs est noté \(\mathcal A\). Un inventaire partiel représente **notre connaissance** de cet espace, et non une Communauté « incomplète » par nature. Une population non entièrement inventoriée n'est pas, pour cette raison, mathématiquement indénombrable.
 
+**Représentation légère de la population et mobilisation à la demande.** Une Communauté dont la population connue ou estimée compte mille individus n'a pas à matérialiser mille instances d'acteurs. Une seule représentation de C0 peut conserver les caractéristiques collectives disponibles, la portée du décompte, les relations et les références pertinentes. Seuls les individus dont l'identité ou l'intervention devient utile sont résolus ou représentés individuellement ; les autres demeurent dans la population non énumérée. Cette économie de représentation est un choix informatique, non une réduction de l'espace scientifique \(\mathcal A\) aux seuls individus instanciés.
+
+Distinguer quatre actes : **résoudre** un membre déjà identifié, **sélectionner** un membre ou un candidat selon les informations disponibles, **constituer une représentation individuelle** lorsqu'elle est nécessaire, et **retirer effectivement** un membre de C0. Les trois premiers ne diminuent pas le nombre de membres : un individu qui devient Disciple ou Maître peut rester dans sa Communauté. Seul un véritable départ modifie l'appartenance et, si le décompte était exact et actualisé, l'effectif correspondant. Un individu synthétique produit par une procédure externe explicite est un individu hypothétique, pas la découverte d'un membre réel inconnu ni une attribution automatique de traits collectifs.
+
+Exemple conceptuel non normatif : `c0 = Communaute(population=1000)`, puis `i17 = c0.resoudre_individu(reference="i17")` ne crée pas 999 autres objets et laisse la population à 1000 ; une éventuelle Initiation de `i17` n'est pas une sortie de C0. Ces appels illustrent des responsabilités, **pas une API tllib déjà décidée**. Les traits partagés par C0 peuvent contraindre une sélection ou une génération hypothétique, mais ne déterminent pas automatiquement l'identité ou toutes les propriétés d'un individu.
+
 La théorie prévoit notamment des membres selon engagement et fréquence de participation, des rôles communautaires et des sous-communautés. Ces qualifications ne doivent pas être décidées à partir de seuils inventés par `tllib`.
 
 Un acteur peut :
@@ -222,6 +228,8 @@ La présence d'un acteur non Disciple ne crée pas une relation Maître–Discip
 **Décision C-D12 — Ne pas transformer la Communauté en validateur automatique.**
 
 C0 peut soutenir, examiner, reconnaître ou contester des contributions et des rôles suivant ses procédures et conditions. Un vote majoritaire, une amélioration de l'erreur de prédiction ou une popularité ne constituent pas par défaut la légitimité scientifique du Maître ou la maturation du Disciple.
+
+**Régulation collective et rôle du développeur.** Dans un apprentissage classique, le développeur choisit et ajuste souvent lui-même les expériences, modèles et paramètres. Dans TL, les moyens de coordination, d'examen, de soutien, de régulation et de reconnaissance peuvent être mobilisés au sein de C0, selon les conditions scientifiques et les capacités du système, sans callback manuel du développeur à chaque intervention. C0 n'est ni le développeur, ni une simple classe « administrateur », ni un ordonnanceur d'entraînement ; ses interventions peuvent mobiliser des fonctions, évaluations et ressources classiques sans que ces dernières deviennent automatiquement des opérations TL.
 
 L'historique peut distinguer une contribution **proposée**, **examinée**, **reconnue** et **effectivement intégrée**, sans créer une chaîne d'états scientifiques obligatoires ni décider des règles de passage entre eux.
 

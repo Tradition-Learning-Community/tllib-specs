@@ -16,7 +16,7 @@ La constitution reprend les **six responsabilités déjà étudiées** : Mission
 | --- | --- | --- |
 | **Étendue des travaux** | **Générale / ouverte** : aucune des six familles IA n'est exclue par défaut | **Cadrée** : travaux, tâches, domaines, contraintes ou ressources précisés, éventuellement plusieurs |
 | **Modalités des travaux** | Non imposées | Unimodale ou multimodale, selon les sources et interfaces réellement disponibles |
-| **Organisation initiale** | Un Maître de référence, une Communauté de référence et des Apôtres candidats préparés | Maîtres, premiers Disciples/Apôtres, Communauté et associations choisis ou affinés |
+| **Organisation initiale** | Un Maître et une Communauté de référence ; individus et candidats Disciples selon les besoins, sans Apôtre imposé | Maîtres, premiers individus/Disciples, Apôtres éventuellement désignés, Communautés et associations choisis ou affinés |
 | **Moyens et Pratiques** | Réutiliser les ressources, capacités et Pratiques disponibles et compatibles ; aucune méthode ML universelle inventée | Choix explicites des sources, algorithmes, critères, configurations, modèles, Cadres pratiques et providers |
 | **Constituants complémentaires** | Représentations et mécanismes TL disponibles dans la bibliothèque, sans instancier automatiquement des acquis non établis | Instances, contenus, relations, Cohortes, Artefacts et autres éléments pertinents |
 | **Origine de l'usage** | Fondation d'un nouveau système | Réutilisation d'une Tradition accessible ; **continuation** d'un système existant, sans nouvelle constitution de ses participants |
@@ -27,9 +27,9 @@ Ces axes sont **indépendants** : un système cadré peut être multimodal ; un 
 
 **Apôtre** est une **désignation produit de Disciple de référence**, non une quatrième entité, une typologie scientifique ou un rang de performance. Le développeur peut le manipuler explicitement ; le Maître fondateur peut proposer ou désigner d'autres Apôtres ultérieurement, sans attribuer par ce seul acte une qualification scientifique ou une permission technique.
 
-- Le système destiné à fonctionner doit disposer d'au moins **un Apôtre candidat** ; il peut en avoir plusieurs.
-- **Décision de configuration produit par défaut :** préparer **deux références de candidats Apôtres**, sauf choix explicite du développeur. Ce nombre est ajustable, sans portée mathématique TL ; une configuration comprenant un seul Apôtre reste admissible.
-- Les premiers Disciples fournis peuvent devenir Apôtres par défaut ; d'autres Apôtres peuvent être distingués plus tard, sans condition d'ancienneté.
+- **Aucun Apôtre n'est requis ni désigné automatiquement à la Constitution.** Le système peut commencer avec des individus disponibles, des candidats Disciples, des Disciples déjà constitués, ou seulement les rôles de référence à compléter ; l'exécution d'une activité exige ensuite ses participants et conditions propres.
+- Pour faciliter certains exemples, le développeur peut préparer deux candidats Disciples ou un autre nombre, sans leur attribuer automatiquement la désignation d'Apôtre. Ce nombre est un choix de configuration, sans portée mathématique TL.
+- Un Apôtre peut être désigné dès le départ ou ultérieurement par les voies prévues ; sa désignation peut précéder la maturation et ne crée ni admission scientifique, ni acquis, ni autorité technique. Les premiers Disciples ne deviennent pas Apôtres par défaut.
 - Les Apôtres ne sont pas spécialisés par famille de tâche. Le même Disciple peut contribuer successivement à une régression, une classification, une génération ou d'autres travaux, avec des Pratiques et ressources différentes.
 - Le Maître et la Communauté initiaux peuvent être **représentés** par défaut ; leur maîtrise, légitimité et qualification scientifique ne sont jamais déduites de cette création. Un Apôtre candidat n'est pas un Disciple déjà admis, mûr ou transformé.
 
@@ -50,6 +50,10 @@ Une Mission peut orienter plusieurs travaux ; un travail peut mobiliser plusieur
 ## Configurations disponibles et constitution automatique
 
 `tllib` doit **fournir** les représentations, variantes et mécanismes scientifiques prévus pour les trois entités, les huit objets, les relations et les structures TL ; le développeur n'a pas à les recoder. Les choix par défaut concernent **leur organisation et configuration informatique**, non l'attribution automatique d'un Principe vrai, d'une Vertu, d'une Compétence acquise, d'une transmission ou d'une Tradition déjà développée.
+
+**Fondation et hypothèses de départ.** Le développeur peut fournir une Communauté et un Maître préexistants ou prendre leur existence et leurs propriétés comme hypothèses explicites dans une simulation de conception, sans reconstituer leur histoire ni imposer toute leur anatomie à la saisie. Une hypothèse de simulation n'est pas une qualification scientifique acquise par le produit : seules les opérations qui l'exigent vérifient leurs conditions et preuves selon le régime applicable. L'absence de parcours historique détaillé ne bloque pas les activités indépendantes de ces preuves.
+
+La Communauté peut rester représentée collectivement, même avec une population importante : les individus ne sont matérialisés qu'au besoin pour une participation, une Initiation ou une autre intervention. Résoudre ou mobiliser un individu ne signifie pas qu'il quitte sa Communauté. Les rôles de Maître et de Disciple sont associés à des acteurs identifiables, sans réduire ces rôles à leurs modèles, datasets ou algorithmes.
 
 Les choix explicites priment sur les valeurs par défaut. À défaut, `tllib` prépare les identités et associations fondatrices, exploite les moyens effectivement disponibles, puis indique les dépendances et conditions encore à satisfaire. Aucun algorithme TL universel de sélection « optimale » n'est postulé. Les ressources externes sont référencées ou mobilisées au besoin, sans copies systématiques. Les profils et Pratiques par défaut proposés par le produit doivent respecter les contrats scientifiques applicables.
 

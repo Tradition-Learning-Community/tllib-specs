@@ -90,6 +90,10 @@ La notion théorique **Mentor en formation** n'est pas supprimée des sources : 
 
 Configurations admissibles à **représenter** et à qualifier pour l'exécution : un Disciple + un modèle ; un Disciple + plusieurs modèles ; plusieurs Disciples + une ressource commune ; ressources partiellement partagées ; mécanismes non neuronaux ou non-ML. Les modifications d'une ressource commune ne constituent pas automatiquement la transformation de chaque Disciple qui y a accès.
 
+**Correspondance computationnelle de travail : unité de réalisation de l'apprentissage.** Dans un notebook ou un programme classique, certaines cellules ou fonctions préparent les données, réalisent `fit()`, exécutent une boucle sur des batches, évaluent un modèle et conservent ses résultats. Une réalisation de D0 peut regrouper les responsabilités d'exécution et de continuation de ces activités avec ses Pratiques et ressources associées, sans recréer SVM, Random Forest, PyTorch, leurs optimiseurs ou leurs mécanismes de calcul. D0 peut mobiliser successivement plusieurs Pratiques et modèles ; D1 peut exploiter d'autres configurations, répéter des activités ou proposer des modifications. L'interaction avec M0 et C0 utilise des moyens informatiques ordinaires et les opérations scientifiques TL pertinentes, plutôt qu'un échange humain simulé mot à mot.
+
+Le Disciple ne s'identifie ni au notebook, ni à une cellule, ni à une seule invocation de `fit()`, ni automatiquement au modèle ou à ses neurones. Cette illustration précise le **support de son activité d'apprentissage**, pas la définition scientifique du Disciple, sa maturation ou ses acquis. Une même unité conserve son identité à travers des entraînements répétés, des algorithmes différents et des contributions éventuelles.
+
 Les **Capacités** scientifiques sont des objets TL distincts des capacités matérielles et des déclarations de cible ; leur existence ou leur actualisation n'est pas prouvée par le seul rattachement d'une ressource.
 
 ### 1.5. Résultat de constitution

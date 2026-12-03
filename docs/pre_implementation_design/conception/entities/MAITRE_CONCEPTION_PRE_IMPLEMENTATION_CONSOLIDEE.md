@@ -36,6 +36,10 @@ Un notebook, quelques cellules, un processus, un modèle, des règles, des compo
 
 Une unité fonctionnelle de guidage identifiable dans l'architecture peut servir de **support logiciel** de M0, mais elle ne devient pas automatiquement un Maître TL parce qu'elle émet des consignes ou calcule un score.
 
+**Correspondance computationnelle de travail : spécifier et guider sans réimplémenter l'apprentissage.** Dans un notebook classique, le développeur peut sélectionner des observations, définir le problème, choisir un SVM, ses paramètres, les modalités d'entraînement et de vérification, puis modifier ces choix après observation des résultats. Une réalisation de M0 peut organiser et réutiliser ce travail de cadrage, rendre accessibles des Discours issus des données existantes, proposer ou adapter des Pratiques et intervenir auprès de plusieurs Disciples, sans réécriture humaine de chaque cellule à chaque cycle. Par exemple, M0 peut proposer à D0 une Pratique utilisant un SVM, puis à D1 une variante mobilisant une forêt aléatoire, et réviser son guidage à partir de leurs retours. Les mécanismes ML restent assurés par les bibliothèques ordinaires.
+
+Cette correspondance décrit **un support fonctionnel possible du Maître**, non une identité scientifique « Maître = configuration », « Maître = notebook » ou « Maître = superviseur d'optimiseur ». Le Maître conserve ses composantes, fonctions de transmission et conditions scientifiques ; il peut ignorer la solution, apprendre de D0 et D1, et guider des travaux non-ML. Spécifier une Pratique ne signifie pas que celle-ci a été réalisée ni qu'une transformation scientifique a été établie.
+
 ### 1.3. Constitution initiale et qualification
 
 **Décision M3 — Distinguer la désignation du rôle, la structure constituée et la maîtrise scientifiquement établie.**
