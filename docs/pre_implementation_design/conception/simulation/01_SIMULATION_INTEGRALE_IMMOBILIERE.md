@@ -4,6 +4,7 @@
 > **Date de consignation :** 3 décembre 2026.  
 > **Répertoire :** `docs/pre_implementation_design/conception/simulation/`.  
 > **Étude :** SIM-001 · scénario immobilier fictif `S0`.  
+> **Source de consignation :** simulation complète transmise dans la discussion et dans `Texte collé(3).txt`.  
 > **Périmètre :** 30 événements E01–E30, hypothèses H1–H4, 3 entités, 8 objets, 30 types de relations, 7 phases, 7 dimensions et 13 constats F01–F13.  
 > **Autorités :** manuscrits scientifiques ; `tllib-specs/main` pour contrats et handoffs ; branche de conception pour décisions préparatoires ; `tllib/main` pour l'existant logiciel.  
 > **Statut :** étude achevée ; constats enregistrés, corrections non appliquées.
@@ -1051,4 +1052,4 @@ Je ne recommande pas de recommencer les études sur les trois entités, les huit
 
 Je recommande plutôt de considérer les constats F01 à F13 comme un registre de contrôle pour l'architecture et l'implémentation, en traitant prioritairement les quatre raccords identifiés. Chaque difficulté devra être confrontée à la décision de design existante, au handoff concerné et au code réel avant toute correction.
 
-**Aucun contrat scientifique, document de conception ou dépôt n'a été modifié.** Cette simulation reste documentaire : elle a éprouvé un fonctionnement possible, ses alternatives et ses limites, sans fabriquer un apprentissage TL réussi ni une Tradition scientifiquement attestée.
+**Au cours de la simulation initiale, aucun contrat scientifique ni document de conception n'avait été modifié.** Son archivage ultérieur a créé le présent document et les liens d'indexation sur la branche de conception, sans changer les contrats ni le code de `tllib`. Cette simulation reste documentaire : elle a éprouvé un fonctionnement possible, ses alternatives et ses limites, sans fabriquer un apprentissage TL réussi ni une Tradition scientifiquement attestée.
