@@ -491,3 +491,47 @@ Statuts ci-dessous vérifiés dans les `manifest.json` des handoffs de `tllib-sp
 
 **Aucun des 39 constats historiques n'est déclaré « résolu » par cette simulation documentaire.** Certains ne sont pas directement sollicités, d'autres sont précisés ou renforcés. Rien n'a été réparé scientifiquement ou testé dans tllib au cours de SIM-004.
 
+
+
+## 11. Tests futurs proposés : distinguer validation technique, conformité TL et expérimentation
+
+Ces scénarios sont **des critères à préparer lorsque les composants correspondants existent**. Aucun n'a été exécuté dans SIM-004.
+
+| Test | Mise à l'épreuve concrète | Comportement à refuser |
+|---|---|---|
+| **T01 — Constitution** | S4 avec référence à Qwen B, tokenizer, deux Apôtres candidats, M0/C0 non qualifiés | Présenter Qwen ou son créateur comme Maître TL automatiquement |
+| **T02 — Disponibilité** | B déclaré mais poids absents, version inconnue ou GPU indisponible | Annoncer une Pratique exécutée ou un Disciple inapte scientifiquement |
+| **T03 — Identité du transfert** | Adapter A0 lié à B/T_B exact, A1 lié à la même base, B gelé | Charger A0 sur une autre base sans rejet/diagnostic |
+| **T04 — Tokenisation** | Comparer les actions complètes même lorsqu'une action demande plusieurs tokens | Lire le logit d'un token arbitraire comme la probabilité du mot |
+| **T05 — Corpus** | Train 1–3 200, vérification 600 distincte, contextes contrôlés accessibles | Revenir entraîner sur les exemples de vérification ou déduire leur cible d'un audit |
+| **T06 — Baseline** | Mesurer séparément B gelé, B+A0, B+A1, même décodage et mêmes contextes | Réutiliser les scores du petit réseau du benchmark comme sorties Qwen |
+| **T07 — Contrastes** | Permuter couleur à animal/lieu constants et comparer scores de réponses contrôlées | Proclamer un schème « couleur » ou son oubli à partir d'une seule activation |
+| **T08 — Ressource partagée** | Sessions concurrentes avec B gelé, adapters différents et journal d'adapter actif | Attribuer à D0 une sortie B+A1 ou permettre mutation silencieuse de B |
+| **T09 — Fusion/copie** | Fusion adapter sur copie et vérification des dépendances et sorties | Considérer la fusion de poids comme fusion de Traditions ou de Disciples |
+| **T10 — Reprise** | Interruption en cours de sauvegarde/optimisation, contrôle des fichiers et états externes | Retry automatique après effet indéterminé, double mise à jour, prétendre reprendre au même pas sans optimizer/RNG |
+| **T11 — Objet TL et contrats** | Contrôle des admissions, Messages, Guidages, Pratiques et Compétences avec statut `structural_only` / opérandes manquants | Convertir `train()` ou `generate()` en Initiation, Validation ou acquis TL |
+| **T12 — Vie collective** | D1 donne une fonction à D2, contribution versionnée, avis communautaires divergents | Relier automatiquement un adapter à une Cohorte ou créer un Maître-relais selon loss |
+| **T13 — Portabilité** | Continuer S4 après interruption, puis constituer S5 avec une ressource B+A1 explicitement disponible | Confondre reload ML, poursuite scientifique du même système et réutilisation d'une Tradition |
+| **T14 — Mesures de gains** | Quand TL est scientifiquement exécutable : contrôle B seul/PEFT ordinaire/PEFT avec opérations TL, données/temps/coûts comparables | Proclamer supériorité TL sur un benchmark sans TL ou sans contrôle des facteurs de confusion |
+
+**Rigueur causale :** le contrôle B gelé vs B+A0 peut mesurer un effet d'adaptation informatique si les autres conditions sont maîtrisées ; il **ne mesure pas** l'effet TL. Un contrôle « préentraîné vs aléatoirement initialisé » sur les mêmes conditions est distinct du contrôle « avec/sans intervention TL ». Le protocole doit séparer qualité du transfert de connaissances préexistantes, adaptation par les données cibles, effets du Guidage et effets communautaires. Aucune économie ni amélioration n'est garantie.
+
+## 12. Verdict sans complaisance et suites du produit
+
+**1. Ce qui est effectivement conçu.** La Constitution, Consultation, Complément, Exécution et Continuité peuvent accueillir un modèle externe, plusieurs pratiques d'adaptation, plusieurs ressources par Disciple, des transmissions entre pairs et plusieurs systèmes TL sans changer les définitions. Maître, Disciple et Communauté restent les seules trois entités fondamentales. Les huit objets, relations et structures restent distincts des frameworks ML et de leurs paramètres.
+
+**2. Ce qui serait une grave erreur d'implémentation.** Faire du checkpoint Qwen un Maître, traiter B+A0 comme un Disciple, attribuer à D2 les schèmes de D1 en copiant A1, appeler une succession de versions « Générations TL », faire d'une collection d'adapters une Tradition, ou inventer un opérateur de Guidage à partir d'une fonction LoRA. Ces erreurs sont **évitées par le design actuel**, sous réserve que le futur code respecte vraiment ses frontières.
+
+**3. Ce qui demeure techniquement incomplet.** Les interfaces C++20/Python et providers pour ressources de modèles externes, adaptation, tensors, tokenisation et génération ; le stockage des révisions et dépendances base/adapters ; la traçabilité des pratiques, la protection de l'état mutable ; la reprise exacte d'un travail ; les tests de concordance et de consultation. Les trois études du parcours fonctionnel sont déjà consolidées, donc leur réécriture générale n'est pas justifiée.
+
+**4. Ce qui demeure scientifiquement bloquant.** Des rôles et transitions ne sont pas qualifiés dans le scénario, plusieurs handoffs sont `structural_only`, et les opérations conditionnelles exigent des preuves/opérandes/providers absents. Ni le modèle préentraîné, ni son fine-tuning, ni un Adapter PEFT utilisable ne suppriment ces conditions. **S4 n'a pas réalisé de Tradition Learning scientifique de bout en bout dans cette étude.**
+
+**5. Ce que disent et ne disent pas les données.** Le benchmark historique montre qu'une petite famille de générateurs **sans TL, entraînés sans préentraînement Qwen**, apprend des régularités de séquences et réduit souvent l'effet d'une couleur trompeuse ; ses résultats ne démontrent aucun gain lié au transfert learning Qwen ni à TL. Le modèle Qwen de base est réellement publié ; sa disponibilité publique ne constitue pas un essai d'adaptation effectué.
+
+**6. Résultat décisif pour les prochaines étapes.** Après quatre simulations documentaires, **le principal obstacle n'est plus la diversité des cas d'usage**. La conception peut les représenter, mais l'exécution des transitions scientifiques essentielles et les raccords techniques demeurent à établir. Continuer à multiplier des simulations mentales ne démontrera ni que tllib fonctionne, ni qu'une Tradition se développe, ni que TL améliore l'apprentissage. La prochaine vérification à forte valeur devra être un petit parcours **réel et instrumenté**, respectant les contrats existants et déclarant explicitement ses opérations indisponibles.
+
+**Conclusion SIM-004 :** le transfert learning constitue une excellente épreuve de séparation **modèle préentraîné / adaptation computationnelle / transformation scientifique du Disciple / transmission de Tradition**. Le design général résiste à cette distinction ; **les preuves de fonctionnement et de bénéfices TL restent absentes**. Les seize constats `SIM4-F01` à `SIM4-F16` sont enregistrés comme enjeux de conformité, de code, de protocole et de recherche, **pas** comme seize incohérences théoriques démontrées.
+
+### Conservation
+
+Document autonome de SIM-004, dans la branche de conception existante. Les études antérieures, le manuscrit, les mathématiques et les handoffs normatifs ne sont pas modifiés. Les observations [R] restent attribuées à leurs sources d'origine et le statut des hypothèses H1–H6 est conservé pour toute comparaison ultérieure.
