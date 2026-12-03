@@ -337,3 +337,124 @@ Les statuts ci-dessous proviennent des **manifestes de `tllib-specs/main`** (sta
 
 **Conséquence non négociable :** un candidat D0 peut techniquement entraîner un modèle, mais nous n'avons pas exécuté son Initiation, son Guidage TL, sa Validation scientifique ou le passage de D1 à M1. Une fonctionnalité conditionnelle n'est pas « exécutée » parce que son contrat existe ; elle exige une implémentation de `tllib`, les opérandes et éventuellement les providers réellement présents. La présente simulation n'en revendique aucun.
 
+
+
+## 8. État final : ne pas confondre trajectoire simulée et système TL réalisé
+
+| Composant / fait | Conclusion effectivement fondée |
+|---|---|
+| Mission, Problème et configuration | [C] Formulés ; S2 structurellement constituable selon le design |
+| M0 et C0 scientifiquement qualifiés | [N] Non établis ; [H1] seulement pour examiner la suite |
+| D0 et D1 Apôtres / Disciples admis | [C] Références candidates ; [H2] admission scientifique supposée |
+| D2, D3, D4 | [C] Nouveaux candidats ; [H6] admission scientifique supposée si nécessaire |
+| Régression logistique / MLP / NB / CART | [R] Modèles classiques réellement étudiés dans une expérience **sans TL** ; [H3] disponibilité d'activités classiques dans S2, non exécutées ici |
+| Effet du marqueur et des couches cachées | [R] Sondes et valeurs publiées pour les modèles **sans TL** |
+| Quatre images H0/H1/V0/V1 | [CALC] Construction illustrative à labels constants par paires ; **aucune prédiction calculée** |
+| Message, Pratiques, contributions et sondes | [C] Propositions, transferts et activités candidates ; portée scientifique variable |
+| Schèmes de D0/D1 | [N] Non inventoriés ni identifiés exhaustivement ; supports et indices possibles |
+| Compétences, Valeurs, Vertus, Expériences vécues | [N] Pas de qualification scientifique produite |
+| Relations des participants | [C] Associations et cheminements hypothétiques ; instances scientifiques sous H1/H2/H5/H6 |
+| C0 et Cohorte K0 | [C] Collectifs représentables ; cohésion et qualifications non démontrées |
+| Évaluation et décision de Validation | [C] Observations disponibles ; [N] agrégation/validation scientifique non réalisée |
+| Fonction de sonde de D1 | [C] Contribution et ressource informatique possible, avec provenance à conserver |
+| Artefact reconnu / Livre sacré | [N] Pas d'intégration prouvée ; [H4] reconnaissance possible seulement sous conditions |
+| Rites et ritualisation | [C] Occurrences et sollicitations possibles ; [N] rite scientifique non exécuté |
+| D1 comme Maître-relais | [N] Non obtenu ; [H5] fonction de M1 pour tester les mécanismes de suite |
+| Générations / Cascade / branches | [C,H] Graphe candidat ; aucune qualification ni rupture/fusion scientifique calculée |
+| Tradition nouvelle ou transformée | [N] Non scientifiquement établie |
+| Interruption/reprise | [C] Cas de test ; garanties prévues mais non attestées en réalisation end-to-end |
+| S2 continué / S3 réutilisateur | [C] Modes de fonctionnement déjà décidés ; interface et persistance non vérifiées |
+| Gain de robustesse, équité ou données | [N] **Aucun** résultat TL sur lequel conclure |
+
+**Lecture stricte :** seule l'étude expérimentale **sans TL** fournit ici des résultats numériques observés. Le système S2 a été éprouvé **mentalement** à partir de décisions et de contrats ; il n'a pas réellement appris, été initié ou formé une Tradition par ce document. Ne pas transformer H1–H6 en « faits réussis ».
+
+## 9. Constats propres à SIM-002
+
+La classification d'images ne révèle pas seulement des variantes de F01–F13 : elle rend visibles des **conditions de preuve et d'intégration** qui demeuraient peu sollicitées par la régression immobilière.
+
+| ID | Constat démontré par l'examen | Nature vérifiée | Conséquence minimale, sans réécrire TL |
+|---|---|---|---|
+| **SIM2-F01** | Les sondes documentent des distinctions, mais ne révèlent pas exhaustivement les schèmes ; cacher les états internes derrière une seule sortie limite l'examen | Observabilité et frontière épistémique | Permettre accès **optionnel** aux représentations disponibles via ressources/providers, sans universalisme |
+| **SIM2-F02** | Les gains numériques historiques surviennent **sans TL** après changement de distribution ; attribution à M0 serait non fondée | Risque de conclusion causale fausse | Toute revendication expérimentale doit isoler les causes et documenter les groupes/comparaisons pertinents |
+| **SIM2-F03** | L'archive brute expérimentale n'est **pas présente dans le dépôt** ; seules les études et empreintes y figurent | Limitation de reproductibilité de la recherche préparatoire, **pas** contradiction TL | Obtenir/archiver légalement les originaux pour futurs tests ; ne pas inventer de nouvelle exécution |
+| **SIM2-F04** | Proposition de fonction → accès natif → Pratique nécessite références, signatures, droits, compatibilité et traçabilité | Raccord technique déjà prévu par le design | Vérifier APIs C++/Python et providers sans nouveau contrat TLC-FC par fonction |
+| **SIM2-F05** | Deux participants peuvent partager un modèle, sans partager automatiquement acquis ou auteurs de changement | Cohérence d'instances et attribution | Tests de version/concurrence/provenance, y compris retrait et reprise |
+| **SIM2-F06** | Contrastes de couches, valeurs de poids et scores ne sont pas des unités commensurables de schèmes ou de Compétences | Erreur de représentation scientifique à éviter | Ne pas créer de métrique universelle de schèmes ni surinterpréter les activations |
+| **SIM2-F07** | À partir de signatures `structural_only`, on ne peut attester une initiation, un Guidage causal ou une transition de Maître-relais | Limite scientifique contractuelle **réelle et localisée** | Garder les hypothèses/qualifications séparées, ne pas simuler une procédure manquante |
+| **SIM2-F08** | L'évaluation communautaire nécessite des ensembles, sources, poids et seuils que le score de classification ne fournit pas | Limite de preuve/évaluation | Restituer indisponibilité ou résultat partiel, pas de vote/quorum/somme inventés |
+| **SIM2-F09** | L'origine de données, le moment d'apprentissage et le moment d'intervention peuvent se confondre | Risque de fausse provenance et confusion temporelle | Associer observations, versions, activités, décisions et distributions source lorsqu'elles existent |
+| **SIM2-F10** | Un Artefact ou une branche ne suffit pas à prouver reconnaissance, fidélité, génération ou Tradition vivante | Frontière scientifique patrimoine/collectif | Établir séparément les décisions et leurs preuves ; garder l'histoire sans promotion automatique |
+| **SIM2-F11** | Le runtime documenté n'effectue pas les mutations techniques externes en transaction globale | Risque d'implémentation/provider | Reconcilier états après `OUTCOME_INDETERMINATE` ; ne pas relancer aveuglément |
+| **SIM2-F12** | Aucune comparaison TL/sans TL exécutée ne permet d'établir gain d'accuracy, de robustesse, de coût ou d'équité | Lacune de **validation expérimentale**, pas preuve contre TL | Préparer une comparaison contrôlée plus tard, après disponibilité de moyens TL admissibles |
+
+### 9.1. Contradictions et véritables réserves : verdict sans complaisance
+
+**Aucune contradiction nouvelle entre les trois entités, les huit objets, les trente types de relations et les cinq responsabilités fonctionnelles n'est démontrée par SIM-002.** Ce résultat ne prouve évidemment pas l'absence de contradictions dans tout le corpus théorique.
+
+En revanche, **il serait faux de dire que le design permet déjà de faire fonctionner scientifiquement toute la chaîne**. Plusieurs transitions importantes sont impossibles à attester dans notre scénario avec les opérandes présents, et plusieurs contrats sont structurels uniquement. L'écart entre *représenter un fonctionnement* et *exécuter un phénomène scientifique* est **réel**, même s'il est déjà reconnu par les sources.
+
+**Réserve scientifique déjà connue, non corrigée :** le handoff `TLC-FC-16-COHORT-001` conserve expressément une ambiguïté de dimension/coordonnées du profil de Cohorte ; le document de génération G-H1 est une hypothèse de conception non normative ; le domaine 17 conserve des opérateurs de graphe/mesures non complètement construits. Ce ne sont pas des anomalies découvertes par cette simulation, et il serait illégitime de « réparer » leurs mathématiques ici.
+
+**Pas de faux diagnostic fonctionnel :** les fichiers `parcours_systeme_tl/01_CONSTITUTION.md`, `02_CONSULTATION.md` et `03_COMPLEMENT_EXECUTION_CONTINUITE.md` répondent déjà aux questions de constitution par défaut, deux Apôtres candidats, consultation, mobilisation globale/orientée/ciblée, Complément et Continuité. Une implémentation absente ne fait pas disparaître ces décisions.
+
+**Le point le plus sévère :** dans S2, sans H1/H2 nous n'avons pas de trajectoire TL initialement exécutable démontrée ; sans H4/H5 nous n'avons pas d'Artefact reconnu et de Maître-relais scientifiquement validé ; même avec ces hypothèses, aucune Tradition développée n'est prouvée. La simulation confirme une **frontière de réalisabilité scientifique**, pas simplement un mauvais nom de classe Python.
+
+## 10. Confrontation à SIM-001 : F01 à F13, tous réexaminés
+
+| Constat SIM-001 | État après SIM-002 | Éléments nouveaux et portée |
+|---|---|---|
+| **F01** rôles M0/C0 | **Précisé** | Même absence de preuves initiales, mais Constitution explicitement consolidée ; ne pas rouvrir son design |
+| **F02** intervention→Pratique | **Confirmé comme raccord technique non implémenté** | La fonction de sonde illustre précisément entrées/sorties, durées, compatibilité |
+| **F03** contenus dynamiques / registry | **Confirmé comme risque d'architecture** | La fonction Python ne doit pas devenir un nouveau `FeatureHandler` TL |
+| **F04** ressource partagée | **Confirmé comme test obligatoire** | `R_shared` et lecture concurrente : risque de versions et attribution |
+| **F05** résultat→acquisition | **Précisé** | En classification, les améliorations après t=400 ne peuvent être attribuées à M0 ; distinguer causalité |
+| **F06** Compétences/Expérience | **Toujours ouvert** | Sondes et poids insuffisants pour prouver les acquisitions du Disciple |
+| **F07** Validation communautaire | **Toujours ouvert** | Source de pairs vide possible ; sources/poids/seuils manquants ; refus préférable au faux score |
+| **F08** Cohortes/Générations/relais | **Toujours ouvert** | K0 candidate ; relais et filiations seulement H5/H6 ; contrats structurels |
+| **F09** activités sollicitées/issues du fonctionnement | **Confirmé comme implémentation restante** | Design des sollicitations existant, raccord à l'hôte/autorités/doubles effets à vérifier |
+| **F10** Artefacts/Livre/Tradition | **Toujours ouvert** | Production possible mais reconnaissance uniquement H4 ; Tradition non démontrée |
+| **F11** persistance, conflits, reprise | **Confirmé comme exigence technique** | Provider interrompu et ressource mutable renforcent la nécessité d'une réconciliation |
+| **F12** `.tl`/portabilité | **Toujours ouvert** | S3 réutilisateur distinct d'une reprise S2 ; format non défini |
+| **F13** efficacité, robustesse, équité | **Précisé : non démontré** | Les seuls chiffres sont ceux de la référence sans TL ; aucune économie TL mesurée |
+
+**Aucun constat de SIM-001 n'est déclaré « résolu » sur la base de cette simulation mentale.** Il n'y a eu ni correctif de code, ni test de conformité scientifique, ni données nouvelles d'expérimentation TL. Des risques sont **confirmés comme risques de réalisation** ; des manques fonctionnels supposés sont requalifiés en techniques/scientifiques.
+
+## 11. Vérifications à demander à l'implémentation (pas de nouvelle science)
+
+| Priorité technique | Test concret à préparer | Critère de rejet |
+|---|---|---|
+| **P1** identité / qualification | Constituer S2 avec Maître et Communauté de référence + deux Apôtres, consulter les qualifications et les impossibilités | Retourner « maître qualifié » à partir d'une simple ressource de classification |
+| **P1** buffers et fonctions natifs | Rattacher un tableau de 49 pixels et une fonction de sonde à une Pratique, avec durée de vie, provenance et validation de signature | Forcer le JSON pour transmettre des tenseurs/fonctions, ou inventer un nouveau TLC-FC |
+| **P1** séparation des effets | Produire des résultats classiques vérifiés puis les examiner comme observables **sans auto-attribution d'acquis TL** | « Accuracy accrue » implique « Compétence acquise » |
+| **P1** concurrence | Deux acteurs utilisent `R_shared`, l'un modifie pendant que l'autre lit | État mélangé sans détection, mutation attribuée à tous les participants |
+| **P1** interruption/reprise | Simuler provider qui mute à l'extérieur puis échoue/expire | Relance aveugle, double effet, faux rollback, acquisition fictive |
+| **P2** relation collective / évaluation | Maître s'adresse à plusieurs Disciples ; pairs inexistants ; avis divergents | Réduire relation collective à deux relations individuelles ; moyenne sur ensemble vide |
+| **P2** observabilité interne | Accéder, si disponibles, aux sondes sur logistique et couches MLP sans les forcer comme schèmes | Un poids/neurone forcé en schème scientifique, accès au modèle supposé universel |
+| **P2** continuité/filiation | D1 poursuivant sous un rôle de M1 **seulement sous qualification fournie** ; reprise même S2 ; réutilisation distincte par S3 | Réinstancier toutes les entités, inventer nouvelle Génération ou Tradition |
+| **P3** comparaison empirique | Sur données brutes récupérées, comparer sans TL et avec TL **lorsqu'un parcours TL scientifiquement valide est réellement exécutable**, mêmes données/contrôles et coûts documentés | Réutiliser le tableau historique comme preuve de bénéfice TL |
+
+Ces scénarios sont des **tests candidats**, pas des tests effectués dans `tllib`.
+
+## 12. Verdict final de SIM-002
+
+| Question | Résultat |
+|---|---|
+| Constitution/Consultation/Complément/Exécution/Continuité fonctionnellement conçus ? | **Oui**, confirmés dans les trois documents spécifiques |
+| Classification classique réellement démontrée dans les sources ? | **Oui, sans TL**, résultats publiés et limitée reproductibilité depuis ce dépôt |
+| Peut-on représenter M0/C0, D0/D1, Pratiques, fonctions, relations et évolutions ? | **Oui au niveau du design**, sans statut scientifique automatique |
+| Les schèmes internes sont-ils intégralement observables et transmissibles comme des poids ? | **Non** ; les sondes sont partielles et les représentations peuvent être distribuées |
+| tllib peut-elle déjà exécuter scientifiquement les sept phases, les validations et toute la Cascade ? | **Non démontré** ; plusieurs contrats structurels, implémentations absentes et preuves insuffisantes |
+| Un changement de comportement après t=400 prouve-t-il l'effet du Guidage ? | **Non** ; le régime des données change également, et aucun test causal avec TL n'a été réalisé |
+| Le scénario a-t-il produit un Maître-relais reconnu, une Génération reconnue ou une Tradition nouvelle ? | **Non** ; hypothèses H4–H6 seulement pour l'examen |
+| Faut-il redéfinir les trois entités, les huit objets ou le parcours fonctionnel ? | **Aucune nécessité démontrée** |
+| Restent-ils des risques réels avant implémentation/test ? | **Oui** : observabilité, port numérique, provenance, concurrence, limites contractuelles, reprise, évaluations et comparaisons causales |
+
+**Conclusion :** SIM-002 renforce la cohérence du principe « TL utilise des moyens informatiques ordinaires sans les confondre avec ses objets et transformations ». Mais elle révèle la facilité avec laquelle une bibliothèque pourrait **inventer de fausses preuves scientifiques** en interprétant des prédictions, activations, améliorations dues aux données ou sauvegardes comme des acquis, des relations ou une Tradition.
+
+**L'obstacle principal n'est pas de trouver encore une abstraction conceptuelle**. C'est de réaliser des interfaces et opérations conformes, tout en assumant les frontières scientifiques des contrats. Un moteur qui permet de représenter 30 relations et 7 phases mais n'exécute aucune des opérations déterminantes ne suffit **pas** à faire fonctionner scientifiquement un système TL complet.
+
+**Aucun gain TL n'est montré par les nombres de cette simulation. Aucune nouvelle preuve scientifique TL n'a été produite. Aucune équation ou condition n'est créée pour combler un vide.** Le travail futur doit viser un système opérationnel, instrumenté et testable, puis des expériences comparatives réelles — sans refaire les audits généraux déjà consolidés.
+
+### Statut de conservation
+
+Ce document constitue **SIM-002** ; sa matrice de comparaison ne modifie pas les constats de la SIM-001 datée. Les nouvelles simulations pourront renvoyer aux identifiants SIM2-F01…SIM2-F12. Ce fichier est une photographie de l'épreuve documentaire et non une nouvelle source normative.
