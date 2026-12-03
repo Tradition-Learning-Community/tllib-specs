@@ -143,3 +143,63 @@ Deux codes **illustratifs, hors benchmark**, sont `u=(1,0)` et `v=(0,1)` ; leur 
 ### E14 — PCA, NMF et AE ne sont pas trois variantes interchangeables [R,C]
 
 **D :** examine que PCA opère par variance/projection, NMF par facteurs additifs non négatifs, AE par code reconstruit. **L :** peut mobiliser différents ports numériques, mais ne présuppose ni `inverse_transform` exact de toutes les méthodes, ni même métrique pertinente pour chacune. **S :** un Disciple peut explorer plusieurs moyens sans changer d'identité. **Constat :** diversité de représentations n'appelle pas une nouvelle entité TL ni un algorithme universel créé par tllib.
+
+
+## 3. Événements E15–E28 : géométries, invariances et Guidage éventuel
+
+### E15 — Les sensibilités de PCA ne varient pas toujours monotoniquement [R]
+
+**D :** le contraste du marqueur pour PCA est `0,590` (40), `0,133` (120), `0,310` (300), `0,244` (400), puis `0,032` (3 200). **L :** relie les mesures à leur méthode, sonde, préfixe et version ; les valeurs des tableaux publiés restent des résultats **sans TL**. **S :** ni « oubli » ni « réapprentissage TL » ne sont démontrés par cette variation. **Constat :** un indicateur peut rebondir ; une trajectoire de schèmes ne peut être reconstruite depuis une seule courbe de contraste.
+
+### E16 — Un indicateur relatif peut augmenter sans accroissement de l'orientation [R,CALC]
+
+**D :** la colonne historique `orientation_fraction` vaut environ `0,987222` pour PCA à 3 200. À partir des contrastes publiés, le quotient usuel `2,438507/(2,438507+0,031563)` est proche de `0,98722` : une forte **fraction relative** d'orientation parmi orientation+marqueur. **L :** ne convertit pas ce rapport propre à l'étude en proportion de connaissances, nombre de schèmes ou Validation TL. **S :** aucune preuve que « 98,7 % des acquis » du Disciple concernerait l'orientation. **Constat :** un ratio borné et facile à lire peut favoriser une fausse conclusion ontologique.
+
+### E17 — À 400 images, un indice est corrélé mais pas causal [R]
+
+**D :** jusqu'à t=400, le marqueur du coin accompagne l'orientation dans les données, sans la déterminer intrinsèquement. La PCA historique possède un contraste marqueur 0,244, l'autoencodeur 0,096, le contrastif 0,058. **L :** peut restituer les mesures, pas leur attribuer une causalité scientifique TL automatique. **S :** plusieurs représentations trompeuses ou fiables sont possibles ; aucune Vertu/Compétence. **Constat :** ce qui se représente dépend de l'objectif et du contexte, pas seulement de la vérité cachée du générateur.
+
+### E18 — Après l'observation 400, le contexte change [R,C]
+
+**D :** rend accessibles les nouvelles données où le marqueur est indépendant ; il ne change pas automatiquement la Mission ou les identités. **L :** le Complément peut ajouter des observations et actualiser des ressources ; leurs statuts temporels/provenances restent distincts. **S :** certains contenus antérieurs peuvent être réorganisés, d'autres persistants ; hypothèses de transformation seulement. **Constat :** aucun bénéfice de TL ne peut être attribué à un changement qui survient aussi dans le benchmark **sans TL**.
+
+### E19 — À 550, cinq chemins numériques se distinguent [R]
+
+**D :** PCA orientation/marqueur ~`2,432/0,181`, NMF ~`0,667/0,088`, autoencodeur ~`0,159/0,112`, contrastif ~`1,496/0,046` ; IncrementalPCA reste une autre trajectoire. **L :** distingue état reconstruit sur préfixe, lot incremental et modèle neuronal, sans conversion entre leurs métriques. **S :** aucune progression scientifique synchronisée de D0 et D1. **Constat :** même exposition aux observations ≠ même géométrie ni même compréhension.
+
+### E20 — À 800, une baisse du marqueur n'établit pas un Guidage [R]
+
+**D :** contraste marqueur historique PCA `0,124`, IncrementalPCA `0,142`, NMF `0,051`, AE `0,106`, contrastif `0,045`. **L :** aucune intervention de M0 n'a eu lieu dans le benchmark, ni aucun handler TL. **S :** pas de causalité TL attribuable à la baisse. **Constat :** il faut séparer changement de population, objectifs, augmentations et éventuel Guidage avant toute preuve.
+
+### E21 — La faible variation d'un espace ne certifie pas la stabilité des schèmes [R]
+
+**D :** l'indicateur de chronologie `probe_geometry_stability` est fourni pour certains checkpoints, mais son calcul exact et ses hypothèses ne sont pas reconstructibles à partir du seul tableau Markdown ; les états multidimensionnels sont dans l'archive originale. **L :** doit préserver le nom, la source et la définition lorsqu'elle est disponible, sans rebaptiser cette métrique « identité de schème ». **S :** une géométrie comparable peut être utile pour l'étude sans résoudre la question des schèmes acquis. **Constat :** **réserve de provenance de métrique**, pas contradiction démontrée avec les équations TL.
+
+### E22 — À 3 200, la meilleure reconstruction n'est pas nécessairement celle du réseau [R]
+
+**D :** MSE publiée de reconstruction sur vérification : PCA `0,052290`, NMF `0,066918`, autoencodeur `0,096097`. Sur **cette expérience et sa métrique**, PCA présente la plus faible erreur parmi ces trois méthodes. L'AE s'améliore pourtant fortement de 0,240091 à 0,096097. **L :** restitue la mesure avec contexte, sans inventer classement absolu de qualité de représentation. **S :** ni le « plus profond » ni le « meilleur reconstructeur » n'est automatiquement le meilleur Disciple. **Constat :** baisse de perte d'une méthode ≠ domination de toutes les autres ou supériorité TL.
+
+### E23 — NMF reconstruit mieux et distingue moins l'orientation dans cette sonde [R]
+
+**D :** NMF : orientation contrast `0,568` (40) → `0,069` (3 200), tandis que MSE de vérification `0,073578` → `0,066918`. L'espace NMF est additif non négatif ; son orientation peut être représentée indirectement ou de façon peu détectable par cette sonde. **L :** refuse de transformer quatre composantes en quatre schèmes canoniques ou en Compétences. **S :** amélioration d'un objectif et atténuation d'un contraste peuvent coexister, sans destruction prouvée des contenus. **Constat :** une compétence future de classification ne se déduit pas de l'objectif de reconstruction additive.
+
+### E24 — Autoencodeur : position et marqueur persistent, même après baisse de MSE [R]
+
+**D :** à 3 200, la première couche cachée AE a orientation/marqueur/position = `0,644/0,339/1,570`, mais son code latent = `0,109/0,128/0,992` ; à 400, code latent `0,182/0,096/0,226`. **L :** peut référencer les sorties réelles si un provider les rend accessibles ; les chiffres sont ici historiques. **S :** la compression atténue certaines sensibilités, conserve d'autres et transforme leur expression ; cela ne prouve ni intégration d'Expérience vécue ni représentation « vraie » du monde. **Constat :** examiner une seule couche ou la reconstruction finale peut masquer ce que des représentations intermédiaires expriment.
+
+### E25 — Le contrastif a été orienté vers une invariance par les augmentations [R]
+
+**D :** les vues positives sont préparées en rendant aléatoire la présence du marqueur et en modifiant légèrement le bruit. À 3 200, contrastes orientation/marqueur du code ≈ `1,452/0,011` ; à 400, ≈ `1,476/0,058`. **L :** ne transforme pas ce protocole d'augmentation en Principe TL ni en vérité causalement découverte par un Disciple. **S :** invariance partiellement conforme à l'objectif classique, pas une acquisition TL scientifiquement constatée. **Constat :** **l'invariance est en partie prescrite par le développeur** ; ne pas la raconter comme une découverte spontanée ou un effet du Maître.
+
+### E26 — Le contrastif n'a pas effacé le marqueur de toutes ses couches [R]
+
+**D :** à 3 200, la première couche cachée contrastive réagit encore au marqueur à environ `0,295` tandis que le code final répond à ≈ `0,011`. **L :** l'accès aux différentes couches est facultatif selon modèle/provider, pas un opérateur TL général qui révèle tous les schèmes. **S :** faible effet du marqueur sur la sortie n'implique pas absence de toute représentation interne correspondante. **Constat :** même résultat d'invariance en sortie peut recouvrir des états internes différents.
+
+### E27 — M0 propose une investigation, sans connaître nécessairement la bonne représentation [C,H1]
+
+**D :** demande à M0, sous H1, d'examiner les sondes de position, orientation et marqueur, et les usages possibles des codes ; il ne lui fournit pas une vérité universelle du « bon embedding ». **L :** peut représenter Message et Discours, proposition de Pratique et destinataires ; `34-053 structural_only` ne produit pas de Guidage exécuté. **S :** M0 peut demander des contre-exemples et des tests en aval avant de recommander un contenu ; émission n'est ni réception ni acquisition. **Constat :** le Maître peut ignorer la solution optimale ; une sonde ne remplace pas sa qualification scientifique.
+
+### E28 — D0 accepte la proposition, D1 conteste son critère [C,H2]
+
+**D :** D0 propose de comparer des sous-espaces avec sondes communes ; D1 répond qu'une reconstruction utile peut tolérer des différences de sensibilité. **L :** conserve deux positions distinctes, sans imposer les sept phases au même moment ni un choix de représentation universel. **S :** réception, désaccord, Pratiques candidates ; aucune Valeur ou Vertu acquise automatiquement. **Constat :** divergence de jugement scientifique possible, sans que la Communauté soit déjà qualifiée pour arbitrer.
+
