@@ -223,3 +223,124 @@ D1 propose une fonction numérique ordinaire `probe_z(model_or_state, fixed_xy, 
 ### E32 — Une Communauté étudie des interprétations concurrentes [C,H1,H4]
 
 **D :** reçoit plusieurs propositions : D0 décrit deux régions, D2 relève des responsabilités graduelles aux frontières, D3 souligne les points considérés comme bruit, A0 apporte éventuellement une description de la provenance des données. **L :** conserve la pluralité des avis, l'autorité de chacun et les résultats partiels ; ne crée ni vote universel ni valeur morale à partir d'un label « bruit ». `18-011` refuse moyenne des pairs si ensemble admissible vide ; `18-013` requiert quatre sources et contraintes ; `34-091/098` nécessitent leurs propres opérandes/seuils. **S :** une reconnaissance peut être discutée, pas calculée depuis ARI ou nombre de groupes. **Résultat :** les divergences sont légitimes et les conditions de décision peuvent laisser le résultat **non établi**.
+
+
+## 5. Quatrième période : patrimoine, lignées, incidents et continuation
+
+### E33 — Contribution : une fonction de sonde et son protocole [C]
+
+**D :** D1 produit un contenu informatique partageable : une fonction qui examine, selon le type d'algorithme, l'influence de Z à X,Y fixés et une notice des limites (numéros de groupes non stables, absence de `predict` DBSCAN, audit séparé). **L :** le design permet attribution, référence à la version, aux dépendances, au contexte, aux propositions et à l'accès effectif au code/données sans les réduire à du texte JSON. **S :** contribution candidate, pas automatiquement Artefact reconnu, ni Compétence acquise. **Résultat :** le fait de partager une fonction opératoire n'autorise pas un statut scientifique que ses contrats ne prouvent pas.
+
+### E34 — Artefact reconnu et Livre sacré, sous H5 seulement [H5]
+
+**D :** soumet une révision de la fonction de sonde avec dépendances et réserve explicite sur DBSCAN. **L :** distingue production, évaluation, décision habilitée, version reconnue, accès comme Discours et conservation éventuelle au Livre sacré. **S :** dans la trajectoire effective, la contribution reste seulement proposée ; **sous H5**, une version précise serait scientifiquement reconnue puis pourrait être mobilisée dans un corpus approprié. **Résultat :** ni un script Python, ni une belle visualisation de clusters, ni un ARI élevé ne valent canonisation.
+
+### E35 — Cadre pratique, répétitions, rites, mémoire [C]
+
+**D :** maintient un environnement de données/CPU partagé, des Pratiques d'ajustement ou de sondage distinctes, et des demandes répétées d'examen des frontières. **L :** Cadre pratique identifiable pouvant accueillir plusieurs Pratiques ; sollicitations globales, orientées et ciblées déjà consolidées dans le parcours fonctionnel ; mémorise provenance/occurrences lorsque réellement disponibles. Les contrats de rites et ritualisation ne sont pas remplacés par des répétitions de `fit`. **S :** aucune ritualisation TL prouvée, même si une procédure est régulièrement appelée. **Résultat :** l'usage répété d'un algorithme n'est pas un rite ; les responsabilités de Continuité restent séparées des phases scientifiques.
+
+### E36 — Autonomisation et éventuel Maître-relais [H6]
+
+**D :** constate que D1 peut concevoir une sonde sans intervention répétée du développeur, mais aucune preuve scientifique complète de sa capacité de transmission, de sa reconnaissance communautaire, de l'accord requis ou des autres conditions du passage à Maître. **L :** `34-108` est `structural_only` ; ne transforme pas un taux d'ARI, une implémentation utile ou une étiquette de cluster en promotion. **S :** D0 peut continuer son travail sans devenir Maître ; D1 demeure candidat, et **sous H6 seulement** il pourrait exercer en M1, même identité d'acteur, nouveau rôle scientifique. **Résultat :** aucune transition réellement attestée dans S3.
+
+### E37 — Nouvelle arrivée D4, filiation et Génération [H4,H6]
+
+**D :** rend disponibles à D4 un contexte, une fonction de sonde et une ressource d'apprentissage, éventuellement différente du K-Means d'origine. **L :** sous admissions/qualifications supposées, peut représenter la filiation M0 → D1/M1 → D4 sans reconstituer les individus ; une Génération TL a des conditions distinctes d'un simple arbre familial ou d'un « batch numéro 2 ». **S :** nouvelle relation de transmission candidate ; aucune Génération scientifique reconnue automatiquement, aucune Cohorte imposée par date de recrutement. **Résultat :** les quatre algorithmes ne représentent pas « quatre générations » et les deux clusters ne sont pas les deux branches de M1.
+
+### E38 — Cascade, fidélité culturelle, branches et Tradition éventuelle [H5,H6]
+
+**D :** deux groupes de travaux continuent : D0 explore des centres et des distances, M1/D4 des distributions et des voisinages. **L :** doit conserver relations, mémoires, versions et contributions, éventuellement branches candidates, sans inventer schisme/fusion ou qualité de réplication ; le domaine 17 conserve ses réserves de graphes/mesures non complètement construites. Le handoff `25-007` n'évalue une fidélité culturelle que sur les **quatre catégories de preuves** requises. **S :** adaptation des moyens ≠ rupture d'une Tradition, maintien du mot « clustering » ≠ fidélité scientifique ; le développement d'une Tradition vivante **reste non démontré**. **Résultat :** branches du travail informatique, clusters de données et branches de Tradition ne doivent jamais être confondus.
+
+### E39 — Provider interrompu sur une ressource commune [C]
+
+**D :** un réajustement ou une mise à jour de `R_shared` via composant externe est interrompu après une possible mutation ; une autre activité attend un état cohérent. **L :** runtime C++20 synchrone, providers explicites, refus de concurrence suivant les capacités déclarées ; après effet externe, l'issue peut être `OUTCOME_INDETERMINATE` et **aucun retry aveugle n'est autorisé**. Contrôles de version/provenance/réconciliation doivent être réalisés par les composants appropriés. **S :** aucune double Pratique, aucun acquis, aucune nouvelle relation ou reconnaissance ne doit être inventé depuis la tentative interrompue. **Résultat :** continuité fonctionnelle conçue, reprise fiable non démontrée dans le code scientifique.
+
+### E40 — S3 continue ; un S4 peut réutiliser sélectivement [C]
+
+**D :** consulte S3, ajoute des observations/ressources ou un nouveau travail d'organisation (par exemple une autre représentation de données) ; il peut constituer séparément S4 en lui donnant accès à certaines ressources ou à une Tradition **si elle existe et est réutilisable**. **L :** distingue Complément de S3, Exécution, reprise informatique de S3, et Constitution de S4 par réutilisation sélective ; pas de copie automatique des rôles, admissions, acquis et filiations. Le format `.tl` reste à définir techniquement. **S :** les participants et états effectivement établis de S3 ne sont pas remis à zéro ; S4 n'hérite pas magiquement d'un Maître ou d'une Tradition. **Résultat :** les cinq responsabilités du parcours sont **déjà conçues fonctionnellement** ; persistance et usages multi-systèmes restent à tester en implémentation.
+
+## 6. État final de S3 : distinctions obligatoires
+
+| Élément | Conclusion vérifiable ou conditionnelle |
+|---|---|
+| Mission/Problème | [C] Formulations et Portée définies ; ne sont pas un jeu de données |
+| S3 | [C] Système structurellement constituable/consultable par le design |
+| M0/C0 | [N] Qualifications non attestées ; [H1] pour explorer le reste |
+| D0/D1 | [C] Apôtres candidats ; [H2] admissions supposées |
+| D2/D3/D4 | [C] Candidats ultérieurs ; [H4] admissions supposées |
+| K-Means/MiniBatch/GMM/DBSCAN | [R] Expérience réelle **sans TL**, valeurs historiques publiées |
+| Calculs E11–E12 | [CALC] Distances explicites sur centres arrondis et points illustratifs ; pas sorties de l'expérience |
+| Activités de modèles en S3 | [H3] Exécutions ordinaires supposées pour traverser la conception ; **aucun entraînement effectué ici** |
+| Indices Z et géométrie XY | [R] Dynamique des données et états des modèles **sans TL** |
+| Messages/Guidage/Pratiques TL | [C,H] Propositions et moyens, qualifications/effets non prouvés |
+| Compétences/Expérience vécue/schèmes | [N] Aucune acquisition scientifique TL démontrée |
+| Cohorte K0 | [C] Regroupement de Disciples candidat ; qualification non démontrée |
+| Relations Maître/Disciple/Communauté | [C,H] Types examinables, instances scientifiques conditionnelles |
+| Décision d'Évaluation–Régulation | [N] Agrégation/validation scientifiques non exécutées |
+| Artefact et Livre sacré | [C] Contribution candidate ; [H5] reconnaissance éventuelle |
+| M1, nouvelles filiations et Génération | [H6,H4] conditionnelles ; Génération scientifiquement non démontrée |
+| Cascade et Tradition | [N] Aucune transformation de Tradition établie |
+| Continuité et S4 | [C] Modes conçus ; persistance/imports/exécution scientifique non attestés |
+| Gain de précision, robustesse, faible volume de données | [N] **Aucun gain TL chiffré ni démontré** |
+
+**Conséquence :** les chiffres historiques ne prouvent aucune amélioration imputable à TL. Même des clusters parfaitement alignés sur les étiquettes synthétiques d'audit ne suffisent pas à conclure qu'une Communauté ou un Disciple s'est scientifiquement transformé.
+
+## 7. Couverture scientifique de la simulation — pas de validation par cases cochées
+
+### 7.1. Trois entités et huit objets fondamentaux
+
+| Objet TL | Avec Maître (M0 ou M1 conditionnel) | Avec Disciple (D0 à D4) | Avec Communauté C0 |
+|---|---|---|---|
+| **Message** | M0 propose l'investigation sur Z ; son Discours peut inclure une fonction et des sondes | D1 peut recevoir une proposition, D2 une fonction ; réception ≠ acquisition | Délibérations et transmission possibles ; validation non présumée |
+| **Principes** | M0 peut apporter des expressions/contextes pertinents, sans connaître la vraie organisation | Une régularité Z initiale n'est pas un Principe vrai par défaut | Portée et contestation peuvent être examinées |
+| **Valeurs** | Stabilité et orientations scientifiques à établir, pas une variable Z | ARI élevé ≠ Valeur | Normes/Valeurs partagées sont des conditions propres à C0 |
+| **Vertus** | Exemplarité relève de la qualification, pas du classement de points | Acceptation d'une sonde ≠ Vertu acquise | Appréciation de dispositions selon les contrats, non scores ML |
+| **Capacités** | Capacités scientifiques de transmission distinctes de fonctions statistiques | CPU, méthode `fit`, `partial_fit` et `predict` ne sont pas des Capacités TL par identité | Capacité de transmission collective distincte d'une base de données |
+| **Compétences** | Maîtrise de M0 non déduite de l'existence d'un GMM | ARI=1, deux clusters et convergence ne prouvent pas les Compétences | Reconnaissance exige conditions, pas vote ou résultat numérique unique |
+| **Pratique** | M0 propose un examen ou Guidage | Plusieurs pratiques : centres, lots, EM, densité, sondes, ablations | Pratiques étudiées ou coordonnées, selon autorités et conditions |
+| **Expérience vécue** | Parcours antérieur du Maître si effectivement établi | Schèmes géométriques, probabilistes, de densité possibles ; objets non équivalents aux paramètres | Mémoire communautaire ≠ concaténation de centres et covariances |
+
+Ces **24 combinaisons Entité–Objet** correspondent aux 24 types du catalogue ; elles servent à éprouver les responsabilités, **sans inventer 24 instances scientifiques actives**. Une relation Communauté–Objet possède sa composition propre ; aucune relation n'est prouvée simplement parce qu'un tableau contient une cellule.
+
+### 7.2. Les six types Entité–Entité
+
+| Type du catalogue | Exemple dans S3 | Condition réelle |
+|---|---|---|
+| Maître–Disciple | M0 propose à D0/D1, puis M1→D4 sous H6 | Admission et maîtrise valides, non prouvées ici |
+| Maître–plusieurs Disciples | M0 adresse une proposition collective | Composition spécifique : pas la somme de deux relations M–D ni la Cohorte K0 |
+| Maître–Maître | M0 et M1, sous H6 | Nouvelle relation candidate, non automatiquement constituée |
+| Disciple–Disciple | D1 aide D2/D3 | Aide entre pairs ≠ nouvelle filiation |
+| Maître–Communauté | M0 participe à l'examen de C0 | Avis du Maître ≠ décision communautaire |
+| Disciple–Communauté | D1 propose sa contribution, D3 donne un avis | Contribution ≠ Validation ni autorité scientifique reconnue |
+
+**Total de couverture : 6 + 24 = 30 types**, aucune complétude scientifique des instances n'est revendiquée. Les trois entités restent distinctes du jeu de points, du logiciel et des regroupements ML.
+
+### 7.3. Sept phases scientifiques
+
+| Phase TL | Épisodes du scénario | Conclusion admissible |
+|---|---|---|
+| **Initiation** | E03–E05 | Candidatures et obstacle contractuel `34-034 structural_only` |
+| **Imprégnation** | E06–E10, E17 | Exposition aux observations et contenus possibles, pas assimilation prouvée |
+| **Guidage** | E18–E22 | Proposition, réception ou refus ; opérateurs scientifiques pas improvisés |
+| **Incorporation** | E06–E26 | Activités classiques et sondes ; effets scientifiques non déduits automatiquement |
+| **Intégration** | E23–E29, E35 | Contenus de centres, distributions, voisinages pouvant être intégrés, sans preuve de totalité |
+| **Validation** | E24–E26, E32–E34 | Audit externe, avis de pairs et reconnaissances **distincts** |
+| **Autonomisation** | E36–E38 | Indépendance informatique ≠ statut de Maître-relais validé |
+
+Les checkpoints 80, 400, 800, 3 200 ne sont ni des phases TL ni quatre générations. Les phases peuvent se chevaucher et ne sont pas un pipeline figé d'entraînement synchronisé.
+
+### 7.4. Sept dimensions complémentaires et qualité du fonctionnement
+
+| Dimension | Épreuve dans S3 | Limite |
+|---|---|---|
+| **Temporalité** | Changement Z à t>400, ordres de minibatches, réévaluations | Temps des données, activité scientifique et lignée ne se confondent pas |
+| **Mémoire** | Historique des centres, covariances, voisins, contributions | Checkpoint/statistiques ne sont pas automatiquement Mémoire TL |
+| **Contexte** | Z corrélé puis indépendant ; zones géométriques et outliers | Une adaptation locale n'est pas une loi universelle |
+| **Culture** | Débat sur la fidélité d'une adaptation de Pratique ; contrat `25-007` | Accord majoritaire ou similarité de clusters ≠ fidélité démontrée |
+| **Identité** | Même D1 change de moyens puis devient M1 sous H6 | Identité du Disciple ≠ label de cluster ≠ instance d'algorithme |
+| **Réflexivité** | Réexamen par M0/D1 des indices Z et de leurs conclusions | Modifier `inertia_` ou comparer ARI ≠ Réflexivité TL garantie |
+| **Finalité** | Mission ouverte, nouveau travail de représentation possible | Obtenir deux clusters ne conclut pas la Mission |
+
+**Autres objets d'étude :** Cadre pratique comme contexte partagé de plusieurs Pratiques (E35) ; Artefacts/Livre sacré (E33–E34) ; rites/ritualisation (E35) ; Cohortes (E31) ; Générations et Cascade (E37–E38) ; branches et Tradition (E38) ; composition numérique et interopérabilité hétérogène (E11–E16, E20–E22) ; faible coût et robustesse **à mesurer** ; concurrence/reprise (E30/E39) ; réutilisation dans un autre système (E40).
+
+**Non démontrés :** équité, robustesse supérieure, économie de ressources ou gain de généralisation. Un MiniBatch incrémental peut être moins coûteux qu'un refit complet dans certains contextes, mais les coûts comparatifs réels de S3, du Guidage et des examens TL n'ont pas été mesurés. Un résultat « deux groupes » ne certifie aucune qualité de regroupement applicable en dehors du protocole.
