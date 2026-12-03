@@ -280,3 +280,103 @@ Deux codes **illustratifs, hors benchmark**, sont `u=(1,0)` et `v=(0,1)` ; leur 
 | Robustesse/économie/équité avec TL | [N] aucune amélioration attribuable à TL mesurée |
 
 **Seuls les chiffres des modèles historiques sans TL et l'exemple de calcul de coordonnées constituent ici des résultats numériques fondés.** Les qualifications, activités et effets du S6 scientifique demeurent hypothétiques et ne doivent pas devenir « tests réussis » lors d'une future intégration.
+
+
+## 6. Matrice de couverture : trois entités, huit objets, trente relations
+
+**Règle de lecture :** la présence d'une possibilité en cellule **n'établit pas son occurrence scientifique**. Le catalogue de 30 types contient six relations Entité–Entité et vingt-quatre Entité–Objet (8 × 3). Chaque type conserve son anatomie et ses conditions scientifiques, sans réduction à une référence JSON, à un tenseur, à une couche ou à une propriété.
+
+### 6.1. Huit objets et leurs 24 rapports aux entités
+
+| Objet TL | Avec le Maître M0/M1 conditionnel | Avec les Disciples D0–D5 | Avec la Communauté C0 |
+|---|---|---|---|
+| **Message** | M0 propose de comparer des représentations et contre-exemples ; son Discours peut employer images, fonctions et matrices | D0 reçoit une proposition, D1 la conteste, D2 peut recevoir une fonction de sonde | C0 peut examiner des propositions, sans présumer qu'elle les a intégrées |
+| **Principes** | M0 peut présenter des expressions ou relations pertinentes, sous leur portée scientifique | Projection PCA, non-négativité NMF ou invariance contrastive ne sont pas automatiquement des Principes TL acquis | C0 peut examiner une portée et les contre-exemples, non canoniser une corrélation |
+| **Valeurs** | Orientations du Maître à qualifier indépendamment d'une MSE | Minimiser une reconstruction ou préférer une architecture ≠ Valeur TL par identité | Normes et Valeurs partagées de C0 demandent preuve propre, non une moyenne de distances |
+| **Vertus** | Exemplarité de M0 non déduite des modèles | Accepter un test ou coder une augmentation une fois ≠ Vertu durable | Évaluations collectives conditionnelles, pas note de comportement calculée depuis loss |
+| **Capacités** | Capacités scientifiques de transmettre/examiner à qualifier | Dimensions latentes, CPU/GPU, fonction `transform` et accès aux poids sont des moyens informatiques, non des Capacités TL automatiques | Capacité de transmission de C0 distincte des encodeurs disponibles |
+| **Compétences** | Maîtrise M0 n'est pas PCA la plus fidèle selon MSE | Bonne reconstruction ou invariance mesurée ne suffit pas à une Compétence scientifique de D0/D4 | Une reconnaissance ne se déduit pas des indicateurs historiques sans opérandes admissibles |
+| **Pratique** | Proposition de M0 d'une enquête entre espaces | Ajustement PCA, AE, NMF, incrémental, contrastif, fonctions de sonde, travaux aval | Examen et coordination possibles, sous rôles/autorités et contrats pertinents |
+| **Expérience vécue** | Acquis de M0 s'ils sont prouvés selon science | Contenus représentationnels internes acquis et intégrés **à examiner**, distincts des coordonnées, activations, checkpoints et paramètres | Mémoire et expériences collectives, distinctes de la concaténation de modèles |
+
+Une même image peut participer à plusieurs Discours et Pratiques. Le Message n'est pas identique à l'image, à sa projection, à l'augmentation, aux embeddings ou aux schèmes du Disciple. **Les schèmes ne sont pas un neuvième objet et ne se résument pas aux features.**
+
+### 6.2. Six types de relations Entité–Entité
+
+| Relation du catalogue | Scène qui la met à l'épreuve | Limite |
+|---|---|---|
+| **Maître–Disciple** | M0 avec D0/D1, M1 avec D5 sous H6 | Qualification M0, admissions et maîtrise de M1 conditionnelles |
+| **Maître–plusieurs Disciples** | Proposition M0 à D0/D1 avec réponses divergentes | Composition collective propre, ni deux dyades additionnées ni une Cohorte |
+| **Maître–Maître** | M0↔D1/M1 sous H6 | Relation seulement lorsque les rôles scientifiques applicables sont réellement qualifiés |
+| **Disciple–Disciple** | D0 donne une fonction PCA à D1 ; D1 contribue pour D4 | Transmettre un outil ne crée pas une filiation |
+| **Maître–Communauté** | M0 participe au débat de C0 sur les usages des espaces | Avis du Maître ≠ verdict de C0 |
+| **Disciple–Communauté** | D1 propose une contribution ; D4 défend un objectif contrastif | Proposition ≠ reconnaissance, autorité et effet validés |
+
+**Couverture typologique : 24 + 6 = 30.** Les instances scientifiques réelles restent non établies faute d'admissions/qualifications et d'opérations exécutées. Aucune relation n'est prouvée par le seul fait qu'un modèle numérique existe.
+
+## 7. Couverture des sept phases, sept dimensions et structures collectives
+
+### 7.1. Sept phases scientifiques (non équivalentes aux étapes d'entraînement)
+
+| Phase TL | Épisodes examinés | Constat strict |
+|---|---|---|
+| **Initiation** | E05–E06 | Rôles candidats ; `34-034 structural_only` ; admission seulement H2 |
+| **Imprégnation** | E07–E18 | Exposition à observations/Discours, sans acquisition automatiquement constatée |
+| **Guidage** | E27–E29 | Proposition M0 et réponses divergentes ; `34-053 structural_only` |
+| **Incorporation** | E09–E26 | Pratiques de projection/reconstruction/contraste et modifications ML hypothétiques ; pas de transformation TL prouvée |
+| **Intégration** | E22–E32 | Possibilité de réutiliser représentations ; cohérence scientifique et Expérience vécue non démontrées |
+| **Validation** | E34–E36 | Avis collectifs, résultats partiels et contribution candidate ; contrats conditionnels non exécutés |
+| **Autonomisation** | E38–E40 | M1/filiale/cascades uniquement H6/H4, aucune génération scientifique reconnue |
+
+Les checkpoints 40/400/3 200, les quatre coordonnées latentes et les couches cachées sont des éléments des **modèles informatiques**, pas des « niveaux » ou « Générations » de TL.
+
+### 7.2. Les sept dimensions complémentaires
+
+| Dimension | Épreuve dans S6 | Frontière scientifique |
+|---|---|---|
+| **Temporalité** | Images 1–400 puis 401–3 200, refits, interventions, reprise et filiation | L'index des images, le pas d'optimisation et le temps scientifique TL ne s'identifient pas |
+| **Mémoire** | Composantes, encodeurs, activations, historiques, traces et corpus | Sauvegarde de poids ≠ Mémoire TL ou Expérience vécue reconnue |
+| **Contexte** | Marqueur corrélé puis indépendant ; transformation de vues et usage aval | Une invariance locale ne vaut pas vérité universelle dans tous les contextes |
+| **Culture** | Fidélité de l'intervention, réemploi et variations de Pratique | Similarité de codes ou même architecture ≠ fidélité culturelle TL |
+| **Identité** | D0 utilise PCA, D1 AE, D2 IPCA, D3 NMF, D4 contrastif ; ressources peuvent changer | Un acteur n'est pas son encodeur ni la base de coordonnées employée |
+| **Réflexivité** | M0 et Disciples interrogent les différences entre objectifs, vues et couches | Calculer la reconstruction ou un produit scalaire n'est pas réflexivité TL automatique |
+| **Finalité** | Mission de représentation ouverte, usages aval multiples | Une meilleure MSE ne termine pas la Mission ni ne décide d'un nouvel objectif à sa place |
+
+### 7.3. Cadre pratique, patrimoine, communauté, qualité
+
+| Sujet | Test du scénario | Conclusion |
+|---|---|---|
+| **Cadre pratique** | Images 49D, fonctions, appareils, encodeurs et sondes compatibles | Contexte de plusieurs Pratiques, pas nouvelle entité |
+| **Communauté** | Désaccord MSE vs invariance et recommandations de modèles | Décision/science non inférées d'un vote ni d'un score |
+| **Cohortes** | K0 candidate D0–D4 | Ni collection d'encodeurs ni groupes de pixels ne font une Cohorte TL |
+| **Générations/Cascade/branches** | M1→D5 conditionnel ; divergence PCA/AE/contrastif | Filiation != version de modèle ; branche de travail != branche de Tradition |
+| **Artefacts/Livre sacré** | Fonction de sonde et protocole de comparaison proposés | Reconnaissance H5, corpus ≠ Tradition |
+| **Rites, rituels, ritualisation** | Sondes répétées et possibles sollicitations issues du fonctionnement | Un checkpoint régulier n'est pas un rite TL scientifiquement exécuté |
+| **Interactions et composition** | PCA/NMF/AE/contrastif, comparaison par espaces et bases | IC-04/05/06 exigent compatibilité explicite, pas conversion latente magique |
+| **Robustesse et biais** | Marqueur trompeur, augmentations contrastives, usages aval | Invariance mesurée ≠ robustesse générale ni effet TL |
+| **Équité** | Représentations sensibles aux distributions et objectifs | Aucun critère/mesure d'équité TL exécuté |
+| **Efficacité / faible volume de données** | Refit PCA/NMF vs IncrementalPCA ; réseaux et contrôles | Aucun coût CPU/mémoire/signal TL comparatif mesuré |
+| **Concurrence** | Refit PCA sur ressource partagée ; version d'encodage | Risque de mixer des bases incompatibles malgré dimensions identiques |
+| **Continuité** | Restart après checkpoint, continuation S6, usage d'un encodeur par S7 | Reprendre entraînement, charger encodeur et réutiliser Tradition ≠ même opération |
+
+## 8. Handoffs vérifiés : frontières d'exécutabilité
+
+**Les statuts ci-dessous sont ceux des manifestes de `tllib-specs/main`**, pas des tests exécutés par tllib. Les contrats à exécution conditionnelle ne produisent un résultat scientifique qu'avec leurs opérandes requis et leurs providers/handlers conformes.
+
+| Handoff TLC-FC | Statut d'exécution | Incidence pour S6 |
+|---|---|---|
+| `34-TRANSMISSION-LIFECYCLE-034` | `structural_only` | Initiation déclarable structurellement, pas rite/science appliqués |
+| `34-TRANSMISSION-LIFECYCLE-053` | `structural_only` | Opérateurs de Guidage conservés, pas fonction de sonde universellement scientifique |
+| `34-TRANSMISSION-LIFECYCLE-061` | `structural_only` | Feedback causal non calculable depuis une simple réduction de contrast |
+| `34-TRANSMISSION-LIFECYCLE-091` | `conditionally_executable` | Validation soumise aux évaluateurs, poids, évaluations, reconnaissance et paramètres requis |
+| `34-TRANSMISSION-LIFECYCLE-098` | `conditionally_executable` | Double condition de seuil requis ; aucun seuil inventé |
+| `34-TRANSMISSION-LIFECYCLE-108` | `structural_only` | Relais générationnel non réellement opéré |
+| `18-EVALUATION-011` | `conditionally_executable` | Évaluation des pairs sans ensemble admissible non vide refusée |
+| `18-EVALUATION-013` | `conditionally_executable` | Agrégation multisource avec conditions/pondérations et sources requises, pas MSE seule |
+| `19-REGULATION-005` | `conditionally_executable` | Correction sous conditions, **pas** modification automatique de PCA ou des poids AE |
+| `16-COHORT-001` | `structural_only` | Profil collectif scientifique partiellement défini ; pas de Cohorte depuis cinq embeddings |
+| `25-CULTURE-007` | `conditionally_executable` | Fidélité sous preuves externes nécessaires, pas cosine de deux espaces |
+
+**Produit réel :** `tllib/main` a ses fondations C++20, runtime/providers, interopérabilité numérique et interface Python en développement. La documentation annonce expressément que les fonctionnalités scientifiques des 36 domaines restent à réaliser/valider ; les providers scientifiques ne sont **pas** enregistrés par défaut. Les fonctionnalités `structural_only` ne sont pas rendues scientifiques par le fait de pouvoir encoder une image dans NumPy.
+
+**Effet sur le scénario :** sous H1/H2, des Pratiques classiques peuvent être *conceptuellement mobilisées* sans certification scientifique TL. Une évaluation de modèle est une source potentielle pour ER, **pas** ER exécutée. Reconnaissance et développement de Tradition restent non démontrés.
