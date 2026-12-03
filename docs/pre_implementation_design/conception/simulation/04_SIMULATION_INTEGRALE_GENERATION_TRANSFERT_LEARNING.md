@@ -145,3 +145,77 @@ Il s'agit d'une **transformation de format proposée**, pas de nouvelles donnée
 ### E14 — D1 examine B gelé avant d'apprendre [C]
 
 **D :** D1 utilise d'abord B sans adaptateur pour connaître le comportement de référence ; sa Pratique peut plus tard entraîner un adapter distinct A1 sur des données du régime élargi. **L :** consultation/Exécution de l'application selon les moyens, sans admission ni transformation automatique. **S :** D1 n'a pas acquis un schème parce que B renvoie un token. **Décision :** utiliser un modèle préentraîné comme **inférence seule** n'est pas un fine-tuning du modèle ; la première comparaison distingue réutilisation de B et transfert par adaptation de paramètres.
+
+
+## 3. Traversée II — Biais de source, adaptation et changement des observations
+
+### E15 — L'ancien benchmark apporte un témoin, pas les sorties de Qwen [R,C]
+
+**D :** à 400 exemples, le témoin sans TL montre un contraste de couleur 0,182974 pour son petit réseau et 0,578056 pour son 4-gramme ; les contextes incomplets n'ont pas tous été observés. **L :** peut référencer ces chiffres comme source historique externe, mais pas les affecter à D0 ni comparer directement les paramètres du réseau 11 tokens à B. **S :** ni « biais acquis par D0 » ni Compétence TL prouvés. **Résultat :** une matrice expérimentale mixant de petits n-grammes et un modèle B à 0,49B doit préserver architecture, tâches, budget, tokenisation et statut des preuves.
+
+### E16 — Proposition de M0 : évaluer les combinaisons absentes [C,H1]
+
+**D :** M0 obtient les résultats accessibles, sans révélation magique de la règle du générateur. Il peut proposer de comparer les continuations de mêmes animal et lieu lorsque seule la couleur change. **L :** conserve auteur, destinataire, Message/Discours, fonction de sonde éventuelle et relation applicable ; `34-053` ne réalise pas automatiquement un opérateur pédagogique. **S :** un Maître sous H1 peut proposer sans connaître la solution finale ; émission ≠ réception ≠ compréhension. **Résultat :** le modèle de base B n'est pas le Maître et n'enseigne pas spontanément par les seules prédictions.
+
+### E17 — Réponses divergentes des deux Apôtres [C,H2]
+
+**D :** D0 accepte de tester des paires contrastives ; D1 considère d'abord prioritaire de mesurer le comportement de B sur les 600 vérifications tenues à part. **L :** ne synchronise pas les sept phases ni les activités ; conserve les sollicitations explicites. **S :** accepter ou refuser n'implique ni Vertu scientifique ni nouvel état normatif inventé. **Résultat :** le même contenu peut être reçu et mobilisé différemment par deux Disciples.
+
+### E18 — Fonction contrastive partagée comme ressource, pas comme nouveau TCL-FC [C]
+
+**D :** fournit une fonction ordinaire de création de paires : pour chaque (animal, lieu), permuter seulement la couleur ; scorer les **chaînes complètes d'action** avec le tokenizer et l'adaptateur actif. **L :** peut référencer la fonction, l'examiner selon la Pratique et les ressources, mobiliser le provider autorisé ; ne crée pas un nouvel opérateur scientifique à chaque callback et ne dépose pas un tenseur en JSON par obligation. **S :** une nouvelle sonde est disponible, pas une acquisition scientifique transférée entre participants. **Résultat :** signature de fonction, permissions, allocation de buffers, révision de B et adapter actif doivent être des informations techniques explicites.
+
+### E19 — Changement de régime à la 401e observation [R,C]
+
+**D :** la couleur cesse d'être corrélée à l'animal dans le générateur de référence, et les combinaisons manquantes deviennent possibles. **L :** le Complément rend disponibles de nouvelles sources sans recréer S4 ; provenance et ordre des segments sont essentiels. **S :** D0 peut conserver des représentations antérieures et D1 rencontrer de nouveaux contextes ; aucune reclassification scientifique automatique de leur expérience. **Résultat :** changement des données et influence du Guidage sont deux causes possibles **distinctes**.
+
+### E20 — D0 continue l'adaptation A0 sur le régime élargi [C,H3]
+
+**D :** peut entraîner de nouveau A0 sur les 401–3 200 sous un protocole décidé par l'application, avec éventuelle reprise de quelques exemples anciens ; le choix de la proportion de répétition est une hyperparamétrisation **non fixée ici**. **L :** conserve version initiale et nouvelle version d'A0, ressources et événements ; ne change pas automatiquement les objets TL. **S :** changements informatiques possibles ; apprentissage TL, oubli de schèmes ou maturation restent non démontrés. **Résultat :** aucune baisse garantie de l'association couleur n'est produite par notre simulation.
+
+### E21 — D1 démarre une autre adaptation A1 depuis la même base B [C,H3]
+
+**D :** utilise la même base gelée B et le même tokenizer, mais crée **un autre adapter** sur le régime élargi, avec un protocole propre et explicite. A1 n'est **pas** une continuation d'A0 : c'est une seconde adaptation, éventuellement à données ou budgets différents. **L :** référence deux ressources dépendantes du même B, sans déduire deux traditions ou deux catégories de Disciples. **S :** D1 possède son activité propre ; les transformations de D0 ne sont pas attribuées à D1. **Résultat :** comparaison D0/D1 **non causale** tant que tailles et distributions des corpus, budgets, graines et objectifs ne sont pas contrôlés.
+
+### E22 — Choisir l'adaptateur actif est un changement technique vérifiable [C]
+
+**D :** l'application exécute B seul, B+A0, B+A1 dans des sessions contrôlées. Les adaptateurs LoRA peuvent être activés/désactivés, mais la validité dépend de leur version, des cibles de couches et du chargement effectif. **L :** doit pouvoir conserver quelle ressource/quel adapter était actif pour **chaque** sortie, ainsi que l'ordre des opérations ; le registre de features TLC-FC n'est pas une registry automatique de modèles. **S :** aucune transformation du Disciple lors d'un simple appel `set_adapter`. **Résultat :** si l'adaptateur actif est mal identifié, toutes les observations attribuées à D0 ou D1 deviennent douteuses.
+
+### E23 — Évaluer une tâche de génération, pas seulement une probabilité de token [C]
+
+**D :** distingue le taux de complétions valides dans {`dort`, `grimpe`, `court`}, les probabilités conditionnelles sur les trois réponses, la qualité sur huit contextes, les combinaisons inédites, la stabilité aux couleurs, les continuations libres et éventuellement les erreurs de format. **L :** reçoit chaque mesure avec provenance et définition ; aucune somme magique « score TL » n'est autorisée. **S :** une amélioration de complétion ne garantit ni maîtrise de D0 ni fidélité d'une Tradition. **Résultat :** la génération libre peut retourner une réponse hors vocabulaire, alors qu'une distribution restreinte sur trois actions peut sembler excellente.
+
+### E24 — Comparer sur la vérification indépendante, jamais l'entraîner en secret [C]
+
+**D :** garde les 600 séquences de vérification distinctes des 3 200 séquences d'apprentissage, et les huit contextes-sondes comme contrôles fixes. Un modèle préentraîné peut cependant avoir été exposé à d'autres textes similaires pendant son préentraînement : leur identité et celle du jeu cible doivent être documentées au mieux, sans certitude inventée. **L :** préserve statut « audit, pas entraînement », prompts, tokenizer et révisions. **S :** aucun effet TL prouvé. **Résultat :** adapter A0 sur les 600 contrôles ou choisir systématiquement la meilleure version à partir de ces contrôles rendrait la comparaison biaisée.
+
+### E25 — Risque d'oubli, transfert négatif et contraintes matérielles [C,H3]
+
+**D :** l'adaptation à des séquences de quatre champs peut réduire certaines performances sur des requêtes générales du modèle B ou, inversement, n'améliorer que le format cible sans transférer utilement des abstractions. Il faudrait donc observer **le domaine cible, des tâches sources tenues à part et les coûts**. Aucun chiffre n'est disponible ici. **L :** peut référencer différentes évaluations et conditions, sans que « oubli catastrophique » ou « transfert réussi » soient des états scientifiques TL calculés par défaut. **S :** aucun schème n'est déclaré disparu parce qu'un score baisse. **Résultat :** LoRA peut réduire le nombre de paramètres modifiés ; elle **ne garantit pas** préservation générale, absence de négative transfer ou économie totale.
+
+### E26 — Les schèmes peuvent rester distribués dans B et ses adaptations [C]
+
+**D :** avec accès autorisé, peut mesurer embeddings, activations, attention, sorties ou variations de sensibilités ; l'architecture B comporte plusieurs couches et une tokenisation propre. **L :** référence les sondes et leurs supports ; ne décide pas qu'une tête d'attention, un adapter ou un paramètre constitue automatiquement un schème. **S :** le contenu « lieu/action », « animal/action », « couleur corrélée » peut être représenté, partiellement conservé, recombiné ou trompeur ; sa forme exacte n'est pas établie par une simple prédiction. **Résultat :** accès optionnel aux représentations **sans ontologie de neuf objets** ni prétention d'extraction exhaustive.
+
+### E27 — Une génération ne modifie normalement pas les paramètres [C]
+
+**D :** effectue une production autorégressive sous mode inférence, puis demande une nouvelle génération avec le même adapter et la même configuration. Le contexte/KV cache peut changer temporairement ; les poids de B et de l'adapter n'ont pas été entraînés par cette seule génération. **L :** une émission de texte peut être résultat de Pratique ou Discours selon contexte applicable, mais n'est pas automatiquement un Message acquis, un Rite ou une transformation de D0. **S :** output nouveau ≠ nouveau schème acquis. **Résultat :** distinguer **inférence temporaire, adaptation persistante du modèle et transformation scientifique TL**.
+
+## 4. Traversée III — Vie communautaire et réutilisation de moyens
+
+### E28 — D2 entre dans S4 et reçoit une ressource de génération [C,H4]
+
+**D :** ajoute un candidat D2 et lui rend B accessible, éventuellement B+A1 sous autorisations, pour examiner les nouvelles combinaisons. **L :** Complément de S4, non nouvelle Constitution ; admission scientifique non déduite d'un chargement d'adapter. **S :** D2 scientifique uniquement sous H4 ; aucune génération supplémentaire de Tradition. **Résultat :** un même B peut soutenir plusieurs participants avec des parcours distincts ; « un modèle = un Disciple » échoue ici.
+
+### E29 — D1 transmet à D2 une Pratique et une fonction de sonde [C,H4]
+
+**D :** fournit format d'entrée, fonction contrastive, références B/T_B et méthode d'évaluation, sans lui céder automatiquement les fichiers d'adaptateur ou les droits d'exécution. **L :** doit permettre transmission du contenu réellement disponible en conservant dépendances et provenance ; un Disciple aide un autre sans devenir automatiquement son Maître. **S :** D2 pourrait utiliser la Pratique mais ne reçoit ni Expérience vécue ni Compétences de D1 de façon automatique. **Résultat :** transfert de **moyens informatiques** distinct de transmission scientifique des acquis TL.
+
+### E30 — Dépendances : un adaptateur isolé ne reconstruit pas un modèle utilisable [C]
+
+**D :** D2 reçoit les fichiers de l'adapter A1, **sans** accès à la révision exacte de B/T_B. Il ne peut pas raisonnablement reproduire les sorties attendues : configuration et poids de base doivent être récupérés/validés. **L :** référence des dépendances manquantes et retourne une indisponibilité appropriée, sans inventer la base à partir de l'adapter. **S :** pas de Pratique effectuée, pas d'échec scientifique personnel imputable à D2. **Résultat :** point de rupture **spécifique au transfert learning**, que SIM-001–003 avaient peu sollicité.
+
+### E31 — Le partage mutable et la fusion d'adaptateurs [C]
+
+**D :** un opérateur tente de fusionner A0 dans une copie de B, puis de réutiliser la même instance comme « base » pour A1. Cela change les conditions expérimentales et la provenance ; si la fusion ou la quantification est incomplète, elle peut produire une ressource incompatible. **L :** doit préserver l'immuabilité déclarée de B, empêcher ou détecter les modifications incompatibles, et distinguer fusion technique de contribution ou de Tradition ; aucun « merge des Traditions » n'en découle. **S :** D0/D1 restent distincts et leurs acquis ne fusionnent pas. **Résultat :** vérifier versionnement, graphe de dépendances et éventuels tests d'équivalence avant/après fusion ; ne pas supposer une addition associative de connaissances.
+
