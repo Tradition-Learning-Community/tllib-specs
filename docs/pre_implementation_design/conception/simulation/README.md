@@ -25,6 +25,11 @@ Chaque étude conserve : scénario et ressources ; déroulement événementiel ;
 | ID | Date | Sujet | Couverture et résultats | État |
 | --- | --- | --- | --- | --- |
 | **SIM-001** | 2026-12-03 | [Estimation immobilière : S0 de la Constitution à la Continuité](01_SIMULATION_INTEGRALE_IMMOBILIERE.md) | 30 événements E01–E30 ; H1–H4 ; 30 relations examinées ; 7 phases et 7 dimensions ; 13 constats F01–F13 ; priorités F01, F02–F03, F04–F05, F09–F11 | Étude documentaire achevée ; aucune correction ni implémentation annoncée |
+| **SIM-002** | 2026-12-03 | [Classification d'images 7×7 : S2, repère trompeur et continuité](02_SIMULATION_INTEGRALE_CLASSIFICATION_IMAGES.md) | 40 événements E01–E40 ; H1–H6 ; 30 relations et 8 objets examinés ; 12 constats SIM2-F01–F12 ; comparaison complète avec F01–F13 ; résultats sans TL non réattribués | Étude documentaire achevée ; aucune exécution TL ni correction de code revendiquée |
+
+### Apport différentiel de SIM-002
+
+SIM-002 examine des classifications binaires de 7×7 pixels déjà étudiées **sans TL**. Elle met en évidence l'observabilité partielle des représentations internes, le **risque d'attribution causale fallacieuse** des améliorations après changement de distribution, les fonctions numériques partagées, la concurrence, les frontières des contrats structurels et la non-reproductibilité de l'expérience depuis les seuls Markdown du dépôt (archive brute séparée). Les cinq responsabilités fonctionnelles du parcours restent consolidées ; une prise en charge scientifique TL complète et des gains de robustesse/efficacité **ne sont pas démontrés**. Les 13 constats de SIM-001 sont réexaminés sans être déclarés résolus à tort.
 
 ## Suivi de l'évolution
 
