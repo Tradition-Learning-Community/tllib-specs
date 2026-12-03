@@ -1,0 +1,74 @@
+# Constitution d'un système Tradition Learning — conception fonctionnelle
+
+**Statut :** conception pré-implémentation consolidée, non normative — 3 décembre 2026.  
+**Périmètre :** première responsabilité du parcours `Constituer → Consulter → Compléter → Exécuter → Continuité`.  
+**Objet :** fixer l'entrée développeur, les configurations initiales et le résultat de constitution ; ne prescrit aucune API ni nouvelle science.
+
+## Principe
+
+`tllib` **complète** l'apprentissage existant. Le développeur conserve ses algorithmes, modèles, données, environnements et outils (PyTorch, scikit-learn, TensorFlow, JAX, etc.). `tllib` constitue, à partir de ce qui est fourni et disponible, l'organisation TL autorisée et prépare sa consultation, son fonctionnement et son évolution. Ni le développeur ni la bibliothèque n'ont à créer artificiellement tous les futurs participants, objets ou acquis.
+
+La constitution reprend les **six responsabilités déjà étudiées** : Mission et Problème ; inventaire des ressources ; rôles initiaux ; association des Capacités ; examen des conditions scientifiques ; mise à disposition. Ces responsabilités ne sont pas six étapes strictes ni onze champs obligatoires.
+
+## Choix indépendants à l'entrée
+
+| Choix du développeur | Par défaut | Option explicite |
+| --- | --- | --- |
+| **Étendue des travaux** | **Générale / ouverte** : aucune des six familles IA n'est exclue par défaut | **Cadrée** : travaux, tâches, domaines, contraintes ou ressources précisés, éventuellement plusieurs |
+| **Modalités des travaux** | Non imposées | Unimodale ou multimodale, selon les sources et interfaces réellement disponibles |
+| **Organisation initiale** | Un Maître de référence, une Communauté de référence et des Apôtres candidats préparés | Maîtres, premiers Disciples/Apôtres, Communauté et associations choisis ou affinés |
+| **Moyens et Pratiques** | Réutiliser les ressources, capacités et Pratiques disponibles et compatibles ; aucune méthode ML universelle inventée | Choix explicites des sources, algorithmes, critères, configurations, modèles, Cadres pratiques et providers |
+| **Constituants complémentaires** | Représentations et mécanismes TL disponibles dans la bibliothèque, sans instancier automatiquement des acquis non établis | Instances, contenus, relations, Cohortes, Artefacts et autres éléments pertinents |
+| **Origine de l'usage** | Fondation d'un nouveau système | Réutilisation d'une Tradition accessible ; **continuation** d'un système existant, sans nouvelle constitution de ses participants |
+
+Ces axes sont **indépendants** : un système cadré peut être multimodal ; un système général peut n'utiliser d'abord qu'une classification. « Général » ne signifie ni Mission universelle ni disponibilité immédiate de toutes les opérations. Un cadrage ne crée pas un type scientifique de système TL et ne garantit aucun gain de performance. Changer de tâche, d'algorithme, de modèle ou de modalité n'impose pas à lui seul une nouvelle Mission ; l'évolution réelle de sa Mission et de sa Portée s'examine selon leurs définitions.
+
+## Apôtres et rôles fondateurs
+
+**Apôtre** est une **désignation produit de Disciple de référence**, non une quatrième entité, une typologie scientifique ou un rang de performance. Le développeur peut le manipuler explicitement ; le Maître fondateur peut proposer ou désigner d'autres Apôtres ultérieurement, sans attribuer par ce seul acte une qualification scientifique ou une permission technique.
+
+- Le système destiné à fonctionner doit disposer d'au moins **un Apôtre candidat** ; il peut en avoir plusieurs.
+- **Décision de configuration produit par défaut :** préparer **deux références de candidats Apôtres**, sauf choix explicite du développeur. Ce nombre est ajustable, sans portée mathématique TL ; une configuration comprenant un seul Apôtre reste admissible.
+- Les premiers Disciples fournis peuvent devenir Apôtres par défaut ; d'autres Apôtres peuvent être distingués plus tard, sans condition d'ancienneté.
+- Les Apôtres ne sont pas spécialisés par famille de tâche. Le même Disciple peut contribuer successivement à une régression, une classification, une génération ou d'autres travaux, avec des Pratiques et ressources différentes.
+- Le Maître et la Communauté initiaux peuvent être **représentés** par défaut ; leur maîtrise, légitimité et qualification scientifique ne sont jamais déduites de cette création. Un Apôtre candidat n'est pas un Disciple déjà admis, mûr ou transformé.
+
+## Raccord aux onze éléments de l'apprentissage IA
+
+Le développeur ne fournit pas deux fois la même information et ne doit pas reconstruire son entraînement classique. Les onze éléments demeurent consultables et distincts :
+
+| Éléments classiques | Raccord envisagé, sans assimilation |
+| --- | --- |
+| **Problème, Finalité, Tâche** | Décrire les travaux ; la Mission et sa Portée restent distinctes de ces éléments |
+| **Ressources, Sources d'apprentissage** | Ressources et environnements réutilisés ; les sources peuvent soutenir des **Discours**, sans identité automatique Source = Discours = Message |
+| **Configuration, Algorithme, Critère, Mécanisme de modification** | Moyens mobilisables dans une **Pratique** définie, adaptée et réalisée ; les quatre notions restent distinguables |
+| **Modèle** | Ressource ou résultat informatique, éventuellement partagé par plusieurs Disciples ; ni Maître ni Disciple automatique |
+| **Évaluation** | Évaluations classiques disponibles, éventuellement mobilisées dans l'Évaluation–Régulation TL sous conditions, sans équivalence scientifique automatique |
+
+Une Mission peut orienter plusieurs travaux ; un travail peut mobiliser plusieurs tâches, modalités, modèles ou Pratiques. Les mécanismes TL ne remplacent pas les procédures classiques et ne sont pas limités à ML, DL, RL, Transformers, LLM ou World Models.
+
+## Configurations disponibles et constitution automatique
+
+`tllib` doit **fournir** les représentations, variantes et mécanismes scientifiques prévus pour les trois entités, les huit objets, les relations et les structures TL ; le développeur n'a pas à les recoder. Les choix par défaut concernent **leur organisation et configuration informatique**, non l'attribution automatique d'un Principe vrai, d'une Vertu, d'une Compétence acquise, d'une transmission ou d'une Tradition déjà développée.
+
+Les choix explicites priment sur les valeurs par défaut. À défaut, `tllib` prépare les identités et associations fondatrices, exploite les moyens effectivement disponibles, puis indique les dépendances et conditions encore à satisfaire. Aucun algorithme TL universel de sélection « optimale » n'est postulé. Les ressources externes sont référencées ou mobilisées au besoin, sans copies systématiques. Les profils et Pratiques par défaut proposés par le produit doivent respecter les contrats scientifiques applicables.
+
+## Résultat et frontière d'exécution
+
+Une **constitution structurelle réussie** met à disposition un système identifiable, consultable, complétable et conservable, avec Mission et Problème définis ou renseignés depuis une continuation valide, ressources inventoriées, participants/rôles initiaux représentés, associations connues et examen des conditions pertinentes. Mission et Problème peuvent rester ouverts quant à leur solution ; ils ne peuvent pas être inventés sans fondement par la bibliothèque.
+
+Une structure peut être constituée **sans opération exécutable**. Les conditions non satisfaites, données manquantes ou providers absents sont exposés sans résultat scientifique fictif. Si les informations indispensables à la constitution manquent, celle-ci reste à compléter.
+
+Distinguer toujours :
+1. constitution structurelle ;
+2. opération TL exécutable selon son contrat et ses moyens ;
+3. apprentissage/transformations effectivement constatés ;
+4. développement de Tradition scientifiquement établi.
+
+Après un résultat obtenu, **continuer** le même système conserve ses participants, acquis et relations pertinents : il ne s'agit pas de reconstituer M0/C0/Apôtres. **Réutiliser** une Tradition pour un autre système reste une opération distincte ; Tradition, Artefact, Livre sacré et modèle ne sont pas interchangeables.
+
+## Décision de conception
+
+**Constitution clôturée au niveau fonctionnel pré-implémentation.** Le produit offrira une entrée simple, générale par défaut, cadrable en tâches et modalités, avec fondation et Apôtres initiaux configurables, sans enfermer les participants dans une famille IA. Les mécanismes concrets de sélection de ressources, l'API C++/Python, la persistance et les tests relèvent de l'architecture et de l'implémentation ultérieures.
+
+**Sources préparatoires réutilisées :** [Constitution et frontières](../CONSTITUTION_ET_FRONTIERES.md), [Mission et travaux](../MISSION_PORTEE_ET_ARTICULATION_AVEC_LES_TRAVAUX.md), [Disciple](../entities/DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), [Maître](../entities/MAITRE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), [Message et Discours](../objects/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md), [Pratique](../objects/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md), [Cadre pratique](../CADRE_PRATIQUE_CONCEPTION_PRE_IMPLEMENTATION.md), [Tradition et continuité](../TRADITION_DEVELOPPEMENT_TRANSFORMATIONS_CONTINUITE_CONCEPTION_PRE_IMPLEMENTATION.md). Le manuscrit, les mathématiques et handoffs de `tllib-specs/main` conservent leur autorité.
