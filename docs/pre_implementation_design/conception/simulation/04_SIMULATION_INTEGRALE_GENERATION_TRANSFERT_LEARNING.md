@@ -219,3 +219,69 @@ Il s'agit d'une **transformation de format proposée**, pas de nouvelles donnée
 
 **D :** un opérateur tente de fusionner A0 dans une copie de B, puis de réutiliser la même instance comme « base » pour A1. Cela change les conditions expérimentales et la provenance ; si la fusion ou la quantification est incomplète, elle peut produire une ressource incompatible. **L :** doit préserver l'immuabilité déclarée de B, empêcher ou détecter les modifications incompatibles, et distinguer fusion technique de contribution ou de Tradition ; aucun « merge des Traditions » n'en découle. **S :** D0/D1 restent distincts et leurs acquis ne fusionnent pas. **Résultat :** vérifier versionnement, graphe de dépendances et éventuels tests d'équivalence avant/après fusion ; ne pas supposer une addition associative de connaissances.
 
+
+
+### E32 — Communauté et Cohorte candidate : deux adaptateurs ne font pas deux générations [C,H1,H4]
+
+**D :** propose une activité commune entre D0, D1, D2 et un candidat D3 mobilisant éventuellement un autre jeu de ressources. **L :** peut représenter le collectif de travail candidat, ses membres et activités ; `TLC-FC-16-COHORT-001` est `structural_only` et ses réserves théoriques sont préservées. **S :** K0 demeure une **Cohorte candidate**, distincte d'une Communauté et de tous les clusters de paramètres ; les modèles B+A0 et B+A1 ne forment ni une Cohorte ni deux Générations scientifiques. **Résultat :** l'identité de participants ne dérive pas du hash d'un adapter.
+
+### E33 — Désaccord sur l'adaptation « meilleure » [C,H1]
+
+**D :** D0 privilégie la régularité de sortie sur les contextes cibles ; D1 invoque le comportement hors domaine et la fidélité aux contextes non modifiés ; D2 réclame la provenance complète de l'adaptateur. **L :** organise des contributions/évaluations pertinentes selon les autorités applicables, non un vote magique ni une somme de scores incompatibles ; `18-011/013`, `34-091/098` imposent leurs opérandes/contraintes. **S :** divergences et preuves partielles conservées, pas de Validation communautaire scientifiquement achevée. **Résultat :** « le modèle génère bien » n'est pas une décision de la Communauté TL.
+
+### E34 — Une contribution devient un Artefact candidat [C]
+
+**D :** D1 produit une fonction de comparaison des complétions avec son protocole, incluant segmentation des cibles, versions B/T_B/A1, licence, données de référence et limites. Elle peut être publiée comme ressource informatique. **L :** distingue contenu, auteur, provenance, révisions, dépendances et éventuelle reconnaissance ; le fichier de poids A1 n'est pas, à lui seul, un Livre sacré. **S :** contribution attribuable ; aucune Compétence ni Patrimoine reconnu n'est automatiquement obtenu. **Résultat :** l'utilité d'un outil ne qualifie pas son statut scientifique.
+
+### E35 — Livre sacré, Cadre pratique et rites : l'intégration reste conditionnelle [H5,C]
+
+**D :** une instance compétente examine une révision de la contribution ; une activité de sondage est répétée à chaque contrôle. **L :** peut référencer un Artefact validé **uniquement sous H5** ; Cadre pratique regroupe moyens/conditions des Pratiques sans devenir une quatrième entité ; répétitions n'impliquent pas ritualisation scientifique. L'Exécution du parcours prévoit sollicitations globales, orientées, ciblées et issues du fonctionnement, sans ordonnanceur global permanent. **S :** la version pourrait entrer dans un corpus reconnu sous H5, mais aucune Tradition n'est produite par un simple dépôt de fichiers. **Résultat :** « adapter entraîné », « Artefact reconnu », « rite réalisé » et « Tradition développée » doivent rester séparés.
+
+### E36 — D1 devient candidat Maître-relais [C,H6]
+
+**D :** observe des propositions autonomes de D1 et une fonction partageable, mais ne possède pas toutes les preuves de sa maîtrise scientifique. **L :** `34-108` est `structural_only` ; la promotion ne peut être calculée à partir de loss ou de perplexité. **S :** D1 peut travailler de façon autonome sans être Maître ; sous **H6 seulement**, D1 peut exercer aussi comme M1, même acteur scientifique, rôle supplémentaire. **Résultat :** une adaptation performante de B ne crée pas son transmetteur TL.
+
+### E37 — Transmission conditionnelle à D3 et filiation [H4,H6]
+
+**D :** fournit B/T_B et, si disponibles et autorisées, une Pratique, une fonction et une contribution reconnue à D3 ; D3 peut choisir une architecture/ressource différente, sans obliger M1 à connaître toutes ses réponses. **L :** conserve les relations et la filiation M0→D1/M1→D3 sous conditions scientifiques ; l'apparition d'une nouvelle Génération n'est pas déduite d'un numéro de version ni d'une phase de fine-tuning. **S :** nouvelle relation de transmission candidate, mais ni Génération qualifiée ni schème reçu automatiquement. **Résultat :** **héritage TL interne ≠ modèle source préentraîné ≠ adapter reçu**.
+
+### E38 — Cascade, branches et éventuel développement de Tradition [H5,H6]
+
+**D :** deux trajectoires techniques coexistent : D0 poursuit A0 ; M1/D3 peuvent utiliser B+A1 ou une adaptation ultérieure. **L :** distingue graphe de ressources (base→adaptateurs), graphe de filiation scientifique et éventuelles branches de Tradition. Les contrats de Cascade et fidélité culturelle restent soumis à leurs conditions ; `25-007` exige quatre catégories de preuves externes. **S :** sous H5/H6, héritages et contributions peuvent être examinés ; **aucune Tradition vivante n'a été démontrée**. **Résultat :** « branche LoRA » n'est pas automatiquement une branche de Tradition, même si plusieurs générations de fichiers existent.
+
+### E39 — Reprise après incident : checkpoint partiel et effet indéterminé [C]
+
+**D :** un entraînement d'A0 est interrompu après écriture partielle du checkpoint adapter ou modification externe. Un fichier de poids seul ne suffit pas nécessairement à reprendre exactement : version B/T_B, état de l'optimiseur, scheduler, RNG, position de lecture du dataset et configuration du fine-tuning peuvent manquer. **L :** le runtime actuel distingue annulation avant callback et `OUTCOME_INDETERMINATE` après effet éventuel ; aucun retry/rollback universel. **S :** aucune Pratique considérée comme achevée, aucun acquis TL nouveau ni double rite ne résulte de l'incident. **Résultat :** **réutiliser un adapter pour inférence**, **reproduire exactement un entraînement** et **continuer scientifiquement S4** imposent des états différents.
+
+### E40 — S4 continue ; un autre système S5 peut mobiliser les ressources, pas hériter automatiquement de la Tradition [C]
+
+**D :** consulte S4 après le travail initial, complète ses données ou propose un autre travail de génération, sans reconstruire M0/C0/Apôtres ; peut aussi constituer un **S5** utilisant une ressource B+A1 ou une Tradition réellement accessible, selon le mode de constitution choisi. **L :** distingue complément de S4, reprise d'activité, continuation de S4, usage externe des poids/adapters et **réutilisation scientifique d'une Tradition** ; `.tl` n'est pas encore un format normatif de restauration. **S :** continuité des identités/relations scientifiquement établies de S4, sans que S5 hérite automatiquement de D0/D1, des qualifications de M0/C0 ou de leur Expérience vécue. **Résultat :** toute la chaîne de conception reste intelligible ; **l'exécution TL de bout en bout demeure non démontrée**.
+
+## 5. État final du système S4 — sans promotion artificielle
+
+| Élément | Statut final strict |
+|---|---|
+| Mission et Problème | [C] définis ; tâche initiale de génération conditionnelle |
+| Modèle source B | [R] modèle préentraîné externe existe ; [N] aucune version chargée/vérifiée localement |
+| Tokenizer T_B et version des poids | [C] dépendances identifiées ; [N] checksum/révision non acquis ici |
+| Dataset 3 200 / vérification 600 | [R] protocole historique sans TL ; [C] réutilisation cible proposée |
+| S4 constitué | [C] structure représentable, non créée par un test tllib |
+| M0, C0 | [N] qualifications non établies ; H1 |
+| D0, D1 | [C] Apôtres candidats ; [H2] admissions supposées |
+| D2, D3 | [C] candidats entrants ; [H4] admissions supposées |
+| A0 / A1 | [C] adaptations distinctes de B ; [H3] entraînement classique supposé ; **aucuns poids adaptés réels générés** |
+| Sorties Qwen B / B+A0 / B+A1 | [N] aucune sortie ni score de génération calculé |
+| Résultats du benchmark 04_generation | [R] exécutés **sans TL, sans Qwen et sans transfert learning** |
+| Message, Principes, Valeurs, Vertus | [C] objets et relations pertinents ; aucune qualification scientifique fabriquée |
+| Capacités, Compétences, Expérience vécue | [N] pas de transformation scientifique attestée par un adapter |
+| Schèmes représentationnels | [N] supports possibles, pas d'inventaire exhaustif |
+| Contribution de D1 et Artefact | [C] ressource candidate ; [H5] reconnaissance supposée seulement |
+| Évaluation–Régulation communautaire | [N] pas d'opération complète avec toutes les preuves produites |
+| Cohorte K0, Générations et Cascade | [C] configurations candidates ; qualifications sous H4/H6, non démontrées |
+| M1 | [H6] Maître-relais conditionnel, jamais promu depuis un score ML |
+| Tradition | [N] pas de Tradition scientifique développée ou reconnue |
+| Reprise de S4 et usage S5 | [C] modes fonctionnels conçus, réalisation technique non testée |
+| Gain d'efficacité ou de qualité du transfert | [N] **aucune mesure Qwen/LoRA exécutée, aucun bénéfice TL établi** |
+
+**Position scientifique :** un modèle préentraîné contient des représentations acquises dans une histoire d'entraînement informatique antérieure à S4 ; **cela ne donne pas automatiquement à D0 une Expérience vécue au titre d'un parcours TL qu'il n'a pas eu**. Sous H3, un adapter pourrait modifier les fonctions du modèle ; l'acquisition scientifique du Disciple reste une question séparée.
+
