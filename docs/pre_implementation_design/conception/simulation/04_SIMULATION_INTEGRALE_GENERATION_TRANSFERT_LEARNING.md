@@ -285,3 +285,118 @@ Il s'agit d'une **transformation de format proposée**, pas de nouvelles donnée
 
 **Position scientifique :** un modèle préentraîné contient des représentations acquises dans une histoire d'entraînement informatique antérieure à S4 ; **cela ne donne pas automatiquement à D0 une Expérience vécue au titre d'un parcours TL qu'il n'a pas eu**. Sous H3, un adapter pourrait modifier les fonctions du modèle ; l'acquisition scientifique du Disciple reste une question séparée.
 
+
+
+## 6. Couverture scientifique : trois entités, huit objets, trente relations
+
+La couverture signifie « une situation et une frontière ont été examinées », **pas** « cette relation ou cet objet scientifique a été exécuté, démontré ou validé ».
+
+### 6.1. Les huit objets fondamentaux dans le transfert learning
+
+| Objet TL | Manifestation éventuelle dans S4 | Ce que l'on ne peut pas conclure |
+|---|---|---|
+| **Message** | M0 propose de vérifier l'effet de la couleur ; son Discours pourrait utiliser exemples et fonction contrastive | Prompt, tokens, poids transmis et Message compris ne sont pas la même chose |
+| **Principes** | M0/D1 peuvent discuter des relations pertinentes des séquences et de leurs conditions | Corrélation couleur–animal ou règle de décodage ne devient pas automatiquement Principe TL vrai |
+| **Valeurs** | Orientations scientifiques et exigences de recevabilité des pratiques | Une préférence pour BLEU/ROUGE, une loss ou un choix de licence ne constituent pas directement une Valeur TL |
+| **Vertus** | Dispositions éventuellement manifestées dans un parcours d'examen et de correction | Choisir LoRA, corriger un prompt ou accepter une critique une fois ne prouve pas une Vertu acquise |
+| **Capacités** | Possibilités scientifiques d'agir, transmettre et se transformer selon les qualifications | Taille GPU, nombre de couches ou disponibilité d'A1 ne sont pas des Capacités TL par identité |
+| **Compétences** | Maîtrise éventuelle de l'interprétation et de l'usage des Pratiques | Générer l'action attendue ou réduire la perplexité ne démontre aucune Compétence TL |
+| **Pratique** | Réutilisation de B, adaptation LoRA, sondes, comparaison, examen des sorties et corpus | Fonction `train()` ou `generate()` ≠ transformation scientifique automatiquement accomplie |
+| **Expérience vécue** | Contenus représentationnels acquis/intégrés/conservés au cours du parcours du Disciple, s'ils sont effectivement établis | Les poids préentraînés de B, l'adapter A0, un état de KV-cache ou un journal ne constituent pas par défaut l'Expérience vécue de D0 |
+
+Les schèmes peuvent concerner structures de séquence, associations animal–lieu–action, couleur trompeuse, abstractions préexistantes, adaptations distribuées et relations entre contextes. Leur contenu n'est pas une « neuvième colonne TL » et **le même adaptateur ne garantit pas le même schème scientifiquement acquis par deux Disciples**.
+
+### 6.2. Six types de relations Entité–Entité, examinés
+
+| Type exact | Épisode | Résultat et limite |
+|---|---|---|
+| **Maître–Disciple** | M0→D0/D1 E16–E18, M1→D3 sous H6 | Les qualifications/admissions sont H1/H2/H4/H6, non prouvées |
+| **Maître–plusieurs Disciples** | Une même proposition M0 pour D0 et D1 | Composition scientifique collective propre, pas somme de deux M–D ni une Cohorte automatiquement constituée |
+| **Maître–Maître** | M0 et D1/M1 sous H6 | Relation candidate après reconnaissance de M1, distincte de la compatibilité de deux adapters |
+| **Disciple–Disciple** | D1 transmet une fonction à D2 E29 | Assistance entre pairs ≠ filiation, ni transfert direct de Compétence |
+| **Maître–Communauté** | M0 contribue à l'examen de C0 | Avis du Maître ≠ décision valide par défaut |
+| **Disciple–Communauté** | D1 propose une contribution E33–E35 | Proposition, validation et reconnaissance restent des activités distinctes |
+
+### 6.3. Les 24 relations Entité–Objet (huit objets × trois entités)
+
+| Objet | Maître–Objet | Disciple–Objet | Communauté–Objet |
+|---|---|---|---|
+| Message | M0 propose une investigation | D0/D1 reçoivent/écartent/examinent | C0 peut discuter les contenus/propositions |
+| Principes | M0 peut guider une hypothèse de portée limitée | D0/D1 examinent les contre-exemples | C0 peut examiner leur portée sans inventer de Principe |
+| Valeurs | Orientations scientifiques de M0 à établir | Orientations des Disciples à établir | Normes et Valeurs partagées exigent leurs conditions propres |
+| Vertus | Exemplarité requise de M0 non prouvée | Comportements d'examen ≠ dispositions acquises | Appréciations collectives conditionnelles |
+| Capacités | Maîtrise/transmission propres à M0 | Modèles, CPU et adapters ne déterminent pas automatiquement les Capacités | Capacité collective de transmission distincte du nombre d'adapters |
+| Compétences | Maîtrise de M0 non issue des poids B | Génération valide ≠ Compétence scientifique reconnue | Reconnaissance n'est pas le vote d'un benchmark |
+| Pratique | M0 propose/guide une Pratique possible | D0/D1 réalisent hypothétiquement des activités différentes | Pratiques partagées, évaluées ou coordonnées si autorisé |
+| Expérience vécue | Acquis antérieurs de M0 seulement si établis | B, A0, A1 et KV-cache ne suffisent pas à l'Expérience vécue | Mémoire collective distincte d'une collection d'adapters |
+
+**Total : six + vingt-quatre = trente types.** La documentation n'établit pas **trente instances scientifiquement actives** dans S4. Une relation Entité–Objet conserve ses compositions spécifiques et ne se réduit pas à un pointeur dans une table.
+
+## 7. Sept phases scientifiques, sept dimensions et autres mécanismes
+
+### 7.1. Les sept phases, sans alignement sur les epochs de fine-tuning
+
+| Phase TL | Épisodes qui la mettent à l'épreuve | État scientifiquement justifiable |
+|---|---|---|
+| **Initiation** | E03–E04 | Candidats et admission seulement sous H1/H2 ; `34-034 structural_only` |
+| **Imprégnation** | E07–E17 | Exposition aux données/Discours possible ; réception assimilée et résonance non démontrées |
+| **Guidage** | E16–E18 | Proposition acceptée/ignorée ; `34-053` ne fournit pas de Guidage causal exécuté |
+| **Incorporation** | E09–E27 | Adaptation LoRA et Pratiques classiques possibles sous H3 ; transformation TL distincte |
+| **Intégration** | E25–E31 | Cohérence/maintien éventuel de contenus, mais aucune Expérience vécue scientifiquement intégrée prouvée |
+| **Validation** | E32–E35 | Observations, délibérations et corpus conditionnel H5 ; pas de Validation scientifique calculée |
+| **Autonomisation** | E36–E38 | D1 peut proposer des Pratiques ; statut M1 seulement H6 ; Génération/Cascade non obtenues |
+
+Un nombre d'epochs, un checkpoint adapter, un rang LoRA, les étapes 400/3 200 et les multiples générations de tokens **ne sont pas des phases, Cohortes ou Générations TL**.
+
+### 7.2. Sept dimensions complémentaires
+
+| Dimension | Épreuve propre au transfert | Limite |
+|---|---|---|
+| **Temporalité** | Préhistoire de B avant S4, versions A0/A1, segments 1–400 puis 401–3 200, reprises | Trois temps distincts : préentraînement du modèle, activités S4, filiation scientifique |
+| **Mémoire** | Checkpoint B, adapter, optimizer, provenance et historique ; mémoire collective séparée | Une collection de `.safetensors` ne constitue pas la Mémoire TL ni la Tradition |
+| **Contexte** | Changement couleur/animal, format du prompt, mode de décodage, domaine source/cible | Une adaptation valide localement ne prouve pas fidélité ou robustesse hors domaine |
+| **Culture** | Fidélité des contributions et adaptation du patrimoine sous une autorité pertinente | Comparer cosine de poids, BLEU ou perplexité ne prouve pas la fidélité culturelle TL |
+| **Identité** | D1 reste même Disciple avec B, A1 et, éventuellement, rôle M1 | Changer d'adapter ou d'identifiant de checkpoint ne crée pas une autre identité scientifique |
+| **Réflexivité** | Examen par D1/M0 de l'effet couleur et des biais du protocole | Une baisse de loss n'est pas une Réflexivité scientifique automatique |
+| **Finalité** | Mission ouverte ; même modèle supportant plusieurs travaux de génération | Nouveau modèle, adaptation ou langue de sortie n'imposent pas une nouvelle Mission |
+
+### 7.3. Structures et qualités transversales
+
+| Élément | Épreuve | Résultat et risque |
+|---|---|---|
+| **Cohorte** | K0 regroupe D0/D1/D2/D3 candidats | Adapter partagé ≠ Cohorte ; condition scientifique indépendante |
+| **Communauté** | Désaccords sur les évaluations ; décision habilitée | Aucune validation automatique sur perte/perplexité/score |
+| **Cadre pratique** | B, T_B, données, fonctions, environnement CPU/GPU et conditions de Pratique | Contexte composé ; pas nouvelle entité ni classe scientifique universelle |
+| **Rites et ritualisation** | Évaluations répétées ; sollicitations issues d'activités | Refaire `generate()` à chaque checkpoint ne devient pas rituel par répétition |
+| **Artefact et Livre sacré** | Fonction avec protocole/version/adaptateurs | Dépôt technique ≠ reconnaissance ; H5 seulement |
+| **Génération** | M1→D3 sous H6 | Filiation ≠ promotion scientifiquement exécutée ni « génération 2 » des checkpoints |
+| **Cascade et branches** | A0 et A1 coexistent, M1 transmet à D3 sous conditions | Branche d'adaptateurs ≠ branche de Tradition, fusion de poids ≠ fusion de Traditions |
+| **Tradition** | Contribution et transmission éventuelles | Pas de Tradition prouvée par stockage de B/A0/A1 |
+| **Interopérabilité** | Tokenizer, modèles gelés, adapters, buffers, PyTorch ↔ C++ | Risques de formats, version, durée de vie, absence de provider et mismatch |
+| **Concurrence** | B partagé, adaptateurs modifiés, fusion/copie | Risque d'état mutable ou adapter actif erroné, fausse attribution d'acquis |
+| **Robustesse / biais** | Couleur trompeuse, contextes absents, décodage libre | Aucun gain démontré ; un modèle adapté peut rester fragile |
+| **Équité** | Plusieurs origines de textes et distributions ; garanties de licence/provenance | Pas d'équité ou neutralité démontrée sans protocole adapté |
+| **Efficacité / faible données** | Transfert B, LoRA, reuse, coûts initiaux et contrôle | Mémoire des gradients réduite selon PEFT, **mais coût global TL non mesuré** |
+| **Continuité** | Reprise après interruption, compléments de S4 et usage S5 | Reproduire un entraînement ≠ recharger un adapter pour inférence ≠ poursuivre S4 |
+| **Composition** | Base+adapter+tokenizer+protocole+résultats+relations | Dépendances explicites, ne pas sommer des objets scientifiques distincts |
+
+## 8. Contrats scientifiques : ce qu'ils permettent réellement
+
+Statuts ci-dessous vérifiés dans les `manifest.json` des handoffs de `tllib-specs/main` ; leur existence ne signifie **pas** qu'un handler de domaine correspondant est actuellement implémenté et testé dans tllib.
+
+| Handoff TLC-FC | Statut d'exécution | Conséquence pour S4 |
+|---|---|---|
+| `34-TRANSMISSION-LIFECYCLE-034` | `structural_only` | Initiation conservée, transition scientifique non exécutée |
+| `34-TRANSMISSION-LIFECYCLE-053` | `structural_only` | Famille d'opérateurs pédagogiques représentable, procédure concrète non inventée |
+| `34-TRANSMISSION-LIFECYCLE-061` | `structural_only` | Feedback causal avec noyau externe non construit, aucune causalité de Guidage déduite |
+| `34-TRANSMISSION-LIFECYCLE-091` | `conditionally_executable` | Validation exige évaluateurs, poids, sources et paramètres requis ; aucune note fabriquée |
+| `34-TRANSMISSION-LIFECYCLE-098` | `conditionally_executable` | Validation finale soumise aux deux seuils applicables ; pas de seuil choisi pour l'exemple |
+| `34-TRANSMISSION-LIFECYCLE-108` | `structural_only` | Propagation intergénérationnelle non produite par présence d'un adapter ou d'une copie |
+| `18-EVALUATION-011` | `conditionally_executable` | Moyenne des pairs seulement si ensemble admissible non vide ; pas de zéro substitué |
+| `18-EVALUATION-013` | `conditionally_executable` | Agrégation multisource nécessite quatre sources/contraintes ; ne pas mélanger loss et métriques TL |
+| `19-REGULATION-005` | `conditionally_executable` | Calcule un delta uniquement sous conditions ; **n'actualise pas des poids Qwen par lui-même** |
+| `16-COHORT-001` | `structural_only` | Profil de Cohorte réservé, pas de cohésion scientifique inférée d'un groupe de models |
+| `25-CULTURE-007` | `conditionally_executable` | Fidélité exige quatre catégories de preuves externes, non comparaison de checkpoints |
+
+**Frontière de réalisabilité :** S4 ne possède ni toutes les preuves initiales ni les opérations scientifiques exécutables pour devenir un système TL complet. Un modèle causal adaptatif ordinaire peut fonctionner sans la science TL ; l'inverse — une initiation, une Validation ou une transmission scientifiques obtenues par simple chargement de modèle — serait faux. Cette réserve est déjà connue dans les contrats ; il ne faut pas la corriger en inventant des équations.
+
