@@ -7,7 +7,8 @@
 > **Source de consignation :** simulation complète transmise dans la discussion et dans `Texte collé(3).txt`.  
 > **Périmètre :** 30 événements E01–E30, hypothèses H1–H4, 3 entités, 8 objets, 30 types de relations, 7 phases, 7 dimensions et 13 constats F01–F13.  
 > **Autorités :** manuscrits scientifiques ; `tllib-specs/main` pour contrats et handoffs ; branche de conception pour décisions préparatoires ; `tllib/main` pour l'existant logiciel.  
-> **Statut :** étude achevée ; constats enregistrés, corrections non appliquées.
+> **Statut :** étude documentaire achevée ; constats requalifiés après vérification des trois études fonctionnelles du parcours, aucune correction de code ni de contrat appliquée.
+> **Réexamen ciblé :** vérification de `parcours_systeme_tl/01_CONSTITUTION.md`, `02_CONSULTATION.md`, `03_COMPLEMENT_EXECUTION_CONTINUITE.md` (3 décembre 2026) ; correction de leur localisation et de l'interprétation des constats, sans refaire la simulation.
 
 ## Pourquoi et comment cette simulation est réalisée
 
@@ -17,7 +18,7 @@ Cette série de simulations sert à éprouver le **fonctionnement transversal de
 
 **Neutralité de simulation :** introduire des comportements réussis, défavorables et indéterminés ; ne fabriquer ni compétence, ni Maître, ni Tradition, ni métrique TL. Lorsqu'une étape scientifique bloque, expliciter le blocage, puis continuer *conditionnellement* pour éprouver les mécanismes suivants. La conclusion conditionnelle n'est pas une preuve de fonctionnement effectif.
 
-**Différences à enregistrer :** `établi documentairement` / `calcul classique vérifiable` / `conditionnel` / `non établi`. Confronter chaque suspicion de défaut aux études de design et aux handoffs avant de la qualifier comme manque du design ; distinguer choix techniques, limites scientifiques et opérations non encore implémentées.
+**Différences à enregistrer :** `établi documentairement` / `calcul classique vérifiable` / `conditionnel` / `non établi`. Confronter chaque suspicion de défaut aux études de design et aux handoffs avant de la qualifier comme manque du design ; distinguer choix techniques, limites scientifiques et opérations non encore implémentées. **Réexamen documentaire :** les cinq responsabilités fonctionnelles sont déjà consolidées dans [Constitution](../parcours_systeme_tl/01_CONSTITUTION.md), [Consultation](../parcours_systeme_tl/02_CONSULTATION.md) et [Complément, Exécution, Continuité](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md). Les constats F01–F13 ci-dessous sont conservés comme questions de vérification ; leur classement tient compte de ces décisions.
 
 ### Paramètres et progression de SIM-001
 
@@ -41,10 +42,10 @@ Cette série de simulations sert à éprouver le **fonctionnement transversal de
 
 | Groupe de constats | Résultat de cette simulation | Sort attendu |
 | --- | --- | --- |
-| **F01** | Constitution des rôles M0/C0 insuffisamment qualifiable avec les seuls éléments du scénario | Vérifier le raccord de qualification initiale, sans attribuer de maîtrise par défaut |
-| **F02–F03** | Passage d'une contribution à une fonction utilisable, distincte du registre fixe des handlers TL | Préciser les moyens d'accès/invocation des contenus natifs et leurs contrats |
+| **F01** | Constitution fonctionnelle déjà conçue ; preuves de qualification de M0/C0 absentes du scénario | Vérifier l'admissibilité scientifique et le traitement technique de preuves initiales, sans maîtrise par défaut |
+| **F02–F03** | Réutilisation/composition décidées au niveau fonctionnel ; accès concret aux fonctions et ressources à implémenter | Préciser signatures, résolution, compatibilité et frontière entre contenus dynamiques et handlers scientifiques |
 | **F04–F05** | Ressources partagées et risque de confusion entre résultat numérique et effet scientifique | Raccorder versions, provenance, observations, autorité et acquisitions |
-| **F09–F11** | Réactions au fonctionnement, concurrence, interruption et reprise | Consolider composition, cohérence locale et reprise sans effets doubles |
+| **F09–F11** | Sollicitation et continuité fonctionnellement conçues ; concurrence, reprise et effets restent à implémenter/vérifier | Raccorder opérations explicites, orchestration hôte, cohérence et réconciliation sans effets doubles |
 | **F06–F08, F10, F12–F13** | Preuves d'acquis, reconnaissances, filiations, Tradition, portabilité et qualités | Respecter les limites scientifiques et réaliser les mécanismes techniques correspondants |
 
 **Traçabilité :** conserver intégralement la traversée, ses matrices de couverture, l'état final de `S0`, le registre F01–F13 et son verdict dans les sections ci-dessous. Le présent fichier est une **photographie datée**, non une nouvelle norme ou une correction des documents de conception. Les simulations futures auront des fichiers distincts et pourront indiquer quels constats sont confirmés, infirmés ou résolus.
@@ -101,21 +102,21 @@ Les ressources prévues sont :
 
 Les observations ne sont pas considérées comme la totalité du marché immobilier. Elles constituent des ressources permettant d'étudier ce marché.
 
-Au départ, le développeur envisage M0, D0, D1, C0 et A0. Leurs rôles scientifiques ne sont pas automatiquement établis.
+Au départ, le développeur envisage M0, D0, D1, C0 et A0. Leurs rôles scientifiques ne sont pas automatiquement établis. Selon [01_CONSTITUTION.md](../parcours_systeme_tl/01_CONSTITUTION.md), D0 et D1 peuvent être les **deux Apôtres candidats** proposés par défaut au niveau du produit : « Apôtre » est une désignation de Disciple de référence, **pas une quatrième entité ni une admission scientifique**. Leurs ressources et futurs travaux ne sont pas spécialisés par famille IA.
 
 ### Événement E01 — Le développeur demande la Constitution
-**Point de vue du développeur.** Il fournit sa Mission, son Problème, ses ressources, les participants envisagés et les conditions initiales dont il dispose. Il ne saisit pas les huit objets scientifiques sous forme de huit structures remplies.
+**Point de vue du développeur.** Il fournit sa Mission, son Problème, ses ressources, les participants envisagés et les conditions initiales dont il dispose. Il ne saisit pas les huit objets scientifiques sous forme de huit structures remplies. Les options d'étendue générale/cadrée, de modalités, de moyens et de fondation sont indépendantes ; ici, le premier travail est une régression sans enfermer la Mission ni les Disciples dans cette tâche.
 
-**Point de vue de **`tllib`**.** Selon `CONSTITUTION_ET_FRONTIERES.md`, la bibliothèque doit assurer les six responsabilités de constitution : Mission et Problème, inventaire des ressources, rôles initiaux, association des Capacités, vérification des conditions scientifiques et mise à disposition. Elles ne sont pas nécessairement six appels successifs.
+**Point de vue de `tllib`.** [01_CONSTITUTION.md](../parcours_systeme_tl/01_CONSTITUTION.md) consolide déjà les six responsabilités de constitution : Mission et Problème, inventaire des ressources, rôles initiaux, association des Capacités, examen des conditions scientifiques et mise à disposition. Elles ne sont pas nécessairement six appels successifs ; le fonctionnement prévu conserve les algorithmes et ressources du développeur, sans imposer une structure exhaustive.
 
 La bibliothèque peut préparer une organisation qui conserve les identités, les ressources accessibles et les qualifications connues ou indéterminées.
 
 **Point de vue du système TL.** Nous obtenons une structure `S0` identifiable. Mais rien ne démontre encore que M0 est un Maître qualifié, que D0 et D1 sont des Disciples admis ou que C0 satisfait toutes les conditions d'une Communauté TL.
 
-**Verdict E01 : constitution structurelle cohérente. Qualification scientifique non établie.**
+**Verdict E01 : la Constitution est déjà consolidée fonctionnellement. S0 peut être constitué structurellement, avec des rôles de référence et des Apôtres candidats ; leur qualification scientifique reste non établie dans ce scénario.**
 
 ### Événement E02 — Consultation immédiate
-Le développeur consulte S0 sans demander d'apprentissage.
+Le développeur consulte S0 sans demander d'apprentissage. [02_CONSULTATION.md](../parcours_systeme_tl/02_CONSULTATION.md) décide déjà une vue d'ensemble unifiée du travail IA classique et du système TL, des explorations ciblées, des lectures actuelles/historiques et la restitution des indisponibilités connues sans exécution implicite.
 
 | Élément                     | Réponse conceptuellement attendue                                          |
 | --------------------------- | -------------------------------------------------------------------------- |
@@ -130,12 +131,12 @@ Le développeur consulte S0 sans demander d'apprentissage.
 | Acquis développés par S0    | Aucun                                                                      |
 | Tradition développée par S0 | Non établie                                                                |
 
-Cette consultation ne doit déclencher aucune acquisition, cérémonie ou évaluation scientifique cachée.
+Cette consultation ne doit déclencher aucune acquisition, cérémonie ou évaluation scientifique cachée. La restitution distingue notamment **présent, absence établie dans le périmètre, indéterminé, inaccessible et non pertinent** ; elle n'affiche pas comme historique un contenu qui n'a pas été conservé.
 
-**Verdict E02 : le design permet une restitution cohérente des informations connues et inconnues.**
+**Verdict E02 : la Consultation est déjà consolidée au niveau fonctionnel ; les APIs, accès aux ressources et choix de conservation restent à réaliser.**
 
 ### Événement E03 — La qualification initiale de M0
-C'est ici que notre simulation trouve son premier obstacle sérieux.
+C'est ici que notre simulation rencontre sa première **limite de qualification scientifique à partir des éléments fournis**, et non un manque de définition fonctionnelle de la Constitution.
 
 Le document `MAITRE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md` distingue la désignation d'un Maître de sa maîtrise scientifiquement établie. Il identifie notamment quatre conditions nécessaires :
 
@@ -161,11 +162,9 @@ Or notre système vient d'être constitué. Nous ne possédons pas encore les pr
 
 Un collectif qui préexistait à S0 pourrait apporter une histoire, des relations et des preuves pertinentes. Mais le développeur ne les a pas fournies dans cette première configuration.
 
-**Premier point de friction majeur :** comment un système TL nouvellement constitué commence-t-il scientifiquement à fonctionner lorsque les qualifications initiales exigent des conditions relationnelles, communautaires et parfois historiques ?
+**Point de vérification F01 :** la Constitution prévoit déjà un Maître et une Communauté de référence représentables, ainsi que des conditions encore à satisfaire ; elle **n'accorde aucune qualification par défaut**. Notre scénario ne fournit pas les preuves requises pour M0 et C0. Il ne s'agit donc pas d'un défaut démontré du parcours fonctionnel.
 
-Les documents répondent à une partie de la question : le développeur peut constituer une structure ouverte et fournir des éléments existants. Ils ne démontrent pas que toute structure nouvelle possède déjà un Maître et une Communauté qualifiés.
-
-Il faudra vérifier si l'architecture d'entrée sait accueillir et exploiter des qualifications scientifiques initiales valides, sans les fabriquer.
+La vérification restante est double : (a) déterminer si les qualifications et preuves scientifiques nécessaires existent et sont admissibles selon les contrats ; (b) réaliser la réception, la provenance, la consultation et la vérification informatique de ces éléments. Une Communauté ou une Tradition préexistante peut apporter des éléments initiaux, sans qualification automatique ni blocage arbitraire de la constitution structurelle.
 
 ### Décision méthodologique pour continuer
 Nous conservons deux niveaux dans le même scénario :
@@ -180,7 +179,7 @@ H1 n'est pas une réussite calculée. Elle nous permet de poursuivre l'examen de
 ### Événement E05 — Admission envisagée de D0 et D1
 Sous H1, M0 et C0 sont qualifiés.
 
-Le développeur ne doit pas pouvoir déclarer que D0 et D1 deviennent Disciples simplement parce qu'il les a inscrits dans une configuration.
+Le développeur ne doit pas pouvoir déclarer que D0 et D1 deviennent Disciples simplement parce qu'il les a inscrits dans une configuration. Le choix de **deux Apôtres candidats** à la Constitution est un défaut configurable de produit, non un raccourci d'admission ni un seuil scientifique.
 
 Le domaine 34 prévoit une admission avec ses propres conditions et opérandes. La transformation rituelle d'initiation `TLC-FC-34-TRANSMISSION-LIFECYCLE-034` reste `structural_only`.
 
@@ -303,7 +302,7 @@ Nous retrouvons ici l'exemple de transmission d'une fonction entre participants 
 
 **Ce parcours n'exige pas de sérialiser la fonction et tous ses opérandes en JSON.**
 
-Mais il soulève une question précise : comment une fonction disponible dans l'application est-elle mobilisée par les activités scientifiques sans enregistrer un nouvel opérateur TLC-FC à chaque fois ?
+La **possibilité fonctionnelle** de mobiliser une fonction ou une ressource disponible est déjà décidée dans [03_COMPLEMENT_EXECUTION_CONTINUITE.md](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md) : Complément pour l'associer au système, Exécution pour l'utiliser selon les opérations disponibles. La question restante est **technique** : par quelle référence, quel port ou signature et avec quelles garanties de compatibilité et de durée de vie cette fonction devient-elle utilisable, sans enregistrer un nouvel opérateur TLC-FC à chaque fois ?
 
 Le runtime de `tllib` enregistre explicitement ses fonctionnalités et providers. Ces registres ne sont pas conçus pour que chaque Disciple y ajoute librement des algorithmes scientifiques.
 
@@ -373,7 +372,7 @@ Le modèle peut être partagé sans que les identités scientifiques des deux Di
 
 Une situation défavorable est possible : D1 lit un état qui n'est plus celui sur lequel son activité a commencé.
 
-Le document des relations prévoit déjà, avec R-04 à R-06, la cohérence des modifications locales, le contrôle des ressources partagées et la gestion des effets externes.
+Le document des relations prévoit déjà, avec R-04 à R-06, la cohérence des modifications locales, le contrôle des ressources partagées et la gestion des effets externes. [03_COMPLEMENT_EXECUTION_CONTINUITE.md](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md) classe aussi l'association/évolution des ressources dans le Complément et exige que les changements liés soient cohérents ; il ne préscrit pas le verrou, la transaction ou la stratégie de versionnement concrets.
 
 Mais il reste à choisir et réaliser les garanties nécessaires au moment du code.
 
@@ -383,7 +382,7 @@ Ce cas est particulièrement important : un logiciel qui confond le modèle part
 
 ## 7. La Communauté devient active : entraide, Cohortes et désaccords
 ### Événement E13 — D2 rejoint le travail
-Un nouveau candidat D2 arrive avec un autre moyen d'apprentissage. Pour poursuivre les activités scientifiques qui le nécessitent, nous supposons son admission valablement établie, sans inventer la procédure.
+Un nouveau candidat D2 arrive avec un autre moyen d'apprentissage. Son arrivée, son association à des ressources et sa candidature sont déjà prévues comme **Complément** d'un système constitué, non comme nouvelle Constitution. Pour poursuivre les activités scientifiques qui le nécessitent, nous supposons son admission valablement établie, sans inventer la procédure.
 
 D2 rencontre une difficulté dans le traitement des parcelles où les observations d'accessibilité sont ambiguës.
 
@@ -531,7 +530,7 @@ Les deux initiatives peuvent coexister.
 
 Elles doivent aboutir aux **mêmes mécanismes scientifiques applicables**, sans produire deux fois une même transition.
 
-L'application peut provoquer un appel explicite à `tllib` lorsqu'une activité se termine. Le runtime actuel ne lance pas spontanément un ordonnanceur global : son fonctionnement reste fondé sur des invocations explicites.
+Le [parcours fonctionnel d'Exécution](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md) décide déjà trois portées de sollicitation (**globale**, **orientée vers un travail**, **ciblée**), qui peuvent aussi se raccorder à des occasions issues du fonctionnement, sans commandes manuelles pour chaque Disciple. Dans cet événement, l'application peut provoquer un appel explicite à `tllib` lorsqu'une activité se termine. Le runtime actuel ne lance pas spontanément un ordonnanceur global : son fonctionnement reste fondé sur des invocations explicites.
 
 Les contrats de certains rites de passage et de reconnaissance, notamment `34-097`, sont structurels seulement.
 
@@ -539,7 +538,7 @@ Dans notre scénario, nous pouvons conserver la sollicitation, les observations,
 
 Nous ne pouvons pas calculer un saut arbitraire de légitimité ni transformer une occurrence technique en rite scientifique exécuté.
 
-**Verdict E20 : les deux chemins de mobilisation sont conçus. Leur raccord informatique doit empêcher les doubles effets ; l'exécution scientifique reste limitée par les contrats propres aux rites.**
+**Verdict E20 : les chemins sollicités ou issus du fonctionnement et les portées d'Exécution sont déjà consolidés fonctionnellement. Restent l'orchestration applicative, les garanties contre les doubles effets et les limites propres aux contrats des rites.**
 
 ## 10. Autonomisation, Maître-relais et nouvelles filiations
 ### Événement E21 — D1 devient candidat à la transmission
@@ -683,7 +682,7 @@ Il peut notamment retourner `OUTCOME_INDETERMINATE`.
 
 **S0 :** ne doit pas recevoir une acquisition, une reconnaissance ou une transformation scientifique fictive issue de cette interruption.
 
-C'est une exigence déjà prévue dans R-06 et dans le runtime ; elle devra être éprouvée sur les instances et ressources réellement partagées.
+C'est une exigence déjà prévue dans R-06, le runtime et la conception de la [Continuité](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md) ; elle devra être **implémentée et éprouvée** sur les instances et ressources réellement partagées. La reprise informatique d'une activité n'est pas une nouvelle constitution scientifique.
 
 ### Événement E28 — M0 devient indisponible
 M0 cesse temporairement de participer au fonctionnement.
@@ -696,12 +695,12 @@ Nous devons toutefois distinguer **conserver le système** et **garantir que tou
 
 L'indisponibilité de M0 peut effectivement empêcher certaines activités qui exigent son intervention ou son accord.
 
-Le design permet cette distinction ; il ne garantit pas une autonomie totale dans toutes les circonstances.
+Le design du [parcours fonctionnel](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md) permet déjà cette distinction, ainsi que les arrivées, départs et transmissions sans intervention manuelle systématique du développeur ; il ne garantit pas une autonomie totale dans toutes les circonstances.
 
 ### Événement E29 — Le développeur revient consulter S0
 Après plusieurs activités, le développeur veut savoir ce que S0 contient et ce qui a été effectivement établi.
 
-La restitution correcte ne doit pas annoncer que tous les participants sont maîtrisés, que tous les objets sont acquis ou que toute la Mission est résolue.
+La [Consultation consolidée](../parcours_systeme_tl/02_CONSULTATION.md) prévoit déjà une restitution globale ou ciblée, actuelle ou historique, selon les informations conservées et les ressources accessibles. La restitution correcte ne doit pas annoncer que tous les participants sont maîtrisés, que tous les objets sont acquis ou que toute la Mission est résolue.
 
 Elle doit distinguer les ressources disponibles, leurs versions, les activités et résultats connus, les qualifications démontrées, les hypothèses scientifiques non établies et les éventuelles opérations interrompues.
 
@@ -710,9 +709,9 @@ Elle doit distinguer les ressources disponibles, leurs versions, les activités 
 ### Événement E30 — Deux suites différentes
 Le développeur envisage maintenant deux actions.
 
-**Première suite : continuer S0.** Il ajoute de nouvelles ressources et ouvre un travail portant sur l'influence de l'accessibilité, sans recréer M0, D0, D1, C0 et leurs histoires.
+**Première suite : compléter puis continuer S0.** Selon [03_COMPLEMENT_EXECUTION_CONTINUITE.md](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md), le développeur ajoute des ressources et ouvre un travail portant sur l'influence de l'accessibilité, sans recréer M0, D0, D1, C0 et leurs histoires ; un résultat de travail n'achève pas nécessairement la Mission.
 
-**Deuxième suite : constituer S1.** Il souhaite réutiliser certaines productions accessibles issues de S0 dans un autre système TL.
+**Deuxième suite : constituer S1 par réutilisation sélective.** Le mode « réutilisation d'une Tradition accessible » est déjà distinct de la fondation et de la continuation dans [01_CONSTITUTION.md](../parcours_systeme_tl/01_CONSTITUTION.md). Le développeur souhaite réutiliser certaines productions accessibles issues de S0 dans un autre système TL.
 
 Il doit pouvoir exploiter des contenus pertinents sans prétendre que S1 a hérité automatiquement des mêmes relations, admissions, Maîtres ou Traditions.
 
@@ -720,7 +719,7 @@ Le fichier `.tl` est envisagé comme moyen de portabilité, mais son format phys
 
 Ces deux suites ne se confondent pas avec l'héritage scientifique interne entre générations.
 
-**Verdict E30 : continuation, reprise informatique et réutilisation d'une Tradition sont conceptuellement distinctes et cohérentes. Les mécanismes techniques de persistance, d'importation et d'export restent à construire.**
+**Verdict E30 : les trois modes et leur séparation sont déjà consolidés fonctionnellement ; les mécanismes techniques de persistance, de reprise, d'importation et d'export restent à construire.**
 
 ## 13. Vérification des 30 relations TL
 Nous avons parcouru une grande partie de la vie de S0. Il faut maintenant vérifier que cette vie pourrait effectivement s'appuyer sur le catalogue des relations, sans assimiler toutes les associations informatiques à des relations scientifiques qualifiées.
@@ -847,7 +846,7 @@ Le tableau ci-dessous constitue l'état final cohérent de notre expérience men
 | Élément                                   | État documentaire final                                                                               |
 | ----------------------------------------- | ----------------------------------------------------------------------------------------------------- |
 | Mission et Problème                       | Formulés, avec portée ouverte                                                                         |
-| Système S0                                | Structure conceptuellement constituable                                                               |
+| Système S0                                | Constitution structurelle prévue par 01 ; fonctionnement scientifique non déduit de cette seule structure |
 | M0 qualifié                               | Sous H1 uniquement                                                                                    |
 | C0 qualifiée                              | Sous H1 uniquement                                                                                    |
 | D0 et D1 admis                            | Sous H2 uniquement                                                                                    |
@@ -868,8 +867,8 @@ Le tableau ci-dessous constitue l'état final cohérent de notre expérience men
 | Générations                               | Configurations candidates ; reconnaissance non déduite des filiations                                 |
 | Cascade et branches                       | Évolutions candidates ; effets scientifiques conditionnels                                            |
 | Tradition développée                      | Non démontrée dans cette simulation                                                                   |
-| Continuité de S0                          | Conçue fonctionnellement ; mécanismes techniques à réaliser                                           |
-| Réutilisation dans S1                     | Conceptuellement prévue ; format et exécution à implémenter                                           |
+| Continuité de S0                          | Complément, Exécution et Continuité consolidés fonctionnellement ; mécanismes techniques à réaliser     |
+| Réutilisation dans S1                     | Mode de Constitution déjà décidé ; format, accès aux ressources et exécution à implémenter              |
 
 Nous avons donc conservé une distinction capitale :
 
@@ -880,44 +879,38 @@ Je regroupe ici les véritables constats de conception. Leur importance ne vient
 
 | ID      | Constat                                                                                                     | Nature                                                     | Incidence sur tllib                                                              |
 | ------- | ----------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| **F01** | Constitution des rôles initiaux scientifiquement qualifiés, particulièrement M0 et C0                       | Frontière scientifique et raccord d'entrée                 | Risque de disposer d'un système constitué sans première opération TL admissible  |
-| **F02** | Passage d'une proposition ou d'un contenu à une Pratique réellement exécutable                              | Raccord opérationnel                                       | Risque de ne transmettre que des descriptions plutôt que des moyens mobilisables |
-| **F03** | Circulation des fonctions et contenus évolutifs alors que les registres scientifiques du runtime sont gelés | Architecture technique                                     | Nécessité de distinguer ressources dynamiques et nouveaux handlers scientifiques |
+| **F01** | Les références initiales M0/C0 sont constituables mais leurs qualifications ne sont pas démontrées par le scénario | **Limite scientifique + implémentation** ; Constitution fonctionnelle déjà conçue | Recevoir et vérifier preuves/conditions sans maîtrise par défaut |
+| **F02** | La mobilisation de Pratiques et contenus est prévue par Complément/Exécution ; le port informatique concret reste à définir | **Raccord technique** ; pas de manque fonctionnel général | Accès, typage, opérandes, sorties, durée de vie, provenance |
+| **F03** | Les ressources peuvent évoluer sans enregistrer un nouvel opérateur TLC-FC | **Architecture technique** | Séparer références/contenus dynamiques du registre explicite de handlers/providers |
 | **F04** | Attribution des modifications et effets lorsque plusieurs Disciples partagent un modèle                     | Cohérence des instances                                    | Risque de fausses acquisitions ou d'écritures incompatibles                      |
 | **F05** | Passage des résultats informatiques aux observations et examens TL                                          | Raccord opérationnel et scientifique                       | Risque de considérer une meilleure prédiction comme une transformation TL        |
 | **F06** | Qualification des acquisitions, Compétences et Expériences vécues                                           | Limites scientifiques spécifiques                          | Certaines conclusions restent impossibles sans preuves ou opérateurs suffisants  |
 | **F07** | Évaluations communautaires et reconnaissance                                                                | Contrats conditionnels ou incomplets                       | Pas de validation collective universelle calculable                              |
 | **F08** | Cohortes, Générations, Maîtres-relais et Cascade                                                            | Qualification scientifique localisée                       | Représentation possible, transitions complètes pas toujours exécutables          |
-| **F09** | Mobilisation sollicitée ou issue du fonctionnement                                                          | Raccord d'orchestration                                    | Prévenir doubles déclenchements et effets sans autorité                          |
+| **F09** | Sollicitations globale, orientée, ciblée et occasions issues du fonctionnement déjà conçues | **Orchestration à implémenter** | Appels explicites, autorité et non-duplication des effets |
 | **F10** | Canonisation des Artefacts, mémoire et développement de Tradition                                           | Distinction entre représentation et opération scientifique | Ne pas faire passer une sauvegarde ou décision technique pour une intégration TL |
-| **F11** | Persistance, versionnement, concurrence et reprise après interruption                                       | Architecture technique                                     | Préserver un système cohérent et restaurable                                     |
+| **F11** | Continuité et reprise fonctionnellement prévues ; garanties concrètes non réalisées | **Architecture technique** | Conservation, versionnement, concurrence, réconciliation et restauration vérifiables |
 | **F12** | Format `.tl`, ressources externes et portabilité                                                            | Conception technique à réaliser                            | Continuer ou réutiliser sans rupture de références                               |
 | **F13** | Économie des ressources, robustesse et équité                                                               | Validation expérimentale future                            | Ne pas publier de gains non démontrés                                            |
 
-### Les défauts de conception qui méritent vraiment notre attention
-Tous ces constats ne demandent pas de réécrire les documents.
+### Les raccords qui méritent une vérification à l'implémentation
+Le parcours **Constituer → Consulter → Compléter → Exécuter → Continuité** est déjà consolidé au niveau fonctionnel. Les constats ci-dessous ne doivent donc pas être présentés comme cinq responsabilités absentes du design. Il reste à confronter les choix techniques et la disponibilité des preuves/contrats à ces décisions.
 
-Je retiendrais surtout **quatre raccords à préciser avant ou pendant le développement des premières fonctionnalités**.
+Je retiens **quatre familles de vérifications** avant ou pendant le développement des premières fonctionnalités.
 
 #### F01 — Le démarrage scientifique réel
-C'est le point le plus important.
+C'est la première limite de notre **scénario**, pas une absence de conception de la Constitution. [01_CONSTITUTION.md](../parcours_systeme_tl/01_CONSTITUTION.md) prévoit déjà les références fondatrices, deux Apôtres candidats par défaut, les qualifications non présumées et la possibilité d'un système structurellement constitué mais sans opération exécutable.
 
-Le design distingue correctement l'existence informatique d'un Maître ou d'une Communauté de leur qualification scientifique.
+Notre simulation ne disposait pas des preuves permettant d'établir M0 et C0. La question scientifique reste celle de l'admissibilité des qualifications selon les contrats ; la question d'implémentation est celle des moyens concrets pour recevoir, conserver, consulter et vérifier les informations pertinentes. Une Communauté ou une Tradition préexistante peut fournir certains éléments, sans garantir leur validité ni imposer une maîtrise par défaut.
 
-Mais notre simulation n'a pas trouvé, dans les seuls moyens initiaux proposés, une voie suffisante pour établir M0 et C0.
-
-La conception devra rendre explicite **comment le système reçoit, conserve, vérifie ou exploite les qualifications initiales disponibles**, dans les limites des contrats.
-
-Il faut examiner particulièrement les cas où une Communauté ou une Tradition préexiste à la constitution de S0, et ceux où le développeur ne dispose encore que d'informations partielles.
-
-Nous ne devons ni inventer une maîtrise par défaut, ni interdire arbitrairement la constitution d'un système encore incomplet.
+**Classement corrigé de F01 : limite scientifique et raccord d'entrée technique, non lacune démontrée du design fonctionnel.**
 
 #### F02–F03 — La circulation de contenus réellement exécutables
 C'est la difficulté que tu avais déjà soulevée en comparant la transmission entre participants à la circulation de l'information entre couches d'un réseau neuronal.
 
-Le design prévoit qu'une fonction, une expression ou une ressource puisse être proposée et réutilisée.
+Les études du Maître, de la Communauté et des Pratiques, ainsi que [03_COMPLEMENT_EXECUTION_CONTINUITE.md](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md), **prévoient déjà** la proposition, la circulation, l'association et la mobilisation des fonctions et ressources disponibles.
 
-Mais la relation entre trois éléments doit être suffisamment précise :
+Le raccord concret à implémenter doit rendre opératoire la chaîne suivante :
 
 **contenu proposé → ressource exécutable accessible → activité utilisant effectivement cette ressource.**
 
@@ -948,9 +941,9 @@ Les participants peuvent solliciter des activités, et le fonctionnement peut lu
 
 La bibliothèque doit pouvoir participer à cette continuité, mais le runtime actuel est synchrone et ses appels restent explicites.
 
-Il faudra donc concrétiser le raccord entre les opérations successives du système, leur déclenchement effectif par l'application ou les composants autorisés, et la conservation cohérente de leurs conséquences.
+[03_COMPLEMENT_EXECUTION_CONTINUITE.md](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md) **décide déjà** les portées de sollicitation, les occasions issues du fonctionnement, la poursuite du même système, les interventions libres du développeur et l'absence d'ordonnanceur scientifique universel. Le choix restant porte sur les **interfaces, l'orchestration par l'application hôte, les changements cohérents, les points de reprise et leur vérification**. Le runtime synchrone existant ne doit pas être présenté comme un défaut conceptuel.
 
-L'objectif est de permettre la continuité intergénérationnelle sans intervention manuelle obligatoire du développeur, **pas d'inventer un ordonnanceur scientifique indépendant**.
+L'objectif reste de permettre la continuité intergénérationnelle sans intervention manuelle obligatoire du développeur, **pas d'inventer un ordonnanceur scientifique indépendant**.
 
 ## 18. Ce qui n'est pas un défaut du design
 Notre simulation a également rencontré des limites qui ne doivent pas être transformées en nouveaux problèmes de conception générale.
@@ -991,18 +984,11 @@ Il serait incorrect de détourner `FeatureId` ou `ScientificReference` pour en f
 
 C'est cohérent avec le contrat produit et la décision de construire les fondations communes avant les fonctionnalités spécifiques des 36 domaines.
 
-### Une limite de vérification documentaire
-Les trois noms `01_CONSTITUTION.md`, `02_CONSULTATION.md` et `03_COMPLEMENT_EXECUTION_CONTINUITE.md` apparaissent dans le travail précédent, mais je n'ai pas pu confirmer leurs emplacements exacts dans la branche à partir des chemins examinés.
+### Rectification de la vérification documentaire — parcours fonctionnel retrouvé
 
-J'ai donc utilisé les documents effectivement retrouvés, notamment :
+Les trois documents existent bien dans le dossier [parcours_systeme_tl/](../parcours_systeme_tl/) de la même branche : [01_CONSTITUTION.md](../parcours_systeme_tl/01_CONSTITUTION.md), [02_CONSULTATION.md](../parcours_systeme_tl/02_CONSULTATION.md) et [03_COMPLEMENT_EXECUTION_CONTINUITE.md](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md). Ils portent tous le statut **« conception pré-implémentation consolidée, non normative — 3 décembre 2026 »**.
 
-- `CONSTITUTION_ET_FRONTIERES.md` ;
-- `MISSION_PORTEE_ET_ARTICULATION_AVEC_LES_TRAVAUX.md` ;
-- `MISSION_REPRESENTATION_MATHEMATIQUE_UNIFIEE.md` ;
-- les études du Maître, Disciple, Communauté et des relations ;
-- la conception de la Tradition, du parcours et des opérations.
-
-Je ne conclus pas que ces trois fichiers n'existent pas ; je ne les présente simplement pas comme lus ou vérifiés.
+La simulation initiale les avait manqués parce que leur sous-dossier n'avait pas été localisé. **Ils ont été retrouvés et lus intégralement lors du présent réexamen**. Leur contenu confirme que les cinq responsabilités du parcours sont déjà conçues au niveau fonctionnel : fondation ouverte et Apôtres candidats, consultation intégrée, Complément dynamique, Exécution explicite et Continuité sans reconstitution. Le réexamen corrige les qualifications F01, F02–F03 et F09–F11 ; il ne prétend pas que les preuves scientifiques ou les interfaces C++/Python soient implémentées.
 
 ## 20. Verdict final de la simulation
 **Couverture du design**
@@ -1036,20 +1022,20 @@ Nous avons aussi vu que **le fonctionnement ne peut pas reposer uniquement sur l
 
 Il faut pouvoir mobiliser réellement les fonctions, modèles, contenus, opérations, évaluations et moyens informatiques qui soutiennent ces activités.
 
-Les quatre raccords les plus importants sont :
+Les quatre familles de raccords à **implémenter ou vérifier** — et non quatre fonctions générales oubliées par le design — sont :
 
 1. **Constitution → qualification initiale → premières opérations admissibles.**
 2. **Intervention ou contenu → ressources exécutables → Pratique effectivement réalisée.**
 3. **Résultat informatique → observations → examens et transformations scientifiquement établis.**
 4. **Évolution des participants → cohérence des instances → transmission, reprise et continuité.**
 
-Les documents contiennent déjà une grande partie des réponses. Ce sont leurs interfaces effectives qui doivent maintenant être confrontées au produit.
+Les trois études fonctionnelles du parcours, les études spécialisées et les contrats apportent déjà les réponses de conception pertinentes. Il faut maintenant en vérifier les preuves scientifiques et les interfaces effectives dans le produit, sans recommencer ces cinq responsabilités.
 
 ### Conclusion de l'étude
-**Le design pré-implémentation est suffisamment consolidé pour engager le développement de **`tllib`**, mais cette simulation ne permet pas de certifier qu'il est exhaustif au point de garantir un fonctionnement scientifique complet de bout en bout.**
+**Le design pré-implémentation, y compris le parcours Constituer → Consulter → Compléter → Exécuter → Continuité, est suffisamment consolidé au niveau fonctionnel pour engager le développement de `tllib`. Cette simulation ne démontre cependant ni une exécution scientifique intégrale ni l'existence de toutes les interfaces techniques nécessaires de bout en bout.**
 
 Je ne recommande pas de recommencer les études sur les trois entités, les huit objets, les relations, les Cohortes, les dimensions ou les rites.
 
-Je recommande plutôt de considérer les constats F01 à F13 comme un registre de contrôle pour l'architecture et l'implémentation, en traitant prioritairement les quatre raccords identifiés. Chaque difficulté devra être confrontée à la décision de design existante, au handoff concerné et au code réel avant toute correction.
+Je recommande de conserver les constats F01 à F13 comme registre de contrôle **requalifié** pour l'architecture et l'implémentation, en traitant les quatre familles de raccords identifiées. Les cinq responsabilités fonctionnelles du parcours ne constituent pas des manques généraux à redéfinir. Chaque difficulté doit être confrontée à la décision de design existante, au handoff concerné et au code réel avant toute correction.
 
 **Au cours de la simulation initiale, aucun contrat scientifique ni document de conception n'avait été modifié.** Son archivage ultérieur a créé le présent document et les liens d'indexation sur la branche de conception, sans changer les contrats ni le code de `tllib`. Cette simulation reste documentaire : elle a éprouvé un fonctionnement possible, ses alternatives et ses limites, sans fabriquer un apprentissage TL réussi ni une Tradition scientifiquement attestée.
