@@ -1,8 +1,8 @@
 # Dimensions complémentaires TL — conception mathématique et computationnelle pour `tllib` (partie V)
 
-**Statut :** consolidation de conception pré-implémentation, non normative — 1er décembre 2026.  
-**Périmètre :** Temporalité, Mémoire, Contexte, Culture, Identité, Réflexivité, Finalité et téléologie évolutive ; représentations génériques, fonctionnement et raccord aux parties I–IV.  
-**Produit :** `tllib`, moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites.  
+**Statut :** consolidation de conception pré-implémentation, non normative — 1er décembre 2026.\
+**Périmètre :** Temporalité, Mémoire, Contexte, Culture, Identité, Réflexivité, Finalité et téléologie évolutive ; représentations génériques, fonctionnement et raccord aux parties I–IV.\
+**Produit :** `tllib`, moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites.\
 **Réalisation :** étude de design seulement ; aucune nouvelle équation TL, aucun contrat, code scientifique ni test de conformité modifié ou exécuté.
 
 ## 1. Sources, méthode et décision directrice

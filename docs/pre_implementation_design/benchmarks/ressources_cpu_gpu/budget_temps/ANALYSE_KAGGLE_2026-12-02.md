@@ -1,7 +1,7 @@
 # TL-RSRC-BUDGET-REG-002 — Analyse CPU/GPU à budget de temps égal
 
-**Statut : résultats exécutés et analysés ; sans Tradition Learning ; préparation non normative.**  
-Date des enregistrements : 2 décembre 2026. Source : archive remise par l'expérimentateur `TL_RSRC_BUDGET_002_RESULTATS.zip`, produite sous Kaggle.  
+**Statut : résultats exécutés et analysés ; sans Tradition Learning ; préparation non normative.**\
+Date des enregistrements : 2 décembre 2026. Source : archive remise par l'expérimentateur `TL_RSRC_BUDGET_002_RESULTATS.zip`, produite sous Kaggle.\
 Protocole : [README.md](README.md). Données appariées intégrales : [PAIRES_KAGGLE_2026-12-02.csv](PAIRES_KAGGLE_2026-12-02.csv).
 
 ## 1. Contrôles réalisés sur l'archive

@@ -1,9 +1,9 @@
 # SIM-004 — Génération avec transfert learning d'un modèle préentraîné : simulation intégrale TL
 
-> **Étude :** SIM-004 — famille 4/6 « Génération ». **Système :** S4, indépendant des S0, S2 et S3 antérieurs. **Date :** 3 décembre 2026.  
-> **Nature :** simulation mentale/documentaire de conception, non normative ; **aucun entraînement du modèle préentraîné ou opérateur scientifique TL n'a été exécuté dans cette étude**.  
-> **Branche :** `docs/pre-implementation-design-additions` ; classement avec [SIM-001](01_SIMULATION_INTEGRALE_IMMOBILIERE.md), [SIM-002](02_SIMULATION_INTEGRALE_CLASSIFICATION_IMAGES.md), [SIM-003](03_SIMULATION_INTEGRALE_CLUSTERING.md).  
-> **Originalité de SIM-004 :** utiliser **un véritable modèle causal externe préentraîné**, puis examiner l'adaptation de deux ressources par transfert learning, la génération, le contrôle des représentations et la vie TL qui pourrait les mobiliser.  
+> **Étude :** SIM-004 — famille 4/6 « Génération ». **Système :** S4, indépendant des S0, S2 et S3 antérieurs. **Date :** 3 décembre 2026.\
+> **Nature :** simulation mentale/documentaire de conception, non normative ; **aucun entraînement du modèle préentraîné ou opérateur scientifique TL n'a été exécuté dans cette étude**.\
+> **Branche :** `docs/pre-implementation-design-additions` ; classement avec [SIM-001](01_SIMULATION_INTEGRALE_IMMOBILIERE.md), [SIM-002](02_SIMULATION_INTEGRALE_CLASSIFICATION_IMAGES.md), [SIM-003](03_SIMULATION_INTEGRALE_CLUSTERING.md).\
+> **Originalité de SIM-004 :** utiliser **un véritable modèle causal externe préentraîné**, puis examiner l'adaptation de deux ressources par transfert learning, la génération, le contrôle des représentations et la vie TL qui pourrait les mobiliser.\
 > **Frontière :** poids préentraînés ≠ Maître ≠ Message ≠ Compétence ≠ héritage intergénérationnel ≠ Tradition.
 
 ## 1. Objet, protocole et autorités
@@ -79,11 +79,11 @@ Il s'agit d'une **transformation de format proposée**, pas de nouvelles donnée
 - **A_ext** acteur extérieur éventuel fournissant documentation et corpus, **non quatrième entité fondamentale**.
 - **D2, D3** participants entrants plus tard sous conditions propres ; une autre ressource de modèle peut être associée au même Disciple, et B peut soutenir plusieurs participants.
 
-**H1 :** M0/C0 sont qualifiés scientifiquement dans les conditions applicables, bien que leur preuve ne figure pas dans la configuration.  
-**H2 :** D0/D1 sont admis scientifiquement, non déduit du statut d'Apôtre.  
-**H3 :** l'application a effectivement chargé B/T_B et exécuté les appels classiques adéquats (adaptateurs, génération et validation) avec versions vérifiées. **Les sorties et scores restent inconnus dans ce document.**  
-**H4 :** D2/D3 sont admis si une relation de Disciple l'exige.  
-**H5 :** une version d'Artefact reçoit une reconnaissance scientifique applicable (pas un simple commit de fichier).  
+**H1 :** M0/C0 sont qualifiés scientifiquement dans les conditions applicables, bien que leur preuve ne figure pas dans la configuration.\
+**H2 :** D0/D1 sont admis scientifiquement, non déduit du statut d'Apôtre.\
+**H3 :** l'application a effectivement chargé B/T_B et exécuté les appels classiques adéquats (adaptateurs, génération et validation) avec versions vérifiées. **Les sorties et scores restent inconnus dans ce document.**\
+**H4 :** D2/D3 sont admis si une relation de Disciple l'exige.\
+**H5 :** une version d'Artefact reçoit une reconnaissance scientifique applicable (pas un simple commit de fichier).\
 **H6 :** D1 devient Maître-relais seulement si toutes les conditions pertinentes sont réellement satisfaites.
 
 **État initial réellement établi par la simulation :** ressources conceptuelles et sources documentaires ; S4 pas encore constitué, M0/C0 non qualifiés, D0/D1 candidats, aucun acquis TL, aucune génération de Tradition. Les hypothèses H1–H6 ne sont **jamais** des résultats prouvés.

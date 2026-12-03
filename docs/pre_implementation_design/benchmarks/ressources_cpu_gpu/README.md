@@ -1,7 +1,7 @@
 # TL-RSRC-CPU-GPU-REG-001 — Régression sur CPU et GPU, sans TL
 
-**Statut :** protocole de pré-implémentation, non normatif ; script expérimental autonome ; **première exécution CPU puis comparaison Kaggle CPU/T4 réalisées ; analyse publiée, portée limitée au prototype sans TL**.  
-**Date :** 2 décembre 2026.  
+**Statut :** protocole de pré-implémentation, non normatif ; script expérimental autonome ; **première exécution CPU puis comparaison Kaggle CPU/T4 réalisées ; analyse publiée, portée limitée au prototype sans TL**.\
+**Date :** 2 décembre 2026.\
 **Dépôt :** `tllib-specs`, branche `docs/pre-implementation-design-additions`.
 
 ## 1. Question scientifique et frontières
@@ -115,5 +115,5 @@ Le [protocole TL-RSRC-BUDGET-REG-002](budget_temps/README.md) est désormais pr�
 
 Ce prototype **n'exécute aucun TLC-FC** et ne constitue aucune nouvelle Capacité scientifique de TL. Un succès PyTorch ne prouve pas un comportement scientifique du runtime C++20. Les statuts `structural_only` et `conditionally_executable` sont conservés ; aucune modification à `maths/`, `registry/`, `handoff/` ni `tllib`.
 
-**Sources internes :** [expériences de régression sans TL](../sans_tl/01_regression/ETUDE_DETAILLEE.md), [apprentissage informé et conception](../../conception/APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md), [ADR-005](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/adr/ADR-005-arrays-memory-interop.md), [ADR-006](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/adr/ADR-006-runtime-registry-providers-dispatch.md), [issue performance #12](https://github.com/Tradition-Learning-Community/tllib/issues/12).  
+**Sources internes :** [expériences de régression sans TL](../sans_tl/01_regression/ETUDE_DETAILLEE.md), [apprentissage informé et conception](../../conception/APPRENTISSAGE_INFORME_REUTILISATION_ET_DESIGN_TLLIB.md), [ADR-005](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/adr/ADR-005-arrays-memory-interop.md), [ADR-006](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/adr/ADR-006-runtime-registry-providers-dispatch.md), [issue performance #12](https://github.com/Tradition-Learning-Community/tllib/issues/12).\
 **Méthodologie externe :** [PyTorch Benchmark](https://docs.pytorch.org/tutorials/recipes/recipes/benchmark), [CUDA synchronize](https://docs.pytorch.org/docs/stable/generated/torch.cuda.synchronize.html), [mémoire CUDA](https://docs.pytorch.org/docs/stable/notes/cuda.html), [reproductibilité](https://docs.pytorch.org/docs/stable/notes/randomness.html).

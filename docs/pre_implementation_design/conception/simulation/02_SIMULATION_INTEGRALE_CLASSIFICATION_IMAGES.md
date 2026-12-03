@@ -1,9 +1,9 @@
 # SIM-002 — Classification d'images : simulation intégrale du design TL
 
-> **Date :** 3 décembre 2026. **Statut :** simulation mentale documentaire, non normative, non exécutée scientifiquement.  
-> **Système examiné :** S2, indépendant du S0 immobilier de SIM-001. **Objectif :** mettre à l'épreuve le fonctionnement transversal et les raccords techniques/scientifiques, pas obtenir une performance ML.  
-> **Autorités :** manuscrits TL → `tllib-specs/main` (maths, registry, handoffs) → branche de conception (décisions non normatives) → `tllib/main` (produit et tests).  
-> **Limites :** aucune modification de la théorie, des contrats ou du code ; aucune affirmation que les activités TL imaginées ont été exécutées.  
+> **Date :** 3 décembre 2026. **Statut :** simulation mentale documentaire, non normative, non exécutée scientifiquement.\
+> **Système examiné :** S2, indépendant du S0 immobilier de SIM-001. **Objectif :** mettre à l'épreuve le fonctionnement transversal et les raccords techniques/scientifiques, pas obtenir une performance ML.\
+> **Autorités :** manuscrits TL → `tllib-specs/main` (maths, registry, handoffs) → branche de conception (décisions non normatives) → `tllib/main` (produit et tests).\
+> **Limites :** aucune modification de la théorie, des contrats ou du code ; aucune affirmation que les activités TL imaginées ont été exécutées.\
 > **Traçabilité :** événements E01–E40 ; hypothèses H1–H6 ; constats propres à SIM-002 et comparaison avec F01–F13 de SIM-001.
 
 ## 1. Ce qui est simulé et comment

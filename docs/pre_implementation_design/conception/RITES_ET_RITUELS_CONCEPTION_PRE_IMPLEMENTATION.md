@@ -1,9 +1,9 @@
 # Rites et rituels — conception pré-implémentation pour tllib
 
-**Statut :** conception générale pré-implémentation consolidée après discussion, **non normative** ; capacités scientifiques partielles, API détaillée, stockage et tests restent à implémenter/vérifier.  
-**Date :** 3 décembre 2026.  
-**Périmètre :** rites d'accueil, de passage, de validation, de transmission et d'investiture ; pratiques ritualisées, mémoire, rappel, fidélité, adaptation, reconnaissance, continuité et mise en œuvre computationnelle.  
-**Produit :** `tllib` (moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites).  
+**Statut :** conception générale pré-implémentation consolidée après discussion, **non normative** ; capacités scientifiques partielles, API détaillée, stockage et tests restent à implémenter/vérifier.\
+**Date :** 3 décembre 2026.\
+**Périmètre :** rites d'accueil, de passage, de validation, de transmission et d'investiture ; pratiques ritualisées, mémoire, rappel, fidélité, adaptation, reconnaissance, continuité et mise en œuvre computationnelle.\
+**Produit :** `tllib` (moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites).\
 **Livraison :** conception du **fonctionnement computationnel**, mobilisation sollicitée ou issue des activités du système, outils prévus dans tllib, autonomie intergénérationnelle, raccords scientifiques, risques et scénarios préparatoires ; **aucune exécution scientifique TL constatée, aucune nouvelle équation ni nouveau contrat**.
 
 ## 1. Autorité, sources et continuité

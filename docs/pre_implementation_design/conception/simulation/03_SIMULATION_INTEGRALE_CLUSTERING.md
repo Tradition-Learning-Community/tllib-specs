@@ -1,9 +1,9 @@
 # SIM-003 — Clustering non supervisé : simulation intégrale de Tradition Learning
 
-> **Étude :** SIM-003 · **système :** S3 · **date :** 3 décembre 2026.  
-> **Nature :** simulation mentale/documentaire **non normative**, pas une expérimentation TL exécutée.  
-> **Branche :** `docs/pre-implementation-design-additions` ; à conserver à côté de [SIM-001](01_SIMULATION_INTEGRALE_IMMOBILIERE.md) et [SIM-002](02_SIMULATION_INTEGRALE_CLASSIFICATION_IMAGES.md).  
-> **Périmètre :** développeur → tllib → système TL ; une trajectoire continue E01–E40 ; trois entités, huit objets, trente types de relations, sept phases, Cohortes, Générations, Cascade, communauté et Tradition éventuelle.  
+> **Étude :** SIM-003 · **système :** S3 · **date :** 3 décembre 2026.\
+> **Nature :** simulation mentale/documentaire **non normative**, pas une expérimentation TL exécutée.\
+> **Branche :** `docs/pre-implementation-design-additions` ; à conserver à côté de [SIM-001](01_SIMULATION_INTEGRALE_IMMOBILIERE.md) et [SIM-002](02_SIMULATION_INTEGRALE_CLASSIFICATION_IMAGES.md).\
+> **Périmètre :** développeur → tllib → système TL ; une trajectoire continue E01–E40 ; trois entités, huit objets, trente types de relations, sept phases, Cohortes, Générations, Cascade, communauté et Tradition éventuelle.\
 > **Interdit :** ne pas réécrire la théorie ni inventer un algorithme TL, des qualifications, des seuils, des acquisitions ou des performances scientifiques.
 
 ## 1. Pourquoi le clustering apporte une épreuve différente

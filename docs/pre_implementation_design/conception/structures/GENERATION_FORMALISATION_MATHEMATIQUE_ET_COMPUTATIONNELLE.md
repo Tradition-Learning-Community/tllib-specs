@@ -1,9 +1,9 @@
 # Génération — représentation mathématique et computationnelle pour `tllib`
 
-**Projet :** Tradition Learning Community — conception pré-implémentation  
-**Date :** 30 novembre 2026  
-**Statut :** étude de design non normative, construite sur les mathématiques existantes et des propositions explicitement séparées  
-**Périmètre :** appartenance générationnelle, émergence, continuité, différenciation, chevauchement, transmission, preuves, reconnaissance et représentation logicielle.  
+**Projet :** Tradition Learning Community — conception pré-implémentation\
+**Date :** 30 novembre 2026\
+**Statut :** étude de design non normative, construite sur les mathématiques existantes et des propositions explicitement séparées\
+**Périmètre :** appartenance générationnelle, émergence, continuité, différenciation, chevauchement, transmission, preuves, reconnaissance et représentation logicielle.\
 **Implémentation :** aucun changement de `tllib`, des équations ou des handoffs ; aucun test scientifique exécuté dans cette étude.
 
 ## 0. Sources et statut des propositions

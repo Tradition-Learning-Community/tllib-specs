@@ -1,7 +1,7 @@
 # Cascade de transmission — conception pré-implémentation pour `tllib`
 
-**Statut :** note de design non normative, 1er décembre 2026. Aucun code ni test scientifique modifié ou exécuté.  
-**Périmètre :** ce que la Cascade apporte **au-delà** des études [Cohorte](COHORTE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) et [Génération](GENERATION_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md).  
+**Statut :** note de design non normative, 1er décembre 2026. Aucun code ni test scientifique modifié ou exécuté.\
+**Périmètre :** ce que la Cascade apporte **au-delà** des études [Cohorte](COHORTE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) et [Génération](GENERATION_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md).\
 **Autorité :** *TraditionLearning.pdf*, chapitre 3.15, et [domaine scientifique 17](../../../../maths/17-cascade-transmission/cascade-transmission-system.md). Les équations, axiomes, théorèmes, seuils et métriques restent dans cette source et ses handoffs, sans recopies ni corrections ici.
 
 ## 1. Rôle propre de la Cascade

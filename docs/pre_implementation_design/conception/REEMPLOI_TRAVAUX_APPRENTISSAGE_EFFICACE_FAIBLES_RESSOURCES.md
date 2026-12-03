@@ -1,9 +1,9 @@
 # Réemploi des travaux scientifiques sur l'apprentissage efficace et les faibles ressources — étude pour tllib
 
-**Date :** 2 décembre 2026.  
-**Statut :** revue de littérature et orientations de réemploi, **pré-implémentation non normative**.  
-**Portée :** qualité de l'apprentissage, efficacité en données, temps de calcul, mémoire, communication, transmission informatique et réutilisation des acquis.  
-**Produit concerné :** tllib, bibliothèque de constitution et de fonctionnement des systèmes Tradition Learning (TL).  
+**Date :** 2 décembre 2026.\
+**Statut :** revue de littérature et orientations de réemploi, **pré-implémentation non normative**.\
+**Portée :** qualité de l'apprentissage, efficacité en données, temps de calcul, mémoire, communication, transmission informatique et réutilisation des acquis.\
+**Produit concerné :** tllib, bibliothèque de constitution et de fonctionnement des systèmes Tradition Learning (TL).\
 **Réalisation :** synthèse documentaire ; aucune méthode extérieure intégrée, aucun test TL exécuté, aucune revendication de performance ou d'originalité démontrée.
 
 ## 1. Objet, positionnement et limites de cette étude

@@ -1,7 +1,7 @@
 # TL-RSRC-BUDGET-REG-002 — Qualité de régression à budget de temps identique, CPU/GPU
 
-**Statut :** protocole préparatoire, non normatif, sans TL. **Notebook Kaggle/Colab exécuté en CPU/Tesla T4 : 24 exécutions et 12 paires analysées le 2 décembre 2026.**  
-**Date :** 2 décembre 2026.  
+**Statut :** protocole préparatoire, non normatif, sans TL. **Notebook Kaggle/Colab exécuté en CPU/Tesla T4 : 24 exécutions et 12 paires analysées le 2 décembre 2026.**\
+**Date :** 2 décembre 2026.\
 **Étude antérieure :** [TL-RSRC-CPU-GPU-REG-001](../README.md) et [analyse des mesures Kaggle](../ANALYSE_KAGGLE_2026-12-02.md).
 
 ## Objet

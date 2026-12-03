@@ -1,8 +1,8 @@
 # Tradition TL — développement, transformations, portabilité et continuité : conception pré-implémentation (A–B–C)
 
-**Statut :** conception produit consolidée, préparatoire et non normative — 1er décembre 2026.  
-**Produit visé :** `tllib` (moteur scientifique C++20 unique ; API C++ et Python ; runtime et providers explicites).  
-**Périmètre :** étude A (développement et organisation de la Tradition), étude B (transformations, codification et fidélité), étude C (dérive, régulation, réforme, branches et continuité).  
+**Statut :** conception produit consolidée, préparatoire et non normative — 1er décembre 2026.\
+**Produit visé :** `tllib` (moteur scientifique C++20 unique ; API C++ et Python ; runtime et providers explicites).\
+**Périmètre :** étude A (développement et organisation de la Tradition), étude B (transformations, codification et fidélité), étude C (dérive, régulation, réforme, branches et continuité).\
 **Livraison :** décisions de design à confronter au code et aux contrats au moment de l'implémentation. Aucune définition, équation, fonctionnalité TLC-FC ou preuve scientifique n'est créée, modifiée ou exécutée ici.
 
 ## 1. Autorité, réemploi et objectif

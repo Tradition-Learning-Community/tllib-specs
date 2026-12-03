@@ -1,8 +1,8 @@
 # Tradition Learning — Qualité de l'apprentissage, vitesse et efficacité des ressources
 
-**Statut :** consolidation de conception pré-implémentation, non normative, soumise à revue.  
-**Produit :** `tllib`, moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites.  
-**Date :** 2 décembre 2026.  
+**Statut :** consolidation de conception pré-implémentation, non normative, soumise à revue.\
+**Produit :** `tllib`, moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites.\
+**Date :** 2 décembre 2026.\
 **Périmètre :** contribution computationnelle du fonctionnement intégré de TL aux apprentissages IA ; efficacité en données, transmission, orientation, frugalité, capitalisation, architecture low-data et calibration scientifique. Cette consolidation remplace la première rédaction du groupe 3 au même emplacement, sans modifier les contrats ni rouvrir les fondements.
 
 ## 1. Orientation et autorité

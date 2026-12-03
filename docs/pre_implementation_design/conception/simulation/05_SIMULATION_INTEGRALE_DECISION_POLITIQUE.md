@@ -1,9 +1,9 @@
 # SIM-005 — Politique de décision : simulation intégrale de Tradition Learning
 
-> **Étude :** SIM-005, cinquième simulation (sur six prévues). **Système :** S5, indépendant des précédents S0, S2, S3 et S4. **Date :** 3 décembre 2026.  
-> **Classement documentaire :** dans les six benchmarks sans TL, *Politique de décision* est **06/06** et *Apprentissage de représentations* est **05/06**. Le présent ordre des **simulations** suit la demande du projet : **SIM-005 = Décision** ; SIM-006 pourra examiner la famille encore non simulée, *Représentation*.  
-> **Statut :** étude mentale/documentaire **non normative**, ni implémentation ni expérimentation scientifique TL exécutée.  
-> **But :** éprouver un système TL complet sur une activité de décision séquentielle, avec conséquences différées, exploration, politique et simulation interne. Conserver les frontières entre le travail informatique, ses résultats et les transformations scientifiques des Disciples.  
+> **Étude :** SIM-005, cinquième simulation (sur six prévues). **Système :** S5, indépendant des précédents S0, S2, S3 et S4. **Date :** 3 décembre 2026.\
+> **Classement documentaire :** dans les six benchmarks sans TL, *Politique de décision* est **06/06** et *Apprentissage de représentations* est **05/06**. Le présent ordre des **simulations** suit la demande du projet : **SIM-005 = Décision** ; SIM-006 pourra examiner la famille encore non simulée, *Représentation*.\
+> **Statut :** étude mentale/documentaire **non normative**, ni implémentation ni expérimentation scientifique TL exécutée.\
+> **But :** éprouver un système TL complet sur une activité de décision séquentielle, avec conséquences différées, exploration, politique et simulation interne. Conserver les frontières entre le travail informatique, ses résultats et les transformations scientifiques des Disciples.\
 > **Trajectoire :** un même S5, E01–E40 ; hypothèses H1–H6 explicites ; résultats historiques toujours attribués à l'étude **sans TL**.
 
 ## 1. Méthode et sources de SIM-005

@@ -1,9 +1,9 @@
 # Cohorte — représentation mathématique et computationnelle pour `tllib`
 
-**Projet :** Tradition Learning Community — conception pré-implémentation  
-**Date :** 30 novembre 2026  
-**Statut :** étude de design non normative, sans modification des équations, contrats ou handoffs  
-**Périmètre :** constitution et évolution de cohortes, relations entre pairs, profils, opérations et métriques prévues, articulation avec Mission, Maîtres, Disciples, Communautés, générations et huit objets.  
+**Projet :** Tradition Learning Community — conception pré-implémentation\
+**Date :** 30 novembre 2026\
+**Statut :** étude de design non normative, sans modification des équations, contrats ou handoffs\
+**Périmètre :** constitution et évolution de cohortes, relations entre pairs, profils, opérations et métriques prévues, articulation avec Mission, Maîtres, Disciples, Communautés, générations et huit objets.\
 **Implémentation :** aucune modification de `tllib` ; aucun test scientifique exécuté par cette étude.
 
 ## 0. Sources, autorité et limites

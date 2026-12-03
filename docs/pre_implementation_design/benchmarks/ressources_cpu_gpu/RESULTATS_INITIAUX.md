@@ -1,7 +1,7 @@
 # TL-RSRC-CPU-GPU-REG-001 — Première exécution CPU
 
-**Statut : observation expérimentale réellement exécutée sur CPU ; aucun GPU testé et aucune comparaison CPU/GPU disponible.**  
-**Protocole :** [README.md](README.md) ; **script exécuté :** [experiment.py](experiment.py).  
+**Statut : observation expérimentale réellement exécutée sur CPU ; aucun GPU testé et aucune comparaison CPU/GPU disponible.**\
+**Protocole :** [README.md](README.md) ; **script exécuté :** [experiment.py](experiment.py).\
 **Date :** 2 décembre 2026 à Lubumbashi (horodatage UTC exact dans le JSON brut).
 
 ## 1. Environnement et paramètres observés

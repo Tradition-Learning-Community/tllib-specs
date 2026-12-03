@@ -1,8 +1,8 @@
 # Robustesse, équité et observabilité scientifique TL — conception pré-implémentation (groupe 1)
 
-**Statut :** conception produit préparatoire et non normative — 2 décembre 2026.  
-**Périmètre :** robustesse systémique, équité et biais, pluralité des perspectives, manifestations observables des transformations et trajectoires, raccord à Évaluation–Régulation.  
-**Produit visé :** `tllib` (moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites).  
+**Statut :** conception produit préparatoire et non normative — 2 décembre 2026.\
+**Périmètre :** robustesse systémique, équité et biais, pluralité des perspectives, manifestations observables des transformations et trajectoires, raccord à Évaluation–Régulation.\
+**Produit visé :** `tllib` (moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites).\
 **Livraison :** décisions de représentation et de fonctionnement, frontières contractuelles et cas d'acceptation à préparer. **Aucune équation, métrique, condition, API ou fonctionnalité scientifique nouvelle n'est définie ; aucun test exécuté.**
 
 ## 1. Autorité et place de cette étude

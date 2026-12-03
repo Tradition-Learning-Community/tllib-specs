@@ -1,9 +1,9 @@
 # Communauté — conception pré-implémentation consolidée pour `tllib`
 
-**Projet :** Tradition Learning Community — `tllib`  
-**Date :** 30 novembre 2026  
-**Statut :** étude de conception consolidée, non normative ; aucune modification des mathématiques, des contrats scientifiques ou du moteur  
-**Périmètre :** nature et constitution de la Communauté, acteurs préexistants, caractéristiques, relations, populations partiellement connues, rôles, appartenances, cohortes, générations, branches, fonctionnement, mémoire, reconnaissance, représentation computationnelle et conformité.  
+**Projet :** Tradition Learning Community — `tllib`\
+**Date :** 30 novembre 2026\
+**Statut :** étude de conception consolidée, non normative ; aucune modification des mathématiques, des contrats scientifiques ou du moteur\
+**Périmètre :** nature et constitution de la Communauté, acteurs préexistants, caractéristiques, relations, populations partiellement connues, rôles, appartenances, cohortes, générations, branches, fonctionnement, mémoire, reconnaissance, représentation computationnelle et conformité.\
 **Résultat :** décisions de conception et scénarios de tests **à réaliser** ; aucun apprentissage TL, calcul scientifique communautaire ni test de conformité n'est attesté par ce texte.
 
 ## 0. Autorité, existant et frontières

@@ -1,9 +1,9 @@
 # Évaluation et régulation TL — conception pré-implémentation transversale (partie IV)
 
-**Statut :** conception produit consolidée, préparatoire et non normative.  
-**Date :** 1er décembre 2026.  
-**Produit visé :** `tllib`, moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites.  
-**Périmètre :** évaluation multidimensionnelle, sources et décisions, régulation, temporalité, preuves, résultats des travaux IA et efficacité au regard d'une Mission.  
+**Statut :** conception produit consolidée, préparatoire et non normative.\
+**Date :** 1er décembre 2026.\
+**Produit visé :** `tllib`, moteur scientifique C++20 unique, API C++/Python, runtime et providers explicites.\
+**Périmètre :** évaluation multidimensionnelle, sources et décisions, régulation, temporalité, preuves, résultats des travaux IA et efficacité au regard d'une Mission.\
 **Réalisations :** aucune nouvelle équation, aucun contrat scientifique modifié, aucune opération de `tllib` implémentée ou exécutée dans cette étude.
 
 ## 1. Autorité scientifique et continuité de la conception

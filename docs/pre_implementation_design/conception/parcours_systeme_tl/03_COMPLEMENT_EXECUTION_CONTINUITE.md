@@ -1,7 +1,7 @@
 # Complément, Exécution et Continuité d'un système TL — conception fonctionnelle
 
-**Statut :** conception pré-implémentation consolidée, non normative — 3 décembre 2026.  
-**Périmètre :** responsabilités 3 à 5 du parcours `Constituer → Consulter → Compléter → Exécuter → Continuité`.  
+**Statut :** conception pré-implémentation consolidée, non normative — 3 décembre 2026.\
+**Périmètre :** responsabilités 3 à 5 du parcours `Constituer → Consulter → Compléter → Exécuter → Continuité`.\
 **Objet :** fonctionnement intégré d'un système TL déjà constitué, sans définir de nouvelle science, d'API ou de planificateur universel.
 
 ## Principe commun

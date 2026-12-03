@@ -1,9 +1,9 @@
 # Maître individuel — conception pré-implémentation consolidée pour tllib
 
-**Projet :** Tradition Learning Community — tllib  
-**Date :** 30 novembre 2026  
-**Statut :** conception consolidée, non normative ; aucune modification de la théorie, des contrats ni du moteur  
-**Périmètre :** le Maître individuel, sa constitution, son anatomie, sa typologie, son fonctionnement, sa continuité et ses relations utiles à l'apprentissage. Les règles détaillées du Disciple, de la Communauté, des cohortes, générations et Traditions restent dans leurs domaines.  
+**Projet :** Tradition Learning Community — tllib\
+**Date :** 30 novembre 2026\
+**Statut :** conception consolidée, non normative ; aucune modification de la théorie, des contrats ni du moteur\
+**Périmètre :** le Maître individuel, sa constitution, son anatomie, sa typologie, son fonctionnement, sa continuité et ses relations utiles à l'apprentissage. Les règles détaillées du Disciple, de la Communauté, des cohortes, générations et Traditions restent dans leurs domaines.\
 **Résultat :** des décisions de conception et des scénarios de tests **à réaliser** ; ce document n'atteste aucune exécution scientifique TL.
 
 ## 0. Sources et autorité

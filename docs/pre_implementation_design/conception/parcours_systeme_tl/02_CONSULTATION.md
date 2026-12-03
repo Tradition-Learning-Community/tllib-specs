@@ -1,7 +1,7 @@
 # Consultation d'un système Tradition Learning — conception fonctionnelle
 
-**Statut :** conception pré-implémentation consolidée, non normative — 3 décembre 2026.  
-**Périmètre :** deuxième responsabilité du parcours `Constituer → Consulter → Compléter → Exécuter → Continuité`.  
+**Statut :** conception pré-implémentation consolidée, non normative — 3 décembre 2026.\
+**Périmètre :** deuxième responsabilité du parcours `Constituer → Consulter → Compléter → Exécuter → Continuité`.\
 **Objet :** définir l'usage attendu, sans prescrire une API, un stockage ou de nouveaux mécanismes scientifiques.
 
 ## Finalité

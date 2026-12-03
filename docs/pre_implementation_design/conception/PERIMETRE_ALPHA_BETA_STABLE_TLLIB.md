@@ -1,8 +1,8 @@
 # tllib — Périmètre de l'alpha, trajectoire bêta et version stable
 
-**Date :** 3 décembre 2026.  
-**Statut :** orientation produit retenue lors de la discussion de conception ; document préparatoire non normatif, soumis à la revue du corpus pré-implémentation.  
-**Produit :** `tllib`, bibliothèque scientifique Tradition Learning.  
+**Date :** 3 décembre 2026.\
+**Statut :** orientation produit retenue lors de la discussion de conception ; document préparatoire non normatif, soumis à la revue du corpus pré-implémentation.\
+**Produit :** `tllib`, bibliothèque scientifique Tradition Learning.\
 **Destinataires :** scientifiques, architectes, développeurs, responsables de conformité, qualité et release.
 
 ## 1. Décision et portée

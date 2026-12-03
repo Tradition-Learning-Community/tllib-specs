@@ -1,7 +1,7 @@
 # Relations TL — conception pré-implémentation transversale des 30 relations
 
-**Statut :** conception produit préparatoire, non normative — 1er décembre 2026.  
-**Périmètre :** les six relations Entité–Entité, les 24 relations Entité–Objet, leur représentation commune et leur fonctionnement dans un système TL.  
+**Statut :** conception produit préparatoire, non normative — 1er décembre 2026.\
+**Périmètre :** les six relations Entité–Entité, les 24 relations Entité–Objet, leur représentation commune et leur fonctionnement dans un système TL.\
 **Livraison :** décisions d'architecture à confronter aux contrats et au code au moment de l'implémentation ; aucune opération scientifique ni test de conformité exécuté par cette étude.
 
 ## 1. Autorité et objectif

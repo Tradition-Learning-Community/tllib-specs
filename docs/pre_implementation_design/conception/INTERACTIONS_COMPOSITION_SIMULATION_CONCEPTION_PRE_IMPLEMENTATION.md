@@ -1,8 +1,8 @@
 # Interactions transversales, composition et simulation TL — conception pré-implémentation (groupe 2)
 
-**Statut :** conception produit préparatoire, non normative — 2 décembre 2026.  
-**Produit :** `tllib`, moteur scientifique C++20 unique, API C++/Python, runtime, contrats versionnés et providers explicites.  
-**Périmètre :** hiérarchie des représentations, interactions entre dimensions, composition d'opérations TL, modèles couplés, simulation et cohortes synthétiques.  
+**Statut :** conception produit préparatoire, non normative — 2 décembre 2026.\
+**Produit :** `tllib`, moteur scientifique C++20 unique, API C++/Python, runtime, contrats versionnés et providers explicites.\
+**Périmètre :** hiérarchie des représentations, interactions entre dimensions, composition d'opérations TL, modèles couplés, simulation et cohortes synthétiques.\
 **Livraison :** responsabilités informatiques, décisions de conception et vérifications à préparer. Aucune nouvelle équation, aucun opérateur TL, aucun contrat scientifique, aucun moteur de simulation autonome ni test scientifique ne sont introduits ou exécutés.
 
 ## 1. Sources, positionnement et réemploi

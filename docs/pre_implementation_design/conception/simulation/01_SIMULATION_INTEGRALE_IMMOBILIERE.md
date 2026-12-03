@@ -1,12 +1,12 @@
 # Simulation 01 — Estimation immobilière : de la Constitution à la Continuité
 
-> **Nature :** première simulation mentale et documentaire du design pré-implémentation de TL ; non normative, non exécutée.  
-> **Date de consignation :** 3 décembre 2026.  
-> **Répertoire :** `docs/pre_implementation_design/conception/simulation/`.  
-> **Étude :** SIM-001 · scénario immobilier fictif `S0`.  
-> **Source de consignation :** simulation complète transmise dans la discussion et dans `Texte collé(3).txt`.  
-> **Périmètre :** 30 événements E01–E30, hypothèses H1–H4, 3 entités, 8 objets, 30 types de relations, 7 phases, 7 dimensions et 13 constats F01–F13.  
-> **Autorités :** manuscrits scientifiques ; `tllib-specs/main` pour contrats et handoffs ; branche de conception pour décisions préparatoires ; `tllib/main` pour l'existant logiciel.  
+> **Nature :** première simulation mentale et documentaire du design pré-implémentation de TL ; non normative, non exécutée.\
+> **Date de consignation :** 3 décembre 2026.\
+> **Répertoire :** `docs/pre_implementation_design/conception/simulation/`.\
+> **Étude :** SIM-001 · scénario immobilier fictif `S0`.\
+> **Source de consignation :** simulation complète transmise dans la discussion et dans `Texte collé(3).txt`.\
+> **Périmètre :** 30 événements E01–E30, hypothèses H1–H4, 3 entités, 8 objets, 30 types de relations, 7 phases, 7 dimensions et 13 constats F01–F13.\
+> **Autorités :** manuscrits scientifiques ; `tllib-specs/main` pour contrats et handoffs ; branche de conception pour décisions préparatoires ; `tllib/main` pour l'existant logiciel.\
 > **Statut :** étude documentaire achevée ; constats requalifiés après vérification des trois études fonctionnelles du parcours, aucune correction de code ni de contrat appliquée.
 > **Réexamen ciblé :** vérification de `parcours_systeme_tl/01_CONSTITUTION.md`, `02_CONSULTATION.md`, `03_COMPLEMENT_EXECUTION_CONTINUITE.md` (3 décembre 2026) ; correction de leur localisation et de l'interprétation des constats, sans refaire la simulation.
 

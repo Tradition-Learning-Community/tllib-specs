@@ -1,7 +1,7 @@
 # Simulations du design pré-implémentation de Tradition Learning
 
-**Statut :** exercices mentaux et documentaires, non normatifs et non exécutés scientifiquement.  
-**Objet :** éprouver la cohérence de la conception avant le codage et conserver la progression des constats dans des documents datés.  
+**Statut :** exercices mentaux et documentaires, non normatifs et non exécutés scientifiquement.\
+**Objet :** éprouver la cohérence de la conception avant le codage et conserver la progression des constats dans des documents datés.\
 **Autorités :** manuscrits TL → contrats et handoffs de `tllib-specs/main` → décisions préparatoires de conception → produit réel `tllib/main`.
 
 ## Méthode commune

@@ -1,9 +1,9 @@
 # Disciple individuel — conception pré-implémentation consolidée pour `tllib`
 
-**Projet :** Tradition Learning Community — `tllib`  
-**Date :** 30 novembre 2026  
-**Statut :** conception consolidée, non normative ; trois axes de design (niveau, typologie, archétype), sans modification du manuscrit ni des handoffs  
-**Périmètre :** Disciple individuel — constitution, niveaux, typologie, archétypes, fonctionnement, maturation, identité, continuité, représentation et tests. Cohortes, générations, affiliations et Communauté sont hors périmètre, sauf comme dépendances déjà reconnues.  
+**Projet :** Tradition Learning Community — `tllib`\
+**Date :** 30 novembre 2026\
+**Statut :** conception consolidée, non normative ; trois axes de design (niveau, typologie, archétype), sans modification du manuscrit ni des handoffs\
+**Périmètre :** Disciple individuel — constitution, niveaux, typologie, archétypes, fonctionnement, maturation, identité, continuité, représentation et tests. Cohortes, générations, affiliations et Communauté sont hors périmètre, sauf comme dépendances déjà reconnues.\
 **Résultat :** décisions de conception exploitables pour qualifier ensuite des lots d'implémentation, **pas** autorisation de coder des opérations scientifiques encore bloquées.
 
 ## 0. Autorité, existant et limites

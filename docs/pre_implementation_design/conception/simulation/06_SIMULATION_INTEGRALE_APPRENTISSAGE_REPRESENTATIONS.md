@@ -1,8 +1,8 @@
 # SIM-006 — Apprentissage de représentations : simulation intégrale de Tradition Learning
 
-> **Statut :** simulation mentale/documentaire non normative, non exécutée scientifiquement. **Date :** 3 décembre 2026. **Système :** S6, distinct des systèmes antérieurs.  
-> **Étude :** sixième et dernière simulation du cycle des six familles, portant sur **05_representation** dans l'ordre des benchmarks historiques. La cinquième simulation a déjà porté sur la politique de décision (**06_politique_decision**).  
-> **Méthode :** une trajectoire S6, quarante événements E01–E40, six hypothèses H1–H6 explicitement conditionnelles, suivi de l'état final, couverture scientifique, registre des constats et bilan du cycle complet.  
+> **Statut :** simulation mentale/documentaire non normative, non exécutée scientifiquement. **Date :** 3 décembre 2026. **Système :** S6, distinct des systèmes antérieurs.\
+> **Étude :** sixième et dernière simulation du cycle des six familles, portant sur **05_representation** dans l'ordre des benchmarks historiques. La cinquième simulation a déjà porté sur la politique de décision (**06_politique_decision**).\
+> **Méthode :** une trajectoire S6, quarante événements E01–E40, six hypothèses H1–H6 explicitement conditionnelles, suivi de l'état final, couverture scientifique, registre des constats et bilan du cycle complet.\
 > **Interdits :** ne pas coder tllib, modifier les mathématiques/contrats, inventer des preuves d'acquisition TL, confondre schème et embedding ou conclure à une Tradition depuis des fichiers de modèles.
 
 ## 1. Pourquoi la sixième famille est une épreuve fondamentale

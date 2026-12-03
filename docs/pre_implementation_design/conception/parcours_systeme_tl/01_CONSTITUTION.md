@@ -1,7 +1,7 @@
 # Constitution d'un système Tradition Learning — conception fonctionnelle
 
-**Statut :** conception pré-implémentation consolidée, non normative — 3 décembre 2026.  
-**Périmètre :** première responsabilité du parcours `Constituer → Consulter → Compléter → Exécuter → Continuité`.  
+**Statut :** conception pré-implémentation consolidée, non normative — 3 décembre 2026.\
+**Périmètre :** première responsabilité du parcours `Constituer → Consulter → Compléter → Exécuter → Continuité`.\
 **Objet :** fixer l'entrée développeur, les configurations initiales et le résultat de constitution ; ne prescrit aucune API ni nouvelle science.
 
 ## Principe
