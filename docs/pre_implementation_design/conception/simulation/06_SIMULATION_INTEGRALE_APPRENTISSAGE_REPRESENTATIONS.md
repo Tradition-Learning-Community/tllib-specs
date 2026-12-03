@@ -420,3 +420,108 @@ Un constat n'est pas automatiquement un défaut de la théorie ou du design. Les
 **Réserve documentaire vérifiable :** F09/F18 touchent la reproductibilité du benchmark ; l'étude Markdown publie une métrique dont le calcul détaillé dépend de fichiers originaux non accessibles dans la branche. Ce n'est pas une contradiction mathématique ; on ne doit ni corriger la métrique ni en tirer une preuve TL.
 
 **Aucun effet d'amélioration TL constaté :** les 45 lignes de chronologie, les MSE et les contrastes appartiennent exclusivement à l'étude exécutée **sans TL**. Même une excellente invariance dans ce jeu ne prouve pas que TL l'a causée.
+
+
+## 10. Confrontation à SIM-001…SIM-005 — 73 constats antérieurs
+
+**But :** conserver l'évolution de chaque constat sans refaire l'audit ni les déclarer « résolus » par un travail mental. « Hors périmètre » signifie **non réexaminé** et non « résolu ». « Précisé » signifie qu'un mécanisme supplémentaire est apparu, pas qu'un test d'implémentation a réussi.
+
+### 10.1. SIM-001 — F01 à F13 (13 constats)
+
+| Identifiant | Statut après SIM-006 | Apport spécifique des représentations |
+|---|---|---|
+| **F01** | Toujours ouvert scientifiquement | Une PCA connue ne qualifie ni M0 ni C0 |
+| **F02** | Raccord technique précisé | Transmettre une sonde exige encodeur, base, prétraitement et version |
+| **F03** | Frontière d'architecture confirmée | Un nouvel encodeur ne doit pas créer une feature TLC-FC arbitraire |
+| **F04** | Risque confirmé | Refit PCA sur ressource partagée change les bases en concurrence |
+| **F05** | Distinction renforcée | MSE, distance et projection ne prouvent pas une transformation TL |
+| **F06** | Toujours ouvert | Quatre dimensions ou activations ne décrivent pas l'Expérience vécue |
+| **F07** | Toujours ouvert | Avis divergents MSE/invariance ne produisent pas une Validation TL |
+| **F08** | Toujours ouvert | Cohorte, relais, générations et Cascade conditionnels |
+| **F09** | Implémentation à vérifier | Déclenchement d'une sonde, d'une Pratique et d'un travail aval |
+| **F10** | Distinction confirmée | Encodeur/Artefact/Livre/Tradition ne sont pas identiques |
+| **F11** | Risque technique renforcé | Sauvegarde, bases et version des projections en cours de modification |
+| **F12** | Toujours ouvert | Réutilisation de représentations ≠ portabilité scientifique `.tl` |
+| **F13** | Non démontré | Aucune économie ni robustesse TL mesurée avec ces cinq modèles |
+
+### 10.2. SIM-002 — SIM2-F01 à SIM2-F12 (12 constats)
+
+| Identifiant | Statut après SIM-006 | Apport spécifique des représentations |
+|---|---|---|
+| **SIM2-F01** | Renforcé | Sensibilités différenciées AE/contrastif entre couche cachée et code final |
+| **SIM2-F02** | Confirmé | Baisse de sensibilité au marqueur dans le benchmark sans TL |
+| **SIM2-F03** | Confirmé dans le dépôt | Les neuf originaux de la famille sont archivés séparément |
+| **SIM2-F04** | Renforcé | Fonction + base + modèle/version nécessaires pour interpréter un code |
+| **SIM2-F05** | Renforcé | Ressource partagée modifiée pendant consultation, valeurs non comparables |
+| **SIM2-F06** | Confirmé | Composante, embedding, activation et schème ne sont pas synonymes |
+| **SIM2-F07** | Toujours ouvert scientifiquement | Initiation/Guidage/relais structurels |
+| **SIM2-F08** | Toujours ouvert | Les distances de sonde ne fournissent pas les sources ER requises |
+| **SIM2-F09** | Renforcé | Provenance des augmentations, préfixes et transformations de base |
+| **SIM2-F10** | Confirmé | Un code latent publié n'est pas une Tradition |
+| **SIM2-F11** | Renforcé | Reprise après mutation d'un encodeur externe et effets indéterminés |
+| **SIM2-F12** | Toujours ouvert | Aucun bénéfice expérimental TL |
+
+### 10.3. SIM-003 — SIM3-F01 à SIM3-F14 (14 constats)
+
+| Identifiant | Statut après SIM-006 | Apport spécifique des représentations |
+|---|---|---|
+| **SIM3-F01** | Distinction confirmée | Espace latent ou groupe de projections ≠ Cohorte TL |
+| **SIM3-F02** | Principe confirmé | Dimension latente 4 imposée ≠ découverte autonome du nombre de schèmes |
+| **SIM3-F03** | Renforcé | Signe/rotation de base et permutation de coordonnées ≠ transformation TL |
+| **SIM3-F04** | Renforcé | Méthodes incompatibles malgré dimension de sortie identique |
+| **SIM3-F05** | Renforcé | Labels de classe restent hors entraînement, même s'ils existent pour l'audit |
+| **SIM3-F06** | Renforcé | MSE et contrastes d'espaces différents non agrégés automatiquement |
+| **SIM3-F07** | Confirmé | Nouvelle distribution du marqueur, sans intervention TL |
+| **SIM3-F08** | Renforcé | Une géométrie varie sans changement d'un nombre de dimensions |
+| **SIM3-F09** | Hors périmètre, non résolu | Décompte de sondes DBSCAN non revérifié ici |
+| **SIM3-F10** | Confirmé dans le dépôt | Originaux de représentation également séparés |
+| **SIM3-F11** | Renforcé | Attribution des changements d'un encodeur partagé |
+| **SIM3-F12** | Toujours ouvert scientifiquement | Conditions de qualifications et fonctions structurelles inchangées |
+| **SIM3-F13** | Confirmé | Artefact de sonde, branche de travail et Tradition distincts |
+| **SIM3-F14** | Non mesuré | IncrementalPCA n'est pas par décret plus efficiente en TL |
+
+### 10.4. SIM-004 — SIM4-F01 à SIM4-F16 (16 constats)
+
+| Identifiant | Statut après SIM-006 | Apport spécifique des représentations |
+|---|---|---|
+| **SIM4-F01** | Distinction confirmée | Encoder préentraîné ou composantes n'est pas Maître ni Tradition |
+| **SIM4-F02** | Principe renforcé | Code 4D isolé dépend de l'encodeur, de sa base et de sa version |
+| **SIM4-F03** | Renforcé | Plusieurs usages d'une même ressource exigent isolation/version |
+| **SIM4-F04** | Spécifique au texte généré | Pas de sous-tokens ici ; les espaces numériques ont d'autres contraintes |
+| **SIM4-F05** | Principe confirmé | Comparaison de contrastes entre espaces différents invalide sans méthode |
+| **SIM4-F06** | Confirmé | Effets de source, d'augmentations et d'objectifs à isoler de TL |
+| **SIM4-F07** | Précisé | Un contenu aperçu dans les données n'est pas automatiquement un acquis du Disciple |
+| **SIM4-F08** | Précisé | Reconstruire mieux ne garantit pas meilleure utilité dans une autre tâche |
+| **SIM4-F09** | Renforcé | Charger encodeur ≠ reprendre optimiser/RNG ≠ poursuivre S6 |
+| **SIM4-F10** | Renforcé | Refit/base changée et ressources communes faussent les comparaisons |
+| **SIM4-F11** | Spécifique au modèle externe | Ici, vérifier script/états/dataset et versions du modèle de représentation |
+| **SIM4-F12** | Renforcé | Les schèmes peuvent être distribués, non identifiables par dimension |
+| **SIM4-F13** | Toujours ouvert scientifiquement | Activités ML disponibles ne suffisent pas aux phases TL |
+| **SIM4-F14** | Confirmé | Encoder et fonction de sonde ≠ Artefact reconnu ni Tradition |
+| **SIM4-F15** | Non mesuré | Refit vs incrémental et calcul de sondes sans coût TL global |
+| **SIM4-F16** | Principe confirmé | Benchmark de représentation exécuté sans TL, distinct de la simulation S6 |
+
+### 10.5. SIM-005 — SIM5-F01 à SIM5-F18 (18 constats)
+
+| Identifiant | Statut après SIM-006 | Apport spécifique des représentations |
+|---|---|---|
+| **SIM5-F01** | Distinction confirmée | Contraste, MSE et objectif d'optimisation ≠ Valeurs TL |
+| **SIM5-F02** | Distinction confirmée | Choix du modèle ≠ décision scientifique de C0 |
+| **SIM5-F03** | Principe renforcé | Les images historiques ont une provenance distincte des Pratiques de S6 |
+| **SIM5-F04** | Spécifique à Expected SARSA | Hors périmètre du fit de représentation |
+| **SIM5-F05** | Spécifique à Dyna-Q | Calcul latent et augmentation ne sont pas interactions réelles supplémentaires |
+| **SIM5-F06** | Renforcé | Refit PCA/NMF vs IPCA/réseaux, budgets incomparables |
+| **SIM5-F07** | Précisé | Le marqueur initialement corrélé et les combinaisons nouvelles sont un facteur de confiance limité |
+| **SIM5-F08** | Confirmé | Après 400 images, baisse de contraste sans Guidage TL |
+| **SIM5-F09** | Principe confirmé | Un score de reconstruction n'est pas validation hors domaine |
+| **SIM5-F10** | Renforcé | Embedding/couche cachée ≠ schème identifié |
+| **SIM5-F11** | Renforcé | Interfaces de projection/encode/decode/fit distinctes |
+| **SIM5-F12** | Hors périmètre direct | Ici, mutations de ressources mais pas d'action environnementale irréversible |
+| **SIM5-F13** | Renforcé | Refit d'espace latent partagé et provenance des codes |
+| **SIM5-F14** | Toujours ouvert scientifiquement | Handoffs structurels et conditionnels inchangés |
+| **SIM5-F15** | Confirmé | Fonctions, Cohorte candidate et branches de travail ≠ Tradition |
+| **SIM5-F16** | Confirmé dans le dépôt | Originaux d'une famille sans TL séparés des Markdown |
+| **SIM5-F17** | Hors périmètre, non résolu | Reliquat de formatage du benchmark Décision non modifié ici |
+| **SIM5-F18** | Toujours ouvert | Aucune comparaison TL/sans TL ni validation multi-domaines mesurée |
+
+**Bilan longitudinal exact : 13 + 12 + 14 + 16 + 18 = 73 constats antérieurs examinés.** Aucun n'est « réparé » par SIM-006 : les rapprochements affinent seulement le périmètre de futurs tests et les responsabilités réelles de l'implémentation.
