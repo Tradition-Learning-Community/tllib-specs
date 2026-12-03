@@ -471,3 +471,46 @@ Les statuts décrivent **l'évolution de notre compréhension**, non la résolut
 | **SIM4-F16** | Référence distincte, même réserve | Benchmark RL sans TL, deux réalisations non à fusionner |
 
 **Bilan de comparaison :** 13 + 12 + 14 + 16 = **55 constats antérieurs** confrontés à SIM-005, **sans en déclarer artificiellement aucun résolu**. Les nouveaux constats SIM5-F01…F18 appartiennent au registre évolutif de conception ; seuls les points réellement confirmés comme manques de design logiciel devront en justifier une modification.
+
+
+## 11. Tests ciblés à réaliser ultérieurement dans tllib et l'application
+
+**Aucun de ces tests n'est revendiqué comme exécuté.** Ils sont proposés pour vérifier les décisions déjà consolidées à mesure que les APIs et domaines scientifiques deviennent disponibles.
+
+| Priorité | Épreuve future | Condition de rejet |
+|---|---|---|
+| **P1** | Constituer S5 avec M0/C0 et deux Apôtres candidats ; consulter la qualification sans tout initialiser | Déclarer M0 qualifié parce qu'il « connaît » une politique optimale |
+| **P1** | Rattacher une transition `(s,a,r,s',terminal)` et son auteur/collecteur, avec ressources/ports compatibles | Attribuer à D0 l'action choisie par une politique de collecte uniforme externe |
+| **P1** | Exposer politiques de collecte, cible, dérivée et d'audit comme références distinctes | Présenter Expected SARSA hors politique comme une trajectoire on-policy |
+| **P1** | Exécuter, si un environnement test est autorisé, des mises à jour Dyna puis retrouver origine réelle/simulée | Compter cinq étapes simulées comme cinq récoltes ou cinq Expériences vécues TL |
+| **P1** | Vérifier terminalité de `récolter` et état d'environnement modifié après action | Bootstrapping au-delà du terminal, transition en double ou « rollback » de récolte |
+| **P1** | Deux participants partagent une Q-table/replay ; l'un modifie pendant la lecture de l'autre | Mauvaise version, écriture concurrente silencieuse, acquisition attribuée aux deux |
+| **P1** | Appel `step` sur provider externe interrompu après effet, puis demande de retry | Répétition aveugle d'action, faux `success`, suppression d'un `OUTCOME_INDETERMINATE` |
+| **P1** | Test de sémantique objet : `reward`, Q et `policy` exposés comme métriques/moyens classiques | Les transformer automatiquement en Valeurs, Vertus ou Compétences TL |
+| **P2** | Contraste marker à dry/mature fixes et indication « état non visité » au préfixe 400 | Présenter la valeur Q initialisée à zéro comme oubli ou acquis avéré |
+| **P2** | Consultation des sondes DQN couches cachées et valeurs Q, si provider pertinent | Identifier un neurone comme schème canonique ou promettre une extraction exhaustive |
+| **P2** | Évaluation communautaire avec pairs absents, sources manquantes et politiques divergentes | Calculer un score TL depuis l'accord d'action ; simuler un vote universel |
+| **P2** | Arrivée D2/D3, Cohorte K0 candidate, transmission de Pratique D1→D2 puis hypothèse de M1 | Promouvoir M1 depuis Q/return, reconnaître une Cohorte depuis un groupe d'agents |
+| **P2** | Suspension/reprise de S5 en milieu d'épisode et création indépendante S6 | Reconstituer sans raison tous les Disciples ; confondre replay buffer et Tradition |
+| **P2** | Restaurer les originaux de la politique de décision depuis l'archive séparée, vérifier SHA-256 et re-jouer **les deux expériences séparément** | Fusionner les jeux expérimentaux ou produire des chiffres non attribuables |
+| **P3** | Quand les opérations TL deviennent exécutables : comparaison de politiques avec/sans TL, collectes compatibles, plusieurs graines/environnements, coûts et incertitudes | Affirmer réduction de biais, coût ou meilleure décision à partir des résultats **sans TL** |
+
+Un essai sur environnement simulé peut être une **preuve d'informatique classique**, mais pas un essai de dynamique TL scientifique sauf si les opérateurs, conditions, sources et objets TL y sont réellement mobilisés. Aucun troisième moteur scientifique Python ne doit être construit à côté du moteur C++20.
+
+## 12. Verdict de SIM-005 — sans complaisance
+
+**Ce qui tient dans la conception.** La famille Décision est représentable sans nouvelle entité ou objet : politiques, fonctions de transition, simulateur, tableaux Q, réseau DQN et replay sont des ressources d'application ; les Maîtres, Disciples, Communautés, objets et relations gardent leurs rôles TL propres. Les cinq responsabilités fonctionnelles du parcours sont déjà définies. La Pratique peut mobiliser plusieurs algorithmes, et les Disciples n'ont pas à être synchronisés sur la même époque ou le même modèle.
+
+**Ce que la simulation révèle de propre à la décision :** le RL relie observation, action, conséquence et futur. Dès que l'action influence l'environnement, l'exécution et sa provenance comptent autant que les poids. Les quatre algorithmes ont ici appris sur **un journal exogène**, donc la simulation ne peut raconter que D0/D1 « ont décidé et subi » les événements. Dyna-Q planifie sur un modèle ; ce ne sont pas de nouvelles interactions réelles. Une récompense est un signal d'objectif du simulateur, pas une Valeur TL ; choisir `argmax Q` n'est pas décider collectivement au nom de la Communauté.
+
+**Ce qui reste réellement incomplet.** L'implémentation du raccord informatique environnement/politiques/données/providers/Pratiques, le contrôle des acteurs autorisés à agir, des états terminaux et des effets externes, la séparation stricte des traces réelles/simulées, la concurrence, la persistance et la reprise. Ce sont des exigences opérationnelles qui découlent **des décisions déjà écrites**, non une raison de réinventer des équations TL. Les domaines scientifiques complets de tllib n'étant pas encore mis en œuvre et validés, l'absence de test réel demeure un obstacle pratique.
+
+**Frontière scientifique, à ne pas masquer.** M0, C0, D0/D1, la Validation et le relais intergénérationnel restent soit non qualifiés, soit subordonnés à des contrats `structural_only` ou `conditionally_executable`. **Aucune acquisition TL, aucune Cohorte reconnue, aucune Génération reconnue, aucune Cascade exécutée, aucune Tradition nouvelle ne sont démontrées**. Même l'accord parfait des politiques RL historiques avec l'optimum de ce petit simulateur ne prouve rien de ces faits.
+
+**Reliquat confirmé et limité.** Un défaut Markdown `|+|` dans la table d'une observation à 550/800 de l'étude détaillée. La chronologie CSV retranscrite séparément n'est pas affectée par cette anomalie de présentation. Le registre SIM5-F17 permet une correction éditoriale ultérieure, sans toucher aux valeurs ni à la science et **sans modification ici**.
+
+**Aucun bénéfice TL démontré.** Le témoin exécuté en 2026 montre l'apprentissage classique de relations entre situations, actions et conséquences, avec des reprises de régularités après le changement du marqueur. Il ne démontre ni efficacité causale du Guidage, ni supériorité de TL, ni réduction de ressources, ni fiabilité dans un environnement réel.
+
+**Verdict final :** **le design fonctionnel pré-implémentation supporte conceptuellement la Décision**, mais **son exécution scientifique et la sûreté de ses effets de bord ne sont pas établies**. Il faut cesser de prendre une configuration valide ou une politique apprise comme preuve de transformation scientifique. Le raccord prioritaire pour la famille Décision est la chaîne **politique identifiée → action autorisée → transition/effet réellement observé ou simulé → provenance → examen scientifique selon contrat**, sans inventer de reconnaissance ni confondre simulation avec réalité.
+
+SIM-005 conserve 40 événements, les 18 constats `SIM5-F01` à `SIM5-F18`, et une relecture des 55 constats antérieurs. Aucune réécriture du design fonctionnel, aucun nouveau contrat, aucun changement de manuscrit ni de code `tllib` n'a été réalisé dans cette étude. **La sixième simulation est réservée à la famille « Apprentissage de représentations ».**
