@@ -124,3 +124,61 @@ Retour ordinaire actualisé avec `γ=0,92` : `−0,20 + 0,92×0,15 + 0,92²×(�
 
 **D :** toutes voient le même journal, mais Dyna-Q exécute 5 mises à jour simulées supplémentaires par transition, DQN utilise replay et réseau cible, Expected SARSA une cible epsilon-greedy distincte de la collecte uniforme. **L :** doit garder moyens/algorithmes/coûts séparés, et ne pas prétendre une comparaison à budget d'entraînement identique. **S :** aucun progrès TL commun n'est déduit d'une même quantité d'observations. **Constat :** comparabilité de données ≠ comparabilité de coût, ni équivalence de Pratiques scientifiques.
 
+
+## 3. Période de confusion, intervention et réorganisation
+
+### E15 — Expected SARSA ici est hors politique de collecte [R]
+
+**D :** la politique qui a collecté les transitions choisit uniformément les actions ; Expected SARSA apprend en utilisant une espérance sous une politique cible ε-greedy de ε=0,15. **L :** doit enregistrer les deux références de politique distinctes : comportement de collecte et cible de mise à jour. **S :** D1 ne peut revendiquer avoir vécu ces 3 200 décisions comme ses propres choix scientifiques. **Constat :** **un RL off-policy ne doit pas être rebaptisé apprentissage interactif de D1**, même si les valeurs Q évoluent.
+
+### E16 — Dyna-Q : simulation interne n'est pas deuxième vie scientifique [R,C]
+
+**D :** Dyna-Q maintient un modèle empirique de transitions et de récompenses et effectue cinq étapes de planification simulée après chaque transition collectée. **L :** si une Pratique le mobilise, elle doit distinguer transition observée et transition échantillonnée **dans le modèle**, sans les compter comme deux interactions physiques. **S :** aucune nouvelle Expérience vécue TL, ni nouvelle Cohorte ou génération, n'est créée par une mise à jour planifiée. **Constat :** « simulation numérique » ≠ « activité scientifique TL effectivement accomplie », surtout si le modèle empirique est imparfait.
+
+### E17 — DQN : activations internes et sortie Q distinctes [R]
+
+**D :** le témoin DQN emploie entrée 3, couches cachées 12 et 8, sortie 3 valeurs Q ; replay et réseau cible restent des ressources classiques. **L :** un provider peut rendre accessibles sorties, paramètres et sondes si ces éléments existent ; aucune extraction canonique des schèmes. **S :** un motif relatif à l'humidité ou à la maturité pourrait être distribué ; une activation n'est pas automatiquement un acquis scientifique. **Constat :** le DQN n'est pas une entité nouvelle, et son « réseau cible » n'est pas un Maître TL.
+
+### E18 — À 400 : les observations contradictoires du marqueur sont absentes [R]
+
+**D :** le marqueur vaut toujours dry pendant la première tranche ; les quatre états où il le contredit ne sont **jamais rencontrés** à ce stade. **L :** consulte les états visités et non visités, sans déduire du défaut zéro une « preuve d'absence de schème ». **S :** D0 et D1 ne peuvent être déclarés experts des contextes non observés. **Constat :** une différence Q entre état rencontré et état initialisé par défaut peut **mimer un faux biais acquis** ; l'inférence doit distinguer absence de données et représentation effectivement apprise.
+
+### E19 — À 400 : forte sensibilité de Q au marqueur [R]
+
+**D :** le témoin donne un contraste de marqueur 4,702 pour Q-learning, 4,284 pour Expected SARSA, 6,131 pour Dyna-Q et 1,002 pour DQN. Les méthodes ont des états et budgets différents. **L :** ces contrastes sont **historiques sans TL** ; aucun opérateur d'Évaluation–Régulation TL n'est invoqué par un tableau de mesures importées. **S :** une sensibilité au marqueur est observée dans la sortie des méthodes, mais les schèmes précis et leurs causes ne sont pas exhaustivement déterminés. **Constat :** « marqueur trompeur appris » serait une formulation trop affirmative pour les cellules non visitées.
+
+### E20 — Après la 400e transition : arrivée des états auparavant impossibles [R,C]
+
+**D :** les données suivantes rendent marker indépendant de dry. Au checkpoint 550, le témoin a visité **8 états et 24 couples état–action** au lieu de 4 et 12. **L :** le Complément peut rendre de nouvelles observations disponibles sans recréer S5, en conservant leur ordre et les politiques qui les ont produites. **S :** les activités des Disciples peuvent s'adapter, ne pas changer ou empirer, selon leurs ressources ; aucune maturité TL proclamée. **Constat :** changement du support observé est un facteur explicatif concurrent de toute intervention scientifique de M0.
+
+### E21 — À 550 et 800 : quatre trajectoires de contraste différentes [R]
+
+**D :** entre 400 et 550, Q-learning descend de 4,702 à 1,569, Expected SARSA de 4,284 à 1,437, Dyna-Q de 6,131 à 0,070, DQN de 1,002 à 0,421 ; à 800 leurs contrastes deviennent respectivement 0,479, 0,441, proche de 0, 0,056. **L :** sépare versions de modèles, modèles empiriques, actions imaginées et données réelles. **S :** D0/D1 n'ont pas automatiquement été « guidés » ni « transformés » parce que le signal parasite cesse d'influencer l'action. **Constat :** avec Dyna-Q, **cinq opérations supplémentaires de planification** empêchent toute attribution d'un apprentissage plus rapide à une meilleure transmission TL.
+
+### E22 — À 800, l'accord d'action n'est pas un retour de déploiement [R]
+
+**D :** les tableaux publiés montrent l'accord avec la politique optimale **du simulateur** égal à 1,0 sur les huit états pour les quatre méthodes à t=800. Aucune politique n'a été déployée en boucle dans cette expérience à la place de la politique collectrice uniforme. **L :** doit distinguer score d'audit statique, valeur Q, rendement réel d'épisodes nouveaux et validation TL. **S :** même une politique parfaite sur ces huit états au sens du contrôle **n'établit pas une Compétence TL**, l'équité ou la sûreté. **Constat :** un pourcentage d'accord ne prouve ni succès d'une Mission ouverte ni qualité hors environnement synthétique.
+
+### E23 — Le DQN conserve une sensibilité interne au marqueur [R]
+
+**D :** à t=3 200, la première couche cachée répond encore au changement de marker avec norme ~0,664, seconde ~0,080, alors que l'écart des valeurs Q n'est plus que ~0,008. **L :** peut relier ces observables, mais pas les sommer ou convertir des normes d'activations en nombre de schèmes. **S :** des contenus représentationnels peuvent être présents à un niveau et peu mobilisés en sortie. **Constat :** « la politique est devenue indépendante du marqueur » concerne cette sonde de sortie, **pas** une preuve d'effacement interne total ni une maîtrise TL.
+
+### E24 — M0 propose une enquête, mais ignore encore la meilleure politique [C,H1]
+
+**D :** rend accessibles à M0 les observables temporels (pré/post 400), visites d'états et sondes, sans lui donner automatiquement la politique optimale calculée par l'environnement. **L :** peut associer Message/Discours et une proposition de Pratique à leurs ressources, mais `TLC-FC-34-TRANSMISSION-LIFECYCLE-053` reste `structural_only`. **S :** M0 sous H1 suggère d'isoler la variation du marqueur à humidité/maturité constantes et d'examiner les actions réellement possibles. **Constat :** une proposition utile peut être formulée sans prédire la solution ni exécuter le Guidage scientifique complet.
+
+### E25 — D0 accepte une sonde, D1 poursuit d'abord son évaluation [C,H2]
+
+**D :** prépare deux appels possibles, l'un à une fonction de sonde sur la table Q, l'autre aux règles d'évaluation de la politique cible. **L :** distingue émission, réception, acceptation/refus, invocation de Pratique, sortie et examen d'acquisition ; aucune propagation automatique des effets d'un Disciple à l'autre. **S :** D0 et D1 peuvent réagir différemment, poursuivre en parallèle et changer d'avis. **Constat :** pas de synchronisation artificielle des sept phases TL sur les checkpoints du RL.
+
+### E26 — Sonde concrète : garder dry et mature, inverser marker [C]
+
+**D :** fournit une fonction ordinaire `compare_q(model, (dry,mature,0), (dry,mature,1))` renvoyant les trois valeurs Q par état, différences vectorielles et éventuellement actions greedy. Les entrées et sorties sont de simples tableaux ; les valeurs réelles **de S5** restent inconnues. **L :** lier fonction/référence, opérandes, version et provenance à la Pratique ; pas de nouveau handler scientifique TLC-FC par fonction. **S :** une variation de Q observée est un signal de travail informatique, pas la preuve qu'un Message a été assimilé. **Constat :** opérateur de sonde réutilisable techniquement ; le raccord scientifique doit rester distinct.
+
+### E27 — Évaluation–Régulation : résultat, diagnostic, décision et effet [C]
+
+**D :** fournit contrastes, visites d'états, accord d'audit, coûts d'actions et retours simulés, mais ni toutes les sources, ni pondérations ni preuves TL requises. **L :** applique la distinction IV-01/IV-03 : observation/mesure, évaluation, diagnostic, décision habilitée, intervention, effet ; `18-011/013`, `34-091/098` ne peuvent être exécutés sans leurs opérandes. **S :** la Communauté pourrait discuter un résultat, mais pas consacrer D0 Maître ou déclarer une Vertu par `probe_action_agreement=1`. **Constat :** récompense, coût, Valeur TL et note de Validation scientifique ne sont **pas interchangeables**.
+
+### E28 — L'environnement réel ne se laisse pas annuler par un rollback TL [C]
+
+**D :** l'application **simule** une décision `récolter` avant maturité, dont la conséquence est `−2` et la fin de l'épisode. Cette action, si elle est effectivement appliquée à un environnement externe, peut produire un effet irréversible (dans ce benchmark seulement, fin d'épisode). **L :** le runtime n'impose aucun rollback de ressources externes, aucune garantie de sécurité ou de contrôle de l'environnement et aucun « bouton annuler » scientifique universel. **S :** un épisode terminé ne prouve pas réussite/échec du Disciple scientifique ; responsabilité, autorité et prévention des actions dangereuses relèvent des conditions de l'application. **Constat :** dans une décision séquentielle, **l'effet d'action peut modifier les futures observations**, ce qui rend plus important le contrôle avant exécution que dans la classification passive.
