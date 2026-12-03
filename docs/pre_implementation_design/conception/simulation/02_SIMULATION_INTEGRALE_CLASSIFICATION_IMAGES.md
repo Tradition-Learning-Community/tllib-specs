@@ -227,3 +227,113 @@ Un membre de la Communauté avance : « après le Guidage, la performance augmen
 
 **D :** consulte l'état courant et ses limites, puis associe des images ou un nouveau travail visuel à **S2** sans reconstituer M0/C0/Apôtres ; peut aussi constituer un autre système **S3** à partir de ressources ou d'une Tradition accessible sous ses conditions. **L :** distingue Complément, nouvelle Exécution, poursuite du même système, reprise après interruption, et réutilisation par un autre système ; `.tl` reste piste de portabilité, pas une sauvegarde normative prête. **S :** participants, relations et filiations réellement établis sont préservés dans S2 ; S3 n'hérite pas automatiquement des mêmes rôles, qualifications ou acquis scientifiques. **Verdict :** cinq responsabilités du parcours correctement conçues au niveau fonctionnel ; API, stockage, dépendances et critères de reprise restent à réaliser.
 
+
+
+## 6. Lecture transversale : 8 objets, 30 relations, phases, dimensions
+
+### 6.1. Les huit objets ne sont pas des métadonnées de pixels
+
+| Objet scientifique TL | Travail concret dans S2 | Ce que l'on peut / ne peut pas affirmer |
+|---|---|---|
+| **Message** | Proposition de M0 sur l'orientation et le repère ; Discours pouvant utiliser images et sonde | Proposition envoyée ≠ Message compris ou acquis |
+| **Principes** | Contenus formels ou relations éventuellement étudiés, contextualisés à la reconnaissance | Ni la corrélation du repère ni une règle numérique n'est Principe TL vrai/assimilé par défaut |
+| **Valeurs** | Orientations scientifiques éventuelles des participants et de C0 | La préférence pour une accuracy n'est pas une Valeur TL automatique |
+| **Vertus** | Dispositions durables éventuellement manifestées dans des Pratiques et décisions répétées | Accepter une correction ou refuser un avis une seule fois n'est pas preuve d'une Vertu |
+| **Capacités** | Aptitudes scientifiques de participer, comprendre, proposer et transformer selon leurs conditions | CPU, disponibilité d'une fonction et taille de réseau ne sont pas des Capacités TL par identité |
+| **Compétences** | Maîtrise éventuelle de l'investigation, de l'interprétation et des travaux | Une accuracy de 0,97667 dans l'étude sans TL n'est pas une Compétence de D0 |
+| **Pratique** | Entraîner, construire des sondes, comparer, intervenir selon définition/adaptation/réalisation | Appeler `fit`/`partial_fit` n'atteste pas à lui seul une transformation scientifique |
+| **Expérience vécue** | Ensemble intégré éventuel de contenus représentationnels acquis ou modifiés | Poids, activations, fichiers et journaux sont des supports/observables possibles, pas l'objet scientifique lui-même |
+
+**Schèmes :** des contenus représentationnels internes (orientation, positions, marqueur, interactions de pixels, abstractions) peuvent coexister, disparaître partiellement ou ne plus commander la sortie. L'étude historique rend plausibles certaines distinctions, sans isoler ni compter tous les schèmes. Les schèmes ne deviennent pas un neuvième objet TL et ne valent pas une colonne `feature_importance` ajoutée aux sept autres objets.
+
+### 6.2. Les six types Entité–Entité
+
+| Type exact du catalogue | Où il est éprouvé | Limite de qualification |
+|---|---|---|
+| Maître–Disciple | M0 avec D0/D1 (H1/H2), puis M1 avec D4 (H5/H6) | Relation scientifique dépend des conditions d'admission et du rôle |
+| Maître–plusieurs Disciples | Une proposition M0 pour D0 et D1 | Composition collective spécifique, **pas** somme des deux relations M–D ni Cohorte par défaut |
+| Maître–Maître | M0 et D1/M1 sous H5 | Nouvelle relation potentielle seulement après qualification de M1 |
+| Disciple–Disciple | D1 → D2 transmet une fonction | Une aide ponctuelle n'est pas une filiation |
+| Maître–Communauté | M0 participe aux décisions/examens de C0 | L'avis de M0 ≠ décision collective par défaut |
+| Disciple–Communauté | D1 soumet contribution, D3 conteste, C0 examine | La présence de C0 ≠ jury admissible |
+
+### 6.3. Les 24 types Entité–Objet, examinés sans activation artificielle
+
+Chaque ligne correspond aux trois relations du catalogue (M–Objet, D–Objet, C–Objet).
+
+| Objet | Maître – Objet | Disciple – Objet | Communauté – Objet |
+|---|---|---|---|
+| Message | M0 propose l'investigation E16 | D0 refuse, D1 reçoit E17 | C0 examine un contenu transmis E29 |
+| Principes | M0 peut proposer une régularité conditionnelle | D1 doit examiner les contre-exemples | C0 peut débattre de la portée, sans consacrer un Principe |
+| Valeurs | Valeurs du Maître à qualifier | Orientations des Disciples non déduites d'un score | Normes/valeurs partagées nécessaires pour C0 |
+| Vertus | Exemplarité de M0 non déduite du modèle | Répétition d'actes ≠ Vertu acquise | Appréciations possibles, conditionnelles |
+| Capacités | Moyens de transmission et Capacités TL à distinguer | D0/D1 utilisent modèles différents | Capacité scientifique de transmission de C0 à établir |
+| Compétences | Maîtrise initiale de M0 conditionnelle | Accuracy ≠ Compétence ; acquisitions non établies | Reconnaissance ne vient pas automatiquement d'un vote |
+| Pratique | M0 propose/guide une investigation | D0/D1 pratiquent éventuellement, D2 réemploie | Pratiques pouvant être examinées et partagées |
+| Expérience vécue | Acquis antérieurs de M0 s'ils sont attestés | Supports représentationnels possiblement évolutifs | Mémoire et héritage collectifs ≠ somme des checkpoints |
+
+**Bilan relationnel :** les **30 types** ont une place intelligible dans S2 et des cas de représentation. **Cela ne démontre ni 30 instances qualifiées ni 30 opérations scientifiques effectuées.** La relation Maître–plusieurs Disciples et les relations Communauté–Objet doivent conserver leurs compositions propres.
+
+### 6.4. Les sept phases scientifiques, non synchronisées
+
+| Phase | Épisodes | Ce qui est examiné / non démontré |
+|---|---|---|
+| Initiation | E03–E05 | Candidats et conditions ; rite initiatique structural_only |
+| Imprégnation | E06–E10 | Exposition à images, Message et Discours possibles ; résonance non calculée |
+| Guidage | E14–E18 | Intervention émise/acceptée/écartée ; opérateur pédagogique concret non inféré |
+| Incorporation | E07–E24 | Pratiques et résultats classiques ; transformation TL non automatique |
+| Intégration | E22–E24, E38 | Coexistence/cohérence des contenus et mémoire ; intégration scientifique non prouvée |
+| Validation | E29–E33 | Sources, conditions, reconnaissance d'Artefact ; validation seulement H4 |
+| Autonomisation | E35–E37 | Parcours indépendants ; promotion/transmission seulement H5/H6 |
+
+L'arrivée à `t=400`, `t=800` ou `t=3 200` correspond aux **contrôles du benchmark classique**, pas à des phases TL ou des échelons générationnels.
+
+### 6.5. Les sept dimensions complémentaires
+
+| Dimension | Situation | Frontière à ne pas franchir |
+|---|---|---|
+| Temporalité | Avant/après 400 images, interventions, interruptions | Un index d'image ne devient pas temps scientifique universel |
+| Mémoire | États conservés, anciennes sondes, historique d'Artefacts | Un fichier de logs ou checkpoint n'est pas automatiquement mémoire scientifique |
+| Contexte | Repère autrefois corrélé puis indépendant ; changements de conditions | Une règle locale ne devient pas Principe universel |
+| Culture | Pratiques, fidélité des adaptations, consensus et divergences | Accord communautaire sans preuves ≠ fidélité reconnue |
+| Identité | D1 reste D1 si rôle M1 reconnu ; ressources variables | Poids, processus et rôle n'épuisent pas l'identité de l'acteur |
+| Réflexivité | Réexamen par D1/M0 des signaux et interventions | Le simple passage de `loss` à une autre valeur n'est pas réflexivité TL |
+| Finalité | Mission ouverte, travail initial puis nouveaux contextes | Nouvelle classe ou nouvelle architecture ≠ Mission renouvelée automatiquement |
+
+### 6.6. Autres études transversales : couverture et épreuves
+
+| Aspect | Épreuve dans S2 | Résultat permis |
+|---|---|---|
+| Cadre pratique | Environnement d'images/CPU partagé et Pratiques différentes | Conception composée ; non nouvelle entité |
+| Artefacts/Livre sacré | Fonction de sonde proposée, révision possible, H4 | Attribution distincte de la canonisation |
+| Rites et ritualisation | Sollicitation et répétition E34 | Répétition ≠ rituel scientifique ; pas de moteur autonome universel |
+| Cohortes | K0 candidate E30 | Ni synchronisation ni cohésion calculée par regroupement |
+| Générations/Cascade | M1 et D4 conditionnels E35–E37 | Filiation ≠ Génération ; branches candidates ≠ schismes |
+| Tradition | Contributions, fidélité et héritage E38 | Formation non démontrée, non assimilée aux paramètres |
+| Composition et interopérabilité | Tableau 49, sortie MLP, fonction de sonde, R_shared | Compatibilité des types, unités, durées et contrats requise |
+| Évaluation–Régulation | Désaccords, mesures, absence d'agrégation, correction | Observation ≠ décision ≠ mutation ≠ acquis |
+| Robustesse/biais | Spurious marker et changement de distribution | Sensibilités historiques uniquement, pas réduction des biais par TL |
+| Équité | Pluralité d'appréciations et de ressources | Aucune équité établie sans critère et protocole appropriés |
+| Ressources / low data | Réemploi des sondes, modèle partagé, contrôles ciblés | **Aucune économie calculée** ; coût des sondes, échanges et validations à compter |
+| Continuité/reprise | M0 indisponible, provider interrompu, S2 continué et S3 réutilisateur | Fonctionnalités consolidées ; garanties techniques à implémenter |
+
+## 7. Contrats TLC-FC vérifiés : refus des faux résultats scientifiques
+
+Les statuts ci-dessous proviennent des **manifestes de `tllib-specs/main`** (statuts du contrat), pas d'une exécution par le code de tllib.
+
+| Handoff | Statut d'exécution | Ce que S2 peut / ne peut pas en déduire |
+|---|---|---|
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-034` | `structural_only` | Signature d'initiation conservée ; aucune procédure initiatique inventée |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-053` | `structural_only` | Famille d'opérateurs de Guidage représentable ; pas de `Φθ` concret déduit de la sonde |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-061` | `structural_only` | Feedback et noyau causal préservés ; noyau/procédure manquants non reconstruits |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-091` | `conditionally_executable` | Matrice de Validation sous ensemble non vide, poids, évaluations, reconnaissance, lambda fournis |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-098` | `conditionally_executable` | Verdict final uniquement si seuils M et L disponibles et satisfaits |
+| `TLC-FC-34-TRANSMISSION-LIFECYCLE-108` | `structural_only` | Handoff générationnel à représenter ; pas d'effet générationnel exécuté |
+| `TLC-FC-18-EVALUATION-011` | `conditionally_executable` | Filtrage et moyenne des pairs seulement si population retenue non vide |
+| `TLC-FC-18-EVALUATION-013` | `conditionally_executable` | Agrégation multisource exige les quatre sources/pondérations/contraintes ; pas de substitution zéro |
+| `TLC-FC-19-REGULATION-005` | `conditionally_executable` | Retour d'une correction sous providers/conditions ; **aucune application automatique à l'état** |
+| `TLC-FC-16-COHORT-001` | `structural_only` | Profil 12 coordonnées préservé, pas correction d'ambiguïté mathématique |
+| `TLC-FC-25-CULTURE-007` | `conditionally_executable` | Fidélité évaluée seulement depuis quatre catégories de preuves externes appropriées |
+
+**Conséquence non négociable :** un candidat D0 peut techniquement entraîner un modèle, mais nous n'avons pas exécuté son Initiation, son Guidage TL, sa Validation scientifique ou le passage de D1 à M1. Une fonctionnalité conditionnelle n'est pas « exécutée » parce que son contrat existe ; elle exige une implémentation de `tllib`, les opérandes et éventuellement les providers réellement présents. La présente simulation n'en revendique aucun.
+
