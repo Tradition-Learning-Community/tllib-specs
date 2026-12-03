@@ -16,7 +16,7 @@ La constitution reprend les **six responsabilités déjà étudiées** : Mission
 | --- | --- | --- |
 | **Étendue des travaux** | **Générale / ouverte** : aucune des six familles IA n'est exclue par défaut | **Cadrée** : travaux, tâches, domaines, contraintes ou ressources précisés, éventuellement plusieurs |
 | **Modalités des travaux** | Non imposées | Unimodale ou multimodale, selon les sources et interfaces réellement disponibles |
-| **Organisation initiale** | Un Maître et une Communauté de référence ; individus et candidats Disciples selon les besoins, sans Apôtre imposé | Maîtres, premiers individus/Disciples, Apôtres éventuellement désignés, Communautés et associations choisis ou affinés |
+| **Organisation initiale** | Un Maître de référence, une Communauté de référence et des candidats Apôtres, Disciples initialement liés à M0 | Maîtres, premiers individus/Disciples et Apôtres, Communautés et associations choisis ou affinés |
 | **Moyens et Pratiques** | Réutiliser les ressources, capacités et Pratiques disponibles et compatibles ; aucune méthode ML universelle inventée | Choix explicites des sources, algorithmes, critères, configurations, modèles, Cadres pratiques et providers |
 | **Constituants complémentaires** | Représentations et mécanismes TL disponibles dans la bibliothèque, sans instancier automatiquement des acquis non établis | Instances, contenus, relations, Cohortes, Artefacts et autres éléments pertinents |
 | **Origine de l'usage** | Fondation d'un nouveau système | Réutilisation d'une Tradition accessible ; **continuation** d'un système existant, sans nouvelle constitution de ses participants |
@@ -25,11 +25,11 @@ Ces axes sont **indépendants** : un système cadré peut être multimodal ; un 
 
 ## Apôtres et rôles fondateurs
 
-**Apôtre** est une **désignation produit de Disciple de référence**, non une quatrième entité, une typologie scientifique ou un rang de performance. Le développeur peut le manipuler explicitement ; le Maître fondateur peut proposer ou désigner d'autres Apôtres ultérieurement, sans attribuer par ce seul acte une qualification scientifique ou une permission technique.
+**Apôtre** désigne simplement, dans l'organisation du produit, un **Disciple de référence initialement lié au Maître fondateur M0**, susceptible de bénéficier d'un suivi ou d'une attention plus directe. Ce sont généralement les Disciples que le développeur manipule et consulte le plus facilement lors de la constitution et des premières activités. Il ne s'agit ni d'une quatrième entité, ni d'un rang scientifique, ni d'une maturité déjà acquise : l'Apôtre reste un Disciple. Le Maître fondateur peut proposer ou désigner d'autres Disciples de référence au cours du fonctionnement, sans leur attribuer automatiquement une qualification scientifique ou une permission technique.
 
-- **Aucun Apôtre n'est requis ni désigné automatiquement à la Constitution.** Le système peut commencer avec des individus disponibles, des candidats Disciples, des Disciples déjà constitués, ou seulement les rôles de référence à compléter ; l'exécution d'une activité exige ensuite ses participants et conditions propres.
-- Pour faciliter certains exemples, le développeur peut préparer deux candidats Disciples ou un autre nombre, sans leur attribuer automatiquement la désignation d'Apôtre. Ce nombre est un choix de configuration, sans portée mathématique TL.
-- Un Apôtre peut être désigné dès le départ ou ultérieurement par les voies prévues ; sa désignation peut précéder la maturation et ne crée ni admission scientifique, ni acquis, ni autorité technique. Les premiers Disciples ne deviennent pas Apôtres par défaut.
+- Le système destiné à fonctionner prépare **au moins un Apôtre candidat**, lié à M0 dans l'organisation initiale ; plusieurs peuvent être préparés. Un candidat Apôtre peut encore être en Initiation : cette référence ne prouve pas son admission ou sa maturation scientifique.
+- **Configuration produit par défaut : deux références de candidats Apôtres**, sauf choix explicite du développeur. Ce nombre est ajustable, sans portée mathématique TL ; un seul Apôtre candidat reste admissible.
+- Les premiers Disciples fournis peuvent être les Apôtres de référence par défaut. D'autres individus peuvent rejoindre le système, devenir Disciples et éventuellement être associés ensuite au groupe des Apôtres ; aucune ancienneté, exclusivité ou supériorité scientifique n'en découle.
 - Les Apôtres ne sont pas spécialisés par famille de tâche. Le même Disciple peut contribuer successivement à une régression, une classification, une génération ou d'autres travaux, avec des Pratiques et ressources différentes.
 - Le Maître et la Communauté initiaux peuvent être **représentés** par défaut ; leur maîtrise, légitimité et qualification scientifique ne sont jamais déduites de cette création. Un Apôtre candidat n'est pas un Disciple déjà admis, mûr ou transformé.
 
