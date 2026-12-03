@@ -1,0 +1,145 @@
+# SIM-006 — Apprentissage de représentations : simulation intégrale de Tradition Learning
+
+> **Statut :** simulation mentale/documentaire non normative, non exécutée scientifiquement. **Date :** 3 décembre 2026. **Système :** S6, distinct des systèmes antérieurs.  
+> **Étude :** sixième et dernière simulation du cycle des six familles, portant sur **05_representation** dans l'ordre des benchmarks historiques. La cinquième simulation a déjà porté sur la politique de décision (**06_politique_decision**).  
+> **Méthode :** une trajectoire S6, quarante événements E01–E40, six hypothèses H1–H6 explicitement conditionnelles, suivi de l'état final, couverture scientifique, registre des constats et bilan du cycle complet.  
+> **Interdits :** ne pas coder tllib, modifier les mathématiques/contrats, inventer des preuves d'acquisition TL, confondre schème et embedding ou conclure à une Tradition depuis des fichiers de modèles.
+
+## 1. Pourquoi la sixième famille est une épreuve fondamentale
+
+Contrairement à la classification supervisée de SIM-002, le travail informatique cherche ici à **former un espace de représentation exploitable** à partir d'images, **sans fournir leur classe comme cible d'entraînement**. Le thème n'est pas de compter les vecteurs latents ou de dénombrer des schèmes. Il est de suivre ce que différents objectifs d'apprentissage rendent observable et ce qu'ils laissent indéterminé.
+
+Le point critique du design : les schèmes, terminologie de travail adoptée, sont des **contenus représentationnels internes acquis ou modifiés**, éventuellement distribués, trompeurs ou non isolables, distincts de leurs supports informatiques. Un espace latent 4D est un support/calcul : il n'est ni une Expérience vécue à quatre schèmes ni un neuvième objet fondamental TL.
+
+Ce scénario complète les autres familles et force de nouvelles distinctions : **biais de reconstruction vs invariance contrastive ; PCA recalculée vs apprentissage incrémental ; NMF non négative vs changement de base libre ; alignement des coordonnées vs stabilité du contenu ; augmentation décidée par le développeur vs découverte spontanée ; utilisation ultérieure d'un encodeur vs transmission d'une Tradition**.
+
+### 1.1. Échelle de preuve et perspectives
+
+Chaque événement distingue **D** (développeur/application et moyens), **L** (tllib selon conception, contrats et produit) et **S** (Maître/Disciple/Communauté/relations et effets TL possibles).
+
+- **[R]** : source normative, décision existante ou mesure historique réellement publiée **sans TL**, jamais attribuée à S6.
+- **[C]** : choix narratif/documentaire conçu pour mettre la bibliothèque à l'épreuve ; pas une exécution vérifiée.
+- **[Hn]** : hypothèse explicitement nécessaire pour visiter des phénomènes ultérieurs malgré des qualifications absentes ; **non démontrée**.
+- **[CALC]** : calcul ordinaire sur valeurs explicites, non équation TL.
+- **[N]** : scientifique non établi ou implémentation/test indisponible.
+
+Une structure représentable, une fonction ML exécutée et une transformation TL scientifiquement reconnue sont **trois constats indépendants**.
+
+### 1.2. Sources effectivement examinées
+
+**Théorie :** `Tradition Learning - main.pdf` (148 pages ; premier manuscrit fondamental) et `TraditionLearning.pdf` (748 pages ; développement étendu, notamment objets, relations et interactions). La taille et la date d'un manuscrit ne suffisent pas à établir sa primauté normative ; ici la théorie est consultée conjointement et les contrats de `tllib-specs/main` restent l'autorité d'implémentation. Aucune équation n'est réécrite.
+
+**Benchmark exécuté sans TL :**
+- [05_representation — étude détaillée](../../benchmarks/sans_tl/05_representation/ETUDE_DETAILLEE.md).
+- [Chronologie exacte du CSV expérimental](../../benchmarks/sans_tl/05_representation/CHRONOLOGIE_COMPLETE.md).
+- [Inventaire des neuf originaux et empreintes](../../benchmarks/sans_tl/05_representation/FICHIERS_ORIGINAUX_SHA256.md).
+- [Limites de conservation/reproduction](../../benchmarks/sans_tl/README.md).
+
+**Conception déjà retenue :** [Constitution](../parcours_systeme_tl/01_CONSTITUTION.md), [Consultation](../parcours_systeme_tl/02_CONSULTATION.md), [Complément/Exécution/Continuité](../parcours_systeme_tl/03_COMPLEMENT_EXECUTION_CONTINUITE.md), [Maître](../entities/MAITRE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), [Disciple](../entities/DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), [Communauté](../entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md), [Message](../objects/MESSAGE_INDIVIDUEL_FORMALISATION_COMPUTATIONNELLE.md), [Pratique et Expérience vécue](../objects/PRATIQUE_ET_EXPERIENCE_VECUE_FORMALISATION_COMPUTATIONNELLE.md), [30 relations](../relations/RELATIONS_30_CONCEPTION_PRE_IMPLEMENTATION.md), [Évaluation–Régulation](../evaluation_regulation/EVALUATION_REGULATION_CONCEPTION_PRE_IMPLEMENTATION.md), [composition et simulation](../INTERACTIONS_COMPOSITION_SIMULATION_CONCEPTION_PRE_IMPLEMENTATION.md), ainsi que les études de Cohortes, Générations, Cascade, dimensions, Cadre pratique, rites, Artefacts, Livre sacré, Tradition et robustesse.
+
+**Contrats :** `tllib-specs/main/handoff/features/`, statuts et conditions des features `34-034`, `34-053`, `34-061`, `34-091`, `34-098`, `34-108`, `18-011`, `18-013`, `19-005`, `16-001`, `25-007`. **Produit :** `tllib/main` : `README.md`, `docs/v1/PRODUCT-CONTRACT.md`, `ARCHITECTURE.md`, `FOUNDATION-BEFORE-DOMAINS.md`, `NATIVE-RUNTIME-PROVIDERS.md` ; `AGENTS.md` n'a pas été trouvé à la racine. Fondations C++20, interfaces Python, runtime, providers/registries disponibles ; **aucune V1 scientifique complète annoncée**.
+
+**Comparaisons :** [SIM-001](01_SIMULATION_INTEGRALE_IMMOBILIERE.md), [SIM-002](02_SIMULATION_INTEGRALE_CLASSIFICATION_IMAGES.md), [SIM-003](03_SIMULATION_INTEGRALE_CLUSTERING.md), [SIM-004](04_SIMULATION_INTEGRALE_GENERATION_TRANSFERT_LEARNING.md), [SIM-005](05_SIMULATION_INTEGRALE_DECISION_POLITIQUE.md), sans les réécrire.
+
+**Limite empirique :** les neuf originaux, dont script, dataset NPZ, JSON complet et CSV, sont inventoriés avec SHA-256 mais **non déposés dans ce dossier GitHub** ; seuls les Markdown sont accessibles. Nous ne rejouons ni entraînement ni extraction d'activations, et ne prétendons pas reproduire le protocole.
+
+### 1.3. Référence numérique **sans TL**, cinq méthodes
+
+**Images :** 3 200 observations 7×7 = **49 pixels** ; mêmes images que dans le benchmark de classification, mais **sans étiquettes horizontal/vertical comme cibles d'apprentissage**. Traits horizontaux ou verticaux, positions variables, bruit, marqueur du coin corrélé à l'orientation jusqu'à l'observation 400, indépendant ensuite. Graine `20261115`. Checkpoints 0, 40, 120, 300, 400, 550, 800, 1 200, 2 000, 3 200 (les méthodes classiques à composantes n'ont pas de « composants appris » à t=0).
+
+| Méthode ordinaire | Organisation | Apprentissage effectif dans le benchmark |
+|---|---|---|
+| **PCA** | 49 → 4 | Recalcul complet sur les observations accumulées à chaque checkpoint |
+| **IncrementalPCA** | 49 → 4 | Mises à jour incrémentales sur lots de 40 |
+| **NMF** | 49 → 4 | Factorisation additive non négative ; réajustement sur préfixes |
+| **Autoencodeur** | 49 → 16 → 4 → 16 → 49 | Compression/reconstruction, optimisée sur l'erreur de reconstruction |
+| **Contrastif** | 49 → 16 → 4 | Apprentissage entre vues augmentées : bruit légèrement modifié, marqueur rendu aléatoire |
+
+| Mesure publiée (distance/erreur propre au benchmark **sans TL**) | à 40 | à 400 | à 3 200 |
+|---|---:|---:|---:|
+| PCA — orientation / marqueur / position | 1,814 / 0,590 / 1,505 | 2,499 / 0,244 / 1,485 | 2,439 / 0,032 / 1,529 |
+| IncrementalPCA — orientation / marqueur / position | 1,814 / 0,590 / 1,505 | 2,434 / 0,189 / 1,518 | 2,431 / 0,060 / 1,528 |
+| NMF — orientation / marqueur / position | 0,568 / 0,133 / 0,380 | 0,718 / 0,103 / 0,124 | 0,069 / 0,040 / 0,197 |
+| Autoencodeur — orientation / marqueur / position | 0,096 / 0,025 / 0,209 | 0,182 / 0,096 / 0,226 | 0,109 / 0,128 / 0,992 |
+| Contrastif — orientation / marqueur / position | 1,178 / 0,349 / 0,764 | 1,476 / 0,058 / 1,115 | 1,452 / 0,011 / 1,247 |
+| PCA — MSE reconstruction de validation | 0,064016 | 0,053398 | 0,052290 |
+| NMF — MSE reconstruction de validation | 0,073578 | 0,067449 | 0,066918 |
+| Autoencodeur — MSE reconstruction de validation | 0,240091 | 0,173588 | 0,096097 |
+
+**Attention :** les distances de contrastes sont calculées dans des **espaces différents**, avec échelles, architectures et objectifs différents. Un contraste « 1,452 » ne signifie pas 13 fois « plus de schèmes » que 0,109. L'objectif contrastif **ne possède pas ici de MSE de reconstruction publiée**. La réduction d'un contraste peut résulter de la géométrie, de l'échelle ou de l'invariance recherchée : elle n'est pas une certification scientifique TL.
+
+### 1.4. Constitution initiale de S6
+
+**Mission ouverte [C] :** développer, examiner, adapter et transmettre des moyens de représenter des observations visuelles et de réutiliser les informations représentées dans des contextes évolutifs. **Premier Problème [C] :** construire et comparer des représentations de petites images sans cibles de classe fournies au modèle, en étudiant orientation, position, marqueur et changements de source.
+
+**Avant E01 :** S6 non constitué ; M0 Maître de référence candidat ; C0 Communauté de référence candidate ; D0/D1 Apôtres candidats, désignation **produit**, non quatrième entité. D0 dispose potentiellement de `R_PCA`, D1 de `R_AE` (autoencodeur), comme **ressources**. D2 pourra utiliser `R_IPCA`, D3 `R_NMF`, D4 `R_CON` plus tard ; autres ressources peuvent être partagées. Un modèle ou une fonction d'encodeur n'est pas automatiquement un participant. A_ext = personne ou source extérieure qui fournit moyens/données, **pas une entité fondamentale supplémentaire**. Le « S6 » évoqué conditionnellement dans SIM-005 comme système réutilisateur n'avait jamais été créé : **ce S6 est le système indépendant de la présente étude**.
+
+**Hypothèses de continuation :**
+- **H1 :** M0 et C0 sont scientifiquement qualifiés selon toutes les conditions applicables, bien que les éléments initiaux ne le démontrent pas.
+- **H2 :** D0 et D1 sont scientifiquement admis, sans simuler l'Initiation indisponible.
+- **H3 :** l'application réalise effectivement les calculs classiques propres à S6, avec données, états, versions et traces ; les chiffres historiques [R] ne deviennent jamais ses sorties.
+- **H4 :** D2/D3/D4 et, le cas échéant, D5 sont admis lorsque les relations scientifiques l'exigent.
+- **H5 :** une contribution versionnée et vérifiée reçoit une reconnaissance scientifique valide pour les mécanismes de patrimoine.
+- **H6 :** D1 satisfait toutes les conditions de Maître-relais ; une filiation peut alors être explorée conditionnellement.
+
+Aucun de H1–H6 n'est présenté comme réalisé ou vérifié. **État initial des acquis TL, Cohortes, filiation et Tradition : rien de scientifiquement établi.**
+
+## 2. Événements E01–E14 : constitution et espaces informatiques
+
+### E01 — Le développeur définit la Mission sans imposer de classification [C]
+
+**D :** veut extraire et transmettre des moyens de représentation visuelle, pas maximiser une accuracy de classe. **L :** Constitution : Mission, Problème, ressources, rôles candidats, Capacités et conditions scientifiques ; rien n'exige la liste exhaustive de tous les objets et futurs acquis. **S :** S6 n'existe pas scientifiquement à ce stade. **Constat :** l'usage en aval peut être ouvert et découvert ultérieurement.
+
+### E02 — Séparer données d'apprentissage et étiquettes de contrôle [C]
+
+**D :** fournit des images 49D sans étiquette de classe pour le fit ; toute étiquette éventuellement connue du générateur reste strictement hors de l'entraînement et de la sélection d'hyperparamètres basée sur ces sondes. **L :** enregistre provenance, rôle des sources et accès, non un nouveau neuvième objet « label ». **S :** ni Disciple classificateur ni Compétence de classification reconnus. **Constat :** une étiquette observée au cours de l'audit n'est pas un Message TL automatiquement assimilé.
+
+### E03 — Identifier les ressources initiales D0 et D1 [C]
+
+**D :** prépare PCA pour D0, autoencodeur pour D1, buffers float 49D, bases de transformation, modèles et fonctions d'ajustement. **L :** associe des moyens externes distincts sans en faire des Maîtres ou Disciples ; les ressources peuvent être partagées. **S :** candidats, aucun acquis. **Constat :** « deux algorithmes » n'est pas la constitution de deux entités scientifiques.
+
+### E04 — Constitution structurelle et Consultation [C]
+
+**D :** demande que S6 soit constituable et consultable même sans entraînement disponible. **L :** prépare références M0/C0/D0/D1 et présente présent/indéterminé/inaccessible/non pertinent sans exécution implicite. **S :** structure candidate ; aucune qualification TL produite. **Constat :** la Consultation est déjà conçue, pas à redéfinir.
+
+### E05 — Qualification de M0 et C0 [C,H1]
+
+**D :** ne fournit ni preuves suffisantes de maîtrise légitime/transformatrice de M0 ni preuves de cohésion/transmission de C0. **L :** ne transforme pas un encodeur de référence ou une PCA ajustée en Maître ; les conditions sont nécessaires et ne se déduisent pas de la réussite informatique. **S :** M0/C0 restent scientifiques non qualifiés ; **H1** permet de tester la suite, sans les certifier. **Constat :** obstacle de preuves initiales, déjà connu, pas incohérence nouvelle de Constitution.
+
+### E06 — Admission des Apôtres [C,H2]
+
+**D :** désigne D0 et D1 et leurs moyens. **L :** le contrat `34-034` est `structural_only` ; aucune Inititation complète ne peut être déduite de la signature. **S :** sous H2 seulement, D0/D1 peuvent être traités comme Disciples admis pour l'examen narratif. **Constat :** la taille de l'espace latent n'est ni un critère d'admission ni un rang de Disciple.
+
+### E07 — Construire des Pratiques sans transformer une API ML en opérateur TL [C,H3]
+
+**D :** fournit PCA `fit/transform/inverse_transform`, encodeur `forward/decode`, configuration, opérandes numériques et contrôles. **L :** distingue définition, adaptation, réalisation et résultats d'une Pratique ; respecte les providers et le noyau C++20 sans dupliquer sklearn/PyTorch comme moteur scientifique TL. **S :** activités classiques possibles sous H3 ; transformation scientifique non automatique. **Constat :** un code latent peut alimenter une Pratique, mais n'est pas l'objet scientifique Pratique.
+
+### E08 — À t=0 : des activations ne sont pas des schèmes acquis [R]
+
+**D :** le benchmark n'a pas encore déterminé de composantes PCA/NMF ; les réseaux ont des états initiaux aléatoires. **L :** peut consulter ces états si un provider les donne, sans les certifier comme acquis. **S :** aucune acquisition TL. **Constat :** il serait faux de mesurer l'Expérience vécue de D1 en lisant les activations aléatoires avant entraînement.
+
+### E09 — À 40 images : cinq espaces différents [R]
+
+**D :** pour PCA historique, orientation/marqueur/position = `1,814/0,590/1,505` ; autoencodeur = `0,096/0,025/0,209` ; contrastif = `1,178/0,349/0,764`. **L :** conserve familles et échelles distinctes ; ces mesures ne deviennent pas sorties de S6. **S :** pas de comparaison de « maturité » scientifique entre D0 et D1. **Constat :** la géométrie des sorties dépend de la méthode et de la normalisation.
+
+### E10 — PCA est réajustée, non mise à jour [R]
+
+**D :** dans le témoin, PCA est **recalculée sur tout le préfixe** à chaque checkpoint, donc le modèle 40 et le modèle 120 sont de nouveaux ajustements sur des préfixes différents, pas une unique PCA faisant `partial_fit`. **L :** le résultat et sa provenance doivent préciser « refit complet ». **S :** un nouvel état de ressource n'implique pas un nouveau Disciple, ni une nouvelle Génération. **Constat :** historiser une trajectoire ne revient pas à postuler un seul objet numérique qui aurait été modifié en continu.
+
+### E11 — Une première reconstruction numérique n'est pas le Message de M0 [R]
+
+**D :** MSE du témoin PCA = `0,064016`, NMF = `0,073578`, autoencodeur = `0,240091` à t=40 ; le contrastif n'a pas de MSE publiée. **L :** peut rendre disponible un calcul `reconstruct(x)` et sa perte propre, sans Message scientifiquement compris. **S :** aucune Compétence ou Expérience vécue qualifiée. **Constat :** l'erreur de reconstruction mesure un objectif ML précis, non tous les aspects de la représentation.
+
+### E12 — Même dimension 4 ne signifie pas même contenu [C]
+
+**D :** D0 utilise quatre coordonnées PCA, D1 code quatre dimensions AE ; une ressource NMF peut aussi produire quatre coefficients. **L :** ne peut composer ces sorties sans compatibilité explicite des bases, espaces, échelles et dépendances ; pas de conversion cachée. **S :** aucune équivalence de schèmes ou de Compétences ne résulte du chiffre 4. **Constat :** une signature `float[4]` ne rend pas les trois espaces interopérables sémantiquement.
+
+### E13 — Exemple exact d'une ambiguïté de coordonnées [CALC]
+
+Deux codes **illustratifs, hors benchmark**, sont `u=(1,0)` et `v=(0,1)` ; leur distance euclidienne vaut `√2`. Une rotation commune d'un quart de tour donne `u'=(0,1)`, `v'=(-1,0)` et **la même distance `√2`**. Un changement de signe commun de composantes PCA peut aussi conserver des distances et des reconstructions cohérentes en adaptant correctement l'inverse. **Cela ne signifie pas que toute transformation est admissible : les coefficients d'une NMF non négative ne peuvent pas être arbitrairement mis à signe négatif, et les transformations d'un encodeur/décodeur doivent être compatibles.**
+
+**D :** doit comparer la géométrie ou l'action d'un modèle sur des sondes communes, pas suivre « schème #1 = coordonnée 1 ». **L :** conserve bases et versions sans déclarer automatiquement identité de schèmes. **S :** aucune acquisition TL nouvelle. **Constat :** coordonnées différentes ≠ contenu nécessairement différent ; l'inverse n'est pas garanti non plus.
+
+### E14 — PCA, NMF et AE ne sont pas trois variantes interchangeables [R,C]
+
+**D :** examine que PCA opère par variance/projection, NMF par facteurs additifs non négatifs, AE par code reconstruit. **L :** peut mobiliser différents ports numériques, mais ne présuppose ni `inverse_transform` exact de toutes les méthodes, ni même métrique pertinente pour chacune. **S :** un Disciple peut explorer plusieurs moyens sans changer d'identité. **Constat :** diversité de représentations n'appelle pas une nouvelle entité TL ni un algorithme universel créé par tllib.
