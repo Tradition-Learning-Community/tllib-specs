@@ -9,7 +9,7 @@ La première passe couvre documentairement 36 domaines, 694 contrats et les comp
 | 01 Analyse fonctionnelle et redondances | Besoins communs, différences, rattachements et simplifications | Réalisé — 6/6 |
 | 02 Primitives communes | [Catalogue intégré](02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md), garanties, dépendances et épreuves | Réalisé — 4/4 (candidats à qualifier) |
 | 03 Qualification des réutilisations | [Cartographie et essais](03_qualification_reemploi/README.md), solutions et méthodes | Réalisé — 4/4 (qualification, limites documentées) |
-| 04 Modes de réalisation | Réemploi, composition, adaptation, réalisation, révision ou retrait justifié | À entreprendre |
+| 04 Modes de réalisation | [Modes, arbitrages et compositions](04_modes_realisation/README.md) | Réalisé — 3/3 (choix de conception, révisions proposées) |
 | 05 Répartition technique | Responsables, contributeurs, langages, interfaces, tests | À entreprendre |
 | 06 Architecture intégrée | Modules réels et dépendances techniques | À entreprendre |
 | 07 Programme de développement | Contrats, lots, issues, milestones et migrations traçables | À entreprendre |
@@ -34,3 +34,7 @@ Ces lots ne sont pas six modules. Les résultats des lots précédents sont réu
 ## Chantier 03 — Qualification des réutilisations (clôturé au niveau conception)
 
 [Chantier 3](03_qualification_reemploi/README.md) : 41/41 primitives confrontées au code tllib, [cartographie](03_qualification_reemploi/CARTOGRAPHIE_REEMPLOI.md), [solutions et méthodes](03_qualification_reemploi/SOLUTIONS_ET_METHODES.md), [7 essais indépendants exécutés, sources et mesures](03_qualification_reemploi/ESSAIS_ET_ARBITRAGES.md). Réemploi, adaptation, composition et travail propre à TL distingués. Clone local bloqué, aucun test produit exécuté, aucune nouvelle dépendance ou modification normative/code. Prochain chantier : 04 — modes de réalisation et arbitrages de révision.
+
+## Chantier 04 — Modes de réalisation (clôturé au niveau conception)
+
+[Chantier 4](04_modes_realisation/README.md) : [modes des 41 PC](04_modes_realisation/MODES_PRIMITIVES.md), [15 dossiers de révision et arbitrage](04_modes_realisation/ARBITRAGES_CONTRACTUELS.md), [compositions MR01–07 et épreuve P08](04_modes_realisation/COMPOSITIONS_ET_DECISIONS.md). Première réalisation choisie, conditions des dépendances et révisions explicites ; prototype C++20 indépendant exécuté, aucune modification normative ou produit. Prochain chantier : 05 — répartition des responsabilités techniques et tests entre les huit composants existants.
