@@ -68,6 +68,9 @@ Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tlli
 - [Architecture Low Data — groupe 11](low_data/README.md)
   - [Noyau, générativité et compression](low_data/NOYAU_GENERATIVITE_COMPRESSION.md), [Transmission, redondance et bruit](low_data/TRANSMISSION_REDONDANCE_BRUIT.md)
   - [Apprentissage informé et réemploi](low_data/APPRENTISSAGE_INFORME_ET_REEMPLOI.md), [Frugalité, calibration et expérimentation](low_data/FRUGALITE_CALIBRATION_EXPERIMENTATION.md)
-- Autres groupes : à étudier progressivement selon le design réel.
+- [Études transversales du design — groupe 12](etudes_transversales/README.md)
+  - [Artefacts et Livre sacré](etudes_transversales/ARTEFACTS_ET_LIVRE_SACRE.md), [Cadre pratique](etudes_transversales/CADRE_PRATIQUE.md), [Rites](etudes_transversales/RITES_ET_RITUELS.md), [Maturation](etudes_transversales/VOIES_MATURATION.md)
+  - [Mission et constitution](etudes_transversales/MISSION_ET_CONSTITUTION.md), [Parcours](etudes_transversales/PARCOURS_SYSTEME_TL.md), [Interactions, composition et simulation](etudes_transversales/INTERACTIONS_COMPOSITION_SIMULATION.md)
+- Première passe achevée dans le périmètre des douze groupes (694 packages couverts documentairement, plus compléments du design). Seconde passe de consolidation à entreprendre ; ni tests ni réalisation intégrale revendiqués.
 
 Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
