@@ -10,6 +10,8 @@ TL est une stratégie, pas un nouvel algorithme d'apprentissage. Les développeu
 
 Modes de réalisation : conserver/réutiliser, hériter si la substituabilité est réelle, adapter, encapsuler, composer, mutualiser, programmer, représenter fidèlement, ou étudier une solution manquante. Réexaminer ce qui existe; proposer amélioration, remplacement ou suppression si justifiée (coûts, couverture, dépendances, preuves, migration). Ne pas supprimer du code ou des contrats dans cette passe.
 
+**Orientation produit précisée le 4 décembre :** les formalismes et contrats de tllib-specs sont des directives de réalisation révisables, non des objectifs en eux-mêmes. Étudier leur utilité et leur coût au regard d'un logiciel opérationnel. Une réalisation simple, finie ou approximative qui préserve les propriétés utiles peut être préférable à la reproduction littérale d'un fibré, d'un espace ou d'un tuple théorique. Ne pas imposer le nombre de features, de descripteurs, de champs, de classes ou d'opérations actuels comme cible intangible. Proposer simplification, suppression ou remplacement justifié des directives/abstractions redondantes; distinguer fidélité scientifique, conformité au contrat actuellement publié et proposition de révision. Lorsqu'une directive est insuffisante pour faire fonctionner TL, étudier la réalisation utile et les tests qui la rendent défendable. Les évolutions normatives et du produit seront instruites séparément, pas effectuées silencieusement dans cette première passe.
+
 ## Déclinaison des mathématiques en informatique
 
 Ne pas confondre une restriction normative actuelle et une impossibilité mathématique. Distinguer quatre cas dans chaque fiche :
@@ -45,6 +47,7 @@ Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tlli
 - [Objects — synthèse du groupe 02](objects/README.md)
   - [Message](objects/MESSAGE.md), [Principe](objects/PRINCIPE.md), [Valeur](objects/VALEUR.md), [Vertu](objects/VERTU.md)
   - [Capacité](objects/CAPACITE.md), [Compétence](objects/COMPETENCE.md), [Pratique](objects/PRATIQUE.md), [Expérience vécue](objects/EXPERIENCE_VECUE.md)
-- Relations et autres groupes : à étudier progressivement selon le design réel.
+- [Relations — groupe 03](relations/README.md)
+- Autres groupes : à étudier progressivement selon le design réel.
 
 Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
