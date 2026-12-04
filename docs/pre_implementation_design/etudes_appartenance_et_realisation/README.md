@@ -63,6 +63,8 @@ Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tlli
 - [Cycle de transmission — groupe 09](cycle_transmission/README.md)
   - [Pipeline et transmission secondaire](cycle_transmission/PIPELINE_ET_TRANSMISSION_SECONDAIRE.md), [Initiation](cycle_transmission/INITIATION.md), [Imprégnation](cycle_transmission/IMPREGNATION.md), [Guidage](cycle_transmission/GUIDAGE.md)
   - [Incorporation](cycle_transmission/INCORPORATION.md), [Intégration](cycle_transmission/INTEGRATION.md), [Validation](cycle_transmission/VALIDATION.md), [Autonomisation](cycle_transmission/AUTONOMISATION.md)
+- [Fondements transversaux — groupe 10](fondements_transversaux/README.md)
+  - [Huit dimensions](fondements_transversaux/HUIT_DIMENSIONS.md), [Invariants](fondements_transversaux/INVARIANTS.md), [Dynamiques](fondements_transversaux/DYNAMIQUES.md), [Théorèmes](fondements_transversaux/THEOREMES.md)
 - Autres groupes : à étudier progressivement selon le design réel.
 
 Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
