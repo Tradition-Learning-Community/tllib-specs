@@ -10,7 +10,7 @@ La première passe couvre documentairement 36 domaines, 694 contrats et les comp
 | 02 Primitives communes | [Catalogue intégré](02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md), garanties, dépendances et épreuves | Réalisé — 4/4 (candidats à qualifier) |
 | 03 Qualification des réutilisations | [Cartographie et essais](03_qualification_reemploi/README.md), solutions et méthodes | Réalisé — 4/4 (qualification, limites documentées) |
 | 04 Modes de réalisation | [Modes, arbitrages et compositions](04_modes_realisation/README.md) | Réalisé — 3/3 (choix de conception, révisions proposées) |
-| 05 Répartition technique | Responsables, contributeurs, langages, interfaces, tests | À entreprendre |
+| 05 Répartition technique | [Responsabilités, frontières et preuves](05_repartition_technique/README.md) | Réalisé — 2/2 (attribution de conception) |
 | 06 Architecture intégrée | Modules réels et dépendances techniques | À entreprendre |
 | 07 Programme de développement | Contrats, lots, issues, milestones et migrations traçables | À entreprendre |
 
@@ -38,3 +38,7 @@ Ces lots ne sont pas six modules. Les résultats des lots précédents sont réu
 ## Chantier 04 — Modes de réalisation (clôturé au niveau conception)
 
 [Chantier 4](04_modes_realisation/README.md) : [modes des 41 PC](04_modes_realisation/MODES_PRIMITIVES.md), [15 dossiers de révision et arbitrage](04_modes_realisation/ARBITRAGES_CONTRACTUELS.md), [compositions MR01–07 et épreuve P08](04_modes_realisation/COMPOSITIONS_ET_DECISIONS.md). Première réalisation choisie, conditions des dépendances et révisions explicites ; prototype C++20 indépendant exécuté, aucune modification normative ou produit. Prochain chantier : 05 — répartition des responsabilités techniques et tests entre les huit composants existants.
+
+## Chantier 05 — Répartition technique (clôturé au niveau conception)
+
+[Chantier 5](05_repartition_technique/README.md) : [41 PC, 22 RT, 7 MR, 15 RV répartis](05_repartition_technique/RESPONSABILITES_ET_TRAVAUX.md) entre les huit composants existants, [13 frontières et 35 familles d'épreuves](05_repartition_technique/FRONTIERES_INTERFACES_ET_TESTS.md). Les 236 cas sources restent traçables. Aucune nouvelle issue, équipe ou architecture imposée ; aucun test logiciel exécuté, aucune modification du produit ou de la norme. Prochain chantier : 06 — architecture intégrée.
