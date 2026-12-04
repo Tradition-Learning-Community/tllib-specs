@@ -1,0 +1,620 @@
+{
+  "sources": {
+    "consolidation": "b57b81fb1987449d534fe67291eb122df3ef3810",
+    "product": "ee41bfcb73621f297c805ae0249d5fd5dc535204",
+    "locked_spec": "07439babd59c657354e3200ed24c55e2e3eeb72c"
+  },
+  "note": "PD are workstreams, not modules or issues. Prerequisites refer to tested slices/interfaces, not completion of an entire stream. All implementation/ready decisions require exact contract acceptance qualification. No product state modified.",
+  "workstreams": [
+    {
+      "id": "PD01",
+      "owner": "C07 + C01",
+      "contributors": "C03, C05",
+      "title": "Cible native et socle d'intégration",
+      "RT": [
+        "RT01",
+        "RT17",
+        "RT21"
+      ],
+      "PC": [
+        "PC06",
+        "PC08"
+      ],
+      "integration_prerequisites": [],
+      "scope": "CMakeLists.txt, cmake/, include/tllib/system.hpp candidat, src/ ; conserver tllib::core. Export cible tllib::tllib, PIC et C++20 strict. Installer/tester consommateur externe ancien/nouveau, sans Python ; build offline.",
+      "verification": "G6-1 : CTest, install et find_package ; pas de dépendance numérique ajoutée sans besoin.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD02",
+      "owner": "C01",
+      "contributors": "C02, C03, C04, C05",
+      "title": "Instances vivantes, constitution et complément",
+      "RT": [
+        "RT01",
+        "RT02",
+        "RT06"
+      ],
+      "PC": [
+        "PC01",
+        "PC02",
+        "PC03",
+        "PC04",
+        "PC05",
+        "PC06",
+        "PC07",
+        "PC09",
+        "PC10",
+        "PC21",
+        "PC28",
+        "PC30",
+        "PC38"
+      ],
+      "integration_prerequisites": [
+        "PD01"
+      ],
+      "scope": "src/detail/state/, src/domains/, src/system/ ; identités/révisions, références et associations, Mission/Problème, rôles, ressources référencées, six responsabilités de constitution. Consultation et complément ; aucun objet complet imposé.",
+      "verification": "E01–07/E23–25, V01 ; état minimal, liens partagés, absence explicite, révision historique, candidat ≠ admission.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD03",
+      "owner": "C02",
+      "contributors": "C01, C03, C04, C05",
+      "title": "Ressources, capacités et frontière d'appel",
+      "RT": [
+        "RT10",
+        "RT14"
+      ],
+      "PC": [
+        "PC08",
+        "PC11",
+        "PC23",
+        "PC24",
+        "PC25",
+        "PC26",
+        "PC27"
+      ],
+      "integration_prerequisites": [
+        "PD01"
+      ],
+      "scope": "src/runtime/resources/ ; réutiliser ports/registry/context, liaison ressource-capacité-configuration, owner/alias ; d'abord adapter bytes conforme, variante typée seulement revue avec gardes communes. Aucun registry bis.",
+      "verification": "E04/E14–17/E19/E22 ; deux ressources même capacité, sélection explicite, incompatibilité, lifetime, refus absence, pas de fallback.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD04",
+      "owner": "C02",
+      "contributors": "C01, C04, C05",
+      "title": "Conduite, observations, effets et isolation",
+      "RT": [
+        "RT06",
+        "RT08",
+        "RT11",
+        "RT12",
+        "RT13"
+      ],
+      "PC": [
+        "PC28",
+        "PC29",
+        "PC30",
+        "PC31",
+        "PC32",
+        "PC33",
+        "PC34",
+        "PC35",
+        "PC37",
+        "PC38"
+      ],
+      "integration_prerequisites": [
+        "PD02",
+        "PD03"
+      ],
+      "scope": "src/system/, state et domains ; sollicitation contextualisée, calcul/appel et observation, décision scientifique côté domains, publication technique locale. Conflit/réexamen, effets indéterminés et isolation par owner.",
+      "verification": "E17–20/E23–25/E34 ; P08/P09 oracles techniques, tests du vrai runtime, aucune relance aveugle ni publication scientifique implicite.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD05",
+      "owner": "C01",
+      "contributors": "C04, C05, C03",
+      "title": "Représentations scientifiques, contraintes de source et preuves structurelles",
+      "RT": [
+        "RT01",
+        "RT02",
+        "RT07",
+        "RT15",
+        "RT18"
+      ],
+      "PC": [
+        "PC02",
+        "PC05",
+        "PC06",
+        "PC09",
+        "PC10",
+        "PC11",
+        "PC12",
+        "PC29",
+        "PC30",
+        "PC40"
+      ],
+      "integration_prerequisites": [],
+      "scope": "Réutiliser shared/contracts.hpp, TLHC, erreurs et références ; cinq familles S1–S5. Une fois le support commun, développer seulement validations exactes et contenu spécifique. Priorité PR #286, puis constructors/guard cases provenant de plusieurs domaines. 14 Valeurs conditionnelles gardent statuts/ports.",
+      "verification": "Acceptances et round-trip par ID, aucun oracle/truth value fabriqué ; E07/E08/E13/E35. Ne pas transformer les 446 lignes en une PR ou un serializer universel.",
+      "primary_obligations": {
+        "S": 432,
+        "C": 14,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD06",
+      "owner": "C01",
+      "contributors": "C04, C05, C06, C07",
+      "title": "Calculs, réductions, métriques et transformations définies",
+      "RT": [
+        "RT02",
+        "RT03",
+        "RT04"
+      ],
+      "PC": [
+        "PC08",
+        "PC09",
+        "PC11",
+        "PC12",
+        "PC13",
+        "PC14",
+        "PC15",
+        "PC16",
+        "PC18"
+      ],
+      "integration_prerequisites": [
+        "PD01"
+      ],
+      "scope": "src/detail/numeric/ + opérations domains ; span/array/vector, arithmétique standard, fonctions pures et gardes, noyaux éprouvés si besoin. Commencer par COHORT-002 et EVALUATION-016. Variantes conditionnelles avec PD03 si nécessaire, pas de fournisseur final artificiel au-delà de norme.",
+      "verification": "E08–11/E26/E30 ; oracles exacts, zéro, formes, poids, non-normalisation, provenance ; tests natifs et parité si public.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 26,
+        "E": 7
+      }
+    },
+    {
+      "id": "PD07",
+      "owner": "C01",
+      "contributors": "C02, C04, C05",
+      "title": "Examens, conditions, évaluations et qualifications",
+      "RT": [
+        "RT03",
+        "RT06",
+        "RT07",
+        "RT08",
+        "RT09"
+      ],
+      "PC": [
+        "PC09",
+        "PC10",
+        "PC14",
+        "PC15",
+        "PC16",
+        "PC29",
+        "PC30",
+        "PC32",
+        "PC34",
+        "PC36"
+      ],
+      "integration_prerequisites": [
+        "PD05",
+        "PD06"
+      ],
+      "scope": "src/domains/ ; prédicats fournis/sources exactes, témoins et réserves, garde commune avec erreur spécifique, agrégats, règles d'autorité et décision. Les prédicats purs démarrent indépendamment de state ; conditions vivantes avec PD02/04.",
+      "verification": "E06/E13/E25–30/E33 ; FAIRNESS-017/ROBUSTNESS-034 stricts ; états faux/non établi/indisponible distincts ; décision ≠ effet.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 61,
+        "E": 9
+      }
+    },
+    {
+      "id": "PD08",
+      "owner": "C02 + C01",
+      "contributors": "C03, C04, C05, C08",
+      "title": "Transmission, Pratique, maturation et transformations",
+      "RT": [
+        "RT02",
+        "RT06",
+        "RT07",
+        "RT08",
+        "RT10",
+        "RT11"
+      ],
+      "PC": [
+        "PC10",
+        "PC11",
+        "PC12",
+        "PC23",
+        "PC24",
+        "PC28",
+        "PC29",
+        "PC30",
+        "PC31",
+        "PC32",
+        "PC33",
+        "PC34"
+      ],
+      "integration_prerequisites": [
+        "PD02",
+        "PD04",
+        "PD07"
+      ],
+      "scope": "src/domains/ et src/system/ ; contenus et associations des huit objets, activités contextualisées, transmission et observations avec conditions propres ; opérations lifecycle exactes, calculs de support PD06. Pas de sept phases obligatoires.",
+      "verification": "V02–04, E06/E09/E15/E23–26 ; transmission/réception/transformation/qualification distinctes ; preuves d'autorité et refus correct.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 20,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD09",
+      "owner": "C01",
+      "contributors": "C02, C04, C05, C06",
+      "title": "Collectifs, graphes, filiation, cascades et expansion",
+      "RT": [
+        "RT01",
+        "RT03",
+        "RT04",
+        "RT07",
+        "RT08"
+      ],
+      "PC": [
+        "PC01",
+        "PC04",
+        "PC05",
+        "PC13",
+        "PC14",
+        "PC15",
+        "PC17",
+        "PC18",
+        "PC29",
+        "PC32",
+        "PC34"
+      ],
+      "integration_prerequisites": [
+        "PD02",
+        "PD06",
+        "PD07"
+      ],
+      "scope": "src/domains/ + numeric/state ; vues de Cohortes, graphes dérivés et conventions, degrés/densité/spectres, contribution/filiation/reproduction. Relais et cascades utilisent PD08 lorsque conditions scientifiques concernées.",
+      "verification": "E02/E06/E11/E20/E24–26 ; graphes petits/déconnectés, non-convergence, densité et R séparés de résistance ; admission ≠ reconnaissance.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 42,
+        "E": 2
+      }
+    },
+    {
+      "id": "PD10",
+      "owner": "C01",
+      "contributors": "C02, C04, C05, C06, C07",
+      "title": "Dynamiques, temporalité, mémoire, contexte et régulation",
+      "RT": [
+        "RT03",
+        "RT05",
+        "RT06",
+        "RT07",
+        "RT08",
+        "RT09"
+      ],
+      "PC": [
+        "PC07",
+        "PC09",
+        "PC11",
+        "PC13",
+        "PC14",
+        "PC19",
+        "PC20",
+        "PC21",
+        "PC22",
+        "PC29",
+        "PC30",
+        "PC32",
+        "PC34",
+        "PC36"
+      ],
+      "integration_prerequisites": [
+        "PD02",
+        "PD06",
+        "PD07"
+      ],
+      "scope": "src/detail/numeric/ et domains/state ; RHS, noyaux et opérateurs définis, historique proportionné, signes/conventions conservés. Intégration/solveur seulement modèle défini et autorisation ; interventions via PD04. RV06/RV09/RV10/RV11 à instruire.",
+      "verification": "E09/E12/E13/E25/E27/E28/E32 ; raw matrix ≠ métrique, score ≠ probabilité, RHS ≠ solution, noyau adaptatif ≠ stationnaire.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 41,
+        "E": 7
+      }
+    },
+    {
+      "id": "PD11",
+      "owner": "C02 + C01",
+      "contributors": "C04, C05, C03, C08",
+      "title": "Tradition, acquis et continuité",
+      "RT": [
+        "RT01",
+        "RT06",
+        "RT07",
+        "RT12",
+        "RT13",
+        "RT15",
+        "RT16"
+      ],
+      "PC": [
+        "PC02",
+        "PC03",
+        "PC04",
+        "PC21",
+        "PC23",
+        "PC25",
+        "PC30",
+        "PC32",
+        "PC35",
+        "PC39",
+        "PC40",
+        "PC41"
+      ],
+      "integration_prerequisites": [
+        "PD02",
+        "PD04",
+        "PD05",
+        "PD07"
+      ],
+      "scope": "src/system/, state, resources, codec, domains ; productions reconnues et provenance, sélection des dépendances, capture native, manifeste logique, restitution et réemploi distincts. Pas de DB/format .tl obligatoire.",
+      "verification": "E03/E12/E18/E20–21/E33–35, V07 ; manque, incompatibilité, alias, reprise limitée, inspection sans exécution, identité conservée en continuation.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 12,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD12",
+      "owner": "C01 + C06",
+      "contributors": "C02, C04, C05",
+      "title": "Low Data, recherche et expérimentation comparative",
+      "RT": [
+        "RT03",
+        "RT05",
+        "RT09",
+        "RT13",
+        "RT20"
+      ],
+      "PC": [
+        "PC09",
+        "PC13",
+        "PC14",
+        "PC15",
+        "PC16",
+        "PC19",
+        "PC20",
+        "PC22",
+        "PC29",
+        "PC36",
+        "PC37",
+        "PC38"
+      ],
+      "integration_prerequisites": [
+        "PD04",
+        "PD06",
+        "PD07"
+      ],
+      "scope": "Source-bound operations/relations LD, sélection/reconstruction si critères définis, protocole A/B/C, ressources natives, réemploi validé. RV12 n'invente pas J_sel. Recherche et optimisation par moyens qualifiés.",
+      "verification": "E18/E22/E27/E29–31 ; données/calcul/mémoire/qualité comparables, pas de minimalité ni gain TL présumés.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 21,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD13",
+      "owner": "C05",
+      "contributors": "C01, C02, C04, C06",
+      "title": "Révisions normatives ciblées",
+      "RT": [
+        "RT19"
+      ],
+      "PC": [
+        "PC09",
+        "PC10",
+        "PC29",
+        "PC32",
+        "PC36"
+      ],
+      "integration_prerequisites": [],
+      "scope": "Dossiers RV01–15, exact input/output/erreurs/propriétés et contre-épreuves ; priorité tllib-specs#231. Décision autoritaire en amont, nouveau snapshot et migration #244/#240 séparés. Pas de changement normatif dans tllib.",
+      "verification": "Tests actuels et candidats distincts ; handoff/catalogue/acceptances validés avant nouveau lock ; aucun blocker global.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD14",
+      "owner": "C03",
+      "contributors": "C01, C02, C04, C05, C07, C08",
+      "title": "API Python et parité incrémentales",
+      "RT": [
+        "RT17"
+      ],
+      "PC": [
+        "PC06",
+        "PC08",
+        "PC25",
+        "PC26",
+        "PC27"
+      ],
+      "integration_prerequisites": [
+        "PD01"
+      ],
+      "scope": "bindings/python/native et tllib/ ; bridge CPython conservé, nanobind sur nouvelles surfaces, typing, erreurs, lifetime/GIL. Uniquement API utile et stabilisée ; aucune science Python.",
+      "verification": "G6-2, tests de wheel CPython 3.12, manifest parité et preuve de mêmes cas/erreurs.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD15",
+      "owner": "C05",
+      "contributors": "C01, C02, C03, C04, C07",
+      "title": "Conformité continue au snapshot",
+      "RT": [
+        "RT18",
+        "RT19"
+      ],
+      "PC": [
+        "PC06",
+        "PC10",
+        "PC29",
+        "PC40"
+      ],
+      "integration_prerequisites": [],
+      "scope": "Réutiliser conformance/decisions.json, generated/specs, tools/specs_pipeline.py, tests/specs ; relier chaque ID et acceptance à JUnit réellement réussi et provenance. Couverture commune seulement si preuves vérifient chaque obligation.",
+      "verification": "G6-7 ; aucun support par présence de code, registry ou descripteur ; 694 obligations ou population migrée explicitement.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD16",
+      "owner": "C06",
+      "contributors": "C01, C02, C03, C04, C05, C07",
+      "title": "Performance et frugalité vérifiées (#12)",
+      "RT": [
+        "RT20"
+      ],
+      "PC": [
+        "PC08",
+        "PC13",
+        "PC14",
+        "PC15",
+        "PC17",
+        "PC18",
+        "PC20",
+        "PC22",
+        "PC25",
+        "PC26",
+        "PC37",
+        "PC38"
+      ],
+      "integration_prerequisites": [],
+      "scope": "Benchmarks P01–P09 dans leur portée, workloads représentatifs, allocations/copies/coût total, backend seulement sur justification et preuve. Ne pas dupliquer science.",
+      "verification": "E22/E31, G6-6 ; budgets validés, répétitions, environnement, exactitude, A/B/C, sans gain proclamé.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD17",
+      "owner": "C07",
+      "contributors": "C01, C02, C03, C04, C05, C06",
+      "title": "Build, compatibilité, sécurité et release (#11)",
+      "RT": [
+        "RT21"
+      ],
+      "PC": [
+        "PC06",
+        "PC08",
+        "PC25",
+        "PC26",
+        "PC40",
+        "PC41"
+      ],
+      "integration_prerequisites": [
+        "PD01"
+      ],
+      "scope": "CMake/CTest, pyproject, CI et install ; dépendances pin/licence/ABI/transitives/offline, artefacts natifs/wheel, consommateurs. Politique #13/#14 et plateformes #260 conservées ; tests déclenchés réellement.",
+      "verification": "G6-1/2/7 ; Tier 1 fondations Linux x86_64 CPython 3.12, pas promesse Windows/macOS/GPU ; gate V1 complet sur même SHA.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    },
+    {
+      "id": "PD18",
+      "owner": "C08",
+      "contributors": "C01, C02, C03, C04, C05, C06, C07",
+      "title": "Expérience développeur, exemples et documentation (#10)",
+      "RT": [
+        "RT22"
+      ],
+      "PC": [
+        "PC01",
+        "PC02",
+        "PC23",
+        "PC28",
+        "PC31",
+        "PC39",
+        "PC41"
+      ],
+      "integration_prerequisites": [],
+      "scope": "Docs de constitution/consultation/complément/exécution/continuation, exemples C++/Python et contribution, limites explicites. Exemples et statut d'API à jour des preuves.",
+      "verification": "V01–07, commandes et exemples testés, pas de tutoriel fictif ; docs publiques et matrice de support exactes.",
+      "primary_obligations": {
+        "S": 0,
+        "C": 0,
+        "E": 0
+      }
+    }
+  ],
+  "topological_order": [
+    "PD01",
+    "PD02",
+    "PD03",
+    "PD04",
+    "PD05",
+    "PD06",
+    "PD07",
+    "PD08",
+    "PD09",
+    "PD10",
+    "PD11",
+    "PD12",
+    "PD13",
+    "PD14",
+    "PD15",
+    "PD16",
+    "PD17",
+    "PD18"
+  ],
+  "counts": {
+    "pc": 41,
+    "rt": 22,
+    "contract_rows": 694,
+    "lots": 178
+  }
+}

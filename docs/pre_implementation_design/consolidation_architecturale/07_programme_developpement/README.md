@@ -1,0 +1,14 @@
+# Chantier 7 — Programme de développement et réconciliation du backlog
+
+4 décembre 2026. [Consolidation](../README.md) · [Architecture du chantier 6](../06_architecture_integree/README.md). Bases : `b57b81fb1987449d534fe67291eb122df3ef3810` (consolidation), `ee41bfcb73621f297c805ae0249d5fd5dc535204` (tllib main), `07439babd59c657354e3200ed24c55e2e3eeb72c` (snapshot verrouillé).
+
+| Lot | Livrable | Etat |
+|---|---|---|
+| 7.1 | [Réconciliation](RECONCILIATION_CONTRATS.md), [694 lignes de rapprochement](RAPPROCHEMENT_CONTRATS.tsv) | Réalisé pour population, rattachements candidats et révisions ciblées |
+| 7.2 | [Programme](PROGRAMME_DEVELOPPEMENT.md), [graphe JSON](PROGRAMME.json) | Réalisé : 18 périmètres PD, responsabilités, dépendances de tranches et critères |
+| 7.3 | [Migration GitHub](MIGRATION_GITHUB.md), [178 lots](MIGRATION_LOTS.tsv), [inventaire observé](INVENTAIRE_GITHUB.json) | Réalisé : plan de migration, non mutation administrative |
+| 7.4 | [Plan de livraisons](PLAN_LIVRAISONS.md) | Réalisé au niveau programme : premières cartes, incréments et critères V1 |
+
+**Résultat :** les 694 obligations et 178 lots réels sont raccordés sans omission ni double attribution, 36 epics et huit jalons observés. 432 structural_only, 237 conditionnels, 25 exécutables ; 693 unimplemented et un blocked-by-spec sur main, aucune preuve acceptance dans decisions.json ; PR #286 ouverte non fusionnée. 48 contrats rouverts pour la matrice et cinq autres pour parents de garde/pilote, sept fichiers acceptance ciblés ; métadonnées de registry des 36 domaines. Les orientations PD/S et candidats PC ne certifient pas 694 décisions opérationnelles détaillées : la préparation individuelle de chaque livraison reste requise. 446 obligations de représentation/validation (y compris 14 conditionnels Values), autres groupes par fonctions ; cinq gardes intégrables proposées ; 15 RV et 32 IDs ciblés conservés. Les 18 PD ne sont pas des classes, des issues ou de nouveaux modules ; 41 PC/22 RT rattachés. Les 96 lots multi-PD, 79 lots PD05 et 3 mono-PD restants ont une proposition de migration, pas une fermeture automatique.
+
+La seconde passe est clôturée **au niveau conception et programme**, 7 chantiers et 26 sous-lots. Les études, prototypes indépendants P01–09 et preuves de couverture documentaire restent distincts de l'implémentation et de la conformité scientifique. La réconciliation ne change pas la population normative, ne choisit pas un backend obligatoire et ne publie pas une V1 partielle. Aucun code, norme, snapshot, ADR produit, issue, PR, label ni milestone modifié. Aucun test produit exécuté dans le chantier 7. Les choix d'architecture et de migration sont à adopter explicitement ; puis commencer les cartes concrètes, en réutilisant le travail déjà ouvert et les fondations. Les détails de la révision individuelle et de la qualification sont intégrés au programme, pas reportés à un nouvel audit général.

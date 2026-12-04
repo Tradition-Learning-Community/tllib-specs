@@ -12,7 +12,7 @@ La première passe couvre documentairement 36 domaines, 694 contrats et les comp
 | 04 Modes de réalisation | [Modes, arbitrages et compositions](04_modes_realisation/README.md) | Réalisé — 3/3 (choix de conception, révisions proposées) |
 | 05 Répartition technique | [Responsabilités, frontières et preuves](05_repartition_technique/README.md) | Réalisé — 2/2 (attribution de conception) |
 | 06 Architecture intégrée | [Architecture cible, graphe et parcours](06_architecture_integree/README.md) | Réalisé — 3/3 (conception et prototype indépendant) |
-| 07 Programme de développement | Contrats, lots, issues, milestones et migrations traçables | À entreprendre |
+| 07 Programme de développement | [Réconciliation, programme et livraisons](07_programme_developpement/README.md) | Réalisé — 4/4 (programme de conception, migration proposée) |
 
 ## Chantier 01 — clôturé
 
@@ -46,3 +46,7 @@ Ces lots ne sont pas six modules. Les résultats des lots précédents sont réu
 ## Chantier 06 — Architecture intégrée (clôturé au niveau conception)
 
 [Chantier 6](06_architecture_integree/README.md) : [graphe réel/cible](06_architecture_integree/DEPENDANCES_TECHNIQUES.md), [9 décisions d'architecture](06_architecture_integree/ARCHITECTURE_CIBLE.md), [7 parcours et P09 exécuté](06_architecture_integree/PARCOURS_ET_VALIDATION.md). Cible native compilée proposée au-dessus de tllib::core, moteur scientifique unique, frontières acycliques, 41 PC placées ; 13 vérifications indépendantes, pas de build produit ni modification normative. Prochain chantier : 07 — réconciliation du programme et du backlog.
+
+## Chantier 07 — Programme de développement (clôturé au niveau conception)
+
+[Chantier 7](07_programme_developpement/README.md) : [694 obligations rapprochées](07_programme_developpement/RAPPROCHEMENT_CONTRATS.tsv), [programme PD et dépendances](07_programme_developpement/PROGRAMME_DEVELOPPEMENT.md), [178 lots et migration](07_programme_developpement/MIGRATION_GITHUB.md), [premières cartes et plan de livraison](07_programme_developpement/PLAN_LIVRAISONS.md). Les 36 domaines et les 8 jalons observés restent repères, non granularité de code. 41 PC/22 RT raccordés ; cinq gardes intégrables candidates et 15 RV conservés. Aucune issue, code ou norme modifiée ; qualification de chaque opération, adoption de l'architecture et migration explicites avant implémentation. **Seconde passe : 7/7 chantiers, 26/26 sous-lots de conception réalisés.** Ce n'est pas une mesure d'implémentation. Passer au développement et aux preuves selon le programme, sans nouvel audit général.
