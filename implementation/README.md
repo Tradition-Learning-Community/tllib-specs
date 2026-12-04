@@ -1,0 +1,34 @@
+# implementation — référentiel de réalisation de tllib
+
+**Statut : lot 1, organisation et inventaire des acquis.** Le nom et le principe du dossier ont été retenus par le porteur du projet ; les spécifications détaillées et leurs choix d'interface ne sont pas encore adoptés. Ce répertoire n'est pas une implémentation exécutée et ne constitue pas un nouveau freeze scientifique.
+
+## Objet et autorités
+
+Ce référentiel est destiné à devenir le point d'entrée de réalisation de la bibliothèque unifiée `tllib`. Organiser le travail selon les besoins fonctionnels, mécanismes, dépendances, interfaces et comportements, et non par contrat isolé ou par profil de contributeur. Aucun dossier par TLC-FC ni par composant de contribution.
+
+- [Corpus préparatoire épinglé](https://github.com/Tradition-Learning-Community/tllib-specs/tree/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design) : fondements, conception, simulations, benchmarks, douze groupes de première passe et sept chantiers de consolidation. Il reste intact et justifie les décisions.
+- `maths/`, `registry/`, `handoff/` : autorité scientifique/contractuelle inchangée. Le référentiel de réalisation ne les remplace pas ; tout travail touchant une obligation doit vérifier le contrat, ses dépendances, ses conditions et acceptances exactes au snapshot adopté. Les propositions de révision ne sont pas des contrats applicables.
+- [Produit tllib](https://github.com/Tradition-Learning-Community/tllib/tree/ee41bfcb73621f297c805ae0249d5fd5dc535204) : baseline examinée par la consolidation, moteur C++20 unique, API C++/Python, runtime et providers explicites. Les ADR et les politiques produit en vigueur restent applicables tant qu'une modification n'est pas adoptée.
+- Snapshot scientifique consommé par le produit dans les études : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Ne pas confondre ce snapshot avec le commit de conception `f6a61247f18faafe2989f325b5c0ac1b42927754`.
+
+## Lire et contribuer
+
+1. [Organisation de réalisation](ORGANISATION.md) : découpage fonctionnel, frontières de contenu, progression des cinq lots et ancrage PC/RT/PD.
+2. [Couverture des sources](SOURCE-COVERAGE.tsv) : les 202 fichiers du corpus épinglé, avec identifiant de blob, destination(s) de réalisation prévue(s), mode de traitement et sujet. Toutes les lignes sont **à extraire ou vérifier** dans les lots 2–5 ; l'inventaire ne prouve pas la couverture sémantique. Aucune source n'est supprimée.
+3. Les spécifications cibles seront créées dans les lots suivants, sans fichiers vides. Pour chaque contribution, l'issue désignera la spécification précise, le périmètre de code, le composant responsable, les dépendances et les preuves attendues ; une spécification commune peut servir à plusieurs issues/composants.
+
+## Règles de capitalisation
+
+Ne pas calquer les documents sources. Relation plusieurs-à-plusieurs entre études et spécifications. Une définition commune, des compositions qui y renvoient ; conserver les différences scientifiques. Les résultats adoptés, variantes conditionnelles, propositions à instruire et preuves expérimentales doivent être distincts. Pas de formule, seuil, état, sémantique ou acceptation inventés. Pas de duplication des matrices déjà structurées ; leur réutilisation est prévue au lot 5 avec traçabilité des sections de réalisation. Les études sans TL et les simulations documentaires ne valident pas l'apprentissage TL.
+
+## Avancement
+
+| Lot | Objet | État |
+|---|---|---|
+| 1 | Organisation et inventaire | Inventaire exhaustif au niveau fichiers, plan de destinations et ancrage des repères établis |
+| 2 | Fondations et mécanismes | À rédiger et vérifier |
+| 3 | Fonctionnement intégré | À rédiger et vérifier |
+| 4 | Architecture et interfaces | À rédiger, vérifier et qualifier |
+| 5 | Vérification et programme | À rédiger et vérifier ; contrôle final de couverture |
+
+Le lot 1 n'autorise pas à ouvrir des travaux `status:ready` à partir de titres seuls. Les exigences de preuve, décisions AI/RV encore ouvertes, lecture précise des obligations et adoption du référentiel restent nécessaires. Aucune modification du produit, de ses issues ni des contrats normatifs.
