@@ -48,6 +48,8 @@ Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tlli
   - [Message](objects/MESSAGE.md), [Principe](objects/PRINCIPE.md), [Valeur](objects/VALEUR.md), [Vertu](objects/VERTU.md)
   - [Capacité](objects/CAPACITE.md), [Compétence](objects/COMPETENCE.md), [Pratique](objects/PRATIQUE.md), [Expérience vécue](objects/EXPERIENCE_VECUE.md)
 - [Relations — groupe 03](relations/README.md)
+- [Structures collectives — groupe 04](structures/README.md)
+  - [Cohorte](structures/COHORTE.md), [Génération](structures/GENERATION.md), [Cascade](structures/CASCADE.md)
 - Autres groupes : à étudier progressivement selon le design réel.
 
 Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
