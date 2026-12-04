@@ -42,6 +42,9 @@ Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tlli
   - [Maître](entities/MAITRE.md)
   - [Disciple](entities/DISCIPLE.md)
   - [Communauté](entities/COMMUNAUTE.md)
-- Objets, relations et autres groupes : à étudier progressivement selon le design réel.
+- [Objects — synthèse du groupe 02](objects/README.md)
+  - [Message](objects/MESSAGE.md), [Principe](objects/PRINCIPE.md), [Valeur](objects/VALEUR.md), [Vertu](objects/VERTU.md)
+  - [Capacité](objects/CAPACITE.md), [Compétence](objects/COMPETENCE.md), [Pratique](objects/PRATIQUE.md), [Expérience vécue](objects/EXPERIENCE_VECUE.md)
+- Relations et autres groupes : à étudier progressivement selon le design réel.
 
 Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
