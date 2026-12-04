@@ -1,0 +1,26 @@
+# Consolidation architecturale de tllib — deuxième passe
+
+Ouverture le 4 décembre 2026. [Première passe](../etudes_appartenance_et_realisation/README.md), référence `baf58ee7f614a6891c1f480e98639b2618efa8e1`. [Méthode et orientations](METHODE_ET_ORIENTATIONS.md).
+
+La première passe couvre documentairement 36 domaines, 694 contrats et les compléments du design. La seconde rapproche les besoins plutôt que refaire les études par concept. Les directives actuelles restent applicables jusqu'à révision explicite ; leur nombre et leur découpage ne constituent pas une cible de produit.
+
+| Chantier | Résultat | État |
+|---|---|---|
+| 01 Analyse fonctionnelle et redondances | Besoins communs, différences, rattachements et simplifications | En cours |
+| 02 Primitives communes | Catalogue qualifié des types, structures, fonctions, services et dépendances | À entreprendre |
+| 03 Qualification des réutilisations | Existant, solutions externes, preuves et coût | À entreprendre |
+| 04 Modes de réalisation | Réemploi, composition, adaptation, réalisation, révision ou retrait justifié | À entreprendre |
+| 05 Répartition technique | Responsables, contributeurs, langages, interfaces, tests | À entreprendre |
+| 06 Architecture intégrée | Modules réels et dépendances techniques | À entreprendre |
+| 07 Programme de développement | Contrats, lots, issues, milestones et migrations traçables | À entreprendre |
+
+## Chantier 01
+
+- [Lot 1.1 — Constitution, identités, instances et structures composites](01_analyse_fonctionnelle/01_CONSTITUTION_IDENTITES_INSTANCES_STRUCTURES.md) : étude réalisée, décisions candidates à confronter aux lots suivants ; [matrice de rapprochement et épreuves](01_analyse_fonctionnelle/01_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md).
+- Lot 1.2 — Représentations mathématiques, expressions, fonctions et opérateurs.
+- Lot 1.3 — Ressources, données, modèles, algorithmes et interopérabilité.
+- Lot 1.4 — Activités, relations, interactions, transmission et compositions.
+- Lot 1.5 — Observations, évaluation, régulation, propriétés et optimisation.
+- Lot 1.6 — États, temporalité, mémoire, provenance, évolution et continuité.
+
+Ces lots ne sont pas six modules. Pas de dossier vide ni de livrable fictif pour les chantiers futurs. Les conclusions restent révisables avec justification. Aucun code ou contrat normatif modifié.
