@@ -19,7 +19,7 @@ La première passe couvre documentairement 36 domaines, 694 contrats et les comp
 - [Lot 1.1 — Constitution, identités, instances et structures composites](01_analyse_fonctionnelle/01_CONSTITUTION_IDENTITES_INSTANCES_STRUCTURES.md) : étude réalisée, décisions candidates à confronter aux lots suivants ; [matrice de rapprochement et épreuves](01_analyse_fonctionnelle/01_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md).
 - [Lot 1.2 — Représentations mathématiques, expressions, fonctions et opérateurs](01_analyse_fonctionnelle/02_REPRESENTATIONS_MATHEMATIQUES_EXPRESSIONS_FONCTIONS_OPERATEURS.md) : étude réalisée, décisions candidates ; [matrice de rapprochement et épreuves](01_analyse_fonctionnelle/02_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md).
 - [Lot 1.3 — Ressources, données, modèles, algorithmes et interopérabilité](01_analyse_fonctionnelle/03_RESSOURCES_DONNEES_MODELES_ALGORITHMES_INTEROPERABILITE.md) : étude réalisée, réemploi des lots 1.1 et 1.2 ; [matrice de rapprochement et épreuves](01_analyse_fonctionnelle/03_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md).
-- Lot 1.4 — Activités, relations, interactions, transmission et compositions.
+- [Lot 1.4 — Activités, relations, interactions, transmission et compositions](01_analyse_fonctionnelle/04_ACTIVITES_RELATIONS_INTERACTIONS_TRANSMISSION_COMPOSITIONS.md) : étude réalisée, réemploi des lots 1.1–1.3 ; [matrice de rapprochement et épreuves](01_analyse_fonctionnelle/04_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md).
 - Lot 1.5 — Observations, évaluation, régulation, propriétés et optimisation.
 - Lot 1.6 — États, temporalité, mémoire, provenance, évolution et continuité.
 
