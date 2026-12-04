@@ -1,0 +1,47 @@
+# Études d'appartenance et de réalisation de tllib
+
+**Première passe — 4 décembre 2026.** Études de conception critiques et non normatives. Le design de référence est celui du commit `917f2b4c2813ac1bf864ce5f39d5263670872fae`. Le snapshot scientifique consommé par tllib est `07439babd59c657354e3200ed24c55e2e3eeb72c`; le produit examiné est `ee41bfcb73621f297c805ae0249d5fd5dc535204`. Ces références ne signifient pas que l'existant est définitif.
+
+## But et méthode
+
+Identifier les travaux concrets des huit composants techniques, puis leurs dépendances, afin de reconstruire les lots, issues et milestones. Première passe par groupes et documents du [design](../conception/README.md), en confrontant mathématiques, contrats et code. Seconde passe : confronter toutes les fiches, éliminer les redondances, décider les primitives, interfaces, dépendances et responsabilités. Pas de choix de langage par nom d'objet, pas de duplication systématique C++/Python, pas de progression imposée aux contributeurs indépendants. L'ordre de constitution, consultation, complément, exécution et continuité est un parcours d'utilisation, non l'ordre de construction.
+
+TL est une stratégie, pas un nouvel algorithme d'apprentissage. Les développeurs conservent leurs modèles, algorithmes, données et bibliothèques (PyTorch, TensorFlow, JAX, scikit-learn, etc.). Distinguer la provenance du type, du contenu, de sa représentation et du traitement. Une ressource externe fournie par l'application n'impose pas une dépendance interne. Un Principe TL peut contenir une expression fournie par l'utilisateur et représentée par une bibliothèque externe. Examiner aussi les mécanismes transférables de PINN, SciML et autres recherches sans assimiler leurs concepts aux objets TL.
+
+Modes de réalisation : conserver/réutiliser, hériter si la substituabilité est réelle, adapter, encapsuler, composer, mutualiser, programmer, représenter fidèlement, ou étudier une solution manquante. Réexaminer ce qui existe; proposer amélioration, remplacement ou suppression si justifiée (coûts, couverture, dépendances, preuves, migration). Ne pas supprimer du code ou des contrats dans cette passe.
+
+## Déclinaison des mathématiques en informatique
+
+Ne pas confondre une restriction normative actuelle et une impossibilité mathématique. Distinguer quatre cas dans chaque fiche :
+
+1. **R — représentation exacte** de l'objet formel ou de ses références, sans prétendre le calculer.
+2. **E — réalisation exacte dans un cas concret** : structure finie, opérandes et lois spécifiés, mêmes relations/observables que le modèle retenu. Le calcul flottant reste soumis à ses erreurs numériques.
+3. **A — approximation candidate** : projection, troncature, discrétisation, échantillonnage ou estimation. Préciser domaine, hypothèses, quantités préservées/perdues, erreur ou convergence lorsqu'établissables et comparaison à une référence. Une réalisation pratique n'est pas automatiquement équivalente à la structure abstraite.
+4. **Q — question scientifique** : donnée, opérateur, mesure ou identification non définis. Proposer des réalisations et expériences concrètes, sans inventer la signification d'un symbole ou présenter un proxy comme une preuve.
+
+Un même besoin peut relever de plusieurs cas selon son utilisation. Les contrats publiés restent la référence de conformité du produit actuel : une nouvelle réalisation qui dépasse leurs permissions est une proposition de recherche/design, à valider et faire évoluer en amont avant publication normative. Ne pas transformer automatiquement tous les problèmes ouverts en blockers du travail indépendant.
+
+## Destinations de travail
+
+| Composant | Responsabilité étudiée |
+|---|---|
+| 01 Core C++20 & API C++ | Structures et opérations de référence; primitives communes et sémantique TL. |
+| 02 Runtime & Providers | Dispatch, capacités d'exécution, contexte et composition autorisée. |
+| 03 Python API & Bindings | Interfaces, compositions et adaptateurs; pas de second moteur normatif. |
+| 04 Data & Interoperability | Représentations, échange, formats, ownership et durée de vie. |
+| 05 Scientific Conformance | Tests de contrats, preuves de préservation, validation des déclinaisons. |
+| 06 Performance & Optimization | Mesurer avant de spécialiser, coût des opérations et intégrations. |
+| 07 Build, CI & Distribution | Dépendances, options, compatibilité et distribution. |
+| 08 Developer Experience & Documentation | Parcours et exemples exacts, limites, intégrations. |
+
+Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tllib/blob/ee41bfcb73621f297c805ae0249d5fd5dc535204/docs/v1/PRODUCT-CONTRACT.md) prévoit un moteur natif unique et deux API. Les façades peuvent composer des mécanismes communs sans classe native homonyme. Si une autre frontière se révèle préférable, documenter la proposition et faire valider l'évolution. Les huit groupes ne sont pas huit modules ou huit tâches obligatoires pour chaque feature.
+
+## Index de la première passe
+
+- [Entities — synthèse du groupe](entities/README.md)
+  - [Maître](entities/MAITRE.md)
+  - [Disciple](entities/DISCIPLE.md)
+  - [Communauté](entities/COMMUNAUTE.md)
+- Objets, relations et autres groupes : à étudier progressivement selon le design réel.
+
+Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
