@@ -11,7 +11,7 @@ La première passe couvre documentairement 36 domaines, 694 contrats et les comp
 | 03 Qualification des réutilisations | [Cartographie et essais](03_qualification_reemploi/README.md), solutions et méthodes | Réalisé — 4/4 (qualification, limites documentées) |
 | 04 Modes de réalisation | [Modes, arbitrages et compositions](04_modes_realisation/README.md) | Réalisé — 3/3 (choix de conception, révisions proposées) |
 | 05 Répartition technique | [Responsabilités, frontières et preuves](05_repartition_technique/README.md) | Réalisé — 2/2 (attribution de conception) |
-| 06 Architecture intégrée | Modules réels et dépendances techniques | À entreprendre |
+| 06 Architecture intégrée | [Architecture cible, graphe et parcours](06_architecture_integree/README.md) | Réalisé — 3/3 (conception et prototype indépendant) |
 | 07 Programme de développement | Contrats, lots, issues, milestones et migrations traçables | À entreprendre |
 
 ## Chantier 01 — clôturé
@@ -42,3 +42,7 @@ Ces lots ne sont pas six modules. Les résultats des lots précédents sont réu
 ## Chantier 05 — Répartition technique (clôturé au niveau conception)
 
 [Chantier 5](05_repartition_technique/README.md) : [41 PC, 22 RT, 7 MR, 15 RV répartis](05_repartition_technique/RESPONSABILITES_ET_TRAVAUX.md) entre les huit composants existants, [13 frontières et 35 familles d'épreuves](05_repartition_technique/FRONTIERES_INTERFACES_ET_TESTS.md). Les 236 cas sources restent traçables. Aucune nouvelle issue, équipe ou architecture imposée ; aucun test logiciel exécuté, aucune modification du produit ou de la norme. Prochain chantier : 06 — architecture intégrée.
+
+## Chantier 06 — Architecture intégrée (clôturé au niveau conception)
+
+[Chantier 6](06_architecture_integree/README.md) : [graphe réel/cible](06_architecture_integree/DEPENDANCES_TECHNIQUES.md), [9 décisions d'architecture](06_architecture_integree/ARCHITECTURE_CIBLE.md), [7 parcours et P09 exécuté](06_architecture_integree/PARCOURS_ET_VALIDATION.md). Cible native compilée proposée au-dessus de tllib::core, moteur scientifique unique, frontières acycliques, 41 PC placées ; 13 vérifications indépendantes, pas de build produit ni modification normative. Prochain chantier : 07 — réconciliation du programme et du backlog.

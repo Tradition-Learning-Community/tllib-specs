@@ -1,0 +1,151 @@
+{
+  "source": {
+    "consolidation": "d608102b723b829704a1b5b4af0ec1e2a68b2349",
+    "product": "ee41bfcb73621f297c805ae0249d5fd5dc535204",
+    "scope": "literal tllib includes in nine headers and native CPython bridge; proposed internal zones, not compiler output"
+  },
+  "actual_includes": {
+    "include/tllib/build_info.hpp": [],
+    "include/tllib/core/identity.hpp": [
+      "include/tllib/core/result.hpp"
+    ],
+    "include/tllib/core/result.hpp": [],
+    "include/tllib/core/array_view.hpp": [
+      "include/tllib/core/result.hpp"
+    ],
+    "include/tllib/shared/contracts.hpp": [
+      "include/tllib/core/identity.hpp"
+    ],
+    "include/tllib/providers/provider.hpp": [
+      "include/tllib/core/identity.hpp",
+      "include/tllib/runtime/execution_context.hpp"
+    ],
+    "include/tllib/runtime/execution_context.hpp": [
+      "include/tllib/core/result.hpp"
+    ],
+    "include/tllib/runtime/registry.hpp": [
+      "include/tllib/providers/provider.hpp"
+    ],
+    "include/tllib/generated/feature_metadata.hpp": [],
+    "bindings/python/native/provider_bridge.cpp": [
+      "include/tllib/providers/provider.hpp",
+      "include/tllib/core/array_view.hpp",
+      "include/tllib/runtime/execution_context.hpp"
+    ]
+  },
+  "proposed_code_zones": {
+    "core": [],
+    "shared": [
+      "core"
+    ],
+    "generated": [],
+    "context": [
+      "core"
+    ],
+    "providers": [
+      "core",
+      "context"
+    ],
+    "registry": [
+      "providers"
+    ],
+    "numeric": [
+      "core"
+    ],
+    "state": [
+      "core",
+      "shared"
+    ],
+    "resources": [
+      "core",
+      "providers",
+      "context"
+    ],
+    "domains": [
+      "core",
+      "shared",
+      "numeric",
+      "state"
+    ],
+    "codec": [
+      "core",
+      "shared",
+      "state"
+    ],
+    "system": [
+      "core",
+      "shared",
+      "generated",
+      "context",
+      "registry",
+      "resources",
+      "domains",
+      "state",
+      "codec"
+    ],
+    "bindings": [
+      "core",
+      "context",
+      "providers",
+      "system"
+    ]
+  },
+  "primary_PC_placement": {
+    "PC05": "core",
+    "PC06": "core",
+    "PC07": "core",
+    "PC08": "core",
+    "PC11": "core",
+    "PC27": "providers",
+    "PC24": "registry",
+    "PC12": "numeric",
+    "PC13": "numeric",
+    "PC14": "numeric",
+    "PC15": "numeric",
+    "PC16": "numeric",
+    "PC17": "numeric",
+    "PC18": "numeric",
+    "PC19": "numeric",
+    "PC20": "numeric",
+    "PC22": "numeric",
+    "PC01": "state",
+    "PC02": "state",
+    "PC03": "state",
+    "PC04": "state",
+    "PC21": "state",
+    "PC28": "state",
+    "PC30": "state",
+    "PC38": "state",
+    "PC23": "resources",
+    "PC25": "resources",
+    "PC26": "resources",
+    "PC09": "domains",
+    "PC10": "domains",
+    "PC29": "domains",
+    "PC32": "domains",
+    "PC34": "domains",
+    "PC36": "domains",
+    "PC40": "codec",
+    "PC31": "system",
+    "PC33": "system",
+    "PC35": "system",
+    "PC37": "system",
+    "PC39": "system",
+    "PC41": "system"
+  },
+  "topological_order_dependencies_first": [
+    "core",
+    "shared",
+    "generated",
+    "context",
+    "providers",
+    "registry",
+    "numeric",
+    "state",
+    "resources",
+    "domains",
+    "codec",
+    "system",
+    "bindings"
+  ]
+}
