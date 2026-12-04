@@ -1,6 +1,6 @@
 # implementation — référentiel de réalisation de tllib
 
-**Statut : lot 1, organisation et inventaire des acquis.** Le nom et le principe du dossier ont été retenus par le porteur du projet ; les spécifications détaillées et leurs choix d'interface ne sont pas encore adoptés. Ce répertoire n'est pas une implémentation exécutée et ne constitue pas un nouveau freeze scientifique.
+**Statut : lots 1–2, organisation et premières spécifications de réalisation.** Le nom et le principe du dossier ont été retenus par le porteur du projet ; les spécifications détaillées et leurs choix d'interface ne sont pas encore adoptés. Ce répertoire n'est pas une implémentation exécutée et ne constitue pas un nouveau freeze scientifique.
 
 ## Objet et autorités
 
@@ -14,7 +14,7 @@ Ce référentiel est destiné à devenir le point d'entrée de réalisation de l
 ## Lire et contribuer
 
 1. [Organisation de réalisation](ORGANISATION.md) : découpage fonctionnel, frontières de contenu, progression des cinq lots et ancrage PC/RT/PD.
-2. [Couverture des sources](SOURCE-COVERAGE.tsv) : les 202 fichiers du corpus épinglé, avec identifiant de blob, destination(s) de réalisation prévue(s), mode de traitement et sujet. Toutes les lignes sont **à extraire ou vérifier** dans les lots 2–5 ; l'inventaire ne prouve pas la couverture sémantique. Aucune source n'est supprimée.
+2. [Couverture des sources](SOURCE-COVERAGE.tsv) : les 202 fichiers du corpus épinglé, avec identifiant de blob, destination(s) de réalisation prévue(s), mode de traitement et sujet. Les lignes restent à extraire ou vérifier ; `partial` indique une exploitation ciblée au lot 2, non une couverture sémantique intégrale. Aucune source n'est supprimée.
 3. Les spécifications cibles seront créées dans les lots suivants, sans fichiers vides. Pour chaque contribution, l'issue désignera la spécification précise, le périmètre de code, le composant responsable, les dépendances et les preuves attendues ; une spécification commune peut servir à plusieurs issues/composants.
 
 ## Règles de capitalisation
@@ -26,9 +26,22 @@ Ne pas calquer les documents sources. Relation plusieurs-à-plusieurs entre étu
 | Lot | Objet | État |
 |---|---|---|
 | 1 | Organisation et inventaire | Inventaire exhaustif au niveau fichiers, plan de destinations et ancrage des repères établis |
-| 2 | Fondations et mécanismes | À rédiger et vérifier |
+| 2 | Fondations et mécanismes | Huit spécifications rédigées ; PC01–38 raccordées ; vérification sémantique exhaustive et interfaces précises à compléter |
 | 3 | Fonctionnement intégré | À rédiger et vérifier |
 | 4 | Architecture et interfaces | À rédiger, vérifier et qualifier |
 | 5 | Vérification et programme | À rédiger et vérifier ; contrôle final de couverture |
 
 Le lot 1 n'autorise pas à ouvrir des travaux `status:ready` à partir de titres seuls. Les exigences de preuve, décisions AI/RV encore ouvertes, lecture précise des obligations et adoption du référentiel restent nécessaires. Aucune modification du produit, de ses issues ni des contrats normatifs.
+
+## Spécifications disponibles — lot 2
+
+- [foundations/MODEL.md](foundations/MODEL.md)
+- [foundations/REPRESENTATIONS.md](foundations/REPRESENTATIONS.md)
+- [foundations/NUMERICS.md](foundations/NUMERICS.md)
+- [foundations/RESOURCES.md](foundations/RESOURCES.md)
+- [mechanisms/ACTIVITIES.md](mechanisms/ACTIVITIES.md)
+- [mechanisms/EXAMINATION.md](mechanisms/EXAMINATION.md)
+- [mechanisms/HISTORY.md](mechanisms/HISTORY.md)
+- [mechanisms/SEARCH.md](mechanisms/SEARCH.md)
+
+PC39–41 sont réservées à la continuité/portabilité du lot 3 ; PC40 pour les descripteurs existants est déjà raccordée dans REPRESENTATIONS. Aucun produit ou test exécuté. Les huit spécifications sont une première rédaction de réalisation commune, non une adoption des choix AI/RV ni une affirmation de complétude de toutes les sources. La matrice conserve les destinations à instruire.

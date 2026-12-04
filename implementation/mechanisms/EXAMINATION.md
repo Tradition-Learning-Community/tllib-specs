@@ -1,0 +1,54 @@
+# Examens, évaluations, décisions et régulation
+
+**Statut : spécification de réalisation, lot 2 — choix préparatoires à adopter avec le référentiel.** Les exigences scientifiques restent celles du snapshot verrouillé `07439babd59c657354e3200ed24c55e2e3eeb72c`.
+Le document fixe les comportements de réalisation et les garanties à conserver. Les noms employés pour décrire les données et opérations sont des noms conceptuels, pas des symboles publics adoptés. Ne pas ajouter une classe ou un wrapper par PC. Les modes de réalisation conservent la portée du chantier 4 ; un mode ou un test candidat ne constitue pas une conformité. Les entrées, sorties, erreurs et acceptances exactes d'une obligation sont à vérifier au snapshot avant une carte exécutable. Les nouvelles interfaces et ABI sont à stabiliser au lot 4 ; les dispositions produit existantes restent applicables.
+
+RT03/06–09, PD07/10 ; F03/F06/F08. Mutualiser le moyen d'examen et d'intervention sans fusionner les règles scientifiques d'évaluation, fidélité, robustesse, équité, validation ou régulation.
+
+## Examen et qualification
+
+| Information | Représentation logique | Condition |
+|---|---|---|
+| Sujet et propriété | Référence située, domaine, propriété/expression/prédicat ou règle | Ne pas confondre sujet de mesure (p.ex. modèle) et sujet scientifique (Disciple, relation, Tradition). |
+| Observations | Références d'ACTIVITIES, sources, population, contexte, protocole, révision | Valeurs, appréciations, désaccords, témoins et résultats simulés distingués. |
+| Moyen d'examen | Fonction, prédicat, vérification finie, preuve fournie, recherche de témoin | Un échantillon ne démontre pas une propriété universelle ; un échec de recherche n'est pas une réfutation. |
+| Conclusion | Satisfaction/réfutation établie dans la portée ou conclusion non établie ; impossibilité/erreur si pertinent | Un Result réussi n'est pas la vérité ; distinguer valeur nulle, absence et non-applicabilité. |
+| Décision | Règle et autorité habilitée, preuve/révision, sujet et portée | Éligibilité, admission, reconnaissance, proposition, décision et acte restent distincts ; aucune promotion implicite. |
+
+Examiner une propriété avec les moyens compatibles : REPRESENTATIONS et NUMERICS, RESOURCES pour évaluateur hôte. Conserver le type et la portée de justification. L'autorité scientifique n'est ni un droit technique, ni une fonction de score, ni une moyenne arbitraire. Les conditions doivent être réexaminées au point d'application si les dépendances ont changé ; publication via ACTIVITIES.
+
+## Évaluation multi-sources et mesures
+
+Réutiliser observations et agrégats compatibles sans les recopier par domaine. Les sources du contrat sont conservées (par exemple EVALUATION-013 : quatre sources et poids prescrits). Si une source exigée manque, conserver un résultat partiel permis sans prétendre à l'agrégat total. Somme pondérée, moyenne, minimum, produit de puissances et conjonction sont des opérations distinctes ; aucune normalisation, moyenne des conclusions ou conversion qualitative→numérique automatique. Garder population, recouvrement, temps et contexte. Les trois niveaux — évaluation classique du travail IA, évaluation scientifique TL, mesure expérimentale de l'apport de TL — restent séparés.
+
+Des évaluateurs existants, River pour évaluation progressive de flux ou Fairlearn pour métriques de groupes, sont candidats hôte ; une évaluation technique peut être reprise avec sa portée, mais ne remplace pas les qualifications TL. Pas de score de maîtrise, d'équité ou de fidélité universel.
+
+## Régulation et examens discriminants
+
+Le mécanisme commun associe diagnostic, proposition, décision, intervention, effet constaté et réexamen. Une correction peut concerner Pratique, Guidage, contenu, relation, ressource ou environnement ; pas nécessairement les poids d'un modèle. Mobiliser un contrôleur, solveur ou détecteur existant lorsqu'il répond à la question. ADWIN peut constater un changement statistique, non décider automatiquement d'une dérive de Tradition. La correction est une activité explicitement autorisée ; le calcul d'une correction n'est pas son application. L'intervention n'est pas déclenchée universellement par chaque métrique.
+
+| Examen | Garantie à préserver |
+|---|---|
+| Robustesse | Quatre aspects et huit facteurs de l'indice restent distincts. Perturbation, résultat de performance, préservation, défaillance et récupération ne sont pas équivalents. Une mesure spectrale ne certifie pas la robustesse. RV04/RV07. |
+| Équité | Populations et contextes définis, groupe absent ≠ erreur nulle. Mesure désagrégée et politique de correction distinctes ; pas de parité ou vote imposés. RV05/RV08. |
+| Fidélité | Références, projections et distances compatibles ; préserver provenance et conditions. Pas de noyau minimal déduit d'un score ou de la réussite d'un transfert. RV04. |
+| Régulation | Modèle correctif, signe et effet dans leur portée ; RV06 conserve l'anomalie de signe de REGULATION-016, aucune inversion arbitraire. |
+| Reconnaissance et validation | Preuves, autorité et conditions propres ; admission ≠ transmetteur reconnu (RV03) ; qualification non héritée par égalité du contenu. |
+
+Constantes source, paramètres contextualisés, quantités estimables et inconnues sont distincts. T-D retient FAIRNESS-017 strictement >0,6 et ROBUSTNESS-034 strictement >0,75 dans leurs contrats ; l'égalité est fausse, pas de calibration ou généralisation. MASTER-003 doit préserver les trois références d'objets et deux de relations, ordre exact, opaque et unresolved vide, sans inventer un oracle de maîtrise. Les conditions, erreurs et acceptances exactes sont celles des packages adoptés. RV05/06/07/08/11/13 restent ouverts à instruction ; on peut réaliser les mécanismes indépendants.
+
+## Contrats de réalisation des moyens communs
+
+La table fusionne le catalogue fonctionnel et les modes de réalisation pour spécifier les interfaces logiques du besoin. Les colonnes de garanties et de réemploi sont complémentaires ; les symboles PC servent à la traçabilité, non au nombre de classes. Les épreuves E sont des cas à préparer, pas des tests réussis.
+
+| Moyen | Entrée → sortie | Garanties et prérequis | Réalisation et épreuves |
+|---|---|---|---|
+| PC29 — Examen de condition, propriété et preuve (O/R) | Propriété ou règle définie, sujet/portée, preuves/observations disponibles et évaluateur éventuel. → Conclusion justifiée dans sa portée, ou impossibilité d'examen explicite. | Prédicat, ordre, logique de conditions, témoin, vérification finie, preuve fournie selon besoin ; distinguer faux, non établi, inaccessible, erreur ; pas de preuve universelle par échantillon ; seuil exact vs tolérance ; pas d'autorité inférée. Prérequis : PC06, PC10. | P+C : Examens par fonctions/prédicats, témoins, règles logiques et preuve fournie. Retour de portée et limite; résultat faux/non établi/indisponible/erreur distinct selon besoin. Pas de moteur universel de preuve. Zone candidate : `domains`. E06,E13 |
+| PC32 — Décision et qualification contextualisées (R) | Sujet, conditions/examens, contributions, autorité habilitée et règle scientifique applicable. → Décision attribuée, qualification ou proposition selon règle, sans effet implicite. | Autorité scientifique distincte des droits techniques ; cumul, désaccord, admissibilité et portée propres ; éligibilité ≠ reconnaissance ≠ acte ; décision sur révision déterminée ; pas de vote/quorum/seuil universel. Prérequis : PC03, PC04, PC29, PC30. | P+C : Règles de décision spécifiques, autorité et preuves référencées à une révision. Eligibility, reconnaissance et effet distincts. Aucun vote, seuil, état scientifique ou qualification implicite inventé. Zone candidate : `domains`. E06,E26 |
+
+
+## Réception attendue
+
+E04–08/E13/E15/E23–30/E32–33 : vérité établie vs non établie, absence de source, seuil à l'égalité, fausse alerte, groupe absent, comparaison sur révision incompatible, désaccord, candidat de correction infaisable, effet non constaté ou indéterminé, nouvelle évaluation ; refus de qualification automatique malgré résultat technique positif. SEARCH traite la recherche de candidats, ACTIVITIES leur mobilisation, effets et réconciliation. Les règles propres des relations et phases seront détaillées au lot 3 ; les cas exacts du snapshot sont vérifiés pour chaque carte.
+
+Sources : [05_OBSERVATIONS_EVALUATION_REGULATION_PROPRIETES_OPTIMISATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/01_analyse_fonctionnelle/05_OBSERVATIONS_EVALUATION_REGULATION_PROPRIETES_OPTIMISATION.md) · [04_ACTIVITES_RELATIONS_INTERACTIONS_TRANSMISSION_COMPOSITIONS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/01_analyse_fonctionnelle/04_ACTIVITES_RELATIONS_INTERACTIONS_TRANSMISSION_COMPOSITIONS.md) · [ARBITRAGES_CONTRACTUELS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/ARBITRAGES_CONTRACTUELS.md) · [EVALUATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/evaluation_regulation/EVALUATION.md) · [REGULATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/evaluation_regulation/REGULATION.md) · [README.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/robustesse_equite/README.md) · [PLAN_LIVRAISONS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/07_programme_developpement/PLAN_LIVRAISONS.md) · [CATALOGUE_PRIMITIVES_COMMUNES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md) · [MODES_PRIMITIVES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/MODES_PRIMITIVES.md) · [TRACABILITE_ET_EPREUVES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/02_primitives_communes/TRACABILITE_ET_EPREUVES.md).
