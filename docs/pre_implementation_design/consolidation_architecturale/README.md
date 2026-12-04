@@ -8,7 +8,7 @@ La première passe couvre documentairement 36 domaines, 694 contrats et les comp
 |---|---|---|
 | 01 Analyse fonctionnelle et redondances | Besoins communs, différences, rattachements et simplifications | Réalisé — 6/6 |
 | 02 Primitives communes | [Catalogue intégré](02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md), garanties, dépendances et épreuves | Réalisé — 4/4 (candidats à qualifier) |
-| 03 Qualification des réutilisations | Existant, solutions externes, preuves et coût | À entreprendre |
+| 03 Qualification des réutilisations | [Cartographie et essais](03_qualification_reemploi/README.md), solutions et méthodes | Réalisé — 4/4 (qualification, limites documentées) |
 | 04 Modes de réalisation | Réemploi, composition, adaptation, réalisation, révision ou retrait justifié | À entreprendre |
 | 05 Répartition technique | Responsables, contributeurs, langages, interfaces, tests | À entreprendre |
 | 06 Architecture intégrée | Modules réels et dépendances techniques | À entreprendre |
@@ -30,3 +30,7 @@ Ces lots ne sont pas six modules. Les résultats des lots précédents sont réu
 ## Chantier 02 — Primitives communes (clôturé)
 
 [Entrée du chantier, sous-lots 2.1–2.4 et arbitrages](02_primitives_communes/README.md). [Catalogue unique](02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md) : 41 primitives candidates, entrées/sorties, garanties et prérequis logiques. [Traçabilité et épreuves](02_primitives_communes/TRACABILITE_ET_EPREUVES.md) : 46 décisions AF, 236 cas sources rattachés à 35 familles de vérification, sans omission ni double affectation principale. Les 41 PC ne sont ni des classes ni des contrats ; les cas sources et acceptances ne sont pas supprimés. Aucun test logiciel exécuté ni contrat normatif/code modifié. Prochain chantier : 03 — qualification du réemploi à partir du catalogue, non nouvel inventaire par domaine.
+
+## Chantier 03 — Qualification des réutilisations (clôturé au niveau conception)
+
+[Chantier 3](03_qualification_reemploi/README.md) : 41/41 primitives confrontées au code tllib, [cartographie](03_qualification_reemploi/CARTOGRAPHIE_REEMPLOI.md), [solutions et méthodes](03_qualification_reemploi/SOLUTIONS_ET_METHODES.md), [7 essais indépendants exécutés, sources et mesures](03_qualification_reemploi/ESSAIS_ET_ARBITRAGES.md). Réemploi, adaptation, composition et travail propre à TL distingués. Clone local bloqué, aucun test produit exécuté, aucune nouvelle dépendance ou modification normative/code. Prochain chantier : 04 — modes de réalisation et arbitrages de révision.

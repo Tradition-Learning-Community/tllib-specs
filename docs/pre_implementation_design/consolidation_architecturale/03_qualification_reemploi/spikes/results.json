@@ -1,0 +1,78 @@
+{
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "torch": "2.10.0+cpu"
+  },
+  "sparse": [
+    {
+      "n": 256,
+      "dense_bytes": 524288,
+      "csr_bytes": 10220,
+      "dense_ms": 0.006440000007046365,
+      "csr_ms": 0.00342500000272139,
+      "max_abs_diff": 2.220446049250313e-16
+    },
+    {
+      "n": 1024,
+      "dense_bytes": 8388608,
+      "csr_bytes": 40940,
+      "dense_ms": 0.11439300000404273,
+      "csr_ms": 0.0048369999916531015,
+      "max_abs_diff": 2.220446049250313e-16
+    },
+    {
+      "n": 4096,
+      "dense_bytes": 134217728,
+      "csr_bytes": 163820,
+      "dense_ms": 4.341035999999576,
+      "csr_ms": 0.011086999990084223,
+      "max_abs_diff": 2.220446049250313e-16
+    }
+  ],
+  "memory": [
+    {
+      "n": 1000,
+      "full_ms": 1.3784480000111898,
+      "recurrence_ms": 0.1958950000044979,
+      "max_abs_diff": 6.106226635438361e-16,
+      "input_history_bytes": 8000,
+      "online_accumulator_bytes": 8
+    },
+    {
+      "n": 5000,
+      "full_ms": 12.053686000001562,
+      "recurrence_ms": 1.0166029999965076,
+      "max_abs_diff": 8.326672684688674e-16,
+      "input_history_bytes": 40000,
+      "online_accumulator_bytes": 8
+    }
+  ],
+  "spectrum": {
+    "n": 256,
+    "eigenvalues": [
+      -2.616879154064731e-18,
+      0.00015059632171113225
+    ],
+    "lambda2_exact": 0.00015059632171099402,
+    "residual": 5.539589486928959e-15
+  },
+  "optimization": {
+    "solution": [
+      1.0,
+      -0.0
+    ],
+    "objective": 1.0,
+    "infeasible_status": 2
+  },
+  "interop": {
+    "bytes": 8388608,
+    "shared_address": true,
+    "clone_independent": true,
+    "borrow_ms": 0.0011820000054285629,
+    "copy_ms": 0.40850599999942006,
+    "consumer_survives_producer_reference_release": true
+  },
+  "process_peak_rss_kib": 415072
+}
