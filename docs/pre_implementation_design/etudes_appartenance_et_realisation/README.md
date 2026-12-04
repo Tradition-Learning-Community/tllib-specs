@@ -50,6 +50,8 @@ Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tlli
 - [Relations — groupe 03](relations/README.md)
 - [Structures collectives — groupe 04](structures/README.md)
   - [Cohorte](structures/COHORTE.md), [Génération](structures/GENERATION.md), [Cascade](structures/CASCADE.md)
+- [Évaluation et Régulation — groupe 05](evaluation_regulation/README.md)
+  - [Évaluation](evaluation_regulation/EVALUATION.md), [Régulation](evaluation_regulation/REGULATION.md)
 - Autres groupes : à étudier progressivement selon le design réel.
 
 Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
