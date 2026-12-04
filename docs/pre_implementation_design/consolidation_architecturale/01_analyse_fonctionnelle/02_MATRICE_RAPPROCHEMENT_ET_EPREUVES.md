@@ -4,7 +4,7 @@
 
 ## 1. Entrées effectivement rouvertes
 
-Fiches individuelles dans [etudes_appartenance_et_realisation](../../etudes_appartenance_et_realisation/README.md), version `4c9e2883f0361907c7dcb718dddbea45b3375784`. Les 54 fiches ci-dessous ont été récupérées ; lecture ciblée des tableaux de réalisation, dépendances et passages pertinents, non vérification exhaustive de toutes leurs références. Les deux fiches Capacité/Compétence ont été rouvertes pour approfondissement. Les README de méthode et la matrice 1.1 restent le cadre de continuité.
+Fiches individuelles dans [etudes_appartenance_et_realisation](../../etudes_appartenance_et_realisation/README.md), version `4c9e2883f0361907c7dcb718dddbea45b3375784`. Les 55 fiches ci-dessous ont été récupérées ; lecture ciblée des tableaux de réalisation, dépendances et passages pertinents, non vérification exhaustive de toutes leurs références. Les deux fiches Capacité/Compétence ont été rouvertes pour approfondissement. Les README de méthode et la matrice 1.1 restent le cadre de continuité.
 
 | Groupe | Fiches (chemin relatif à la racine des études, extension .md) | Rapprochement transmis |
 |---|---|---|
