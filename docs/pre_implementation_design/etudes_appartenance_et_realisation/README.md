@@ -54,6 +54,9 @@ Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tlli
   - [Évaluation](evaluation_regulation/EVALUATION.md), [Régulation](evaluation_regulation/REGULATION.md)
 - [Robustesse, Équité et observabilité — groupe 06](robustesse_equite/README.md)
   - [Robustesse](robustesse_equite/ROBUSTESSE.md), [Équité](robustesse_equite/EQUITE.md)
+- [Dimensions complémentaires — groupe 07](dimensions_complementaires/README.md)
+  - [Temporalité](dimensions_complementaires/TEMPORALITE.md), [Mémoire](dimensions_complementaires/MEMOIRE.md), [Contexte](dimensions_complementaires/CONTEXTE.md), [Culture](dimensions_complementaires/CULTURE.md)
+  - [Identité](dimensions_complementaires/IDENTITE.md), [Réflexivité](dimensions_complementaires/REFLEXIVITE.md), [Finalité](dimensions_complementaires/FINALITE.md)
 - Autres groupes : à étudier progressivement selon le design réel.
 
 Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
