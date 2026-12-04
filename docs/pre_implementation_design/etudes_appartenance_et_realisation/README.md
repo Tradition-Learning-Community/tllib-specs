@@ -60,6 +60,9 @@ Le [contrat produit actuel](https://github.com/Tradition-Learning-Community/tlli
 - [Tradition — groupe 08](tradition/README.md)
   - [Développement et transformations](tradition/DEVELOPPEMENT_TRANSFORMATIONS.md), [Continuité](tradition/CONTINUITE.md), [Expansion](tradition/EXPANSION.md)
   - [Institutionnalisation](tradition/INSTITUTIONNALISATION.md), [Dérive et correction](tradition/DERIVE_CORRECTION.md), [Fidélité](tradition/FIDELITE.md)
+- [Cycle de transmission — groupe 09](cycle_transmission/README.md)
+  - [Pipeline et transmission secondaire](cycle_transmission/PIPELINE_ET_TRANSMISSION_SECONDAIRE.md), [Initiation](cycle_transmission/INITIATION.md), [Imprégnation](cycle_transmission/IMPREGNATION.md), [Guidage](cycle_transmission/GUIDAGE.md)
+  - [Incorporation](cycle_transmission/INCORPORATION.md), [Intégration](cycle_transmission/INTEGRATION.md), [Validation](cycle_transmission/VALIDATION.md), [Autonomisation](cycle_transmission/AUTONOMISATION.md)
 - Autres groupes : à étudier progressivement selon le design réel.
 
 Principes : réutilisation avant réimplémentation; composition avant nouveaux opérateurs; mutualisation avant spécialisation; natif lorsque justifié; indépendance des frameworks classiques. Les listes de bibliothèques sont des candidates, non des requirements décidés. Aucun test scientifique, benchmark, modification des contrats ou refonte des issues n'est réalisé par ces fiches.
