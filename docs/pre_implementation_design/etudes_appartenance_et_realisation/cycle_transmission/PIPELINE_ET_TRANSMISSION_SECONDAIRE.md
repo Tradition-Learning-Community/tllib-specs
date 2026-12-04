@@ -46,3 +46,9 @@ Le design utilise w0=0, SGD eta=0,1, alternance (1,2)/(2,4), huit mises à jour,
 | 08 DX & Documentation | Exemples de cycle vivant, issues défavorables, relais et poursuite de Mission. |
 
 La répartition reste une hypothèse à confronter aux mécanismes communs et au code. Pas de classe C++/Python imposée par phase, pas de deuxième moteur scientifique, pas de dépendance arrêtée.
+
+## Complément — réemploi à l'échelle de la transmission
+
+Réutiliser le mécanisme complet de transmission informatique lorsqu'il est défini par le travail (transfert de modèle, distillation, imitation, curriculum, pratique informée, stratégies d'apprentissage continu ; voir [revue de recherche](../../conception/REEMPLOI_TRAVAUX_APPRENTISSAGE_EFFICACE_FAIBLES_RESSOURCES.md)). La préparation scientifique reste distincte : sélectionner les contenus/Discours et les moyens réellement utilisables, associer source et destinataire, examiner les conditions et les effets attribués. Le backend peut effectuer plusieurs étapes d'apprentissage sans réexposer chacune au core ; ne pas lui déléguer le jugement de réception, d'incorporation, de maturation, de légitimité ou de relais. Une capacité externe de transfert ne permet pas de déduire une transmission secondaire.
+
+Pour PD08/09, commencer avec une Pratique externe déjà fonctionnelle et le runtime actuel adapté ; pas de formateur TL générique, nouveau trainer, automate scientifique imposé ou scheduler par génération. Cas à intégrer aux E/V existants : même mécanisme de transfert réussi/échoué, acquisition non établie malgré score élevé, Maître ignorant solution, changement de ressources/Disciple pendant le parcours, effets partiels et transmission secondaire indépendante. Source documentaire : [PyTorch distillation](https://docs.pytorch.org/tutorials/beginner/knowledge_distillation_tutorial.html). Aucune API ou phase nouvelle ni essai exécuté.

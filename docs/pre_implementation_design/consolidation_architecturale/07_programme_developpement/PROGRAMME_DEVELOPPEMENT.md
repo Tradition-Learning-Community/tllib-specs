@@ -53,3 +53,19 @@ Le fichier PROGRAMME.json contient les PC et RT, responsables, preuves et graphe
 ## 4. Granularité effective des contributions
 
 Une unité de contribution doit comporter un résultat vérifiable et autonome : comportement précis, moyen commun existant ou interface déjà stabilisée, contrats/acceptances applicables, source et erreurs, tests et preuve. Elle peut couvrir plusieurs TLC-FC quand la réalisation est réellement commune (p.ex. deux gardes et opération parente), ou une partie d'un lot actuel (p.ex. MESSAGE-002). Une tâche qui mélange une représentation, un solveur et une décision scientifique sans interface stabilisée doit être ventilée. Ne pas faire de task « implémenter PD05 » ou « programmer toutes les 41 PC ». Les 18 PD servent de regroupements stables pour créer/adapter les tâches détaillées au fur et à mesure de réception des interfaces. Le plan de livraisons fournit les premières cartes concrètes. Les 178 lots existants sont réconciliés au lieu d'être ignorés ; aucun nouvel epic tant qu'une issue existante peut porter le travail. 
+
+## Complément — qualification du réemploi au sein des PD existants
+
+Le [complément du chantier 3](../03_qualification_reemploi/SOLUTIONS_ET_METHODES.md#complément--choix-des-mécanismes-complets) ne crée ni PD supplémentaire ni nouvelle phase. Appliquer la qualification à la préparation des cartes existantes.
+
+| Périmètres | Mécanisme à réutiliser avant développement spécifique | Résidu à vérifier dans les livrables existants |
+|---|---|---|
+| PD02/03/05 | Collections, accès et modèles hôte, index/stockage si besoin, expressions/contraintes et contrats partagés | Identités/associations TL, port exact, provenance, représentation et gardes |
+| PD04/07 | Evaluateur/observateur et éventuel détecteur/contrôleur existant | Conditions, décisions, effets, erreurs, réconciliation, réexamen |
+| PD06/10 | Algèbre, solveurs, filtres/récurrences, accès aux histoires, mémoire/replay de la ressource | Formules source et domaine ; RV10, pas de noyau universel |
+| PD08/09 | Algorithmes de transmission, adaptation, apprentissage continu, fédération ou environnement multi-agent selon travail | Transmission/transformations/reconnaissance/filiation distinctes, sans pipeline imposé |
+| PD11 | Capture/checkpoint, stockage et codecs natifs | Garanties par usage, dépendances, héritage et continuation, provenance |
+| PD12/16 | Sélection, méthodes Low Data et expériences comparatives déjà étudiées | Coût complet et preuves A/B/C, aucun gain présumé |
+| PD01/13–15/17/18 | Socle, mécanismes de build et conformité, tests/usage des backends | Politique de dépendances, acceptances, parité, documentation et adoption ciblée |
+
+Aucun travail n'est déclaré ready par ce complément. Les rattachements de RAPPROCHEMENT_CONTRATS.tsv, MIGRATION_LOTS.tsv et PROGRAMME.json restent valides dans leur portée : pas de changement de population, de dépendance d'intégration ni de propriétaire. Les nouveaux candidats ne modifient aucun statut scientifique ; les variantes élargies restent soumises aux RV existants.

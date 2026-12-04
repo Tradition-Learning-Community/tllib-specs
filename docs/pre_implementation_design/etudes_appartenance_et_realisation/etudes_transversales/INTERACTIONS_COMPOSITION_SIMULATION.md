@@ -50,3 +50,9 @@ Bilan relu dans SIM-006 §12 et index, pas réexamen intégral de chacun des six
 | 08 DX & Documentation | Exemples de composition et simulation partielle, limites et hypothèses. |
 
 Aucune décision définitive de classe, langage, dépendance ou répartition. Réutiliser les fondations et mécanismes des groupes précédents ; revoir les directives si elles ne permettent pas le fonctionnement utile.
+
+## Complément — réemploi d'environnements et de mécanismes multi-acteurs
+
+Pour une simulation ou un travail décisionnel réellement multi-agent, [PettingZoo AEC/Parallel](https://pettingzoo.farama.org/api/aec/) et [RLlib MultiAgentEnv](https://docs.ray.io/en/latest/rllib/multi-agent-envs.html) sont des ressources candidates : ils gèrent les échanges d'observations/actions et permettent des populations ou calendriers d'activité définis par l'environnement. Réutiliser leur simulation, collecte, politiques et exécution si le travail est de cette nature. Ne pas assimiler agent, policy, épisode, reward ou cycle à Disciple, génération, évaluation ou phase scientifique. Ne pas introduire une dépendance RL pour les cinq autres familles ni un ordonnanceur TL concurrent. Les associations, admissions, filiation, autorité, conditions et conséquences scientifiques restent gérées dans le core.
+
+Pour des activités multiples sur moyens non RL, commencer par composition locale et executor existant. Un environnement externe garde sa propre horloge et ses règles ; les observations/effets sont attribués et vérifiés dans la situation TL. Tests PD03/04/08/09 : arrivées/départs non synchronisés, plusieurs acteurs partageant une même ressource, simulation isolée ne modifiant pas système vivant, résultat externe sans effet autorisé, absence d'environnement RL. Ce sont des candidats de réemploi documentaires, pas des intégrations testées.
