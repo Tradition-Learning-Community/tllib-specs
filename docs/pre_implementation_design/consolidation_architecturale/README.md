@@ -6,15 +6,15 @@ La première passe couvre documentairement 36 domaines, 694 contrats et les comp
 
 | Chantier | Résultat | État |
 |---|---|---|
-| 01 Analyse fonctionnelle et redondances | Besoins communs, différences, rattachements et simplifications | En cours |
-| 02 Primitives communes | Catalogue qualifié des types, structures, fonctions, services et dépendances | À entreprendre |
+| 01 Analyse fonctionnelle et redondances | Besoins communs, différences, rattachements et simplifications | Réalisé — 6/6 |
+| 02 Primitives communes | [Catalogue intégré](02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md), garanties, dépendances et épreuves | Réalisé — 4/4 (candidats à qualifier) |
 | 03 Qualification des réutilisations | Existant, solutions externes, preuves et coût | À entreprendre |
 | 04 Modes de réalisation | Réemploi, composition, adaptation, réalisation, révision ou retrait justifié | À entreprendre |
 | 05 Répartition technique | Responsables, contributeurs, langages, interfaces, tests | À entreprendre |
 | 06 Architecture intégrée | Modules réels et dépendances techniques | À entreprendre |
 | 07 Programme de développement | Contrats, lots, issues, milestones et migrations traçables | À entreprendre |
 
-## Chantier 01
+## Chantier 01 — clôturé
 
 - [Lot 1.1 — Constitution, identités, instances et structures composites](01_analyse_fonctionnelle/01_CONSTITUTION_IDENTITES_INSTANCES_STRUCTURES.md) : étude réalisée, décisions candidates à confronter aux lots suivants ; [matrice de rapprochement et épreuves](01_analyse_fonctionnelle/01_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md).
 - [Lot 1.2 — Représentations mathématiques, expressions, fonctions et opérateurs](01_analyse_fonctionnelle/02_REPRESENTATIONS_MATHEMATIQUES_EXPRESSIONS_FONCTIONS_OPERATEURS.md) : étude réalisée, décisions candidates ; [matrice de rapprochement et épreuves](01_analyse_fonctionnelle/02_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md).
@@ -26,3 +26,7 @@ La première passe couvre documentairement 36 domaines, 694 contrats et les comp
 Ces lots ne sont pas six modules. Les résultats des lots précédents sont réutilisés et révisés si nécessaire par les suivants. Pas de dossier vide ni de livrable fictif pour les chantiers futurs. Les conclusions restent révisables avec justification. Aucun code ou contrat normatif modifié.
 
 **Clôture du chantier 1 :** six lots étudiés et publiés. Le §9 du lot 1.6 établit le passage cumulatif au chantier 2 (catalogue consolidé des primitives candidates, dépendances et épreuves dédupliquées). Les orientations restent candidates, sans validation normative ni exécution de tests.
+
+## Chantier 02 — Primitives communes (clôturé)
+
+[Entrée du chantier, sous-lots 2.1–2.4 et arbitrages](02_primitives_communes/README.md). [Catalogue unique](02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md) : 41 primitives candidates, entrées/sorties, garanties et prérequis logiques. [Traçabilité et épreuves](02_primitives_communes/TRACABILITE_ET_EPREUVES.md) : 46 décisions AF, 236 cas sources rattachés à 35 familles de vérification, sans omission ni double affectation principale. Les 41 PC ne sont ni des classes ni des contrats ; les cas sources et acceptances ne sont pas supprimés. Aucun test logiciel exécuté ni contrat normatif/code modifié. Prochain chantier : 03 — qualification du réemploi à partir du catalogue, non nouvel inventaire par domaine.
