@@ -1,9 +1,8 @@
 # Activités, observations et effets
 
-**Statut : spécification de réalisation, lot 2 — consolidation de réalisation ; orientations adoptées pour la conception, interfaces de tranche à qualifier.** Les exigences scientifiques restent celles du snapshot verrouillé `07439babd59c657354e3200ed24c55e2e3eeb72c`.
-Le document fixe les comportements de réalisation et les garanties à conserver. Les noms employés pour décrire les données et opérations sont des noms conceptuels, pas des symboles publics adoptés. Ne pas ajouter une classe ou un wrapper par PC. Les modes de réalisation conservent la portée du chantier 4 ; un mode ou un test candidat ne constitue pas une conformité. Le mainteneur et C05 préparent et vérifient les entrées, sorties, erreurs et acceptances exactes au snapshot dans la carte de réalisation ; le contributeur consomme cette carte depuis implementation/, conformément à PROGRAM et CONFORMANCE. Les nouvelles interfaces et ABI sont à stabiliser au lot 4 ; les dispositions produit existantes restent applicables.
+La bibliothèque mobilise un travail ou reçoit une observation attribuée sans devenir un orchestrateur universel. Les opérations scientifiques et les algorithmes de l'hôte restent distincts.
 
-RT06/08/11–13, PD04 ; F05–07/F08/F09. La bibliothèque mobilise un travail ou reçoit une observation attribuée sans devenir un orchestrateur universel. Les opérations scientifiques et les algorithmes de l'hôte restent distincts.
+*Repères : RT06/08/11–13, PD04 ; F05–07/F08/F09. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## Occurrence et sollicitation
 
@@ -35,7 +34,7 @@ Choix préparatoire MR06 : modifications préparées hors section critique si po
 | Inspection d'effet disponible | Mobiliser capacité explicite ; si effet ou absence établi dans sa portée, réconcilier. Sinon conserver l'incertitude. |
 | Compensation nécessaire et autorisée | Nouvelle activité définie avec ses propres conditions, effets et preuves ; pas de rollback fictif. |
 
-Les limites techniques (budget, annulation, suspension et arrêt) portent sur les activités sollicitées ; une suspension n'est possible qu'à un point sûr pris en charge par les moyens mobilisés. La continuation de travaux indépendants n'est pas un retry de l'activité interrompue. Relance de cette dernière après effet possible seulement si absence d'effet ou idempotence pertinente attestée et conditions toujours valides. Conserver incertitude lors de capture et restitution. P08 est une fixture indépendante, pas une garantie du produit. La capture de situation (PC39) reste du lot 3. Aucun protocole distribué universel ni garantie de préemption externe.
+Les limites techniques (budget, annulation, suspension et arrêt) portent sur les activités sollicitées ; une suspension n'est possible qu'à un point sûr pris en charge par les moyens mobilisés. La continuation de travaux indépendants n'est pas un retry de l'activité interrompue. Relance de cette dernière après effet possible seulement si absence d'effet ou idempotence pertinente attestée et conditions toujours valides. Conserver incertitude lors de capture et restitution. P08 est une fixture indépendante, pas une garantie du produit. La capture de situation (PC39) relève de TRADITION. Aucun protocole distribué universel ni garantie de préemption externe.
 
 ## Isolation et attribution
 
@@ -43,7 +42,7 @@ Une simulation utilise le même mécanisme d'activité avec situation, hypothès
 
 ## Contrats de réalisation des moyens communs
 
-La table fusionne le catalogue fonctionnel et les modes de réalisation pour spécifier les interfaces logiques du besoin. Les colonnes de garanties et de réemploi sont complémentaires ; les symboles PC servent à la traçabilité, non au nombre de classes. Les épreuves E sont des cas à préparer, pas des tests réussis.
+Les primitives communes (PC) décrivent les entrées, sorties, garanties et possibilités de réemploi. Les épreuves associées (E) définissent les vérifications à réaliser.
 
 | Moyen | Entrée → sortie | Garanties et prérequis | Réalisation et épreuves |
 |---|---|---|---|
@@ -58,7 +57,7 @@ La table fusionne le catalogue fonctionnel et les modes de réalisation pour sp�
 
 ## Réception attendue
 
-E03–07/E09/E13–25/E26/E29/E31/E33–34 : deux relations partageant une occurrence sans fusion d'effets ; absence de moyen, refus de condition, conflit après observation ; résultat partiel indépendant conservé ; annulation après effet externe et réconciliation sans retry ; test de publication indivisible et d'exception ; action répétée légitime ; simulation isolée, partage immuable et alias mutable. Les parcours MR01–07 et leurs conditions scientifiques seront composés au lot 3.
+E03–07/E09/E13–25/E26/E29/E31/E33–34 : deux relations partageant une occurrence sans fusion d'effets ; absence de moyen, refus de condition, conflit après observation ; résultat partiel indépendant conservé ; annulation après effet externe et réconciliation sans retry ; test de publication indivisible et d'exception ; action répétée légitime ; simulation isolée, partage immuable et alias mutable. Les compositions intégrées MR01–07 sont décrites dans OPERATIONS.
 
 ## Composition interne : une activité, plusieurs responsabilités
 

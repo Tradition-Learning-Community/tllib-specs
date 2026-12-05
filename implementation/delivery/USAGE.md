@@ -1,5 +1,5 @@
 # Parcours développeur, exemples et documentation
-> Spécification de réalisation consolidée ; orientations de conception adoptées, interfaces et preuves produit à qualifier. Baselines : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Aucun test produit exécuté dans ce lot. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
+> Référence de réalisation V1. Références : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les preuves produit restent à établir dans tllib. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
 
 ## 1. Contrat d'expérience développeur
 
@@ -34,7 +34,7 @@ Les huit composants se réfèrent aux mêmes spécifications ; choisir issue et 
 
 Guide de démarrage réellement exécuté, exemples natifs/Python cohérents et résultats vérifiables, limites par mode de contrat et état de réalisation, référence API issue du code, explication du contexte et de la continuité, migration du snapshot/versions documentée, indications de contributions ciblées. Un exemple réussi ne remplace ni JUnit normatif ni les gates de release. Décrire les quatre niveaux de justification sans promesse excessive. Adapter la documentation publique après adoption du référentiel, sans changer l'autorité des contrats dans tllib-specs.
 
-### Raccord final : six familles et onze éléments
+### Six familles et onze éléments
 
 L'étude des parcelles est un exercice de design sans TL sur une base hypothétique de 10 000 observations, non une expérience réalisée ; elle est distincte des benchmarks historiques. Même base illustrative, six Problèmes/Finalités/Tâches et choix de colonnes/cibles possibles. Les onze éléments analytiques ne sont pas onze classes ni onze opérations séquentielles ; le modèle existe à l'initialisation et l'évaluation peut intervenir pendant l'apprentissage. La décision exige des transitions, récompenses et une dynamique que le CSV statique ne contient pas. Seuil médian, quatre clusters, trois composantes et hyperparamètres sont des choix d'exercice. La Mission TL n'est pas substituée au Problème/Finalité/Tâche. Utiliser les six fiches comme exemples/contre-exemples de réemploi des moyens, non comme prescriptions pour les entités ou schèmes. TL n'est pas une septième famille ; l'évolution d'un modèle est un apprentissage lorsqu'elle comporte acquisition/modification effective.
 
@@ -55,9 +55,9 @@ Pour contribuer à la bibliothèque, partir de PROGRAM : choisir un travail et l
 
 Pour **utiliser** tllib, le développeur de l'application ne gère ni la mémoire interne ni les primitives privées. Il constitue, consulte, complète, exécute et poursuit ses systèmes avec les moyens prévus ; les participants peuvent mobiliser les activités scientifiques disponibles selon leurs conditions, sans devoir reprogrammer le fonctionnement TL à chaque génération. Un exemple Python décrivant plusieurs participants, des Principes et des artefacts n'est un exemple d'exécution scientifique qu'après intégration et preuves ; aucun compteur d'itérations ni d'artefacts n'établit la Tradition. Les exemples de doubles, les prototypes, les tests natifs et les parcours intégrés sont identifiés explicitement.
 
-Le guide futur du produit est harmonisé après réception de ce référentiel ; aucune modification à CONTRIBUTING, aux ADR, à la documentation ou au backlog de tllib ici.
+Harmoniser le guide du produit et les documents de contribution de tllib selon PROGRAM.
 
-### Raccord R1 — indépendance des familles, paradigmes et moyens
+### Indépendance des familles, paradigmes et moyens
 
 Les six familles décrivent la finalité principale du développement de modèles ; elles sont une classification pratique, non exclusive et non démontrée irréductible. Ne pas les confondre avec les paradigmes (supervisé, auto-supervisé, renforcement, etc.), architectures (arbre, Transformer, CNN, etc.), mécanismes d'apprentissage (résolution algébrique, descente de gradient, EM, mémorisation, etc.) ou catégories de modèles (LLM, World Model, etc.). Une architecture peut servir plusieurs finalités ; la prédiction successive d'éléments dans un générateur ne le requalifie pas automatiquement en régression. Une politique peut mobiliser des représentations et fonctions de valeur. Un exemple applicatif peut combiner plusieurs familles, ressources et systèmes TL ; ne pas imposer une enum exhaustive, une hiérarchie de classes ou un moteur par famille.
 

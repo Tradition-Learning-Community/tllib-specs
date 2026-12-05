@@ -1,12 +1,14 @@
 # Frontières d'intégration et contrats techniques communs
 
-**Statut : lot 4 — orientations architecturales adoptées dans le référentiel de conception ; intégration produit à qualifier.** Base produit contrôlée : `ee41bfcb73621f297c805ae0249d5fd5dc535204` (main) ; snapshot scientifique verrouillé : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les orientations AI01–09 sont retenues dans implementation/ (voir ENGINE) ; l'harmonisation des ADR et du contrat produit est ultérieure, avant intégration des extensions concernées. Les fondations et décisions déjà acceptées restent applicables. Les noms nouveaux sont des propositions de réalisation, non des symboles disponibles ; aucune extension normative, ABI ou conformité n'est acquise par ce document.
+Architecture de réalisation adoptée. Référence produit : `ee41bfcb73621f297c805ae0249d5fd5dc535204` ; [snapshot scientifique](../README.md#autorités). Les fondations et décisions produit existantes restent applicables. Harmoniser les ADR et le contrat produit avant d'intégrer les extensions concernées. Les signatures, l'ABI et la conformité doivent être établies dans tllib.
 
-AI02/05/06/07/08/09, F01–13, RT01–22. Une frontière décrit données, garanties et effets entre responsabilités. Ce n'est ni une nouvelle obligation TLC-FC ni un module à créer. Les comportements de [MODEL](../foundations/MODEL.md), [RESOURCES](../foundations/RESOURCES.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [TRADITION](../system/TRADITION.md) restent les définitions fonctionnelles. Le graphe d'[ENGINE](../architecture/ENGINE.md) fixe les directions de dépendance.
+Une frontière décrit données, garanties et effets entre responsabilités. Ce n'est ni une nouvelle obligation TLC-FC ni un module à créer. Les comportements de [MODEL](../foundations/MODEL.md), [RESOURCES](../foundations/RESOURCES.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [TRADITION](../system/TRADITION.md) restent les définitions fonctionnelles. Le graphe d'[ENGINE](../architecture/ENGINE.md) fixe les directions de dépendance.
+
+*Repères de traçabilité : AI02/05/06/07/08/09, F01–13, RT01–22.*
 
 ## 1. Treize frontières : travail, données, garanties et réception
 
-Les propriétaires, consommateurs et épreuves sont repris du chantier 5. La colonne de réalisation précise le passage technique commun ; les signatures d'une opération normative restent celles de son package exact. Les chemins sont des zones, non des interfaces binaires de plugins.
+Chaque frontière identifie son propriétaire, ses consommateurs et les épreuves applicables. La colonne de réalisation précise le passage technique commun ; les signatures d'une opération normative restent celles de son package exact. Les chemins sont des zones, non des interfaces binaires de plugins.
 
 ### F01 — Instances, associations et révisions
 
@@ -104,7 +106,7 @@ Les propriétaires, consommateurs et épreuves sont repris du chantier 5. La col
 
 - Contrat source : SHA verrouillé, IDs, acceptances, statut et preuves de tests ; révision explicite avant nouvelle conformité, diff de snapshot et migration.
 - Passage de données et garanties : SHA/empreinte/ID, statut et référence contractuelle, acceptance et preuve réellement exécutée → qualification traçable ; révision et migration explicites, pas d'acceptance de variante candidate à la place du snapshot.
-- Réalisation fonctionnelle : REPRESENTATIONS, CONFORMANCE (lot 5).
+- Réalisation fonctionnelle : REPRESENTATIONS, CONFORMANCE.
 - Réception : Tests specs, provenance, JUnit réussi, refus non prouvé ; variantes actuelles/candidates séparées.
 
 ### F12 — Performance et dépendances
@@ -113,7 +115,7 @@ Les propriétaires, consommateurs et épreuves sont repris du chantier 5. La col
 
 - Contrat source : Charges et baseline, précision et mémoire, coûts/transferts, proposition de backend avec licence/version/ABI et preuves ; décision de politique revue.
 - Passage de données et garanties : Charge, convention et oracle, baseline, temps, mémoire, transferts et proposition de backend → mesure et qualification licence/version/ABI ; une optimisation ne change ni ordre ni domaine sans garantie.
-- Réalisation fonctionnelle : NUMERICS, SEARCH, EXPERIMENTATION (lot 5).
+- Réalisation fonctionnelle : NUMERICS, SEARCH, EXPERIMENTATION.
 - Réception : P01–P08 comme fixtures, workloads réels, non-régression, build offline et plateformes qualifiées.
 
 ### F13 — Distribution et usage
@@ -122,10 +124,10 @@ Les propriétaires, consommateurs et épreuves sont repris du chantier 5. La col
 
 - Contrat source : Même commit et snapshot, package C++/wheel, limitations, exemples et guide de contribution ; résultat de test réellement exécuté.
 - Passage de données et garanties : Même commit et snapshot, dépendances, artefacts natifs/wheel, smoke installés et exemples réels → livraison attestée, limites publiées ; pas de release à partir d'une seule fixture.
-- Réalisation fonctionnelle : BUILD et USAGE (lot 5).
+- Réalisation fonctionnelle : BUILD et USAGE.
 - Réception : Artefacts installés, smoke, liens/exemples, rapport, revue et gate de release.
 
-Les frontières F précisent les responsabilités et garanties communes. Une signature ou représentation physique non encore adoptée n'est pas un contrat logiciel disponible : la fixer avec son fournisseur et ses consommateurs dans tllib avant intégration. Les frontières F sont les repères exacts de contribution ; les listes F mentionnées dans les spécifications des lots 2–3 orientent le travail sans élargir leur définition. Lorsque plusieurs frontières s'appliquent, l'issue précise chacune des garanties effectivement modifiées.
+Les frontières F précisent les responsabilités et garanties communes. Une signature ou représentation physique non encore adoptée n'est pas un contrat logiciel disponible : la fixer avec son fournisseur et ses consommateurs dans tllib avant intégration. Les frontières F sont les repères exacts de contribution ; les références aux frontières dans les spécifications fonctionnelles orientent le travail sans élargir leur définition. Lorsque plusieurs frontières s'appliquent, l'issue précise chacune des garanties effectivement modifiées.
 
 ## 2. Port existant : API réelle et contrôles à conserver
 
@@ -205,7 +207,7 @@ TRADITION définit PC39–41 et les quatre usages. Sélection et capture par sys
 
 ## 7. Qualification et limites
 
-F11 garde le lock et la preuve de tests réels ; aucune modification de tllib-specs normative ni de lock dans ce lot. Les variantes de calcul et corrections RV demandent décision scientifique séparée. F12 qualifie backend au besoin, F13 relie C++ installé et wheel au même commit/snapshot. Les conditions de réception sont des travaux à effectuer ; un document de frontière ne marque aucun lot prêt si port/test manque. Les conditions précises de migration et livraison seront réconciliées au lot 5.
+F11 garde le lock et la preuve de tests réels ; aucune modification normative ni du verrou sans décision autorisée. Les variantes de calcul et corrections RV demandent décision scientifique séparée. F12 qualifie backend au besoin, F13 relie C++ installé et wheel au même commit/snapshot. Les conditions de réception sont des travaux à effectuer ; un document de frontière ne marque aucun lot prêt si port/test manque. CONFORMANCE, PROGRAM et BUILD définissent les conditions de migration et de livraison.
 
 ## Gel local des frontières et réalisation parallèle
 

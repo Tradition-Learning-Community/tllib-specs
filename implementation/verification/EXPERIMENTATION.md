@@ -1,5 +1,5 @@
 # Expérimentation, performance et frugalité
-> Spécification de réalisation consolidée ; orientations de conception adoptées, interfaces et preuves produit à qualifier. Baselines : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Aucun test produit exécuté dans ce lot. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
+> Référence de réalisation V1. Références : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les preuves produit restent à établir dans tllib. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
 
 ## 1. Ce que les études établissent
 
@@ -134,7 +134,7 @@ Les 93 constats et les 236 cas préparatoires demeurent distincts ; [EPREUVES.md
 - [p09.txt](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/spikes/p09.txt)
 - [run_p09.sh](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/spikes/run_p09.sh)
 
-### Raccord final : calibration et cinq axes de frugalité
+### Calibration et cinq axes de frugalité
 
 Les axes A–E de l'étude sont transversaux au fonctionnement intégré : efficacité en données/investigation, transmission computationnelle, apprentissage orienté, frugalité computationnelle, capitalisation progressive. Ils ne sont ni des modes scientifiques autonomes ni cinq moteurs. Le domaine 33 porte 32 obligations à préparer dans les cartes selon le travail ; LD-T01–28 sont des cas de design, non des acceptances nouvelles.
 
@@ -142,6 +142,6 @@ Les huit paramètres structurants étudiés au chapitre 25 : intensité de Missi
 
 Sources de ce raccord ciblé : [FAIBLES_RESSOURCES_LOW_DATA_CALIBRATION_CONCEPTION_PRE_IMPLEMENTATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/FAIBLES_RESSOURCES_LOW_DATA_CALIBRATION_CONCEPTION_PRE_IMPLEMENTATION.md).
 
-### Raccord R1 — portée des sondes historiques
+### Portée des sondes historiques
 
 Les six expériences de référence sur des algorithmes de petite taille et de longues suites d'observations servent à étudier la constitution et l'évolution des contenus accessibles, non à établir une performance industrielle. Dans un protocole qui examine des schèmes, conserver aussi les relations stables accessibles aux instants choisis, pas seulement les deltas ; préciser la nature de la sonde, le modèle et ses limites selon REPRESENTATIONS. Le résultat d'une sonde, la décodabilité, la causalité et la maturation TL restent des conclusions différentes. La conservation des scripts et états disponibles ne prouve ni exhaustivité des observations internes ni reproductibilité tant que l'archive exacte et ses dépendances n'ont pas été vérifiées.

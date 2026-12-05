@@ -1,8 +1,8 @@
 # Collectifs, filiation, relais et cascades
 
-**Statut : spécification de réalisation, lot 3 — consolidation de réalisation ; orientations adoptées pour la conception.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes, préparées par le mainteneur/C05 dans la carte de réalisation, priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+Réutiliser [MODEL](../foundations/MODEL.md), [NUMERICS](../foundations/NUMERICS.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [HISTORY](../mechanisms/HISTORY.md), [TRANSMISSION](TRANSMISSION.md). Ne pas créer de moteur collectif par forme de regroupement.
 
-MR02/04 ; PD09/10/11 ; V04/06 ; RT01/03/04/06/07/08/11. Réutiliser [MODEL](../foundations/MODEL.md), [NUMERICS](../foundations/NUMERICS.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [HISTORY](../mechanisms/HISTORY.md), [TRANSMISSION](TRANSMISSION.md). Ne pas créer de moteur collectif par forme de regroupement.
+*Repères : MR02/04 ; PD09/10/11 ; V04/06 ; RT01/03/04/06/07/08/11. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## 1. Communauté et participations collectives
 
@@ -89,7 +89,7 @@ PD09 se réalise par tranches : une opération pure sur profils ou graphes fourn
 - [ARBITRAGES_CONTRACTUELS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/ARBITRAGES_CONTRACTUELS.md)
 - [PARCOURS_ET_VALIDATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/PARCOURS_ET_VALIDATION.md)
 
-### Complément : coexistence et filiation (lot 5)
+### Coexistence et filiation
 
 K-D1–6 : Cohorte avec D,R,∘,~,G selon modèle, appartenance non nécessairement exclusive ni synchronisée. Conserver les conditions de regroupement sans déduire la cohorte d'une simple partition algorithmique. G-D1–7 : génération contextuelle à la Tradition et sa filiation, pas date/profondeur d'entraînement ; école, branche et génération restent distinctes ; ni exclusivité ni taille constante imposées. Les cascades concernent graphe doctrinal, ramifications, fusions sous conditions, non un entraînement synchrone. Expansion : distinguer les deux sens de R et conserver les réserves RV15 ; quatre résistances à qualifier dans le contrat, pas de pondération arbitraire.
 
