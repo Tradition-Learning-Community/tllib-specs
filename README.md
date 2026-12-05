@@ -24,7 +24,17 @@ Tradition Learning studies learning through the relations between Master, Discip
 
 > The **Community** domain under `maths/02-community/community.md` is Domain 02 of the 36 Tradition Learning domains. It must not be confused with the Tradition Learning Community organization.
 
-## V1 specification and realization status
+## Specification and product version status
+
+Three version identifiers must not be conflated:
+
+| Identifier | Meaning |
+|---|---|
+| `tllib` 0.1.0 | Current product package version: foundations, not the completed scientific library. |
+| Feature Handoff Package v1.0 | Version of the language-neutral package model and contract format, independent of the product version. |
+| tllib V1 realization guide | Adopted design and development programme for the complete product target described in the downstream [Definition of Done](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/DEFINITION-OF-DONE.md); not a released product version. |
+
+The current implementation baseline is therefore v0.1.0, while V1 denotes the existing complete-product target. Changing that target requires a coordinated product and specification decision, not a renaming of the handoff format.
 
 `tllib-specs` contains the complete specification model, validation, traceability, and language-neutral handoff packages for the 36-domain Tradition Learning corpus. It does not contain the downstream runtime library.
 
