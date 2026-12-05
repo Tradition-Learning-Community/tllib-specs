@@ -1,6 +1,6 @@
 # Fonctionnement intégré et parcours développeur
 
-**Statut : spécification de réalisation, lot 3 — à adopter avec le référentiel.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+**Statut : spécification de réalisation, lot 3 — consolidation de réalisation ; orientations adoptées pour la conception.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes, préparées par le mainteneur/C05 dans la carte de réalisation, priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
 
 MR01–07 ; PD02–12 ; V01–07. La bibliothèque offre des responsabilités d'utilisation, non une chronologie scientifique obligatoire. [CONSTITUTION](CONSTITUTION.md), [TRANSMISSION](TRANSMISSION.md), [COLLECTIVES](COLLECTIVES.md) et [TRADITION](TRADITION.md) définissent les comportements scientifiques et compositions ; les mécanismes communs du lot 2 en sont les seuls fournisseurs. Le moteur scientifique C++20 et les surfaces C++/Python sont communs ; API concrètes au lot 4.
 
@@ -77,6 +77,13 @@ Les six études n'établissent ni chaîne scientifique complète, ni gains TL, n
 
 Ces critères reprennent les parcours de l'architecture intégrée, pas des acceptances nouvelles. Les gates G6, épreuves E, cas précis du snapshot et preuves natives/Python seront reliés aux interfaces et au programme. Le produit n'est pas « fonctionnellement livré » tant que ces comportements et les obligations applicables n'ont pas été réellement réalisés et vérifiés. Distinguer quatre niveaux de justification : constitution structurelle, opération exécutable, apprentissage constaté, développement de Tradition.
 
+## Les deux plans de fonctionnement et leur exploitation
+
+Un System possède une situation TL, mais tllib n'est ni cette situation ni l'application hôte. Le core/state/numeric fournissent les moyens communs ; les domaines déterminent les opérations et conditions ; le runtime assure la conduite et les effets ; les interfaces publiques exposent les cinq responsabilités. La bibliothèque doit permettre les activités scientifiques prévues sans obliger l'hôte à écrire une nouvelle implémentation TL pour chaque participant, pratique, rite ou génération. L'hôte fournit ses ressources et contrôle son application ; les participants exercent leurs responsabilités dans les limites des contrats, des moyens et des autorités réellement établis.
+
+Pour une activité donnée, le moteur résout les références et la portée, examine les conditions applicables, mobilise les moyens autorisés, distingue réponse technique, observation, qualification et effets, puis publie les changements admissibles ou les limites. Ce sont des responsabilités composables et non un ordre global imposé. Une action autonome n'est ni un thread autonome ni une autorisation de lire toute ressource ; aucune initiative inventée, propagation automatique ou planification imposée. Les opérations locales sans état vivant restent utilisables quand leur contrat le permet.
+
+Les scénarios de contribution C++ et Python peuvent être préparés sur des interfaces convenues ; leurs doubles de test ne prouvent que le comportement de façade, et aucun scénario (par exemple plusieurs participants, itérations et artefacts) n'établit une Tradition sans preuves scientifiques. Les parcours V01–07 restent le contrôle intégré des mécanismes réellement disponibles, et les cas détaillés d'EPREUVES sont les contre-épreuves de conception à sélectionner avant intégration.
 
 ## Sources de réalisation et de vérification
 

@@ -1,6 +1,6 @@
 # Développement de la Tradition, conservation et continuité
 
-**Statut : spécification de réalisation, lot 3 — à adopter avec le référentiel.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+**Statut : spécification de réalisation, lot 3 — consolidation de réalisation ; orientations adoptées pour la conception.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes, préparées par le mainteneur/C05 dans la carte de réalisation, priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
 
 MR04/05/06/07 ; PD10/11 ; V04/07 ; RT01/06/07/12/13/15/16. Réutiliser [MODEL](../foundations/MODEL.md), [HISTORY](../mechanisms/HISTORY.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [RESOURCES](../foundations/RESOURCES.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md) et [COLLECTIVES](COLLECTIVES.md). La Tradition est un héritage vivant, intégré, évolutif et transmissible, non modèle, solution, poids, graphe, corpus, paquet ou neuvième objet.
 
@@ -96,6 +96,13 @@ Les trois dernières primitives sont définies ci-dessous à partir du catalogue
 
 V07, E03/E12/E18–22/E33–35 : sélection différente pour consultation et reprise exacte ; manque de backend/optimiseur/aléa/position explicite ; ancien état non remplacé par courant ; cycles et alias sans duplication ; reprise de même identité vs nouveau système réutilisant contenus ; contribution non automatiquement reconnue ; deux continuations non fusionnées ; intégrité/versions, lecture sans exécution, archive malformée, panne/interruption et publication locale ; OUTCOME_INDETERMINATE conservé puis inspection explicite ; refus de reprise exacte si dépendances insuffisantes. L'héritage, l'apprentissage et la préservation de noyau requièrent leurs preuves distinctes.
 
+## Continuité des responsabilités et du patrimoine
+
+PC39–41 se composent avec le même modèle d'identités, révisions, ressources, preuves et activités. Le système coordonne la sélection de racines et dépendances utiles ; l'adaptateur fournit les captures natives réellement possibles ; le codec vérifie l'encodage et la compatibilité sans exécuter de contenu. L'histoire et l'état de modèle ne sont pas recopiés exhaustivement par défaut. L'origine, l'attribution des contributions, leur reconnaissance et les conditions scientifiques d'intégration sont conservées séparément de leur présence dans un corpus.
+
+Une activité peut produire un Artefact utilisable comme Discours, sans que sa conservation en fasse une contribution intégrée ni un élément reconnu de Livre sacré. Des acteurs ou générations ultérieurs peuvent mobiliser un contenu et participer à sa transmission selon les moyens et conditions réellement disponibles ; aucune règle d'apparition de Tradition par nombre d'artefacts, d'itérations ou succès informatique. L'héritage interne, le réemploi dans une nouvelle situation et la continuation du même système gardent leurs propres conditions.
+
+La frontière F09 rend possible le travail indépendant C01/C02/C04/C03 sur une capture définie par usage et sur sa consultation ; la preuve de reprise exacte exige toutes les dépendances et états nécessaires, et ne résulte pas d'un test de round-trip. Réception : E21/E34/E35, V04/V06/V07 selon portée ; cas d'alias, cycle, incompatibilité de version, effet externe indéterminé, référence manquante et inspection sans exécution. Le format physique n'est pas imposé avant qualification.
 
 ## Sources de réalisation et de vérification
 

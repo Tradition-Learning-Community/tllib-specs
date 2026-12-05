@@ -1,6 +1,6 @@
 # Relations, Pratique, transmission et transformation
 
-**Statut : spécification de réalisation, lot 3 — à adopter avec le référentiel.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+**Statut : spécification de réalisation, lot 3 — consolidation de réalisation ; orientations adoptées pour la conception.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes, préparées par le mainteneur/C05 dans la carte de réalisation, priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
 
 MR02/03/04 ; PD04/05/07/08 ; V02/03/04/05. Composer [MODEL](../foundations/MODEL.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md), [RESOURCES](../foundations/RESOURCES.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [HISTORY](../mechanisms/HISTORY.md) et [SEARCH](../mechanisms/SEARCH.md). Les règles qui suivent désignent les fonctions à réaliser et leurs frontières, non un nouvel automate ni une équivalence normative entre activité informatique et transformation.
 
@@ -83,6 +83,19 @@ Les sept voies du design sont des familles de réflexion et d'activités formatr
 
 V02–05, E06/E09–10/E13–19/E23–31 : représenter les 30 types sans 30 instances imposées ; M–plusieurs D non réductible aux dyades ; une Pratique multi-relations avec un appel utile, effets séparés ; Message partagé, Discours distincts, schèmes partiellement observables ; capacité sans maîtrise ; score favorable sans qualification ; échec d'épreuve suivi d'un retour sans perte arbitraire ; phase partielle/indisponible ; conflit et résultat externe indéterminé ; pas de reconnaissance automatique ; proposition de rite sans occurrence. Les acceptances précises restent à rattacher au lot 5 ; les tests sont attendus, non exécutés.
 
+## Initiatives, autorités et réemploi du moteur de fonctionnement
+
+Les mécanismes de Pratique, relations et rites ne sont pas des scripts que le développeur utilisateur doit réécrire à chaque génération. Une demande peut venir du développeur, d'un participant habilité ou d'une sollicitation prévue par une activité ; son origine, sa portée et ses conditions doivent être conservées. Les fonctions disponibles du moteur sont mobilisables par les participants dans les conditions scientifiques applicables et dans les limites des ressources effectivement accessibles. L'autorité technique d'appel, la Capacité scientifique, le moyen disponible et l'autorité de qualification restent distincts.
+
+| Responsabilité scientifique (selon contrat) | Réemploi technique | Refus de déduction automatique |
+|---|---|---|
+| Maître : orientation, présentation, guidage, examen | Références d'individu/rôle, contenu, PC28–35, PC29/32, ports explicites | Aucune maîtrise inférée de l'ID, aucun Guidage déduit d'un appel de transfert. |
+| Disciple : sollicitation, activité, acquisition, contribution | Mêmes supports d'identité, association, observation, Pratique, histoire ; ressources accessibles | Activité réussie ou checkpoint ≠ Compétence, Vertu ou Expérience vécue intégrée. |
+| Communauté : organisation, examen et reconnaissance | Identité collective, associations et examens multi-sources, publication cohérente | Agrégat, majorité ou accès applicatif ≠ légitimité scientifique. |
+
+Les opérations propres aux relations et objets définissent les conditions et effets ; le runtime réutilise une occurrence et une attribution, sans dupliquer une chaîne pour chaque phase ou type de rite. Une forme rituelle peut être disponible sans occurrence ni reconnaissance. Une répétition n'établit pas ritualisation ; une nouvelle génération n'exige pas d'intervention du développeur pour reprogrammer l'opération déjà disponible. Les contrats structurels ou conditionnels non satisfaits interdisent l'effet correspondant, même lorsqu'une simulation de parcours fonctionne.
+
+Préparer les contributions de PD08 à partir de F01/F04–08 et des objets/conditions réellement nécessaires, sans attendre la fermeture de tout PD02/04/07. La preuve intégrée V02/V03 et les cas AF14/15 sont requis lorsque la tranche les consomme.
 
 ## Sources de réalisation et de vérification
 

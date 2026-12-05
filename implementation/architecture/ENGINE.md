@@ -1,6 +1,6 @@
 # Architecture du moteur natif et organisation du code
 
-**Statut : lot 4 — spécification technique cible proposée à l'adoption.** Base produit contrôlée : `ee41bfcb73621f297c805ae0249d5fd5dc535204` (main) ; snapshot scientifique verrouillé : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les neuf AI sont des décisions préparatoires à inscrire dans les ADR et le contrat produit avant de figer les nouvelles interfaces. Les fondations et décisions déjà acceptées restent applicables. Les noms nouveaux sont des propositions de réalisation, non des symboles disponibles ; aucune extension normative, ABI ou conformité n'est acquise par ce document.
+**Statut : lot 4 — orientations architecturales adoptées dans le référentiel de conception ; intégration produit à qualifier.** Base produit contrôlée : `ee41bfcb73621f297c805ae0249d5fd5dc535204` (main) ; snapshot scientifique verrouillé : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les orientations AI01–09 sont retenues dans implementation/ (voir ENGINE) ; l'harmonisation des ADR et du contrat produit est ultérieure, avant intégration des extensions concernées. Les fondations et décisions déjà acceptées restent applicables. Les noms nouveaux sont des propositions de réalisation, non des symboles disponibles ; aucune extension normative, ABI ou conformité n'est acquise par ce document.
 
 AI01–09 ; PD01/02/03/04/14/17. Les [fondations](../foundations/MODEL.md), [mécanismes](../mechanisms/ACTIVITIES.md) et [opérations](../system/OPERATIONS.md) définissent les comportements. [CONTRACTS](../interfaces/CONTRACTS.md) possède les frontières ; [API](../interfaces/API.md) fixe la surface proposée. Les huit composants décrivent les responsabilités humaines, non huit bibliothèques. Le graphe des zones ci-dessous est repris sans changement du chantier 6.
 
@@ -159,6 +159,28 @@ Toute dépendance redistribuée suit DEPENDENCIES-BUILD-POLICY et LICENSE-GATE :
 Les 22 RT sont rappelées ici pour orienter l'intervention sur l'architecture ; leur propriété et leurs relations restent celles du chantier 5, les 18 PD et 178 lots du chantier 7 organisent les livraisons. Ne pas ouvrir de travail de domaine pour choisir une politique de fondation. Les gates G6, oracles, distribution, performance et documentation seront traités au lot 5. Toute modification de la cible doit maintenir le graphe, les deux consommateurs et les garanties F concernées.
 
 Avant démarrage des extensions : adopter AI01–09 dans les documents/ADR produit concernés, stabiliser les interfaces nécessaires aux tranches, sans attendre toutes les primitives pour T-C/T-D. Le T-B doit prouver l'export natif, T-G le premier système minimal, PD03/04 les liaisons explicites et effets, PD14 la surface native/Python commune. Les RV et contradictions normatives restent séparées. Le présent document n'affecte pas de nouvelles issues, ne migre pas le backlog et n'établit pas de build.
+
+## Adoption des orientations AI01–09 et portée des décisions
+
+Le présent choix de conception engage le référentiel de réalisation ; il ne modifie pas encore le contrat produit ni les ADR de tllib. Les principes ci-dessous sont retenus ; les noms de symboles, représentations physiques et extensions non éprouvées restent des choix à qualifier par tranche, non des interfaces déjà implémentées.
+
+| AI | Orientation adoptée dans implementation/ | Qualification à conduire dans tllib |
+|---|---|---|
+| AI01 | Moteur C++20 unique, cible native compilée principale en complément du core INTERFACE ; deux API, aucun moteur Python parallèle. | T-B : montage initial STATIC PIC, export candidat tllib::tllib, consommateur installé sans Python ; revue ABI/packaging. |
+| AI02 | Treize zones et 31 arcs existants ; PC communes placées une fois ; privé par défaut. | Vérifier includes, link et ownership au code réel ; synchroniser l'arborescence directrice. |
+| AI03 | System possède sa situation, RAII, identité/rôle/révision distincts, supports individuels communs ; ressources avec owner explicite. | F01/T-G : types de valeur, transfert move-only de Result, PImpl si justifié. |
+| AI04 | Cinq responsabilités utilisateur, surface commune C++/Python, six opérations indicatives. | Signatures, résultats, erreurs et ownership définis avant contribution consommatrice ; parité réelle avant exposition. |
+| AI05 | Registry/ports existants, un seul moteur et adaptateur de callbacks ; capacité et liaison de ressource explicites. | Raccord de propriété CPython/nanobind, registre/token commun ; aucun passage de pointeur non vérifié. |
+| AI06 | Effets locaux cohérents, pas de callback sous verrou, traitement explicite des effets externes et partage mutable non présumé sûr. | Test des conflits/révisions, exceptions, annulation, réconciliation et ownership. |
+| AI07 | Réemploi des moyens standard/hôte, vues explicites, extension numérique mesurée. | Qualifier chaque backend, dtype/rang/device, licence, coût et exactitude ; aucune dépendance candidate imposée. |
+| AI08 | Quatre usages de continuité distincts ; capture sélective et lecture sans exécution. | F09 : codec/version/format physique et preuve de restitution par usage ; pas de sérialisation universelle. |
+| AI09 | Huit composants, 22 RT et 13 F conservés, responsables/fournisseurs et consommateurs identifiés. | Qualification des cartes, revue croisée et preuves ; aucune nouvelle organisation GitHub à ce stade. |
+
+### Construction interne et disponibilité des interfaces
+
+L'ordre topologique des 13 zones régit la compilation et le placement, pas l'ordre de toutes les contributions. Une primitive logique commune doit être définie avant la réalisation qui en dépend, mais une opération locale indépendante ne dépend pas de la constitution. Les 101 arcs logiques PC, 31 arcs de code et 25 arcs PD gardent leurs significations distinctes. Une interface validée peut être consommée en développement avec un double de test isolé ; sa réalisation et ses preuves sont obligatoires à l'intégration réelle. Voir [PROGRAM](../delivery/PROGRAM.md).
+
+Les fonctions internes de validation, résolution, réduction et publication ne deviennent pas publiques par défaut. Un type privé de state n'est pas une dépendance de code de Python ; System et les vues/ports exposés transportent les garanties nécessaires. Un mainteneur doit arbitrer la visibilité et l'ownership au niveau commun avant un travail consommateur, sans faire d'une analogie scientifique une classe d'héritage obligatoire.
 
 ## Sources et autorité
 

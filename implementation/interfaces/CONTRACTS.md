@@ -1,6 +1,6 @@
 # Frontières d'intégration et contrats techniques communs
 
-**Statut : lot 4 — spécification technique cible proposée à l'adoption.** Base produit contrôlée : `ee41bfcb73621f297c805ae0249d5fd5dc535204` (main) ; snapshot scientifique verrouillé : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les neuf AI sont des décisions préparatoires à inscrire dans les ADR et le contrat produit avant de figer les nouvelles interfaces. Les fondations et décisions déjà acceptées restent applicables. Les noms nouveaux sont des propositions de réalisation, non des symboles disponibles ; aucune extension normative, ABI ou conformité n'est acquise par ce document.
+**Statut : lot 4 — orientations architecturales adoptées dans le référentiel de conception ; intégration produit à qualifier.** Base produit contrôlée : `ee41bfcb73621f297c805ae0249d5fd5dc535204` (main) ; snapshot scientifique verrouillé : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les orientations AI01–09 sont retenues dans implementation/ (voir ENGINE) ; l'harmonisation des ADR et du contrat produit est ultérieure, avant intégration des extensions concernées. Les fondations et décisions déjà acceptées restent applicables. Les noms nouveaux sont des propositions de réalisation, non des symboles disponibles ; aucune extension normative, ABI ou conformité n'est acquise par ce document.
 
 AI02/05/06/07/08/09, F01–13, RT01–22. Une frontière décrit données, garanties et effets entre responsabilités. Ce n'est ni une nouvelle obligation TLC-FC ni un module à créer. Les comportements de [MODEL](../foundations/MODEL.md), [RESOURCES](../foundations/RESOURCES.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [TRADITION](../system/TRADITION.md) restent les définitions fonctionnelles. Le graphe d'[ENGINE](../architecture/ENGINE.md) fixe les directions de dépendance.
 
@@ -206,6 +206,23 @@ TRADITION définit PC39–41 et les quatre usages. Sélection et capture par sys
 ## 7. Qualification et limites
 
 F11 garde le lock et la preuve de tests réels ; aucune modification de tllib-specs normative ni de lock dans ce lot. Les variantes de calcul et corrections RV demandent décision scientifique séparée. F12 qualifie backend au besoin, F13 relie C++ installé et wheel au même commit/snapshot. Les conditions de réception sont des travaux à effectuer ; un document de frontière ne marque aucun lot prêt si port/test manque. Les conditions précises de migration et livraison seront réconciliées au lot 5.
+
+## Gel local des frontières et réalisation parallèle
+
+Les treize F constituent les frontières uniques entre travaux. Leur définition doit précéder la consommation ; une définition gelée est un contrat logiciel vérifiable, pas la preuve d'un port déjà réalisé. Le fournisseur prépare la déclaration/type, exemples de valeurs et d'erreurs, invariants, ownership, portée, effets et tests génériques ; le consommateur utilise la même déclaration et non un modèle concurrent. C05 vérifie les obligations applicables et les mainteneurs valident la frontière. Les contrats normatifs exacts sont fournis par la carte préparée dans implementation/.
+
+| Frontière / tranche | Définition minimale à rendre commune avant travail consommateur | Réception réelle |
+|---|---|---|
+| F01 / T-G | Identité typée par catégorie et portée, référence, révision, porteur individuel/collectif et association contextualisée ; projections possédées ou prêt garanti, lecture sans effet ; proposition contextualisée, conflit/non-disponibilité selon contrats. | Un seul stockage logique de situation, pas de copies de participants ; E01–06 et V01. |
+| F02–03 / T-C/T-D | Vues de données, domaines, formes et valeurs compatibles ; opérations locales typées, résultat ou erreur structurée ; pureté lorsque le contrat la requiert. | Oracles exacts et cas limites, sans System/provider obligatoire pour les calculs purs. |
+| F04 / T-E/T-G | Référence de ressource, capacité et configuration explicites, owner/lease, contrôle d'entrée/sortie et contexte/token ; réutilisation du port existant. | Même registre et cancellation en intégration native/Python ; fixture non scientifique, absence de fallback. |
+| F05–08 / PD04 | Occurrence, révisions lues, observations, propositions et garanties de publication ; conditions/effets distincts et incertitude externe. | Conflits, rejet sans modification partielle, no retry ; les décisions scientifiques ne sont pas simulées. |
+| F09–10 / PD11/14 | Capture relative à l'usage, références et compatibilité, accès natif et mapping de types/erreurs, ownership et durée de vie. | Reprise réelle selon usage, parité du même moteur, pas d'ABI plugin implicite. |
+| F11–13 / PD15–18 | Référence de carte, snapshot, acceptances et preuves ; protocole de mesure et artefacts installables/documentés. | JUnit et conformance du même commit/snapshot ; aucune attestation par fixture seule. |
+
+Pour chaque frontière, préciser dans la carte les signatures exactes et les chemins approuvés, les tests indépendants et le test de raccord. Les doubles ne sont pas un nouveau port permanent : sous tests uniquement, conformes aux mêmes entrées, sorties et erreurs, aucun fallback de production. Une déclaration peut être gelée pour une tranche sans geler toute l'ABI 0.x ; toute modification requiert revue des fournisseurs et consommateurs et mise à jour commune des tests. Si la frontière n'est pas définie, préparer sa définition ou choisir un travail indépendant ; ne pas improviser une interface locale.
+
+Les états de préparation, réalisation, intégration et preuve sont des conditions de travail explicites (PROGRAM), pas de nouveaux états scientifiques ni labels GitHub.
 
 ## Sources et autorité
 

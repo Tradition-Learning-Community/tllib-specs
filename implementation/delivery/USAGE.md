@@ -1,5 +1,5 @@
 # Parcours développeur, exemples et documentation
-> Spécification de réalisation proposée, à adopter. Baselines : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Aucun test produit exécuté dans ce lot. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
+> Spécification de réalisation consolidée ; orientations de conception adoptées, interfaces et preuves produit à qualifier. Baselines : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Aucun test produit exécuté dans ce lot. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
 
 ## 1. Contrat d'expérience développeur
 
@@ -41,3 +41,19 @@ L'étude des parcelles est un exercice de design sans TL sur une base hypothéti
 Pour les cinq responsabilités développeur : vues et index ciblés, références/révisions, ports et autorité explicites, concurrence/réconciliation/reprise, parité de consultation et composition ; exemples de constitution→travaux→continuation sans imposer cette séquence. La spécification des responsabilités n'est pas un planificateur ni une signature déjà adoptée.
 
 Sources de ce raccord ciblé : [EXERCICES_PARCELLES_SIX_FAMILLES_11_ELEMENTS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/EXERCICES_PARCELLES_SIX_FAMILLES_11_ELEMENTS.md) ; [PARCOURS_SYSTEME_TL.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/etudes_transversales/PARCOURS_SYSTEME_TL.md) ; [SIX_FAMILLES_OPERATIONNELLES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/fondements/SIX_FAMILLES_OPERATIONNELLES.md).
+
+## Deux parcours de développement, une seule science
+
+Pour contribuer à la bibliothèque, partir de PROGRAM : choisir un travail et la carte correspondante, lire la section de réalisation, ses interfaces, données d'obligation et tests. Le mainteneur/C05 prépare les obligations exactes et leurs preuves ; le développeur de contribution n'a pas à refaire la lecture des manuscrits, maths, registries, IR ou handoffs. Lorsque la carte est incomplète, demander la définition manquante au propriétaire du travail, plutôt que fabriquer une représentation ou une règle locale. Les huit composants sont des responsabilités de contribution, pas huit packages ou huit moteurs.
+
+| Profil | Travail avant intégration | Preuve de raccord |
+|---|---|---|
+| C++20 | Support interne, calculs, opérations et tests natifs ; compiler sans Python. | Contrats communs, consommation native et intégration des ports nécessaires. |
+| Runtime/providers | Liaisons de ressources, exécution, effets et tests de port. | Registry, ownership et conditions réels. |
+| Python | Façade, stubs, conversions, tooling, tests et scénarios contre interface convenue ; doubles isolés. | Bindings du même moteur, wheel installée, mapping d'erreurs et parité. |
+| Data/interop, conformité, performance, build, documentation | Travail transversal sur contrats et données communs, préparation de tests, qualification et exemples. | Preuves dans le périmètre réel ; pas de simulation présentée comme produit. |
+
+Pour **utiliser** tllib, le développeur de l'application ne gère ni la mémoire interne ni les primitives privées. Il constitue, consulte, complète, exécute et poursuit ses systèmes avec les moyens prévus ; les participants peuvent mobiliser les activités scientifiques disponibles selon leurs conditions, sans devoir reprogrammer le fonctionnement TL à chaque génération. Un exemple Python décrivant plusieurs participants, des Principes et des artefacts n'est un exemple d'exécution scientifique qu'après intégration et preuves ; aucun compteur d'itérations ni d'artefacts n'établit la Tradition. Les exemples de doubles, les prototypes, les tests natifs et les parcours intégrés sont identifiés explicitement.
+
+Le guide futur du produit est harmonisé après réception de ce référentiel ; aucune modification à CONTRIBUTING, aux ADR, à la documentation ou au backlog de tllib ici.
+

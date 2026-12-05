@@ -1,6 +1,6 @@
 # Collectifs, filiation, relais et cascades
 
-**Statut : spécification de réalisation, lot 3 — à adopter avec le référentiel.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+**Statut : spécification de réalisation, lot 3 — consolidation de réalisation ; orientations adoptées pour la conception.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes, préparées par le mainteneur/C05 dans la carte de réalisation, priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
 
 MR02/04 ; PD09/10/11 ; V04/06 ; RT01/03/04/06/07/08/11. Réutiliser [MODEL](../foundations/MODEL.md), [NUMERICS](../foundations/NUMERICS.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [HISTORY](../mechanisms/HISTORY.md), [TRANSMISSION](TRANSMISSION.md). Ne pas créer de moteur collectif par forme de regroupement.
 
@@ -69,6 +69,11 @@ Réutiliser G_t et les graphes de contextes ; centres, diffusion, adaptation de 
 
 V04/V06, E02/E06/E08/E11/E20/E23–25/E29/E33 : Cohortes qui se chevauchent, retrait local sans destruction, candidat non reconnu, plusieurs générations coexistantes, graphe doctrinal distinct d'une filiation, multi-prédécesseurs, graphe partiel ou déconnecté, norme nulle, conventions de Laplacien, conflit de reconnaissance, activité collective attribuée et preuves de relais, deux continuations sans fusion/Branche implicite, expansion non qualifiée par compteur. Les calculs indépendants peuvent être développés même si une reconnaissance ou une dynamique reste structurelle/conditionnelle. Pas de certification de Cohorte, génération ou Cascade par simple structure.
 
+## Composition des individus, collectifs et graphes
+
+Les structures collectives utilisent des références à des porteurs et des associations contextualisées du support MODEL ; les graphes sont des vues ou structures spécialisées conservant la signification des relations. Mutualiser parcours, index, détection de cycle, calculs spectraux et agrégats seulement lorsque les hypothèses et types correspondent. Ne pas déduire une Cohorte d'un cluster, une Génération d'une profondeur ou une branche d'une version de fichier.
+
+PD09 se réalise par tranches : une opération pure sur profils ou graphes fournis peut être testée sans création de collectif ; une opération d'affiliation ou de filiation nécessite le support vivant F01 et les conditions propres ; une ramification ou reconnaissance réelle nécessite également effets, preuves et autorités. COHORT-002 est un calcul local de deux profils fournis, pas un constructeur de Cohorte. Les relations n-aires ne sont pas réduites à des dyades ; deux appartenances ne doivent pas provoquer deux copies d'un individu. Tester coexistence et chevauchement des affiliations, départ sans suppression des acquis, provenance de filiation et non-promotion. Les réserves RV et conditions normatives de relais restent visibles ; aucun opérateur de découverte de génération inventé.
 
 ## Sources de réalisation et de vérification
 

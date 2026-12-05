@@ -1,13 +1,13 @@
 # implementation — référentiel de réalisation de tllib
 
-**Statut : lots 1–5 rédigés ; adoption et clôture de couverture sémantique non acquises.** Le nom et le principe du dossier ont été retenus par le porteur du projet ; les spécifications détaillées et leurs choix d'interface ne sont pas encore adoptés. Ce répertoire n'est pas une implémentation exécutée et ne constitue pas un nouveau freeze scientifique.
+**Statut : lots 1–5 conservés, consolidation de réception engagée et orientations architecturales adoptées dans implementation/.** La précision et la qualification des interfaces de tranche, la clôture de la couverture sémantique et les preuves du produit restent distinctes. Aucun nouveau freeze scientifique ni implémentation exécutée.
 
 ## Objet et autorités
 
 Ce référentiel est destiné à devenir le point d'entrée de réalisation de la bibliothèque unifiée `tllib`. Organiser le travail selon les besoins fonctionnels, mécanismes, dépendances, interfaces et comportements, et non par contrat isolé ou par profil de contributeur. Aucun dossier par TLC-FC ni par composant de contribution.
 
 - [Corpus préparatoire épinglé](https://github.com/Tradition-Learning-Community/tllib-specs/tree/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design) : fondements, conception, simulations, benchmarks, douze groupes de première passe et sept chantiers de consolidation. Il reste intact et justifie les décisions.
-- `maths/`, `registry/`, `handoff/` : autorité scientifique/contractuelle inchangée. Le référentiel de réalisation ne les remplace pas ; tout travail touchant une obligation doit vérifier le contrat, ses dépendances, ses conditions et acceptances exactes au snapshot adopté. Les propositions de révision ne sont pas des contrats applicables.
+- `maths/`, `registry/`, `handoff/` : autorité scientifique/contractuelle inchangée. Le référentiel de réalisation ne les remplace pas ; le mainteneur et C05 préparent et vérifient le contrat, ses dépendances, ses conditions et acceptances exactes au snapshot adopté dans les données de la carte de réalisation ; le contributeur travaille à partir de ce référentiel. Les propositions de révision ne sont pas des contrats applicables.
 - [Produit tllib](https://github.com/Tradition-Learning-Community/tllib/tree/ee41bfcb73621f297c805ae0249d5fd5dc535204) : baseline examinée par la consolidation, moteur C++20 unique, API C++/Python, runtime et providers explicites. Les ADR et les politiques produit en vigueur restent applicables tant qu'une modification n'est pas adoptée.
 - Snapshot scientifique consommé par le produit dans les études : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Ne pas confondre ce snapshot avec le commit de conception `f6a61247f18faafe2989f325b5c0ac1b42927754`.
 
@@ -73,3 +73,14 @@ Le produit main et son snapshot sont inchangés. Le graphe de 13 zones/31 arcs e
 - [delivery/USAGE.md](delivery/USAGE.md)
 
 Contrôles de population : 202 sources et toutes destinations présentes ; 694 IDs et 178 lots joints sans doublon ni omission ; 18 PD/25 arcs ; 35 E et 236 AF ; 93 constats routés (pas 93 tests réussis). État de SOURCE-COVERAGE : 67 retained_reference, 135 partial. retained_reference conserve intentionnellement des données/matrices historiques à la source ; ce statut n'est pas une vérification sémantique exhaustive. Aucune ligne n'est rendue verified par simple affectation ou lien. Lire les réserves et les critères de préparation de PROGRAM. Le référentiel est rédigé, mais son adoption, l'examen sémantique détaillé des sources partielles et les preuves de code demeurent nécessaires ; aucune V1 livrée.
+
+## Réception de la consolidation et utilisation du référentiel
+
+Les orientations AI01–09 sont retenues **au niveau de la conception**, avec leurs qualifications dans [ENGINE](architecture/ENGINE.md). Les 21 spécifications et tous les repères antérieurs sont conservés. La bibliothèque est construite selon ses dépendances internes, ses supports et mécanismes communs ; son fonctionnement informatique sert le fonctionnement scientifique des systèmes TL, exposé par les cinq responsabilités utilisateur. Les contributions et la vérification traversent ces plans ; aucun découpage scientifique, humain ou de livraison n'impose à lui seul l'arborescence du code.
+
+L'entrée ordinaire du contributeur est [PROGRAM](delivery/PROGRAM.md) et la carte préparée : définition, dépendances, interfaces, données exactes et preuves ; [USAGE](delivery/USAGE.md) décrit les parcours. Le mainteneur et C05 font le rapprochement avec l'autorité du snapshot et rendent les obligations directement exploitables. Voir [OBLIGATIONS.tsv](verification/OBLIGATIONS.tsv) (694 lignes de routage), [PREMIERES-OBLIGATIONS.json](verification/PREMIERES-OBLIGATIONS.json) (données exactes des cartes initiales et des contrats partagés) et [EPREUVES.md](verification/EPREUVES.md) (236 cas, 35 familles). Ces vues locales ne constituent ni un nouveau freeze scientifique ni une preuve produit. Les données source sont conservées intactes ; l'export des autres obligations est préparé au besoin par le mainteneur selon CONFORMANCE.
+
+La préparation d'une interface et ses tests isolés peuvent précéder l'intégration de son fournisseur ; la réception d'une fonctionnalité exige les réalisations et preuves réelles. Aucun double de test n'est un second moteur scientifique. Les 135 lignes partielles de SOURCE-COVERAGE ne sont pas déclarées vérifiées par les compléments de cette consolidation ; les apports supplémentaires sont tracés et les lacunes restantes sont traitées selon le besoin et la réception sémantique. Les réserves scientifiques demeurent ouvertes dans leur portée ; aucune signature ou qualification n'est inventée.
+
+La prochaine transition, après réception de la conception, est l'harmonisation des documents directeurs du produit, puis la qualification effective des contributions et la migration du backlog. Cette consolidation reste exclusivement dans implementation/ sur la branche de pré-implémentation ; aucun code, ADR produit, issue, milestone, snapshot ou contrat scientifique n'est modifié.
+

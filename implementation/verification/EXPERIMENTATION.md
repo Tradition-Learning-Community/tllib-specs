@@ -1,5 +1,5 @@
 # Expérimentation, performance et frugalité
-> Spécification de réalisation proposée, à adopter. Baselines : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Aucun test produit exécuté dans ce lot. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
+> Spécification de réalisation consolidée ; orientations de conception adoptées, interfaces et preuves produit à qualifier. Baselines : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Aucun test produit exécuté dans ce lot. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
 
 ## 1. Ce que les études établissent
 
@@ -77,6 +77,12 @@ Un rattachement principal par identifiant de constat dans son registre d'origine
 
 Conserver en particulier les réserves DBSCAN (deux compteurs différents), les originaux d'expérience non accessibles, la formule probe_geometry_stability non disponible, le défaut de présentation t550, les comparaisons Qwen/LoRA non équivalentes, les changements de coordonnées après refit, et la confusion cause/observation. Aucun remplacement par une valeur inventée. Les rapports de mesure doivent citer la preuve, la commande, les entrées/hashes, le commit, le résultat et les exclusions.
 
+## Réception séparée des niveaux de fonctionnement
+
+Les mesures se préparent sur les moyens internes, les mécanismes intégrés et les parcours de l'utilisateur, sans confondre les niveaux. C06 peut éprouver un calcul local, une vue, une résolution ou un port avec un banc isolé dès que sa frontière est définie ; un double mesure uniquement le coût de ce banc. Mesurer ensuite l'intégration réelle (calcul, allocations, copies, dispatch, callbacks, synchronisation, préparation/capture et installation) puis, sur des tâches identiques, l'effet du système TL comparativement aux références sans TL. Conserver budgets, données, moyens hérités, graines, versions et échecs. Un parcours documentaire ou un mock Python ne fournit ni coût de l'opération native réelle ni preuve de gain TL. Ne pas transformer les six familles en six moteurs.
+
+Les 93 constats et les 236 cas préparatoires demeurent distincts ; [EPREUVES.md](EPREUVES.md) facilite la sélection des contre-épreuves, CONFORMANCE rattache les acceptances exactes et le programme précise les prérequis d'intégration. Les résultats de performance peuvent justifier une adaptation de représentation ou de backend, jamais une modification silencieuse des conditions scientifiques.
+
 ## Sources préservées
 - [INTERACTIONS_COMPOSITION_SIMULATION_CONCEPTION_PRE_IMPLEMENTATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/INTERACTIONS_COMPOSITION_SIMULATION_CONCEPTION_PRE_IMPLEMENTATION.md)
 - [01_SIMULATION_INTEGRALE_IMMOBILIERE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/simulation/01_SIMULATION_INTEGRALE_IMMOBILIERE.md)
@@ -130,7 +136,7 @@ Conserver en particulier les réserves DBSCAN (deux compteurs différents), les 
 
 ### Raccord final : calibration et cinq axes de frugalité
 
-Les axes A–E de l'étude sont transversaux au fonctionnement intégré : efficacité en données/investigation, transmission computationnelle, apprentissage orienté, frugalité computationnelle, capitalisation progressive. Ils ne sont ni des modes scientifiques autonomes ni cinq moteurs. Le domaine 33 porte 32 handoffs à ouvrir selon le travail ; LD-T01–28 sont des cas de design, non des acceptances nouvelles.
+Les axes A–E de l'étude sont transversaux au fonctionnement intégré : efficacité en données/investigation, transmission computationnelle, apprentissage orienté, frugalité computationnelle, capitalisation progressive. Ils ne sont ni des modes scientifiques autonomes ni cinq moteurs. Le domaine 33 porte 32 obligations à préparer dans les cartes selon le travail ; LD-T01–28 sont des cas de design, non des acceptances nouvelles.
 
 Les huit paramètres structurants étudiés au chapitre 25 : intensité de Mission (engagement/rétention/attraction/cohésion), densité communautaire (relations/entraide), pression environnementale (changements et menaces/opportunités), taux d'adaptation (amplitude/fréquence/délai/innovations reconnues), résistance (rupture/récupération/survie), reproduction (transmetteurs reconnus et temps de génération), sensibilité aux seuils (zones de transition), temps de maturation (parcours et accès à maîtrise). Ces repères ne fixent aucune valeur, unité, identité avec R_eff, fonction de coût ni solveur. Les paramètres peuvent être fixés par contrat, fournis pour une portée, empiriquement estimables, non définis, ou purement techniques. Conserver provenance, référence/occurrence, contexte, version, méthode, observations, unité si définie et limites ; ne pas présumer l'identifiabilité. Calibration scientifique ≠ apprentissage de paramètres de modèle ≠ décision de régulation. Ne pas modifier une constante contractuelle, ni estimer une quantité non définie par une valeur commode. Reprendre les 28 cas LD-T dans leurs assertions exactes lors des cartes concernées.
 
