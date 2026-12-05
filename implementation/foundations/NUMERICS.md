@@ -1,9 +1,8 @@
 # Calcul numérique commun
 
-**Statut : spécification de réalisation, lot 2 — consolidation de réalisation ; orientations adoptées pour la conception, interfaces de tranche à qualifier.** Les exigences scientifiques restent celles du snapshot verrouillé `07439babd59c657354e3200ed24c55e2e3eeb72c`.
-Le document fixe les comportements de réalisation et les garanties à conserver. Les noms employés pour décrire les données et opérations sont des noms conceptuels, pas des symboles publics adoptés. Ne pas ajouter une classe ou un wrapper par PC. Les modes de réalisation conservent la portée du chantier 4 ; un mode ou un test candidat ne constitue pas une conformité. Le mainteneur et C05 préparent et vérifient les entrées, sorties, erreurs et acceptances exactes au snapshot dans la carte de réalisation ; le contributeur consomme cette carte depuis implementation/, conformément à PROGRAM et CONFORMANCE. Les nouvelles interfaces et ABI sont à stabiliser au lot 4 ; les dispositions produit existantes restent applicables.
+Les opérations sont mutualisées par leur contrat de calcul, non par leur nom dans TL. Aucune signification scientifique, qualification ou mutation ne résulte du kernel seul.
 
-RT03–05, PD06/09/10 ; F02/F03. Les opérations sont mutualisées par leur contrat de calcul, non par leur nom dans TL. Aucune signification scientifique, qualification ou mutation ne résulte du kernel seul.
+*Repères : RT03–05, PD06/09/10 ; F02/F03. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## Règles de réalisation
 
@@ -30,7 +29,7 @@ Le plan de livraison source T-C fournit deux opérations indépendantes : COHORT
 
 ## Contrats de réalisation des moyens communs
 
-La table fusionne le catalogue fonctionnel et les modes de réalisation pour spécifier les interfaces logiques du besoin. Les colonnes de garanties et de réemploi sont complémentaires ; les symboles PC servent à la traçabilité, non au nombre de classes. Les épreuves E sont des cas à préparer, pas des tests réussis.
+Les primitives communes (PC) décrivent les entrées, sorties, garanties et possibilités de réemploi. Les épreuves associées (E) définissent les vérifications à réaliser.
 
 | Moyen | Entrée → sortie | Garanties et prérequis | Réalisation et épreuves |
 |---|---|---|---|

@@ -1,9 +1,8 @@
 # Modèle de situation vivante
 
-**Statut : spécification de réalisation, lot 2 — consolidation de réalisation ; orientations adoptées pour la conception, interfaces de tranche à qualifier.** Les exigences scientifiques restent celles du snapshot verrouillé `07439babd59c657354e3200ed24c55e2e3eeb72c`.
-Le document fixe les comportements de réalisation et les garanties à conserver. Les noms employés pour décrire les données et opérations sont des noms conceptuels, pas des symboles publics adoptés. Ne pas ajouter une classe ou un wrapper par PC. Les modes de réalisation conservent la portée du chantier 4 ; un mode ou un test candidat ne constitue pas une conformité. Le mainteneur et C05 préparent et vérifient les entrées, sorties, erreurs et acceptances exactes au snapshot dans la carte de réalisation ; le contributeur consomme cette carte depuis implementation/, conformément à PROGRAM et CONFORMANCE. Les nouvelles interfaces et ABI sont à stabiliser au lot 4 ; les dispositions produit existantes restent applicables.
+Le noyau de situation est partagé par les activités, la consultation, l'examen, la continuité et les structures collectives. Ne pas construire de registre scientifique par domaine ni faire du catalogue figé le registre des participants.
 
-Périmètre : RT01, RT02, RT06 ; PD02/05 ; F01/F08. Le noyau de situation est partagé par les activités, la consultation, l'examen, la continuité et les structures collectives. Ne pas construire de registre scientifique par domaine ni faire du catalogue figé le registre des participants.
+*Repères : RT01, RT02, RT06 ; PD02/05 ; F01/F08. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## Données à représenter
 
@@ -22,7 +21,7 @@ Les trois entités demeurent Maître, Disciple et Communauté. Les rôles ne son
 
 | Objet scientifique | Responsabilité du modèle | Traitement opérationnel |
 |---|---|---|
-| Message | Référencer le contenu transmis et ses représentations accessibles ; garder le lien avec source, Discours et destination | Ne pas confondre contenu, expression transmissible et schème acquis ; observation et réception dans TRANSMISSION (lot 3). |
+| Message | Référencer le contenu transmis et ses représentations accessibles ; garder le lien avec source, Discours et destination | Ne pas confondre contenu, expression transmissible et schème acquis ; observation et réception dans TRANSMISSION. |
 | Principes | Conserver les propriétés, domaines et représentations disponibles | Expression, prédicat ou fonction selon besoin ; une propriété n'est pas obligatoirement une loss. |
 | Valeurs | Conserver orientation, référence, contexte et formes définies | Calcul ou examen selon contrat ; pas de score automatique ni normalisation. |
 | Vertus | Conserver dispositions et conditions propres | Une action ponctuelle ou une métrique ne suffit pas à établir la disposition. |
@@ -31,17 +30,17 @@ Les trois entités demeurent Maître, Disciple et Communauté. Les rôles ne son
 | Pratique | Distinguer définition, configuration, occurrence, ressources et résultat | Même algorithme, occurrences distinctes ; réutiliser ACTIVITIES. |
 | Expérience vécue | Référencer acquis, observations et contenus intégrés accessibles, éventuellement distribués | L'occurrence, le journal, l'état de modèle et l'expérience ne sont pas équivalents ; HISTORY conserve les garanties. |
 
-Aucun objet ni acquis non fourni/constaté n'est fabriqué à la constitution. Ne pas exiger tous les champs de ces descriptions dans chaque situation. Les schèmes sont un terme de travail relatif au contenu représentationnel interne, éventuellement distribué ; ni neuvième objet ni inventaire obligatoire de features. La spécification de fonctionnement propre aux objets, entités et relations sera détaillée au lot 3, à partir de leurs études. Les règles RV01/02/03/11/14 ne sont pas résolues ici.
+Aucun objet ni acquis non fourni/constaté n'est fabriqué à la constitution. Ne pas exiger tous les champs de ces descriptions dans chaque situation. Les schèmes sont un terme de travail relatif au contenu représentationnel interne, éventuellement distribué ; ni neuvième objet ni inventaire obligatoire de features. Le fonctionnement des objets, entités et relations est décrit dans TRANSMISSION et COLLECTIVES. Les règles RV01/02/03/11/14 ne sont pas résolues ici.
 
 ## Réalisation native
 
 Conserver `FeatureId`, `DomainId`, `Version`, `Fingerprint` et le catalogue gelé dans leur portée contractuelle. Réutiliser validation de références et collections de `shared/contracts.hpp` sans les substituer aux références de situation. Programmer le résidu : identités et associations vivantes, révisions, accès et modifications locales. Préférer les types de valeur C++20, RAII, conteneurs/index standards et composition à une hiérarchie profonde, ORM, ECS ou base de données obligatoire. Le mécanisme de révision ne doit pas imposer une copie de la ressource : un accès historique garanti, un état natif, une observation ou une représentation partielle peuvent suffire.
 
-L'accès logique résout les références sans effet. La modification est préparée avec les dépendances lues ; ACTIVITIES porte revalidation et publication cohérente. Les vues collectives dérivent des associations qualifiées sans inventer de relations. Les références externes utilisent RESOURCES. Les rôles initiaux, constitution minimale, consultation et complément sont du lot 3 ; la qualification et l'autorité relèvent d'EXAMINATION.
+L'accès logique résout les références sans effet. La modification est préparée avec les dépendances lues ; ACTIVITIES porte revalidation et publication cohérente. Les vues collectives dérivent des associations qualifiées sans inventer de relations. Les références externes utilisent RESOURCES. Les rôles initiaux et la constitution minimale relèvent de CONSTITUTION ; la consultation et le complément d'OPERATIONS ; la qualification et l'autorité relèvent d'EXAMINATION.
 
 ## Contrats de réalisation des moyens communs
 
-La table fusionne le catalogue fonctionnel et les modes de réalisation pour spécifier les interfaces logiques du besoin. Les colonnes de garanties et de réemploi sont complémentaires ; les symboles PC servent à la traçabilité, non au nombre de classes. Les épreuves E sont des cas à préparer, pas des tests réussis.
+Les primitives communes (PC) décrivent les entrées, sorties, garanties et possibilités de réemploi. Les épreuves associées (E) définissent les vérifications à réaliser.
 
 | Moyen | Entrée → sortie | Garanties et prérequis | Réalisation et épreuves |
 |---|---|---|---|
@@ -55,7 +54,7 @@ La table fusionne le catalogue fonctionnel et les modes de réalisation pour sp�
 
 ## Réception attendue
 
-E01–06, E08/E14/E20–25/E32–35 selon portée : créer deux identités distinctes de contenu égal ; refuser une résolution dans un autre espace ; partager une même ressource entre deux usages ; retirer une association sans détruire la cible ou les autres usages ; préserver les anciennes révisions ou indiquer explicitement leur indisponibilité ; conserver ordre et cardinalité ; distinguer temps monotone, temps scientifique et génération ; refuser admission/qualification non prouvée. Le stockage, les IDs et la syntaxe d'API restent à qualifier au lot 4, non une raison de repousser la modélisation commune.
+E01–06, E08/E14/E20–25/E32–35 selon portée : créer deux identités distinctes de contenu égal ; refuser une résolution dans un autre espace ; partager une même ressource entre deux usages ; retirer une association sans détruire la cible ou les autres usages ; préserver les anciennes révisions ou indiquer explicitement leur indisponibilité ; conserver ordre et cardinalité ; distinguer temps monotone, temps scientifique et génération ; refuser admission/qualification non prouvée. Le stockage, les IDs et la syntaxe d'API sont à définir dans tllib selon CONTRACTS et API, sans retarder les travaux indépendants.
 
 ## Support commun de l'individu et des contenus vivants
 

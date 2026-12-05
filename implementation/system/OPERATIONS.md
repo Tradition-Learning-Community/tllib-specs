@@ -1,8 +1,8 @@
 # Fonctionnement intégré et parcours développeur
 
-**Statut : spécification de réalisation, lot 3 — consolidation de réalisation ; orientations adoptées pour la conception.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes, préparées par le mainteneur/C05 dans la carte de réalisation, priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+La bibliothèque offre des responsabilités d'utilisation, non une chronologie scientifique obligatoire. [CONSTITUTION](CONSTITUTION.md), [TRANSMISSION](TRANSMISSION.md), [COLLECTIVES](COLLECTIVES.md) et [TRADITION](TRADITION.md) définissent les comportements scientifiques et compositions ; les fondations et mécanismes communs en fournissent les moyens réutilisables, les ressources hôte apportant les capacités externes explicites. Les deux API C++ et Python utilisent le même moteur scientifique C++20. Les surfaces sont décrites dans API et restent à qualifier dans tllib.
 
-MR01–07 ; PD02–12 ; V01–07. La bibliothèque offre des responsabilités d'utilisation, non une chronologie scientifique obligatoire. [CONSTITUTION](CONSTITUTION.md), [TRANSMISSION](TRANSMISSION.md), [COLLECTIVES](COLLECTIVES.md) et [TRADITION](TRADITION.md) définissent les comportements scientifiques et compositions ; les fondations et mécanismes communs en fournissent les moyens réutilisables, les ressources hôte apportant les capacités externes explicites. Le moteur scientifique C++20 et les surfaces C++/Python sont communs ; API concrètes au lot 4.
+*Repères : MR01–07 ; PD02–12 ; V01–07. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## 1. Cinq responsabilités, une situation vivante
 
@@ -50,7 +50,7 @@ L'étude d'intégration propose des représentations multiples, produits fibrés
 
 ## 6. Six familles : exigences discriminantes issues des simulations
 
-Les six simulations sont documentaires, 230 événements et 93 identifiants de constats, non 93 défauts indépendants. Les benchmarks historiques sont sans TL. Ne pas refaire six moteurs ni convertir 230 événements en features. Exploiter les constats pour les tests d'intégration et mesures du lot 5.
+Les six simulations sont documentaires, 230 événements et 93 identifiants de constats, non 93 défauts indépendants. Les benchmarks historiques sont sans TL. Ne pas refaire six moteurs ni convertir 230 événements en features. Utiliser ces constats pour les tests d'intégration et les mesures décrites dans EPREUVES et EXPERIMENTATION.
 
 | Famille et scénario | Travail classique réutilisable | Cas de réception spécifique |
 |---|---|---|
@@ -61,7 +61,7 @@ Les six simulations sont documentaires, 230 événements et 93 identifiants de c
 | SIM-005 Politique de décision | Q-Learning, Expected SARSA, Dyna-Q, DQN et environnement | Reward ≠ Valeur ; argmax Q ≠ décision communautaire ; journal exogène ≠ décisions de Disciples, planification simulée ≠ interaction réelle ; effets non annulables et états terminaux selon backend. |
 | SIM-006 Représentations | PCA, IncrementalPCA, NMF, autoencodeur et contrastif | Deux sorties 4D peuvent être incompatibles ; base/révision, alignement, invariance recherchée par augmentation, reconstruction ≠ utilité aval, pas d'identification exhaustive des schèmes. |
 
-Les six études n'établissent ni chaîne scientifique complète, ni gains TL, ni relais/Tradition effectivement reconnus. Ne pas attribuer une amélioration du témoin historique à TL. Pour évaluer un apport, réutiliser mêmes ressources et mécanismes hôte entre comparateur B (informé sans TL) et C (avec TL), mesurer coût complet et portée selon SEARCH. Les résultats expérimentaux et oracles seront traités au lot 5.
+Les six études n'établissent ni chaîne scientifique complète, ni gains TL, ni relais/Tradition effectivement reconnus. Ne pas attribuer une amélioration du témoin historique à TL. Pour évaluer un apport, réutiliser mêmes ressources et mécanismes hôte entre comparateur B (informé sans TL) et C (avec TL), mesurer coût complet et portée selon SEARCH. EXPERIMENTATION présente les résultats de référence et CONFORMANCE les conditions de preuve.
 
 ## 7. Parcours de réception intégrée V01–07
 

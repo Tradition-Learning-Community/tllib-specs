@@ -1,9 +1,8 @@
 # Représentations, expressions et garanties de résultat
 
-**Statut : spécification de réalisation, lot 2 — consolidation de réalisation ; orientations adoptées pour la conception, interfaces de tranche à qualifier.** Les exigences scientifiques restent celles du snapshot verrouillé `07439babd59c657354e3200ed24c55e2e3eeb72c`.
-Le document fixe les comportements de réalisation et les garanties à conserver. Les noms employés pour décrire les données et opérations sont des noms conceptuels, pas des symboles publics adoptés. Ne pas ajouter une classe ou un wrapper par PC. Les modes de réalisation conservent la portée du chantier 4 ; un mode ou un test candidat ne constitue pas une conformité. Le mainteneur et C05 préparent et vérifient les entrées, sorties, erreurs et acceptances exactes au snapshot dans la carte de réalisation ; le contributeur consomme cette carte depuis implementation/, conformément à PROGRAM et CONFORMANCE. Les nouvelles interfaces et ABI sont à stabiliser au lot 4 ; les dispositions produit existantes restent applicables.
+Définir les opérations à partir de leurs domaines, non de l'anatomie théorique complète ni des classes d'un framework.
 
-RT02/07/15, PD05/06/07, F02/F03/F08/F10. Définir les opérations à partir de leurs domaines, non de l'anatomie théorique complète ni des classes d'un framework.
+*Repères : RT02/07/15, PD05/06/07, F02/F03/F08/F10. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## Représentations et formes de contenu
 
@@ -26,7 +25,7 @@ Réutiliser `core::Result<T>` et `core::Error` (valeur ou erreur), `shared::Stru
 
 Les représentations de source et les contenus vivants ne sont pas la même interface. Réutiliser `ScientificReference`, `ReferenceCollection`, `OpaqueValue`, `UnresolvedItem`, `Traceability`, `DescriptorEnvelope`, `StructuredError` et TLHC dans leur portée. Les cinq familles PD05 S1–S5 ont des mécanismes communs : référence/déclaration ; expression AST ; garde ; claim ; composite. Le résultat doit préserver les éléments exacts du contrat, ne pas inventer d'oracle, accepter/refuser selon son schéma. Les gardes éventuellement mutualisées gardent leurs ID, erreurs et acceptances jusqu'à adoption d'une révision. Le déplacement de descripteurs hors API publique est une proposition à instruire, pas une suppression de la preuve.
 
-PC40 : encodage structurel existant, préservation d'ordre et cardinalité, limites d'intégrité et version. Le support portable de situation complète, la sélection des dépendances PC41 et la capture PC39 appartiennent à TRADITION au lot 3 ; ne pas employer TLHC comme sérialiseur général de situation. Aucun code externe exécuté à la lecture. Formats natifs et manifeste candidat, aucune extension .tl obligatoire.
+PC40 : encodage structurel existant, préservation d'ordre et cardinalité, limites d'intégrité et version. Le support portable de situation complète, la sélection des dépendances PC41 et la capture PC39 relèvent de TRADITION ; ne pas employer TLHC comme sérialiseur général de situation. Aucun code externe exécuté à la lecture. Formats natifs et manifeste candidat, aucune extension .tl obligatoire.
 
 ## Mise en œuvre
 
@@ -34,7 +33,7 @@ Fonctions pures C++20, compositions simples avec std::invoke/lambdas, prédicats
 
 ## Contrats de réalisation des moyens communs
 
-La table fusionne le catalogue fonctionnel et les modes de réalisation pour spécifier les interfaces logiques du besoin. Les colonnes de garanties et de réemploi sont complémentaires ; les symboles PC servent à la traçabilité, non au nombre de classes. Les épreuves E sont des cas à préparer, pas des tests réussis.
+Les primitives communes (PC) décrivent les entrées, sorties, garanties et possibilités de réemploi. Les épreuves associées (E) définissent les vérifications à réaliser.
 
 | Moyen | Entrée → sortie | Garanties et prérequis | Réalisation et épreuves |
 |---|---|---|---|
@@ -57,15 +56,15 @@ Pour les obligations structurelles, partager contrôle de présence, cardinalit�
 
 Sources : [02_REPRESENTATIONS_MATHEMATIQUES_EXPRESSIONS_FONCTIONS_OPERATEURS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/01_analyse_fonctionnelle/02_REPRESENTATIONS_MATHEMATIQUES_EXPRESSIONS_FONCTIONS_OPERATEURS.md) · [RECONCILIATION_CONTRATS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/07_programme_developpement/RECONCILIATION_CONTRATS.md) · [PLAN_LIVRAISONS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/07_programme_developpement/PLAN_LIVRAISONS.md) · [ARBITRAGES_CONTRACTUELS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/ARBITRAGES_CONTRACTUELS.md) · [CATALOGUE_PRIMITIVES_COMMUNES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md) · [MODES_PRIMITIVES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/MODES_PRIMITIVES.md) · [TRACABILITE_ET_EPREUVES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/02_primitives_communes/TRACABILITE_ET_EPREUVES.md).
 
-### Raccord final : Valeurs et schèmes
+### Valeurs et schèmes
 
 La forme de travail Val_i: nu_i: X_i→L_i avec ordre explicite/associé, partiellement définie si pertinente, représente une orientation axiologique indépendamment du porteur. Ce n'est pas une définition exhaustive ; vérifier correspondance avec le décuplet et maths/09-values. Une expression symbolique peut rester non calculable. Représenter ordres non numériques/partiels, comparateurs, forme et provenance, examiner incomparabilité et refus de décision. Un résultat d'appréciation ne prouve pas intégration d'une Valeur. Les Val1–Val5 des cinq régressions sont des exercices ; les gardes de VALUES-018 et leurs bornes/forme/provenance doivent venir du contrat, sans inventer agrégation universelle.
 
 Schème est un terme de recherche transversal, pas une feature, activation, poids ou neuvième objet TL. Un même contenu peut être distribué, partiellement accessible et évoluer ; une même sortie correcte peut provenir d'une association parasite. Distinguer ce qui est décodable, causalement utilisé, acquis/modifié ou exploité sans modification durable ; interprétations de traces et sondes dépendent du modèle. Une baisse d'influence ne démontre pas disparition. Réemploi, acquisition et transformation scientifique sont des phénomènes différents ; aucun détecteur universel de schèmes ni réduction de la famille Représentation à ce terme.
 
-Sources de ce raccord ciblé : [VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/objects/VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md) ; [VALEUR.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/objects/VALEUR.md) ; [SCHEMES_NOTES_DE_TRAVAIL.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/fondements/SCHEMES_NOTES_DE_TRAVAIL.md).
+Sources : [VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/objects/VALEUR_INDIVIDUELLE_FORMALISATION_COMPUTATIONNELLE.md) ; [VALEUR.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/objects/VALEUR.md) ; [SCHEMES_NOTES_DE_TRAVAIL.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/fondements/SCHEMES_NOTES_DE_TRAVAIL.md).
 
-### Raccord R1 — observation des contenus représentationnels
+### Observation des contenus représentationnels
 
 Pour une investigation de schèmes, ne pas restreindre l'observation aux seules différences entre deux points : à des instants choisis, le répertoire accessible comprend aussi des relations stables ou peu exploitées. Selon le modèle, coefficients et relations réalisées, chemins d'arbre, distributions, dépendances, activations et perturbations contrôlées sont des supports/sondes, pas des schèmes directement inventoriés. Une différence d'activation entre entrées montre une sensibilité dans la portée de la sonde, non l'existence d'un schème unique. La mémorisation d'exemples ou la formation de groupements ne démontre pas une abstraction généralisable. Documenter méthode, instant, portée et limite de chaque observation selon EXAMINATION/HISTORY ; aucune obligation de rendre observables les contenus inaccessibles. Ne pas transformer cette précaution d'investigation en API universelle, en capture exhaustive à chaque pas ou en condition scientifique supplémentaire.
 

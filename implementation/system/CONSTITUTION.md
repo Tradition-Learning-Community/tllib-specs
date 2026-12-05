@@ -1,8 +1,8 @@
 # Constitution et évolution de la situation initiale
 
-**Statut : spécification de réalisation, lot 3 — consolidation de réalisation ; orientations adoptées pour la conception.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes, préparées par le mainteneur/C05 dans la carte de réalisation, priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+S'appuyer sur [MODEL](../foundations/MODEL.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md), [RESOURCES](../foundations/RESOURCES.md), [EXAMINATION](../mechanisms/EXAMINATION.md) et [ACTIVITIES](../mechanisms/ACTIVITIES.md). L'unité constituée est un système TL, non l'application entière. Une application peut mobiliser plusieurs systèmes et Traditions.
 
-MR01 ; PD02/03/05/07 ; V01/V03 ; RT01/02/07/08/10. S'appuyer sur [MODEL](../foundations/MODEL.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md), [RESOURCES](../foundations/RESOURCES.md), [EXAMINATION](../mechanisms/EXAMINATION.md) et [ACTIVITIES](../mechanisms/ACTIVITIES.md). L'unité constituée est un système TL, non l'application entière. Une application peut mobiliser plusieurs systèmes et Traditions.
+*Repères : MR01 ; PD02/03/05/07 ; V01/V03 ; RT01/02/07/08/10. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## 1. Entrée et formulation computationnelle
 
@@ -78,19 +78,19 @@ Cas techniques discriminants : deux situations avec un identifiant local identiq
 - [ARBITRAGES_CONTRACTUELS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/ARBITRAGES_CONTRACTUELS.md)
 - [PARCOURS_ET_VALIDATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/PARCOURS_ET_VALIDATION.md)
 
-### Complément : diversité des entités (lot 5)
+### Diversité des entités
 
 M1–M9 : cinq types et hybrides du Maître, sept composantes étudiées, aucune obligation de les remplir comme champs. D1–D12 : distinguer niveaux Initié/Apprenti/Accompli, types de conception innovateur/conservateur/hybride, six archétypes et cinq types théoriques ; ne pas faire de classement automatique. Accompli peut devenir Maître sous conditions scientifiques, sans exiger le passage Mentor comme étape universelle. C-D1–21 : Communauté peut préexister, inclut des non-Disciples, sa population et sa Mission sont distinctes ; inconnu n'est pas vide. Une instance est constituée selon conditions de structure, son rôle/qualification et l'exécution sont examinés séparément.
 
 Sources de complément (portée thématique ; extraction ciblée) : [EXPERIENCE_DE_PENSEE_MAITRE_DISCIPLES_EXERCICES_PHYSIQUES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/EXPERIENCE_DE_PENSEE_MAITRE_DISCIPLES_EXERCICES_PHYSIQUES.md) ; [VOIES_DE_MATURATION_DU_DISCIPLE_INSPIREES_DES_TRADITIONS_SPIRITUELLES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/VOIES_DE_MATURATION_DU_DISCIPLE_INSPIREES_DES_TRADITIONS_SPIRITUELLES.md) ; [COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/entities/COMMUNAUTE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) ; [DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/entities/DISCIPLE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md) ; [MAITRE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/entities/MAITRE_CONCEPTION_PRE_IMPLEMENTATION_CONSOLIDEE.md).
 
-### Raccord final : frontières des fondements
+### Frontières des fondements
 
 Le Maître peut orienter une Mission dont la solution reste inconnue ; plusieurs formes et instances des huit objets interagissent dans les travaux. Séparer acquisition/modification de schèmes, mobilisation d'acquis sans changement durable, et transformation scientifique du Disciple/développement de Tradition. Héritage interne, réutilisation d'une Tradition dans un autre système et continuation du système existant ne sont pas trois synonymes de transfer learning. La question de la constatation des acquisitions et de la Tradition reste ouverte selon contrat ; ne pas déduire la réussite scientifique d'une métrique de travail.
 
-Sources de ce raccord ciblé : [MISSION_ENTITES_HUIT_OBJETS_ET_TRADITION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/fondements/MISSION_ENTITES_HUIT_OBJETS_ET_TRADITION.md).
+Sources : [MISSION_ENTITES_HUIT_OBJETS_ET_TRADITION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/fondements/MISSION_ENTITES_HUIT_OBJETS_ET_TRADITION.md).
 
-### Raccord R1 — périmètre et Cadre pratique
+### Périmètre et Cadre pratique
 
 Le Cadre pratique peut être fourni explicitement ou constitué par composition des ressources et des conditions fournies ; il reste un point d'accès identifiable, partageable et évolutif (TRANSMISSION §3). Ni septième responsabilité de constitution, ni obligation de douze champs, ni création d'une Pratique par la seule présence du cadre. Les six responsabilités internes de constitution ne se confondent pas avec les cinq responsabilités générales d'utilisation de OPERATIONS §1. Une Mission ouverte ne requiert ni solution finale connue du Maître, ni remplacement du mécanisme d'apprentissage hôte.
 

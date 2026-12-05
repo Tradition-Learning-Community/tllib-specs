@@ -1,8 +1,8 @@
 # Développement de la Tradition, conservation et continuité
 
-**Statut : spécification de réalisation, lot 3 — consolidation de réalisation ; orientations adoptées pour la conception.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes, préparées par le mainteneur/C05 dans la carte de réalisation, priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+Réutiliser [MODEL](../foundations/MODEL.md), [HISTORY](../mechanisms/HISTORY.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [RESOURCES](../foundations/RESOURCES.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md) et [COLLECTIVES](COLLECTIVES.md). La Tradition est un héritage vivant, intégré, évolutif et transmissible, non modèle, solution, poids, graphe, corpus, paquet ou neuvième objet.
 
-MR04/05/06/07 ; PD10/11 ; V04/07 ; RT01/06/07/12/13/15/16. Réutiliser [MODEL](../foundations/MODEL.md), [HISTORY](../mechanisms/HISTORY.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [RESOURCES](../foundations/RESOURCES.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md) et [COLLECTIVES](COLLECTIVES.md). La Tradition est un héritage vivant, intégré, évolutif et transmissible, non modèle, solution, poids, graphe, corpus, paquet ou neuvième objet.
+*Repères : MR04/05/06/07 ; PD10/11 ; V04/07 ; RT01/06/07/12/13/15/16. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## 1. Développer et mobiliser l'héritage
 
@@ -52,11 +52,11 @@ Ordre logique de responsabilités (non API figée) :
 4. Encoder/manifester les contenus et références avec format/version, intégrité, conditions et limites ; publication locale temporaire/renommage si support le garantit, distincte de durabilité après panne.
 5. Lire et inspecter sans exécuter ni activer provider ; vérifier intégrité, compatibilité, tailles et chemins, puis résoudre les moyens explicitement requis. Restituer une situation en préservant identités/provenance selon usage ; réconcilier effets externes avant nouvelle mobilisation, aucun retry automatique. Restitution informatique ≠ transmission scientifique.
 
-Première réalisation : mémoire et états natifs ; répertoire avec manifeste versionné et contenus natifs ou références, candidat à qualifier. Archive ZIP/.tl optionnelle après qualification ; ne pas créer compresseur ou format universel. HDF5, Arrow, SQLite ou stockage hôte pour besoins compatibles, pas de DB obligatoire. TLHC existant reste le codec des descripteurs contractuels (REPRESENTATIONS), non sérialiseur de système. Réutiliser checkpoints des ressources (état, optimiseur/aléa/buffer selon nécessité). Ne pas sérialiser adresse/callable en référence portable. Lire un manifeste ne lance aucun code externe ; contrôler taille/nombre d'entrées, chemins relatifs, traversée et liens dangereux, intégrité et versions avant extraction ; aucun chargement de code/objets non fiables implicite. Format, API/ABI, version scientifique et compatibilité du backend sont distincts. Détail de format et ports au lot 4. Aucune signature d'API nouvelle adoptée ici.
+Première réalisation : mémoire et états natifs ; répertoire avec manifeste versionné et contenus natifs ou références, candidat à qualifier. Archive ZIP/.tl optionnelle après qualification ; ne pas créer compresseur ou format universel. HDF5, Arrow, SQLite ou stockage hôte pour besoins compatibles, pas de DB obligatoire. TLHC existant reste le codec des descripteurs contractuels (REPRESENTATIONS), non sérialiseur de système. Réutiliser checkpoints des ressources (état, optimiseur/aléa/buffer selon nécessité). Ne pas sérialiser adresse/callable en référence portable. Lire un manifeste ne lance aucun code externe ; contrôler taille/nombre d'entrées, chemins relatifs, traversée et liens dangereux, intégrité et versions avant extraction ; aucun chargement de code/objets non fiables implicite. Format, API/ABI, version scientifique et compatibilité du backend sont distincts. Les frontières de capture et de restitution sont décrites dans CONTRACTS et API ; le format et les ports concrets restent à qualifier dans tllib. Aucune signature d'API nouvelle adoptée ici.
 
 ## 6. Moyens communs PC39–41 : contrats de réalisation
 
-Les trois dernières primitives sont définies ci-dessous à partir du catalogue et des modes. PC40 réutilise la partie structurelle déjà décrite dans REPRESENTATIONS, qui conserve les garanties TLHC, sans seconde définition d'encodage des contrats. Placement candidat du chantier 6 : PC39 system, PC40 codec, PC41 system ; responsabilités RT13/15/16.
+Les trois dernières primitives sont définies ci-dessous à partir du catalogue et des modes. PC40 réutilise la partie structurelle déjà décrite dans REPRESENTATIONS, qui conserve les garanties TLHC, sans seconde définition d'encodage des contrats. Placement dans l'architecture cible (ENGINE) : PC39 system, PC40 codec, PC41 system ; responsabilités RT13/15/16.
 
 ### PC39 — Capture et restitution d'état utile (R)
 
@@ -64,7 +64,7 @@ Les trois dernières primitives sont définies ci-dessous à partir du catalogue
 - **Sorties :** Point de situation cohérent, état restitué ou limitations/conflits explicites.
 - **Garanties et variantes :** Capturer seulement ce qui est requis ; inspection, continuation et reprise exacte distinctes ; vérifier état/révisions, backend, aléa selon besoin ; préserver issue indéterminée ; ne pas exiger rollback externe.
 - **Prérequis logiques :** PC02, PC03, PC25, PC34, PC35.
-- **Réemploi à qualifier (chantier 3) :** Snapshots natifs, manifests, coordination locale à qualifier.
+- **Réemploi à qualifier :** Snapshots natifs, manifests, coordination locale à qualifier.
 - **Origines :** AF13-08, AF14-06, AF16-03, AF16-07, AF16-08, AF16-09. **Épreuves :** E18, E19, E21, E22, E34, E35.
 
 **Mode source :** P+C — Capture cohérente relative à un usage, références natives et effets en cours conservés; restitution par adaptateur et vérification de disponibilité. Priorité mémoire/états natifs puis persistance optionnelle, pas de checkpoint global forcé. **Épreuves de réalisation :** E21,E34.
@@ -75,7 +75,7 @@ Les trois dernières primitives sont définies ci-dessous à partir du catalogue
 - **Sorties :** Représentation encodée/décodée, compatibilité ou refus explicite.
 - **Garanties et variantes :** Round-trip selon contrat ; validation taille, version, intégrité, chemin et limite si archive ; lecture sans exécuter code ; format ≠ API/ABI ≠ version scientifique ; empreinte ne valide pas science.
 - **Prérequis logiques :** PC06, PC08.
-- **Réemploi à qualifier (chantier 3) :** TLHC existant pour descripteurs ; formats natifs et bibliothèques à qualifier.
+- **Réemploi à qualifier :** TLHC existant pour descripteurs ; formats natifs et bibliothèques à qualifier.
 - **Origines :** AF12-03, AF13-08, AF16-07, AF16-08. **Épreuves :** E07, E21, E34, E35.
 
 **Mode source :** AD+ENC — Conserver TLHC pour contrats. Premier support portable à instruire: répertoire avec manifeste versionné et contenus natifs/références; intégrité via outils éprouvés, lecture sans exécution. Archive .tl option après qualification; pas de sérialisation universelle. **Épreuves de réalisation :** E35.
@@ -86,7 +86,7 @@ Les trois dernières primitives sont définies ci-dessous à partir du catalogue
 - **Sorties :** Ensemble de dépendances utiles incluses/référencées/manquantes/incompatibles ; composition portable.
 - **Garanties et variantes :** Parcourir cycles/alias sans duplication ; handle local non portable ; paquet autonome ou référencé ; complétude relative à l'usage, pas capture de toute l'application. Assemblage avec PC39/40 ; pas de format .tl arrêté.
 - **Prérequis logiques :** PC02, PC04, PC05, PC23, PC39, PC40.
-- **Réemploi à qualifier (chantier 3) :** Manifestes/références, formats natifs, archives sûres ; mécanisme à qualifier.
+- **Réemploi à qualifier :** Manifestes/références, formats natifs, archives sûres ; mécanisme à qualifier.
 - **Origines :** AF13-08, AF16-07, AF16-08, AF16-09. **Épreuves :** E21, E22, E34, E35.
 
 **Mode source :** P+C — Fermeture sélective des références par parcours avec visited et alias, disponibilité/compatibilité et garanties par usage. Composer PC39/40; paquet référencé ou autonome. Pas d'inclusion de toute l'application. **Épreuves de réalisation :** E21,E34,E35.
@@ -122,8 +122,8 @@ La frontière F09 rend possible le travail indépendant C01/C02/C04/C03 sur une 
 - [ARBITRAGES_CONTRACTUELS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/ARBITRAGES_CONTRACTUELS.md)
 - [PARCOURS_ET_VALIDATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/PARCOURS_ET_VALIDATION.md)
 
-### Raccord final : productions et corpus
+### Productions et corpus
 
 ART-01–09 et LS-01–06 : une production numérique attribuée peut être réutilisée comme Discours ; un corpus reconnu et adressable doit permettre un accès effectivement exploitable, avec les conditions et provenances correspondantes. Production, attribution, reconnaissance, organisation et usage ne sont pas interchangeables. Les titres/chapitres/versets et la vue développeur facilitent l'accès lorsqu'utiles, ne définissent pas l'apprentissage. Ne pas exiger d'Artefact ou de corpus au moment de toute fondation, ni créer un nouvel objet fondamental. Le format .tl, stockage et formes d'adressage exactes restent à adopter ; préserver les références et les conditions d'accès lors de réemploi/continuation, sans exiger le transport de toutes les ressources externes. Les conditions contractuelles gouvernent la reconnaissance, non la simple présence d'une production.
 
-Sources de ce raccord ciblé : [ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md).
+Sources : [ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/ARTEFACTS_LIVRE_SACRE_ET_CORPUS_CONCEPTION_PRE_IMPLEMENTATION.md).

@@ -1,5 +1,5 @@
 # Build, distribution, compatibilité et sécurité
-> Spécification de réalisation consolidée ; orientations de conception adoptées, interfaces et preuves produit à qualifier. Baselines : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Aucun test produit exécuté dans ce lot. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
+> Référence de réalisation V1. Références : conception `f6a61247f18faafe2989f325b5c0ac1b42927754`, produit `ee41bfcb73621f297c805ae0249d5fd5dc535204`, snapshot scientifique `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les preuves produit restent à établir dans tllib. Les contrats et acceptances du snapshot ont priorité ; les résultats historiques ne sont pas des preuves de réalisation.
 
 ## 1. Socle et choix proposés
 
@@ -46,5 +46,4 @@ Conserver le socle existant et construire T-B comme extension de CMake, pas comm
 
 Pour chaque tranche : tests unitaires du fournisseur ; tests indépendants du consommateur sur le contrat ; build/link réel et tests de raccord ; consommateur CMake installé ; wheel installée dans un environnement propre si surface Python ; preuve de parité, d'ownership et d'erreurs. La CI doit signaler explicitement la partie non intégrée, sans prétendre qu'un test de façade prouve la science. Les commandes et presets sont ceux effectivement présents dans tllib, aucune commande de nouvelle cible n'est annoncée comme exécutée.
 
-Les ADR et la documentation officielle de tllib seront harmonisés après réception de cette conception ; la sélection et la qualification des backends, la compatibilité CPython et les choix ABI demeurent des travaux du produit. Aucun fichier de build, workflow, label, issue ou milestone du produit n'est modifié dans ce lot.
-
+Harmoniser les ADR et la documentation officielle de tllib avec le référentiel adopté. La sélection et la qualification des backends, la compatibilité CPython et les choix ABI relèvent du développement produit.

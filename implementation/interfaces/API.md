@@ -1,8 +1,10 @@
 # Surface publique C++ et Python, conventions et contrats d'accès
 
-**Statut : lot 4 — orientations architecturales adoptées dans le référentiel de conception ; intégration produit à qualifier.** Base produit contrôlée : `ee41bfcb73621f297c805ae0249d5fd5dc535204` (main) ; snapshot scientifique verrouillé : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les orientations AI01–09 sont retenues dans implementation/ (voir ENGINE) ; l'harmonisation des ADR et du contrat produit est ultérieure, avant intégration des extensions concernées. Les fondations et décisions déjà acceptées restent applicables. Les noms nouveaux sont des propositions de réalisation, non des symboles disponibles ; aucune extension normative, ABI ou conformité n'est acquise par ce document.
+Architecture de réalisation adoptée. Référence produit : `ee41bfcb73621f297c805ae0249d5fd5dc535204` ; [snapshot scientifique](../README.md#autorités). Les fondations et décisions produit existantes restent applicables. Harmoniser les ADR et le contrat produit avant d'intégrer les extensions concernées. Les signatures, l'ABI et la conformité doivent être établies dans tllib.
 
-AI01/03/04/05 ; F01–10/F13 selon surface, RT17, PD01/02/03/04/14. Une seule réalisation de référence C++20. Les fonctions publiques se justifient par une utilisation réelle et un contrat observable ; ni une méthode par PC ni un wrapper par TLC-FC obligatoires. Les API sont accessibles pour les cinq responsabilités développeur, pas cinq phases. Voir [OPERATIONS](../system/OPERATIONS.md), [ENGINE](../architecture/ENGINE.md) et [CONTRACTS](CONTRACTS.md).
+Une seule réalisation de référence C++20. Les fonctions publiques se justifient par une utilisation réelle et un contrat observable ; ni une méthode par PC ni un wrapper par TLC-FC obligatoires. Les API sont accessibles pour les cinq responsabilités développeur, pas cinq phases. Voir [OPERATIONS](../system/OPERATIONS.md), [ENGINE](../architecture/ENGINE.md) et [CONTRACTS](CONTRACTS.md).
+
+*Repères de traçabilité : AI01/03/04/05 ; F01–10/F13 selon surface, RT17, PD01/02/03/04/14.*
 
 ## 1. Surface existante
 
@@ -104,7 +106,7 @@ Le manifeste `tests/parity/manifest.json` actuel trace identités/statuts et sym
 
 ## 6. Décisions d'intégration à adopter avant l'exposition
 
-AI01 target/export ; AI03 type System, identité/révision/owner et extension Result pour transfert ; AI04 signatures nécessaires par tranche et rapport partiel conforme ; AI05 partage de configuration/bridge et éventuelle variante de port typé à contrôles communs ; AI06 stratégie de commit, réconciliation et erreurs ; AI07 qualification des vues persistantes ou extensions ; AI08 représentation portable et restitution. Ces choix relèvent des mainteneurs/ADR et ne redéfinissent aucun contrat scientifique. Les parties déjà fixées (C++20, Result/Error, nanobind + bridge, registres, ArrayView, conventions et parité) sont réutilisées. Les gates G6-1/2/3/4/5 et les acceptances de chaque surface, non ce document, autorisent la livraison. Aucun symbole candidat n'est ajouté au code produit dans le lot 4.
+AI01 target/export ; AI03 type System, identité/révision/owner et extension Result pour transfert ; AI04 signatures nécessaires par tranche et rapport partiel conforme ; AI05 partage de configuration/bridge et éventuelle variante de port typé à contrôles communs ; AI06 stratégie de commit, réconciliation et erreurs ; AI07 qualification des vues persistantes ou extensions ; AI08 représentation portable et restitution. Ces choix relèvent des mainteneurs/ADR et ne redéfinissent aucun contrat scientifique. Les parties déjà fixées (C++20, Result/Error, nanobind + bridge, registres, ArrayView, conventions et parité) sont réutilisées. Les gates G6-1/2/3/4/5 et les acceptances de chaque surface, non ce document, autorisent la livraison. Les symboles candidats ne deviennent disponibles qu'après réalisation et validation dans tllib.
 
 ## Contribution Python et C++ avant intégration
 

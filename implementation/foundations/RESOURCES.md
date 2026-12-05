@@ -1,9 +1,8 @@
 # Ressources, capacités opératoires et accès
 
-**Statut : spécification de réalisation, lot 2 — consolidation de réalisation ; orientations adoptées pour la conception, interfaces de tranche à qualifier.** Les exigences scientifiques restent celles du snapshot verrouillé `07439babd59c657354e3200ed24c55e2e3eeb72c`.
-Le document fixe les comportements de réalisation et les garanties à conserver. Les noms employés pour décrire les données et opérations sont des noms conceptuels, pas des symboles publics adoptés. Ne pas ajouter une classe ou un wrapper par PC. Les modes de réalisation conservent la portée du chantier 4 ; un mode ou un test candidat ne constitue pas une conformité. Le mainteneur et C05 préparent et vérifient les entrées, sorties, erreurs et acceptances exactes au snapshot dans la carte de réalisation ; le contributeur consomme cette carte depuis implementation/, conformément à PROGRAM et CONFORMANCE. Les nouvelles interfaces et ABI sont à stabiliser au lot 4 ; les dispositions produit existantes restent applicables.
+Le modèle scientifique utilise les moyens hôte là où ils existent. Une ressource, son identité, sa représentation, sa capacité, sa configuration et son rôle scientifique ne sont pas interchangeables.
 
-RT10/14, PD03, F02/F04/F07. Le modèle scientifique utilise les moyens hôte là où ils existent. Une ressource, son identité, sa représentation, sa capacité, sa configuration et son rôle scientifique ne sont pas interchangeables.
+*Repères : RT10/14, PD03, F02/F04/F07. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
 
 ## Données et opérations
 
@@ -27,11 +26,11 @@ Conserver le bridge CPython existant et nanobind pour les nouvelles surfaces (AD
 
 Conserver `CapabilityId`, `ProviderDescriptor`, `ProviderRequest/Response`, `ProviderRegistry`, `FeatureRegistry`, `ExecutionContext` et validateurs existants. Les registres gelés sont distincts de l'inventaire vivant. Adapter le port bytes dans sa portée avant d'introduire une variante handle/vue typée. Une opération pure locale ne doit pas être sérialisée pour un appel artificiel. Une capacité conditionnelle n'est disponible que si les exigences du contrat, versions, validateurs et invocation requise sont effectivement satisfaits ; existence de provider ≠ science définie. Une opération seulement structurelle n'acquiert pas d'exécution par l'ajout d'un provider.
 
-Le résultat d'invocation est validé dans la portée du contrat ; une exception, expiration ou réponse invalide peut survenir après un effet. Respecter l'annulation et les échéances du contexte sans promettre préemption d'un callback. ACTIVITIES traite l'issue indéterminée et la réconciliation. Pas de réessai caché ou d'extension automatique de port. Les signatures concrètes, ownership et garanties d'ABI sont détaillés au lot 4.
+Le résultat d'invocation est validé dans la portée du contrat ; une exception, expiration ou réponse invalide peut survenir après un effet. Respecter l'annulation et les échéances du contexte sans promettre préemption d'un callback. ACTIVITIES traite l'issue indéterminée et la réconciliation. Pas de réessai caché ou d'extension automatique de port. CONTRACTS et API fixent les garanties communes ; les signatures, la propriété et l'ABI doivent être qualifiées dans tllib.
 
 ## Contrats de réalisation des moyens communs
 
-La table fusionne le catalogue fonctionnel et les modes de réalisation pour spécifier les interfaces logiques du besoin. Les colonnes de garanties et de réemploi sont complémentaires ; les symboles PC servent à la traçabilité, non au nombre de classes. Les épreuves E sont des cas à préparer, pas des tests réussis.
+Les primitives communes (PC) décrivent les entrées, sorties, garanties et possibilités de réemploi. Les épreuves associées (E) définissent les vérifications à réaliser.
 
 | Moyen | Entrée → sortie | Garanties et prérequis | Réalisation et épreuves |
 |---|---|---|---|
