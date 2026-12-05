@@ -6,7 +6,7 @@
 
 **Scientific, mathematical, algorithmic, and engineering specifications for `tllib`.**
 
-[Feature handoff](handoff/) · [Global catalog](handoff/catalog.json) · [Contributor guide](CONTRIBUTING.md) · [Repository guide](docs/REPOSITORY-GUIDE.md) · [Validation](#validation) · [Security](SECURITY.md)
+[Feature handoff](handoff/) · [V1 implementation guide](implementation/) · [Global catalog](handoff/catalog.json) · [Contributor guide](CONTRIBUTING.md) · [Repository guide](docs/REPOSITORY-GUIDE.md) · [Validation](#validation) · [Security](SECURITY.md)
 
 </div>
 
@@ -79,7 +79,7 @@ Work across `registry/`, `handoff/`, schemas, catalogs, reports, and validators.
 
 ### Runtime implementer
 
-Start from a resolved standalone bundle exported from [`handoff/`](handoff/). Ordinary implementation should not require interpretation of the mathematical sources or intermediate pipeline. Report handoff ambiguities with the feature ID and bundle fingerprint.
+Start from the [V1 implementation guide](implementation/) for shared realization choices and contribution boundaries, then use a resolved standalone bundle exported from [`handoff/`](handoff/) as the normative contract. Ordinary implementation should not require interpretation of the mathematical sources or intermediate pipeline. Report handoff ambiguities with the feature ID and bundle fingerprint.
 
 ### Reviewer or auditor
 
@@ -108,6 +108,7 @@ handoff/                       final language-neutral programmer interface
   catalog.json                 deterministic global catalog
 reports/handoff/               domain and global audit evidence
 tools/handoff/                 official validation, catalog, and export tools
+implementation/                adopted V1 realization guide (non-normative)
 docs/                          contributor operations and decision records
 ```
 
