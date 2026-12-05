@@ -61,7 +61,7 @@ Pour préparer chaque contribution, le mainteneur et C05 relisent l'issue et les
 
 ## 5. Passage effectif au produit
 
-1. Réceptionner la consolidation sémantique et les orientations AI retenues ; maintenir handoff comme autorité des contrats. Mettre à jour les ADR et guides du produit après réception et autorisation de travailler dans tllib, pas dans ce commit.
+1. La consolidation et les orientations AI sont reçues (R1–R7) ; maintenir handoff comme autorité des contrats. Le prochain travail dans tllib, sur autorisation distincte, est le raccord ciblé des documents directeurs et décisions produit, selon la transition ci-dessous ; ne pas rouvrir le chantier général de conception.
 2. Examiner T-A et préparer T-B/C/D/E/F/G selon leurs dépendances. Vérifier les signatures et acceptances avant ready ; ne pas repartir de zéro. 
 3. Réaliser le code, la parité et les tests au fil des tranches ; C05 collecte les preuves et réconcilie conformance. C06 mesure les coûts, C07 vérifie l'installation, C08 maintient les exemples correspondant aux comportements prouvés.
 4. Réception et intégration à main selon règles de revue. N'annoncer une issue réalisée qu'après intégration et preuve. Réconcilier programme si évolution scientifique adoptée (diff snapshot, lock, contrats, impacts et migrations).
@@ -106,7 +106,7 @@ T-A : revue du travail existant ; T-B : décision commune de cible/export puis p
 
 ### Transition ultérieure vers les documents directeurs et le backlog
 
-Après réception du référentiel et autorisation distincte de travailler dans tllib : synchroniser d'abord PRODUCT-CONTRACT, ARCHITECTURE, ADR concernés, API et règles de parité avec ENGINE/CONTRACTS/API ; puis README, FOUNDATION-BEFORE-DOMAINS, COMPONENTS-AND-CONTRIBUTION, READINESS-AND-GOVERNANCE, CONTRIBUTING, CONTRIBUTOR-QUICKSTART avec PROGRAM/USAGE/BUILD ; enfin ISSUE-PLAN et BACKLOG-MIGRATION. Conserver les fondations existantes, la politique de conformité et le snapshot jusqu'à une décision normative autorisée. Qualifier les cartes, relier les lots historiques aux unités réelles de réalisation en préservant les 694 checklists, puis seulement intervenir sur les issues et milestones si demandé. Les issues ne sont pas des modules et les milestones historiques ne sont pas des dépendances de compilation. L'harmonisation et cette migration ne sont pas réalisées par la présente consolidation.
+Le référentiel est reçu ; après autorisation distincte de travailler dans tllib : synchroniser d'abord PRODUCT-CONTRACT, ARCHITECTURE, ADR concernés, API et règles de parité avec ENGINE/CONTRACTS/API ; puis README, FOUNDATION-BEFORE-DOMAINS, COMPONENTS-AND-CONTRIBUTION, READINESS-AND-GOVERNANCE, CONTRIBUTING, CONTRIBUTOR-QUICKSTART avec PROGRAM/USAGE/BUILD ; enfin ISSUE-PLAN et BACKLOG-MIGRATION. Conserver les fondations existantes, la politique de conformité et le snapshot jusqu'à une décision normative autorisée. Qualifier les cartes, relier les lots historiques aux unités réelles de réalisation en préservant les 694 checklists, puis seulement intervenir sur les issues et milestones si demandé. Les issues ne sont pas des modules et les milestones historiques ne sont pas des dépendances de compilation. L'harmonisation et cette migration ne sont pas réalisées par la présente consolidation.
 
 ## Sources
 - [PROGRAMME.json](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/07_programme_developpement/PROGRAMME.json)
