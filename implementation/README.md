@@ -84,3 +84,8 @@ La préparation d'une interface et ses tests isolés peuvent précéder l'intég
 
 La prochaine transition, après réception de la conception, est l'harmonisation des documents directeurs du produit, puis la qualification effective des contributions et la migration du backlog. Cette consolidation reste exclusivement dans implementation/ sur la branche de pré-implémentation ; aucun code, ADR produit, issue, milestone, snapshot ou contrat scientifique n'est modifié.
 
+## Réception R1/R2 — première tranche
+
+Au 5 décembre 2026, sept sources précédemment partielles ont été relues intégralement, confrontées aux sections de réalisation et leurs empreintes comparées au corpus épinglé ; les lacunes ciblées sont complétées dans CONSTITUTION, TRANSMISSION, REPRESENTATIONS, USAGE, EXPERIMENTATION et PROGRAM. La matrice compte désormais 7 verified, 128 partial, 67 retained_reference (202 sources). Les deux index reçus ne certifient pas leurs documents liés. Les comptes précédents décrivent les lots historiques.
+
+R2 : les quinze RV ont une disposition initiale dans CONFORMANCE, à partir de l'étude d'arbitrages et des 32 contrats associés rouverts au snapshot ; cinq fichiers d'acceptance ont été relus. Distinguer représentation conforme, exécution conditionnelle, contradiction préservée, extension/révision et blocage normatif. EXPANSION-014 demeure bloqué. Aucune révision scientifique, aucune validation exhaustive des autres acceptances, aucune preuve produit. R1 et R2 restent ouverts ; pas de clôture V1 ni de migration du backlog.

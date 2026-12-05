@@ -57,3 +57,8 @@ Pour **utiliser** tllib, le développeur de l'application ne gère ni la mémoir
 
 Le guide futur du produit est harmonisé après réception de ce référentiel ; aucune modification à CONTRIBUTING, aux ADR, à la documentation ou au backlog de tllib ici.
 
+### Raccord R1 — indépendance des familles, paradigmes et moyens
+
+Les six familles décrivent la finalité principale du développement de modèles ; elles sont une classification pratique, non exclusive et non démontrée irréductible. Ne pas les confondre avec les paradigmes (supervisé, auto-supervisé, renforcement, etc.), architectures (arbre, Transformer, CNN, etc.), mécanismes d'apprentissage (résolution algébrique, descente de gradient, EM, mémorisation, etc.) ou catégories de modèles (LLM, World Model, etc.). Une architecture peut servir plusieurs finalités ; la prédiction successive d'éléments dans un générateur ne le requalifie pas automatiquement en régression. Une politique peut mobiliser des représentations et fonctions de valeur. Un exemple applicatif peut combiner plusieurs familles, ressources et systèmes TL ; ne pas imposer une enum exhaustive, une hiérarchie de classes ou un moteur par famille.
+
+Le cycle classique problème/finalité → moyens → apprentissage → acquis → évaluation/vérification → utilisation/évolution est un cadre d'étude sans TL, non un workflow TL imposé. L'évolution devient apprentissage lorsqu'une acquisition ou modification effective a lieu. Voir [SIX_FAMILLES_OPERATIONNELLES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/fondements/SIX_FAMILLES_OPERATIONNELLES.md). Les exemples et benchmarks historiques de EXPERIMENTATION restent dans leur portée.

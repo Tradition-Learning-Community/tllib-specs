@@ -89,3 +89,9 @@ Sources de complément (portée thématique ; extraction ciblée) : [EXPERIENCE_
 Le Maître peut orienter une Mission dont la solution reste inconnue ; plusieurs formes et instances des huit objets interagissent dans les travaux. Séparer acquisition/modification de schèmes, mobilisation d'acquis sans changement durable, et transformation scientifique du Disciple/développement de Tradition. Héritage interne, réutilisation d'une Tradition dans un autre système et continuation du système existant ne sont pas trois synonymes de transfer learning. La question de la constatation des acquisitions et de la Tradition reste ouverte selon contrat ; ne pas déduire la réussite scientifique d'une métrique de travail.
 
 Sources de ce raccord ciblé : [MISSION_ENTITES_HUIT_OBJETS_ET_TRADITION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/fondements/MISSION_ENTITES_HUIT_OBJETS_ET_TRADITION.md).
+
+### Raccord R1 — périmètre et Cadre pratique
+
+Le Cadre pratique peut être fourni explicitement ou constitué par composition des ressources et des conditions fournies ; il reste un point d'accès identifiable, partageable et évolutif (TRANSMISSION §3). Ni septième responsabilité de constitution, ni obligation de douze champs, ni création d'une Pratique par la seule présence du cadre. Les six responsabilités internes de constitution ne se confondent pas avec les cinq responsabilités générales d'utilisation de OPERATIONS §1. Une Mission ouverte ne requiert ni solution finale connue du Maître, ni remplacement du mécanisme d'apprentissage hôte.
+
+Source relue : [CONSTITUTION_ET_FRONTIERES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/CONSTITUTION_ET_FRONTIERES.md). Les orientations restent des décisions de conception, non des exigences scientifiques nouvelles.
