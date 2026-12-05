@@ -10,7 +10,7 @@ Use these names consistently:
 - **Tradition Learning Community (TLC)** — the community of people who research, formalize, promote, review, and implement Tradition Learning.
 - **Community** — Domain 02 of the 36-domain Tradition Learning corpus; it is not the TLC organization.
 - **`tllib`** — the principal downstream software library, intended to complement machine learning, deep learning, reinforcement learning, and related AI methods.
-- **`tllib-specs`** — the upstream scientific and engineering specification repository that prepares `tllib` through language-neutral handoff packages.
+- **`tllib-specs`** — the upstream scientific and engineering specification repository that prepares `tllib` through language-neutral handoff packages and the adopted V1 realization guide.
 
 Do not use “TLC model” as a catch-all for the theory, the community, and the software. Name the exact layer being discussed.
 
@@ -30,6 +30,8 @@ Tradition Learning scientific authority
 ```
 
 Each layer has a distinct responsibility. Later layers may clarify structure and testability, but they may not invent scientific meaning absent from earlier authority.
+
+The root `ir/` retains candidate IRs and validation records; `registry/optimized-ir/` contains finalized engineering-facing IR. The [pre-implementation studies](pre_implementation_design/) preserve research context, experiments, hypotheses and design rationale without normative force. The [V1 realization guide](../implementation/) was adopted on 5 December 2026 to organize the downstream construction of tllib. It supplies shared realization choices, contribution boundaries and verification expectations without modifying the normative handoff. The product project retains final implementation decision ownership, and recorded scientific reservations remain open.
 
 ## Who does what
 
@@ -91,7 +93,7 @@ Specification engineers do not adjudicate science by themselves.
 
 Primary responsibility in this repository:
 
-- consume exported bundles intended for `tllib`;
+- consult the V1 realization guide and development programme, and consume the qualified contribution and exported bundles intended for `tllib`;
 - identify ambiguities, contradictions, missing observable obligations, or untestable acceptance criteria;
 - provide minimal implementation-facing reproductions.
 
