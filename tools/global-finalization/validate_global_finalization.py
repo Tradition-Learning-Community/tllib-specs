@@ -230,13 +230,57 @@ def historical_domain_path(path: str) -> bool:
     return False
 
 
+def validate_documentary_copies() -> set[str]:
+    """Verify non-normative extracts against their immutable source blobs."""
+    directory = ROOT / "implementation/verification/donnees-initiales"
+    if not directory.exists():
+        return set()
+    index = load_json(directory.parent / "PREMIERES-OBLIGATIONS.json")
+    snapshot = index.get("snapshot")
+    if not isinstance(snapshot, str) or not re.fullmatch(r"[0-9a-f]{40}", snapshot):
+        fail("invalid documentary snapshot")
+    rows = index.get("files")
+    if not isinstance(rows, list):
+        fail("invalid documentary copy index")
+    verified: set[str] = set()
+    for row in rows:
+        source, blob, name = row["source"], row["git_blob"], row["file"]
+        relative = Path(name)
+        if (relative.parent.as_posix() != "donnees-initiales"
+                or not source.startswith(("handoff/", "registry/", "maths/"))
+                or ".." in Path(source).parts
+                or not re.fullmatch(r"[0-9a-f]{40}", blob)):
+            fail(f"invalid documentary copy entry: {row}")
+        copy = directory.parent / relative
+        require_file(copy)
+        key = copy.relative_to(ROOT).as_posix()
+        if key in verified or copy.is_symlink():
+            fail(f"duplicate or symbolic documentary copy: {key}")
+        original = subprocess.run(
+            ["git", "rev-parse", f"{snapshot}:{source}"],
+            cwd=ROOT, check=True, text=True, capture_output=True,
+        ).stdout.strip()
+        actual = subprocess.run(
+            ["git", "hash-object", "--no-filters", str(copy)],
+            cwd=ROOT, check=True, text=True, capture_output=True,
+        ).stdout.strip()
+        if original != blob or actual != blob or copy.stat().st_size != row["bytes"]:
+            fail(f"documentary copy differs from pinned source: {key}")
+        verified.add(key)
+    present = {p.relative_to(ROOT).as_posix() for p in directory.rglob("*") if p.is_file()}
+    if present != verified:
+        fail("documentary copy directory and index differ")
+    return verified
+
+
 def validate_historical_immutability(changed: list[str]) -> None:
+    documentary_copies = validate_documentary_copies()
     protected = []
     for path in changed:
         if path.startswith("maths/"):
             protected.append(path)
             continue
-        if historical_feature_path(path):
+        if historical_feature_path(path) and path not in documentary_copies:
             protected.append(path)
             continue
         if historical_domain_path(path):
