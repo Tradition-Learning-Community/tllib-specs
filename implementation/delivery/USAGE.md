@@ -13,7 +13,7 @@ Le développeur fournit Mission et Problème, ressources, capacités/ports et co
 | Exécuter | Demande contextualisée, port autorisé, conditions effectivement vérifiées ; résultat et effets séparés | Calcul local prouvé, provider absent/refus, activité réellement effectuée, réexamen après effet incertain. |
 | Continuité | Capture de système ou réemploi de Tradition, ressources et compatibilité explicites | Continuation d'un système existant, réutilisation de Tradition dans un autre système, héritage intergénérationnel distinct ; refus d'une capture incompatible. |
 
-Ce tableau ne prescrit pas cinq appels séquentiels ni une API supplémentaire. Employer les noms réellement adoptés dans les bindings ; ne pas fournir de code Python fictif pour une classe System encore non livrée.
+Le développeur peut poursuivre le même système après un résultat, ajouter un travail, consulter pendant l'activité si une vue cohérente existe, et borner ou arrêter les activités dans leur périmètre réalisable ; la reprise dépend des moyens disponibles. Ce tableau ne prescrit pas cinq appels séquentiels ni une API supplémentaire. Employer les noms réellement adoptés dans les bindings ; ne pas fournir de code Python fictif pour une classe System encore non livrée.
 
 ## 2. Exemples et progression
 

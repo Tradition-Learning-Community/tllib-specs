@@ -2,7 +2,7 @@
 
 **Statut : lot 4 — orientations architecturales adoptées dans le référentiel de conception ; intégration produit à qualifier.** Base produit contrôlée : `ee41bfcb73621f297c805ae0249d5fd5dc535204` (main) ; snapshot scientifique verrouillé : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les orientations AI01–09 sont retenues dans implementation/ (voir ENGINE) ; l'harmonisation des ADR et du contrat produit est ultérieure, avant intégration des extensions concernées. Les fondations et décisions déjà acceptées restent applicables. Les noms nouveaux sont des propositions de réalisation, non des symboles disponibles ; aucune extension normative, ABI ou conformité n'est acquise par ce document.
 
-AI01–09 ; PD01/02/03/04/14/17. Les [fondations](../foundations/MODEL.md), [mécanismes](../mechanisms/ACTIVITIES.md) et [opérations](../system/OPERATIONS.md) définissent les comportements. [CONTRACTS](../interfaces/CONTRACTS.md) possède les frontières ; [API](../interfaces/API.md) fixe la surface proposée. Les huit composants décrivent les responsabilités humaines, non huit bibliothèques. Le graphe des zones ci-dessous est repris sans changement du chantier 6.
+AI01–09 ; PD01/02/03/04/14/17. Les [fondations](../foundations/MODEL.md), [mécanismes](../mechanisms/ACTIVITIES.md) et [opérations](../system/OPERATIONS.md) définissent les comportements. [CONTRACTS](../interfaces/CONTRACTS.md) possède les frontières ; [API](../interfaces/API.md) fixe la surface proposée. Les huit composants décrivent les responsabilités humaines, non huit bibliothèques. Le graphe des zones ci-dessous est repris sans changement du chantier 6 : il organise les responsabilités, pas une obligation de créer treize targets.
 
 ## 1. Existant à préserver, extensions à construire
 
@@ -107,6 +107,8 @@ Ordre source (prérequis d'abord) : core → shared → generated → context �
 
 Le premier chemin d'assemblage de system peut utiliser directement les calculs purs autorisés. Les entrées mathématiques déjà disponibles ne doivent pas être redemandées via un provider artificiel ; mais lorsqu'un package exige un provider ou des opérandes fournis, le chemin conserve cette frontière jusqu'à révision explicite. Pour les appels typés normatifs, factoriser les mêmes contrôles que le dispatch bytes existant, ne pas créer une seconde autorité. Les détails de F04/F05/F06/F07/F10 sont dans CONTRACTS/API.
 
+Les prérequis PC qui traversent les zones se réalisent par les données et les garanties de frontière, non par des imports inverses. Par exemple PC09 vérifie la compatibilité scientifique avant PC12/PC22, PC21 fournit l'histoire sélectionnée à PC22 et PC38 conserve les dépendances/révisions techniques pour un réemploi examiné côté domains. PC34 propose l'effet selon les règles ; system coordonne les moyens et state publie les modifications internes. Les kernels et le stockage ne deviennent pas des autorités scientifiques. Les noms de types et l'implantation exacte restent à définir dans la tranche concernée.
+
 ## 5. Ownership, représentation et comportement interne (AI03/06/07/08)
 
 - System natif proposé : propriétaire de la situation et de ses associations, non des modèles hôte par défaut ; RAII, unique_ptr/PImpl candidat, value types immuables/invariant-safe. Les clés vivantes sont dans state, les identifiants contractuels restent dans core. Références de révision, collections/index locaux et vues dérivées ; aucune base, event sourcing, singleton, copie globale ou matrice universelle. Le modèle scientifique reste celui de MODEL et CONSTITUTION.
@@ -158,7 +160,7 @@ Toute dépendance redistribuée suit DEPENDENCIES-BUILD-POLICY et LICENSE-GATE :
 
 Les 22 RT sont rappelées ici pour orienter l'intervention sur l'architecture ; leur propriété et leurs relations restent celles du chantier 5, les 18 PD et 178 lots du chantier 7 organisent les livraisons. Ne pas ouvrir de travail de domaine pour choisir une politique de fondation. Les gates G6, oracles, distribution, performance et documentation seront traités au lot 5. Toute modification de la cible doit maintenir le graphe, les deux consommateurs et les garanties F concernées.
 
-Avant démarrage des extensions : adopter AI01–09 dans les documents/ADR produit concernés, stabiliser les interfaces nécessaires aux tranches, sans attendre toutes les primitives pour T-C/T-D. Le T-B doit prouver l'export natif, T-G le premier système minimal, PD03/04 les liaisons explicites et effets, PD14 la surface native/Python commune. Les RV et contradictions normatives restent séparées. Le présent document n'affecte pas de nouvelles issues, ne migre pas le backlog et n'établit pas de build.
+Avant intégration des extensions : harmoniser AI01–09 avec les documents/ADR produit concernés et stabiliser les interfaces nécessaires aux tranches, sans attendre toutes les primitives pour T-C/T-D. Un travail de fondation ou de préparation isolée peut avancer selon les règles produit ; un consommateur intégré exige les ports réels testés (PROGRAM). Le T-B doit prouver l'export natif, T-G le premier système minimal, PD03/04 les liaisons explicites et effets, PD14 la surface native/Python commune. Les RV et contradictions normatives restent séparées. Le présent document n'affecte pas de nouvelles issues, ne migre pas le backlog et n'établit pas de build.
 
 ## Adoption des orientations AI01–09 et portée des décisions
 

@@ -125,7 +125,7 @@ Les propriétaires, consommateurs et épreuves sont repris du chantier 5. La col
 - Réalisation fonctionnelle : BUILD et USAGE (lot 5).
 - Réception : Artefacts installés, smoke, liens/exemples, rapport, revue et gate de release.
 
-Les frontières F sont les repères exacts de contribution ; les listes F mentionnées dans les spécifications des lots 2–3 orientent le travail sans élargir leur définition. Lorsque plusieurs frontières s'appliquent, l'issue précise chacune des garanties effectivement modifiées.
+Les frontières F précisent les responsabilités et garanties communes. Une signature ou représentation physique non encore adoptée n'est pas un contrat logiciel disponible : la fixer avec son fournisseur et ses consommateurs dans tllib avant intégration. Les frontières F sont les repères exacts de contribution ; les listes F mentionnées dans les spécifications des lots 2–3 orientent le travail sans élargir leur définition. Lorsque plusieurs frontières s'appliquent, l'issue précise chacune des garanties effectivement modifiées.
 
 ## 2. Port existant : API réelle et contrôles à conserver
 
@@ -144,7 +144,7 @@ Source de vérité technique : les headers actuels `runtime/registry.hpp`, `prov
 | Provider::invoke | Result<ProviderResponse> avec ProviderRequest et ExecutionContext const |
 | FeatureHandler::execute | Result<string> avec Invocation, ProviderAccess et ExecutionContext |
 
-La configuration des deux registres est construite puis gelée. ProviderRegistry impose une inscription par CapabilityId, descriptor complet, implémentation possédée et deux validateurs. FeatureRegistry impose empreinte identique, provenance, opération, statuts fermés, identités uniques et cohérence des dépendances ; runnable exige handler et validateurs ; non-runnable interdit handler ; capabilities seulement pour conditionally_executable. freeze contrôle présence des dépendances et cycles. Il ne planifie ni n'exécute ces dépendances. Une obligation non implémentée n'est pas inscrite runnable pour compléter le catalogue ; inspection par métadonnées séparée.
+La configuration des deux registres est construite puis gelée. Cette immutabilité du catalogue et de sa configuration ne fige ni les ressources ni les associations du système vivant. ProviderRegistry impose une inscription par CapabilityId, descriptor complet, implémentation possédée et deux validateurs. FeatureRegistry impose empreinte identique, provenance, opération, statuts fermés, identités uniques et cohérence des dépendances ; runnable exige handler et validateurs ; non-runnable interdit handler ; capabilities seulement pour conditionally_executable. freeze contrôle présence des dépendances et cycles. Il ne planifie ni n'exécute ces dépendances. Une obligation non implémentée n'est pas inscrite runnable pour compléter le catalogue ; inspection par métadonnées séparée.
 
 ### Chaîne existante de dispatch (à conserver, vérifiée dans le code)
 

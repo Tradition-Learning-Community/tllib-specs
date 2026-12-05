@@ -35,7 +35,7 @@ Choix préparatoire MR06 : modifications préparées hors section critique si po
 | Inspection d'effet disponible | Mobiliser capacité explicite ; si effet ou absence établi dans sa portée, réconcilier. Sinon conserver l'incertitude. |
 | Compensation nécessaire et autorisée | Nouvelle activité définie avec ses propres conditions, effets et preuves ; pas de rollback fictif. |
 
-Reprise seulement si absence d'effet ou idempotence pertinente attestée et conditions toujours valides. Conserver incertitude lors de capture et restitution. P08 est une fixture indépendante, pas une garantie du produit. La capture de situation (PC39) reste du lot 3. Aucun protocole distribué universel ni garantie de préemption externe.
+Les limites techniques (budget, annulation, suspension et arrêt) portent sur les activités sollicitées ; une suspension n'est possible qu'à un point sûr pris en charge par les moyens mobilisés. La continuation de travaux indépendants n'est pas un retry de l'activité interrompue. Relance de cette dernière après effet possible seulement si absence d'effet ou idempotence pertinente attestée et conditions toujours valides. Conserver incertitude lors de capture et restitution. P08 est une fixture indépendante, pas une garantie du produit. La capture de situation (PC39) reste du lot 3. Aucun protocole distribué universel ni garantie de préemption externe.
 
 ## Isolation et attribution
 

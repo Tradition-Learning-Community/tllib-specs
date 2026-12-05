@@ -56,7 +56,7 @@ Réutiliser `core::Error` : code, message, feature_id optionnel, provenance opti
 | Value object invariant-safe, référence stable | Objet typé, champs immuables si approprié, identité et égalité native. |
 | Result<T> réussi | Valeur Python/native équivalente, pas de wrapper Result obligatoire. |
 | Erreur attendue | TllibError avec code, category, feature_id, specs_provenance, context ; sous-classe selon mapping central existant. |
-| structural_only / indisponible / provider requis | Erreur stable conforme ; aucun None, zéro ou conclusion fictive. |
+| Demande d'exécution scientifique structural_only / indisponible / provider requis | Erreur stable conforme ; aucun None, zéro ou conclusion fictive. L'inspection et la préservation autorisées restent distinctes de cette demande d'exécution. |
 | Optionnel | None uniquement pour optional explicite ; unresolved préservé. |
 | ArrayView, buffer ou ressource native | Accès compatible, owner/lifetime et mutabilité établis ; copie explicite ou refus, jamais conversion silencieuse. |
 
@@ -112,7 +112,7 @@ Pour une tranche publique, C01/C02/C03 valident ensemble le contrat de surface :
 
 C01 réalise et teste le moteur et le consommateur C++ sans attendre Python ; C03 prépare les conversions, stubs, erreurs et scénarios sur le contrat commun. Les bindings natifs exigent les déclarations compatibles ; l'intégration exige la cible compilée et la jonction d'ownership réelles. Le cas move-only de Result et le partage du ProviderRegistry/token CPython sont des travaux communs C01/C02/C03 à définir et qualifier avant System exposé, et non à résoudre dans chaque domaine. Une interface de test peut être gelée avant cette preuve sans autoriser la fusion d'une fonctionnalité intégrée.
 
-**Surface de démarrage :** conserver les opérations publiques existantes et n'exposer que les réalisations utiles de T-A/C/D/E et T-G. Les calculs locaux peuvent être testés indépendamment ; l'exposition Python de leur comportement exige la correspondance native exacte, pas une réécriture. Pour T-G, le propriétaire natif unique et les vues/rapports constituent la source de vérité ; ne pas créer une classe Master/Disciple/Tradition Python autonome qui simule un System. Les noms proposés dans la section 2 restent à geler par tranche ; pas de signature publique fictivement disponible. C03 peut contribuer au tooling et aux tests même si aucune nouvelle surface native n'est encore prête.
+**Surface de démarrage :** conserver les opérations publiques existantes et n'exposer que les réalisations utiles de T-A/C/D/E et T-G. Les calculs locaux peuvent être testés indépendamment ; l'exposition Python de leur comportement exige la correspondance native exacte, pas une réécriture. Pour T-G, le propriétaire natif unique et les vues/rapports constituent la source de vérité ; ne pas créer une classe Master/Disciple/Tradition Python autonome qui simule un System. Les noms proposés dans la section 2 restent à geler par tranche ; pas de signature publique fictivement disponible. Le contrôle des activités (bornes, arrêt, suspension si supportée, reprise) relève du contexte d'exécution et de la continuité ; les six appels candidats ne constituent pas une liste fermée d'API ni une promesse de suspension d'un appel bloquant. C03 peut contribuer au tooling et aux tests même si aucune nouvelle surface native n'est encore prête.
 
 ## Sources et autorité
 

@@ -78,7 +78,7 @@ Les 18 PD, leurs 25 arcs, les 7 cartes T-A–T-G et les 4 incréments sont conse
 | Intégration | Le port, son fournisseur réel et ses consommateurs collaborent sur les cibles réelles, sans fallback ni copie d'état ; preuve de raccord et parité si exposition. |
 | Preuve | Les acceptances, conditions et résultats observables applicables sont vérifiés au commit/snapshot ; aucun effet scientifique déduit d'un double ou d'un scénario. |
 
-Le responsable de la carte indique, pour chaque dépendance PC/F/PD, sa nature et ce qui manque. L'interface gelée permet de commencer un travail isolé, mais les exigences produit en vigueur pour `status:ready`, fusion et conformité ne sont pas modifiées ici. Les mainteneurs harmoniseront ultérieurement READINESS-AND-GOVERNANCE (interfaces contractuellement gelées) et FOUNDATION-BEFORE-DOMAINS (ports existants et testés) en distinguant réalisation isolée et réception intégrée. Aucune issue n'est reclassée dans cette branche.
+Le responsable de la carte indique, pour chaque dépendance PC/F/PD, sa nature et ce qui manque. L'interface gelée permet de commencer un travail isolé, mais ne suffit pas à déclarer prêt un lot de domaine dont les ports communs nécessaires ne sont pas réellement disponibles et testés selon FOUNDATION-BEFORE-DOMAINS. Les exigences produit en vigueur pour `status:ready`, fusion et conformité ne sont pas modifiées ici. Les mainteneurs harmoniseront ultérieurement READINESS-AND-GOVERNANCE (interfaces contractuellement gelées) et FOUNDATION-BEFORE-DOMAINS (ports existants et testés) en distinguant réalisation isolée et réception intégrée. Aucune issue n'est reclassée dans cette branche.
 
 ### Cartes initiales : responsabilités, frontières, dépendances et preuves
 
