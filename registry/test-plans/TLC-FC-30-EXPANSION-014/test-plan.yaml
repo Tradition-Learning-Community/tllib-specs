@@ -8,3 +8,10 @@ tests:
 - id: EXP030014-T02
   category: non_invention
   verifies: Do not reinterpret the result as the generational reproduction threshold R.
+
+- id: EXP030014-T03
+  category: source_conformance
+  verifies: Four compatible numerical fixture operands 1, 2, 3, 4 produce 10; these are test values only.
+- id: EXP030014-T04
+  category: error
+  verifies: Missing or incompatible required operands produce ResistanceOperandUnavailable without a partial result.
