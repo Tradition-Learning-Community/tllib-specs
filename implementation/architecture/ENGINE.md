@@ -4,7 +4,7 @@ Architecture de réalisation adoptée. Référence produit : `ee41bfcb73621f297c
 
 Les [fondations](../foundations/MODEL.md), [mécanismes](../mechanisms/ACTIVITIES.md) et [opérations](../system/OPERATIONS.md) définissent les comportements. [CONTRACTS](../interfaces/CONTRACTS.md) possède les frontières ; [API](../interfaces/API.md) fixe la surface proposée. Les huit composants décrivent les responsabilités humaines, non huit bibliothèques. Le graphe des zones organise les responsabilités et les dépendances, sans imposer treize cibles de compilation.
 
-*Repères de traçabilité : AI01–09 ; PD01/02/03/04/14/17.*
+*Repères opérationnels : PD01/02/03/04/14/17. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## 1. Existant à préserver, extensions à construire
 
@@ -21,7 +21,7 @@ Le verrou produit porte sur le commit scientifique et l'empreinte de catalogue, 
 
 ## 2. Une cible principale C++20, deux surfaces
 
-Premier montage AI01 : ajouter une archive native STATIC avec PIC, nom de target interne candidat `tllib_native`, alias/export candidat `tllib::tllib`. Les sources sont ajoutées au fur et à mesure des tranches ; aucun target ni source vide par domaine. C++20 strict, extensions OFF, build/install interfaces distinctes. Exemple de raccord, à intégrer à CMake existant sans le réécrire :
+Premier montage de la cible native : ajouter une archive native STATIC avec PIC, nom de target interne candidat `tllib_native`, alias/export candidat `tllib::tllib`. Les sources sont ajoutées au fur et à mesure des tranches ; aucun target ni source vide par domaine. C++20 strict, extensions OFF, build/install interfaces distinctes. Exemple de raccord, à intégrer à CMake existant sans le réécrire :
 
 ```cmake
 # Proposition, non code actuel et non build testé.
@@ -36,9 +36,9 @@ install(TARGETS tllib_native EXPORT tllibTargets
 # Le module nanobind futur lie tllib::tllib ; le bridge existant est conservé.
 ```
 
-Le placeholder de sources ci-dessus n'est pas un CMake à copier. Installer les headers publics, garder privés ceux de src/. Conserver l'export `tllib::core` et ajouter la nouvelle cible au même export. Le fichier tllibConfig.cmake actuel inclut tllibTargets ; compléter par les `find_dependency` réellement requis si une archive statique référence des dépendances même PRIVATE (LINK_ONLY). Ne pas introduire Python/NumPy/nanobind dans le lien du consommateur C++. STATIC est le premier montage, pas une garantie d'ABI ni une interdiction future de SHARED ; une frontière de plugin stable serait une décision séparée. Aucun nouveau backend numérique nécessaire à la première tranche T-B.
+Le placeholder de sources ci-dessus n'est pas un CMake à copier. Installer les headers publics, garder privés ceux de src/. Conserver l'export `tllib::core` et ajouter la nouvelle cible au même export. Le fichier tllibConfig.cmake actuel inclut tllibTargets ; compléter par les `find_dependency` réellement requis si une archive statique référence des dépendances même PRIVATE (LINK_ONLY). Ne pas introduire Python/NumPy/nanobind dans le lien du consommateur C++. STATIC est le premier montage, pas une garantie d'ABI ni une interdiction future de SHARED ; une frontière de plugin stable serait une décision séparée. Aucun nouveau backend numérique nécessaire à la première tranche de construction native (T-B).
 
-Réception PD01/G6-1 : build C++ sans option Python et offline avec dépendances préinstallées, tests des fondations non régressés, install et projet externe qui lie core seul puis nouvelle façade avec find_package(tllib CONFIG REQUIRED), exécute un comportement livré ; inspecter dépendances d'édition de liens, aucune Python. P09 a fourni une fixture indépendante avec résultats PASS sur ces principes et la résolution de deux cibles de ressources/effets ; ce n'est ni le montage produit ni un TLC-FC validé. BUILD précise la procédure et les garanties de distribution à partir des commandes et politiques existantes.
+Réception du build et de la distribution (PD01, G6-1) : build C++ sans option Python et offline avec dépendances préinstallées, tests des fondations non régressés, install et projet externe qui lie core seul puis nouvelle façade avec find_package(tllib CONFIG REQUIRED), exécute un comportement livré ; inspecter dépendances d'édition de liens, aucune Python. P09 a fourni une fixture indépendante avec résultats PASS sur ces principes et la résolution de deux cibles de ressources/effets ; ce n'est ni le montage produit ni un TLC-FC validé. BUILD précise la procédure et les garanties de distribution à partir des commandes et politiques existantes.
 
 ## 3. Treize zones et placement des primitives
 
@@ -72,7 +72,7 @@ bindings/python/
 generated/specs/   tests/   tools/   conformance/   benchmarks/   docs/
 ```
 
-La zone domains n'exige pas 36 sous-dossiers ; séparer les comportements qui ont des invariants propres, mutualiser les calculs, représentations et gardes compatibles. Les 41 PC ne sont pas 41 symboles publics. Le dossier core ne recouvre pas le périmètre humain C01 (qui est aussi responsable de science dans domains, state et system). Le programme et les issues orientent le travail dans ces zones. Si l'arborescence officielle ancienne de docs/v1/ARCHITECTURE.md mentionne arrays/, domains/ publics ou bindings/src/, l'adoption AI02 doit harmoniser ces chemins avec l'arbre réel et le présent plan, sans déplacer arbitrairement les fondations déjà livrées.
+La zone domains n'exige pas 36 sous-dossiers ; séparer les comportements qui ont des invariants propres, mutualiser les calculs, représentations et gardes compatibles. Les 41 PC ne sont pas 41 symboles publics. Le dossier core ne recouvre pas le périmètre humain C01 (qui est aussi responsable de science dans domains, state et system). Le programme et les issues orientent le travail dans ces zones. Si l'arborescence officielle ancienne de docs/v1/ARCHITECTURE.md mentionne arrays/, domains/ publics ou bindings/src/, la mise en œuvre du découpage architectural doit harmoniser ces chemins avec l'arbre réel et le présent plan, sans déplacer arbitrairement les fondations déjà livrées.
 
 ## 4. Graphe de dépendances de compilation
 
@@ -111,7 +111,7 @@ Le premier chemin d'assemblage de system peut utiliser directement les calculs p
 
 Les prérequis PC qui traversent les zones se réalisent par les données et les garanties de frontière, non par des imports inverses. Par exemple PC09 vérifie la compatibilité scientifique avant PC12/PC22, PC21 fournit l'histoire sélectionnée à PC22 et PC38 conserve les dépendances/révisions techniques pour un réemploi examiné côté domains. PC34 propose l'effet selon les règles ; system coordonne les moyens et state publie les modifications internes. Les kernels et le stockage ne deviennent pas des autorités scientifiques. Les noms de types et l'implantation exacte restent à définir dans la tranche concernée.
 
-## 5. Ownership, représentation et comportement interne (AI03/06/07/08)
+## 5. Ownership, représentation et comportement interne
 
 - System natif proposé : propriétaire de la situation et de ses associations, non des modèles hôte par défaut ; RAII, unique_ptr/PImpl candidat, value types immuables/invariant-safe. Les clés vivantes sont dans state, les identifiants contractuels restent dans core. Références de révision, collections/index locaux et vues dérivées ; aucune base, event sourcing, singleton, copie globale ou matrice universelle. Le modèle scientifique reste celui de MODEL et CONSTITUTION.
 - Les ressources restent owner explicite natif/hôte, référence forte seulement si intrinsèquement nécessaire, emprunt borné à l'appel ou à l'owner garanti. Alias et synchronisation par ressource réelle y compris entre systèmes. L'identité scientifique n'est pas l'ownership. Aucun callback arbitraire sous verrou de situation. Première exécution synchrone, executor externe optionnel sans pool global.
@@ -119,7 +119,7 @@ Les prérequis PC qui traversent les zones se réalisent par les données et les
 - Numérique : PC08 ArrayView et std::span/array/vector ; préserver les conditions réelles du modèle, pas de tenseur propriétaire. Voir NUMERICS et RESOURCES ; extension de dtype/device/rank au besoin prouvé. Code générique ou backend privé, pas de headers propriétaires publics. Calculs et ressources hôte réemployés à la granularité utile, y compris mécanismes complets.
 - Continuité PC39–41 : projection et sélection relatives à l'usage, supports natifs et références, manifeste versionné candidat, codec distinct de la coordination, contrôles de sécurité et compatibilité avant restitution. TLHC reste limité aux contrats partagés. Aucun format .tl, ABI, signature d'API ou schéma de base n'est imposé.
 
-## 6. Dépendances et intégrations à qualifier (AI07)
+## 6. Dépendances et intégrations à qualifier
 
 | Moyen | Situation/placement | Décision de réalisation et gate |
 |---|---|---|
@@ -137,34 +137,34 @@ Toute dépendance redistribuée suit DEPENDENCIES-BUILD-POLICY et LICENSE-GATE :
 
 ## 7. Travaux transversaux, raccord et adoption
 
-- **RT01 (C01) — Identités, révisions et relations vivantes** : Standard C++20 ; structures et index internes, API C++ utile. Réception source : Constituer, compléter et consulter des associations et révisions sans duplication d'identités ; E01–E06/E25.
-- **RT02 (C01) — Types, représentations scientifiques et composition pure** : C++20 ; Result/Error, descripteurs, signatures, domaines et composition ; pas de DSL imposé. Réception source : Composition ordonnée, incompatibilité, absence et domaine ; E07–E10/E13/E32/E35.
-- **RT03 (C01) — Calculs élémentaires, mesures et agrégats** : C++20 ; standard ou backend qualifié privé. Réception source : Oracles numériques, singularités, poids, précision et coûts ; E08/E10/E26/E30.
-- **RT04 (C01) — Vues de graphe et calcul spectral** : C++20 ; adjacency/CSR/opérateur et backend spectral qualifié si nécessaire. Réception source : Conventions, spectre, résidu, déconnecté et non-convergence ; E11/E20.
-- **RT05 (C01) — Dérivation, intégration et calculs historiques** : C++20 ; fonctions fournies, solveurs et récurrences compatibles. Réception source : Oracles analytiques, erreurs, hypothèses et signes ; E09/E12/E13/E28.
-- **RT06 (C01) — Histoires, occurrences, observations et réemploi** : C++20 ; références versionnées et accès natifs. Réception source : Attribution, portée et invalidation correcte, historique préservé ; E03/E12/E20/E23.
-- **RT07 (C01) — Examens, règles de décision et qualifications** : C++20 ; prédicats, témoins, preuves, conditions propres. Réception source : Admission distincte de reconnaissance, faux/non établi, seuils exacts ; E06/E13/E26/E29/E30.
-- **RT08 (C01) — Publication scientifique cohérente des effets** : C++20 ; préparation et vérification locale avec runtime, commit des effets internes. Réception source : Revalidation, absence d'effet partiel, conflits et preuve d'effet ; E17/E25/E33, P08 seulement fixture.
-- **RT09 (C01) — Recherche et optimisation définies** : C++20 ; énumération/analytique, solveur adapté via frontière explicite. Réception source : Faisabilité, non-unicité, contraintes, absence de modèle défini ; E27/E30.
-- **RT10 (C02) — Ressources, capacités et invocation** : C++20 ; registry/providers existants, ports hôte et CPython. Réception source : Disponibilité, validation, refus provider, alias et résultats ; E04/E14–E17.
-- **RT11 (C02) — Sollicitation et conduite d'activités** : C++20 ; ExecutionContext et Executor existants, appels simples. Réception source : Travaux indépendants, annulation, absence de tâche admissible ; E19/E23–E25.
-- **RT12 (C02) — Effets externes et réconciliation** : C++20 ; port d'inspection/compensation explicitement fourni. Réception source : Incertitude conservée, pas de retry aveugle, attribution ; E19/E34.
-- **RT13 (C02) — Isolation, capture et restitution** : C++20 ; coordination, ressources natives et adaptateurs. Réception source : Scénario isolé, capture cohérente, reprise limitée, échec explicite ; E18/E21/E34.
-- **RT14 (C04) — Représentations, ownership et échanges** : C++20, buffer/CPython et nanobind ; DLPack si besoin qualifié. Réception source : Lifetime, alias, layout, mutabilité, GIL, copie explicite, tests négatifs ; E08/E16/E17/E22.
-- **RT15 (C04) — Encodage, versions et intégrité** : C++20 et formats natifs ; TLHC dans sa portée ; format portable à décider. Réception source : Round-trip, incompatibilité, migration explicite, lecture sans exécution, sécurité ; E35.
-- **RT16 (C01) — Dépendances portables et périmètre scientifique** : C++20 ; parcours de références, ensemble visité, usages distincts. Réception source : Alias/cycles, dépendances manquantes, portée de continuation/réutilisation ; E21/E34/E35.
-- **RT17 (C03) — Façade Python, bindings et parité** : C++20/nanobind pour nouvelles surfaces ; conserver bridge ; Python helpers, stubs et typing. Réception source : API publique traçable, erreurs typées, lifetime, wheel installée et parité ; tests selon surfaces publiques, pas binding obligatoire par PC.
-- **RT18 (C05) — Conformité et acceptances reproductibles** : Python tooling de conformance existant, tests C++/Python ; lock et métadonnées générées. Réception source : Chaque acceptance consommée reliée à preuve exécutée ; statut structural/executable exact ; rapports et gates ciblés.
-- **RT19 (C05) — Instruction des révisions RV01–15** : Dossiers dans tllib-specs, oracles et preuves de portée ; pas de science modifiée localement. Réception source : Proposition, contradiction, tests actuels/candidats, autorité de décision et migration séparées ; voir matrice RV.
-- **RT20 (C06) — Mesures, optimisation et qualification des backends** : Bancs C++20/Python ; P01–P08 réutilisés dans leur portée ; #12. Réception source : Baseline reproductible, coût de calcul/copie/stockage, oracles inchangés, licences/portabilité avec C07.
-- **RT21 (C07) — Build, CI, dépendances, artefacts et release** : CMake/CTest, workflows existants, scikit-build-core ; #11. Réception source : Build offline, consommateur CMake, wheel installée, gates déclenchés, versions/SBOM/licences, plateformes attestées.
-- **RT22 (C08) — Parcours développeur, exemples et documentation** : Markdown, C++20/Python ; #10. Réception source : Constituer/consulter/compléter/exécuter/continuer ; exemples testés, limites et statuts exacts ; contribution autonome.
+- **Identités, révisions et relations vivantes (C01)** [RT01] : Standard C++20 ; structures et index internes, API C++ utile. Réception source : Constituer, compléter et consulter des associations et révisions sans duplication d'identités ; E01–E06/E25.
+- **Types, représentations scientifiques et composition pure (C01)** [RT02] : C++20 ; Result/Error, descripteurs, signatures, domaines et composition ; pas de DSL imposé. Réception source : Composition ordonnée, incompatibilité, absence et domaine ; E07–E10/E13/E32/E35.
+- **Calculs élémentaires, mesures et agrégats (C01)** [RT03] : C++20 ; standard ou backend qualifié privé. Réception source : Oracles numériques, singularités, poids, précision et coûts ; E08/E10/E26/E30.
+- **Vues de graphe et calcul spectral (C01)** [RT04] : C++20 ; adjacency/CSR/opérateur et backend spectral qualifié si nécessaire. Réception source : Conventions, spectre, résidu, déconnecté et non-convergence ; E11/E20.
+- **Dérivation, intégration et calculs historiques (C01)** [RT05] : C++20 ; fonctions fournies, solveurs et récurrences compatibles. Réception source : Oracles analytiques, erreurs, hypothèses et signes ; E09/E12/E13/E28.
+- **Histoires, occurrences, observations et réemploi (C01)** [RT06] : C++20 ; références versionnées et accès natifs. Réception source : Attribution, portée et invalidation correcte, historique préservé ; E03/E12/E20/E23.
+- **Examens, règles de décision et qualifications (C01)** [RT07] : C++20 ; prédicats, témoins, preuves, conditions propres. Réception source : Admission distincte de reconnaissance, faux/non établi, seuils exacts ; E06/E13/E26/E29/E30.
+- **Publication scientifique cohérente des effets (C01)** [RT08] : C++20 ; préparation et vérification locale avec runtime, commit des effets internes. Réception source : Revalidation, absence d'effet partiel, conflits et preuve d'effet ; E17/E25/E33, P08 seulement fixture.
+- **Recherche et optimisation définies (C01)** [RT09] : C++20 ; énumération/analytique, solveur adapté via frontière explicite. Réception source : Faisabilité, non-unicité, contraintes, absence de modèle défini ; E27/E30.
+- **Ressources, capacités et invocation (C02)** [RT10] : C++20 ; registry/providers existants, ports hôte et CPython. Réception source : Disponibilité, validation, refus provider, alias et résultats ; E04/E14–E17.
+- **Sollicitation et conduite d'activités (C02)** [RT11] : C++20 ; ExecutionContext et Executor existants, appels simples. Réception source : Travaux indépendants, annulation, absence de tâche admissible ; E19/E23–E25.
+- **Effets externes et réconciliation (C02)** [RT12] : C++20 ; port d'inspection/compensation explicitement fourni. Réception source : Incertitude conservée, pas de retry aveugle, attribution ; E19/E34.
+- **Isolation, capture et restitution (C02)** [RT13] : C++20 ; coordination, ressources natives et adaptateurs. Réception source : Scénario isolé, capture cohérente, reprise limitée, échec explicite ; E18/E21/E34.
+- **Représentations, ownership et échanges (C04)** [RT14] : C++20, buffer/CPython et nanobind ; DLPack si besoin qualifié. Réception source : Lifetime, alias, layout, mutabilité, GIL, copie explicite, tests négatifs ; E08/E16/E17/E22.
+- **Encodage, versions et intégrité (C04)** [RT15] : C++20 et formats natifs ; TLHC dans sa portée ; format portable à décider. Réception source : Round-trip, incompatibilité, migration explicite, lecture sans exécution, sécurité ; E35.
+- **Dépendances portables et périmètre scientifique (C01)** [RT16] : C++20 ; parcours de références, ensemble visité, usages distincts. Réception source : Alias/cycles, dépendances manquantes, portée de continuation/réutilisation ; E21/E34/E35.
+- **Façade Python, bindings et parité (C03)** [RT17] : C++20/nanobind pour nouvelles surfaces ; conserver bridge ; Python helpers, stubs et typing. Réception source : API publique traçable, erreurs typées, lifetime, wheel installée et parité ; tests selon surfaces publiques, pas binding obligatoire par PC.
+- **Conformité et acceptances reproductibles (C05)** [RT18] : Python tooling de conformance existant, tests C++/Python ; lock et métadonnées générées. Réception source : Chaque acceptance consommée reliée à preuve exécutée ; statut structural/executable exact ; rapports et gates ciblés.
+- **Instruction des révisions RV01–15 (C05)** [RT19] : Dossiers dans tllib-specs, oracles et preuves de portée ; pas de science modifiée localement. Réception source : Proposition, contradiction, tests actuels/candidats, autorité de décision et migration séparées ; voir matrice RV.
+- **Mesures, optimisation et qualification des backends (C06)** [RT20] : Bancs C++20/Python ; P01–P08 réutilisés dans leur portée ; #12. Réception source : Baseline reproductible, coût de calcul/copie/stockage, oracles inchangés, licences/portabilité avec C07.
+- **Build, CI, dépendances, artefacts et release (C07)** [RT21] : CMake/CTest, workflows existants, scikit-build-core ; #11. Réception source : Build offline, consommateur CMake, wheel installée, gates déclenchés, versions/SBOM/licences, plateformes attestées.
+- **Parcours développeur, exemples et documentation (C08)** [RT22] : Markdown, C++20/Python ; #10. Réception source : Constituer/consulter/compléter/exécuter/continuer ; exemples testés, limites et statuts exacts ; contribution autonome.
 
 Les responsabilités techniques (RT) sont affectées aux composants ; PROGRAM organise les 18 périmètres et les 178 lots de développement. Les choix de fondation relèvent des mainteneurs, non d'une contribution de domaine. Les conditions de livraison, les oracles, les mesures et la documentation sont définis dans CONFORMANCE, EXPERIMENTATION, BUILD et USAGE. Toute modification de la cible doit maintenir le graphe, les deux consommateurs et les garanties F concernées.
 
-Avant intégration des extensions : harmoniser AI01–09 avec les documents/ADR produit concernés et stabiliser les interfaces nécessaires aux tranches, sans attendre toutes les primitives pour T-C/T-D. Un travail de fondation ou de préparation isolée peut avancer selon les règles produit ; un consommateur intégré exige les ports réels testés (PROGRAM). Le T-B doit prouver l'export natif, T-G le premier système minimal, PD03/04 les liaisons explicites et effets, PD14 la surface native/Python commune. Les RV et contradictions normatives restent séparées. Le présent document n'affecte pas de nouvelles issues, ne migre pas le backlog et n'établit pas de build.
+Avant intégration des extensions : harmoniser les neuf orientations architecturales avec les documents/ADR produit concernés et stabiliser les interfaces nécessaires aux tranches, sans attendre toutes les primitives pour les calculs locaux et gardes (T-C/T-D). Un travail de fondation ou de préparation isolée peut avancer selon les règles produit ; un consommateur intégré exige les ports réels testés (PROGRAM). La cible native doit prouver l'export, la constitution doit prouver le premier système minimal, PD03/04 les liaisons explicites et effets, PD14 la surface native/Python commune. Les RV et contradictions normatives restent séparées. Le présent document n'affecte pas de nouvelles issues, ne migre pas le backlog et n'établit pas de build.
 
-## Adoption des orientations AI01–09 et portée des décisions
+## Adoption des orientations architecturales et portée des décisions
 
 Le présent choix de conception engage le référentiel de réalisation ; il ne modifie pas encore le contrat produit ni les ADR de tllib. Les principes ci-dessous sont retenus ; les noms de symboles, représentations physiques et extensions non éprouvées restent des choix à qualifier par tranche, non des interfaces déjà implémentées.
 

@@ -2,7 +2,7 @@
 
 Réutiliser [MODEL](../foundations/MODEL.md), [HISTORY](../mechanisms/HISTORY.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [RESOURCES](../foundations/RESOURCES.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md) et [COLLECTIVES](COLLECTIVES.md). La Tradition est un héritage vivant, intégré, évolutif et transmissible, non modèle, solution, poids, graphe, corpus, paquet ou neuvième objet.
 
-*Repères : MR04/05/06/07 ; PD10/11 ; V04/07 ; RT01/06/07/12/13/15/16. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
+*Repères opérationnels : PD10/11. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## 1. Développer et mobiliser l'héritage
 
@@ -56,7 +56,7 @@ Première réalisation : mémoire et états natifs ; répertoire avec manifeste 
 
 ## 6. Moyens communs PC39–41 : contrats de réalisation
 
-Les trois dernières primitives sont définies ci-dessous à partir du catalogue et des modes. PC40 réutilise la partie structurelle déjà décrite dans REPRESENTATIONS, qui conserve les garanties TLHC, sans seconde définition d'encodage des contrats. Placement dans l'architecture cible (ENGINE) : PC39 system, PC40 codec, PC41 system ; responsabilités RT13/15/16.
+Les trois dernières primitives sont définies ci-dessous à partir du catalogue et des modes. PC40 réutilise la partie structurelle déjà décrite dans REPRESENTATIONS, qui conserve les garanties TLHC, sans seconde définition d'encodage des contrats. Placement dans l'architecture cible (ENGINE) : PC39 system, PC40 codec, PC41 system ; responsabilités de capture et restitution, encodage et dépendances portables (RT13/15/16).
 
 ### PC39 — Capture et restitution d'état utile (R)
 

@@ -2,7 +2,7 @@
 
 Le noyau de situation est partagé par les activités, la consultation, l'examen, la continuité et les structures collectives. Ne pas construire de registre scientifique par domaine ni faire du catalogue figé le registre des participants.
 
-*Repères : RT01, RT02, RT06 ; PD02/05 ; F01/F08. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
+*Repères opérationnels : PD02/05 ; F01/F08. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## Données à représenter
 

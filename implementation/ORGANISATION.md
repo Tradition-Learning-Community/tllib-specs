@@ -39,22 +39,31 @@ Les 21 spécifications définissent les responsabilités documentaires. Elles ne
 
 ## Repères de lecture
 
-Les identifiants sont des clés de correspondance avec les études, les obligations et les preuves. Le texte fonctionnel et les contrats priment ; un contributeur n'a besoin de consulter que les repères de son travail.
+Six familles servent au travail courant. Les identifiants sont des clés de correspondance, pas des modules ni des types logiciels.
 
 | Repère | Signification | Référence |
 |---|---|---|
 | PC01–41 | Primitives communes : supports, calculs et services réutilisables | Tables ci-dessous, spécifications des fondations et mécanismes |
+| F01–13 | Frontières techniques et garanties d'intégration | [CONTRACTS](interfaces/CONTRACTS.md) |
+| C01–08 | Composants de contribution | Tables ci-dessous |
+| PD01–18 | Périmètres de développement | [PROGRAM](delivery/PROGRAM.md) |
+| RV01–15 | Réserves scientifiques et contractuelles | [CONFORMANCE](verification/CONFORMANCE.md) |
+| E01–35 | Familles d'épreuves | [CONFORMANCE](verification/CONFORMANCE.md) |
+
+### Correspondances historiques et critères nommés
+
+Les autres repères restent utilisables pour retrouver une responsabilité, une décision, un parcours, une contribution ou une preuve précise. Employer de préférence leur intitulé dans le texte fonctionnel ; conserver les codes dans les tables et les renvois où ils identifient exactement une exigence.
+
+| Repère | Signification | Référence |
+|---|---|---|
 | MR01–07 | Compositions de fonctionnement | [OPERATIONS](system/OPERATIONS.md) |
 | AI01–09 | Orientations architecturales | [ENGINE](architecture/ENGINE.md) |
-| F01–13 | Frontières techniques et garanties d'intégration | [CONTRACTS](interfaces/CONTRACTS.md) |
-| C01–08 / RT01–22 | Composants de contribution et responsabilités techniques | Tables ci-dessous |
-| PD01–18 | Périmètres de développement | [PROGRAM](delivery/PROGRAM.md) |
+| RT01–22 | Responsabilités techniques | Tables ci-dessous |
 | T-A à T-G / I1–I4 | Contributions initiales / incréments de livraison | [PROGRAM](delivery/PROGRAM.md) |
-| RV01–15 | Réserves scientifiques et contractuelles | [CONFORMANCE](verification/CONFORMANCE.md) |
-| AF11–AF16 / E01–35 | Cas détaillés issus des analyses fonctionnelles / familles d'épreuves | [EPREUVES](verification/EPREUVES.md), [CONFORMANCE](verification/CONFORMANCE.md) |
+| AF11–AF16 | Cas détaillés issus des analyses fonctionnelles | [EPREUVES](verification/EPREUVES.md) |
 | V01–07 | Parcours intégrés à vérifier | [OPERATIONS](system/OPERATIONS.md) |
 | G6-1 à G6-7 | Conditions de réception intégrée et de livraison | [CONFORMANCE](verification/CONFORMANCE.md) |
-| P01–09 / SIM-001 à SIM-006 | Essais techniques indépendants / simulations documentaires et constats associés | [EXPERIMENTATION](verification/EXPERIMENTATION.md) |
+| P01–09 / SIM-001 à SIM-006 et constats SIMn-Fxx | Essais techniques indépendants / simulations documentaires et constats associés | [EXPERIMENTATION](verification/EXPERIMENTATION.md) |
 
 Dans les intitulés des primitives, S désigne une structure ou représentation, O une opération, R une responsabilité ou un service fonctionnel et C un contrat de frontière. Dans les modes de réalisation, R signifie réutiliser, AD adapter, C composer, M mutualiser, ENC encapsuler, P programmer, REP représenter et Apx approximer sous conditions. Ces codes distincts ne constituent pas des catégories scientifiques.
 
@@ -80,14 +89,38 @@ Lorsqu'une contribution requiert un détail d'étude, consulter la source affect
 
 Les artefacts source ci-dessous sont épinglés par le commit et les blobs de la matrice. Réutiliser leurs données et qualifier les détails nécessaires à la contribution :
 
-- [Catalogue PC](../docs/pre_implementation_design/consolidation_architecturale/02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md), [épreuves](../docs/pre_implementation_design/consolidation_architecturale/02_primitives_communes/TRACABILITE_ET_EPREUVES.md) : 41 PC, 35 familles E, 236 cas sources.
-- [Arbitrages RV](../docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/ARBITRAGES_CONTRACTUELS.md) et [compositions MR](../docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/COMPOSITIONS_ET_DECISIONS.md) : 15 RV et 7 MR.
-- [Responsabilités](../docs/pre_implementation_design/consolidation_architecturale/05_repartition_technique/RESPONSABILITES_ET_TRAVAUX.md), [frontières](../docs/pre_implementation_design/consolidation_architecturale/05_repartition_technique/FRONTIERES_INTERFACES_ET_TESTS.md) : huit composants, 22 RT, 13 F.
-- [Graphe de zones](../docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/DEPENDANCES.json), [parcours](../docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/PARCOURS_ET_VALIDATION.md) : 13 zones candidates, 7 V, 7 G6.
+- [Catalogue des primitives](../docs/pre_implementation_design/consolidation_architecturale/02_primitives_communes/CATALOGUE_PRIMITIVES_COMMUNES.md), [épreuves](../docs/pre_implementation_design/consolidation_architecturale/02_primitives_communes/TRACABILITE_ET_EPREUVES.md) : 41 PC, 35 familles E, 236 cas sources.
+- [Arbitrages des réserves](../docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/ARBITRAGES_CONTRACTUELS.md) et [compositions de fonctionnement](../docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/COMPOSITIONS_ET_DECISIONS.md) : 15 réserves et 7 compositions.
+- [Responsabilités](../docs/pre_implementation_design/consolidation_architecturale/05_repartition_technique/RESPONSABILITES_ET_TRAVAUX.md), [frontières](../docs/pre_implementation_design/consolidation_architecturale/05_repartition_technique/FRONTIERES_INTERFACES_ET_TESTS.md) : huit composants, 22 responsabilités techniques et 13 frontières.
+- [Graphe de zones](../docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/DEPENDANCES.json), [parcours](../docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/PARCOURS_ET_VALIDATION.md) : 13 zones candidates, 7 parcours et 7 conditions de réception.
 - [Programme JSON](../docs/pre_implementation_design/consolidation_architecturale/07_programme_developpement/PROGRAMME.json), [rapprochement TSV](../docs/pre_implementation_design/consolidation_architecturale/07_programme_developpement/RAPPROCHEMENT_CONTRATS.tsv), [lots TSV](../docs/pre_implementation_design/consolidation_architecturale/07_programme_developpement/MIGRATION_LOTS.tsv) : 18 PD, 25 arcs, 694 obligations, 178 lots. Les populations (432 structurelles, 237 conditionnelles, 25 exécutables) ne sont pas des nombres de fonctions publiques. Aucune présomption d'exécution ou de disponibilité à partir de ces tables.
 
 
 ## Correspondances de réalisation
+
+### Repères d'origine par spécification
+
+Correspondances entre les spécifications, les responsabilités, les compositions et les critères de réception.
+
+| Spécification | Repères d'origine |
+|---|---|
+| [foundations/MODEL.md](foundations/MODEL.md) | RT01, RT02, RT06 ; PD02/05 ; F01/F08 |
+| [foundations/REPRESENTATIONS.md](foundations/REPRESENTATIONS.md) | RT02/07/15, PD05/06/07, F02/F03/F08/F10 |
+| [foundations/NUMERICS.md](foundations/NUMERICS.md) | RT03–05, PD06/09/10 ; F02/F03 |
+| [foundations/RESOURCES.md](foundations/RESOURCES.md) | RT10/14, PD03, F02/F04/F07 |
+| [mechanisms/ACTIVITIES.md](mechanisms/ACTIVITIES.md) | RT06/08/11–13, PD04 ; F05–07/F08/F09 |
+| [mechanisms/EXAMINATION.md](mechanisms/EXAMINATION.md) | RT03/06–09, PD07/10 ; F03/F06/F08 |
+| [mechanisms/HISTORY.md](mechanisms/HISTORY.md) | RT05/06, PD10 ; F01/F03/F08/F09 |
+| [mechanisms/SEARCH.md](mechanisms/SEARCH.md) | RT09/20, PD12 ; F03/F04/F08/F12 |
+| [system/CONSTITUTION.md](system/CONSTITUTION.md) | MR01 ; PD02/03/05/07 ; V01/V03 ; RT01/02/07/08/10 |
+| [system/TRANSMISSION.md](system/TRANSMISSION.md) | MR02/03/04 ; PD04/05/07/08 ; V02/03/04/05 |
+| [system/COLLECTIVES.md](system/COLLECTIVES.md) | MR02/04 ; PD09/10/11 ; V04/06 ; RT01/03/04/06/07/08/11 |
+| [system/TRADITION.md](system/TRADITION.md) | MR04/05/06/07 ; PD10/11 ; V04/07 ; RT01/06/07/12/13/15/16 |
+| [system/OPERATIONS.md](system/OPERATIONS.md) | MR01–07 ; PD02–12 ; V01–07 |
+| [architecture/ENGINE.md](architecture/ENGINE.md) | AI01–09 ; PD01/02/03/04/14/17 |
+| [interfaces/API.md](interfaces/API.md) | AI01/03/04/05 ; F01–10/F13 selon surface, RT17, PD01/02/03/04/14 |
+| [interfaces/CONTRACTS.md](interfaces/CONTRACTS.md) | AI02/05/06/07/08/09, F01–13, RT01–22 |
+
 
 Les correspondances indiquent la spécification principale et le placement retenu dans l'architecture cible. Les références secondaires et les contributions traversent les fichiers ; une primitive a une définition opérationnelle principale, les compositions l'utilisent sans la redéfinir. Les zones architecturales d'origine restent la référence du placement candidat du code.
 

@@ -2,7 +2,7 @@
 
 La Mémoire TL désigne l'influence opératoire des histoires admissibles sur les activités et états. Elle ne se réduit ni à l'historique de fichiers, ni à une mémoire associative, ni au rejeu, ni à l'Expérience vécue. La continuité/capture et les dépendances portables (PC39–41) relèvent de TRADITION.
 
-*Repères : RT05/06, PD10 ; F01/F03/F08/F09. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
+*Repères opérationnels : PD10 ; F01/F03/F08/F09. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## Accès, influence et garanties
 
@@ -18,13 +18,13 @@ Ne pas conserver une copie de chaque modèle par expérience ou acteur. Réutili
 
 ## Opérateurs et choix de mécanismes existants
 
-L'essai P04 est relatif au noyau exponentiel stationnaire et à un signal constant par morceaux sur pas donné, avec paramètre positif. Sa récurrence est exacte pour **ce modèle**, et ne constitue pas une réécriture de MEMORY-004. Le noyau adaptatif dépendant des états/gradients requiert ses opérandes et conditions exactes. Une quadrature, fenêtre, troncature ou interpolation doit être autorisée et documenter l'erreur ; ne pas déclarer une histoire entière accessible à partir d'un résumé partiel. Les histoires collectives nécessitent espace, mesure et poids définis ; pas de normalisation cachée. Un RHS héréditaire calculable n'est pas la solution de sa dynamique. La stabilité et la minimalité ne sont pas attestées par un seuil ou une simulation finie.
+L'essai de mémoire stationnaire (P04) est relatif au noyau exponentiel stationnaire et à un signal constant par morceaux sur pas donné, avec paramètre positif. Sa récurrence est exacte pour **ce modèle**, et ne constitue pas une réécriture de MEMORY-004. Le noyau adaptatif dépendant des états/gradients requiert ses opérandes et conditions exactes. Une quadrature, fenêtre, troncature ou interpolation doit être autorisée et documenter l'erreur ; ne pas déclarer une histoire entière accessible à partir d'un résumé partiel. Les histoires collectives nécessitent espace, mesure et poids définis ; pas de normalisation cachée. Un RHS héréditaire calculable n'est pas la solution de sa dynamique. La stabilité et la minimalité ne sont pas attestées par un seuil ou une simulation finie.
 
 | Mécanisme | Orientation de réalisation |
 |---|---|
 | Historique accessible et indexation | Priorité aux structures natives et aux histoires déjà disponibles. HDF5/SQLite chez l'hôte si besoin justifié ; aucun stockage scientifique obligatoire. |
 | Rappel par contenu | Recherche exacte sur domaine admissible ; Faiss Flat candidat si besoin ; HNSW/IVF approximatifs sous qualification. Pas de preuve de minimalité/exhaustivité par ANN. |
-| Filtrage et convolution | Récurrence P04 dans sa portée, scipy.signal ou moyen natif si modèle compatible ; quadrature pour noyau variable. |
+| Filtrage et convolution | Récurrence du noyau stationnaire (P04) dans sa portée, scipy.signal ou moyen natif si modèle compatible ; quadrature pour noyau variable. |
 | Influence apprise dans une ressource | LSTM/GRU, SSM/Mamba, Hopfield/attention ou mémoire augmentée : réutiliser si déjà adaptés au travail ; état latent ≠ histoire admissible. NTM/DNC différés comme recherche. |
 | Rejeu et apprentissage continu | TorchRL Replay pour trajectoires RL, Avalanche/GEM ou stratégie existante selon tâche ; éviction et priorité ne décident pas de mémoire/noyau TL. |
 | Persistance | Formats/checkpoints natifs adaptés à l'usage ; pas de mémoire universelle ni de reprise garantie par le seul checkpoint du modèle. |

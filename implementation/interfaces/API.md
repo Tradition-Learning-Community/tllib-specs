@@ -4,7 +4,7 @@ Architecture de réalisation adoptée. Référence produit : `ee41bfcb73621f297c
 
 Une seule réalisation de référence C++20. Les fonctions publiques se justifient par une utilisation réelle et un contrat observable ; ni une méthode par PC ni un wrapper par TLC-FC obligatoires. Les API sont accessibles pour les cinq responsabilités développeur, pas cinq phases. Voir [OPERATIONS](../system/OPERATIONS.md), [ENGINE](../architecture/ENGINE.md) et [CONTRACTS](CONTRACTS.md).
 
-*Repères de traçabilité : AI01/03/04/05 ; F01–10/F13 selon surface, RT17, PD01/02/03/04/14.*
+*Repères opérationnels : F01–10/F13 ; PD01/02/03/04/14. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## 1. Surface existante
 
@@ -19,7 +19,7 @@ Une seule réalisation de référence C++20. Les fonctions publiques se justifie
 
 Au commit contrôlé, `bindings/python/tllib/__init__.pyi` et `__init__.py` n'exposent ni System, ni constitute, ni inspect/apply/execute/capture/restore d'un système. Le package 0.1.0 et wheel native ciblent CPython 3.12 (`>=3.12,<3.13`), même si le bridge CMake optionnel cherche Python3 >=3.9. Ne pas en déduire une matrice de support 3.9–3.13. Les preuves des fondations et du spike nanobind sont dans les ADR/CI, pas un résultat de parité scientifique V1.
 
-## 2. Surface candidate de première réalisation (AI04)
+## 2. Surface candidate de première réalisation
 
 Première façade proposée dans `include/tllib/system.hpp`, définitions privées dans src/system et state. POO par composition, pas de base de classes pour chaque objet scientifique. Les noms ci-dessous stabilisent le découpage de travail **candidat** pour la revue ; les champs détaillés, ownership final et signatures C++ exactes doivent être adoptés sur les cas de T-B/T-G et tests avant exposition stable. Ne pas introduire un DSL universel ou des dictionnaires d'état opaque.
 
@@ -66,7 +66,7 @@ Les exceptions existantes sont ValidationError, FeatureUnavailableError, Provide
 
 SemVer produit et version de contrat/snapshot séparées. ADR-009 : aucune ABI C++ universelle en 0.x, dépréciations et migrations documentées. Un format portable n'est pas une version d'API ou ABI. Aucune garantie future abi3/free-threaded/sous-interpréteurs ou plateforme additionnelle sans preuves. Le lock ne change pas lors d'une extension d'API purement technique.
 
-## 4. Python : un seul moteur, deux adaptations compatibles (AI01/05)
+## 4. Python : un seul moteur, deux adaptations compatibles
 
 Conserver `tllib._native` (bridge provider/buffer CPython déjà présent). Nanobind accepté par ADR-004 pour nouvelles surfaces C++ ; ne pas mélanger les deux binders dans un module sans gate d'intégration. Premier montage à qualifier : module natif interne supplémentaire lié à `tllib::tllib`, nom privé candidat `_system_native`, façade publique `tllib` unique ; le bridge actuel reste le point d'adaptation de providers. Ne pas lier deux copies actives d'un même moteur scientifique mutable. Le C++ pur ne dépend pas de Python. Les conversions natives, la propriété et les erreurs sont centralisées, pas par domaine.
 

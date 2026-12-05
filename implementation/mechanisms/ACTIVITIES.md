@@ -2,7 +2,7 @@
 
 La bibliothèque mobilise un travail ou reçoit une observation attribuée sans devenir un orchestrateur universel. Les opérations scientifiques et les algorithmes de l'hôte restent distincts.
 
-*Repères : RT06/08/11–13, PD04 ; F05–07/F08/F09. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
+*Repères opérationnels : PD04 ; F05–07/F08/F09. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## Occurrence et sollicitation
 
@@ -22,7 +22,7 @@ Sollicitation globale, orientée ou ciblée par développeur, participant ou occ
 
 ## Publication locale des effets
 
-Choix préparatoire MR06 : modifications préparées hors section critique si possible, contrôle optimiste des révisions pertinentes et coordination locale courte au point d'application. Revalider les conditions dont dépend la décision. Publier ensemble les changements internes indivisibles ou refuser sans présenter un état partiel comme complet. Les travaux indépendants ne sont pas annulés par un conflit local. Garanties d'exception, allocation et ownership à démontrer sur les types réels. Ne pas bloquer tout le système ; ne pas exécuter de callback externe sous un verrou interne. Un effet local non publié n'annule pas l'effet externe déjà possible. Un correlation_id n'est pas une clé d'idempotence ; répétition légitime et double publication d'un même effet indivisible sont distinctes.
+Cohérence des modifications locales : modifications préparées hors section critique si possible, contrôle optimiste des révisions pertinentes et coordination locale courte au point d'application. Revalider les conditions dont dépend la décision. Publier ensemble les changements internes indivisibles ou refuser sans présenter un état partiel comme complet. Les travaux indépendants ne sont pas annulés par un conflit local. Garanties d'exception, allocation et ownership à démontrer sur les types réels. Ne pas bloquer tout le système ; ne pas exécuter de callback externe sous un verrou interne. Un effet local non publié n'annule pas l'effet externe déjà possible. Un correlation_id n'est pas une clé d'idempotence ; répétition légitime et double publication d'un même effet indivisible sont distinctes.
 
 ## Effets externes et réconciliation
 
@@ -57,7 +57,7 @@ Les primitives communes (PC) décrivent les entrées, sorties, garanties et poss
 
 ## Réception attendue
 
-E03–07/E09/E13–25/E26/E29/E31/E33–34 : deux relations partageant une occurrence sans fusion d'effets ; absence de moyen, refus de condition, conflit après observation ; résultat partiel indépendant conservé ; annulation après effet externe et réconciliation sans retry ; test de publication indivisible et d'exception ; action répétée légitime ; simulation isolée, partage immuable et alias mutable. Les compositions intégrées MR01–07 sont décrites dans OPERATIONS.
+E03–07/E09/E13–25/E26/E29/E31/E33–34 : deux relations partageant une occurrence sans fusion d'effets ; absence de moyen, refus de condition, conflit après observation ; résultat partiel indépendant conservé ; annulation après effet externe et réconciliation sans retry ; test de publication indivisible et d'exception ; action répétée légitime ; simulation isolée, partage immuable et alias mutable. Les sept compositions intégrées sont décrites dans OPERATIONS.
 
 ## Composition interne : une activité, plusieurs responsabilités
 

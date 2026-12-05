@@ -85,13 +85,13 @@ Pour V01–07, appliquer [OPERATIONS](../system/OPERATIONS.md) et [PARCOURS_ET_V
 
 | Gate source | Conditions de réception | Pilote |
 |---|---|---|
-| G6-1 Build et distribution | Graphes réels, consommation CMake core et façade sans Python après install, config exportée résout dépendances, build offline | C07 + C01 |
-| G6-2 Parité | Wheel CPython 3.12, nanobind et bridge, typing, erreurs, lifetime, mêmes cas observables | C03 + C01/02/04/05/07 |
-| G6-3 Situation vivante | V01–03 natifs puis Python selon API ; conditions, révisions, observations et absence de moyens ; pas d'effet implicite | C01 + C02/04/05 |
-| G6-4 Runtime et effets | Deux ressources via vrai port/config, alias, preflight unique, structural_only refusé, conflits, annulation, erreur avant/après effet, réconciliation | C02 + C01/04/05 |
-| G6-5 Transmission et continuité | V04/V07, reconnaissance/filiation, compatibilité de capture/reprise, manque, sécurité de lecture | C01/C02 + C04/05/07 |
-| G6-6 Coûts et numérique | Oracles et baselines P01–08 dans leur portée, charges réelles, copies/allocations/coût complet, non-régression | C06 + C01/04/05/07 |
-| G6-7 Conformité et usage | Acceptances liées à JUnit réussi selon snapshot adopté, exemples vérifiés, quatre niveaux de justification distincts, V1 complète | C05/C08 + propriétaires/mainteneurs |
+| Build et distribution (G6-1) | Graphes réels, consommation CMake core et façade sans Python après install, config exportée résout dépendances, build offline | C07 + C01 |
+| Parité (G6-2) | Wheel CPython 3.12, nanobind et bridge, typing, erreurs, lifetime, mêmes cas observables | C03 + C01/02/04/05/07 |
+| Situation vivante (G6-3) | V01–03 natifs puis Python selon API ; conditions, révisions, observations et absence de moyens ; pas d'effet implicite | C01 + C02/04/05 |
+| Runtime et effets (G6-4) | Deux ressources via vrai port/config, alias, preflight unique, structural_only refusé, conflits, annulation, erreur avant/après effet, réconciliation | C02 + C01/04/05 |
+| Transmission et continuité (G6-5) | V04/V07, reconnaissance/filiation, compatibilité de capture/reprise, manque, sécurité de lecture | C01/C02 + C04/05/07 |
+| Coûts et numérique (G6-6) | Oracles et baselines P01–08 dans leur portée, charges réelles, copies/allocations/coût complet, non-régression | C06 + C01/04/05/07 |
+| Conformité et usage (G6-7) | Acceptances liées à JUnit réussi selon snapshot adopté, exemples vérifiés, quatre niveaux de justification distincts, V1 complète | C05/C08 + propriétaires/mainteneurs |
 
 ## 4. Réserves scientifiques et contractuelles
 
@@ -182,7 +182,7 @@ Préserver l'interaction des objets dans les apprentissages simultanés/successi
 
 Les dix contrats d'invariants et neuf de théorèmes demeurent à traiter selon mode et hypothèses exactes. Cas candidats : métrique absente, coût nul, singleton, convention de Laplacien, compensation de facteurs, poids non normalisés, intervalle aux bornes, invariant local/global ; hypothèse manquante, référence inconnue, preuve partielle, modèle stochastique, vitesse non réelle et ablation contrôlée. Tests de calcul/modèles et provenance d'un énoncé ne valent pas démonstration générale. Réutiliser propriétés, oracles et preuves existants ; pas de moteur général de preuve/assistant obligatoire. Un énoncé opaque ne s'exécute pas.
 
-Les six matrices d'analyse fonctionnelle restent les sources des 236 variantes AF11–AF16. EPREUVES en reprend les lignes de situation et résultat attendu à l'identique, avec leur famille E01–35. La réception du guide a contrôlé les 236 lignes et leurs affectations, sans omission, doublon ni changement d'assertion. Les acceptances normatives et les cas de conception restent distincts.
+Les six matrices d'analyse fonctionnelle restent les sources des 236 variantes détaillées (AF11–AF16). EPREUVES en reprend les lignes de situation et résultat attendu à l'identique, avec leur famille E01–35. La réception du guide a contrôlé les 236 lignes et leurs affectations, sans omission, doublon ni changement d'assertion. Les acceptances normatives et les cas de conception restent distincts.
 - [01_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/01_analyse_fonctionnelle/01_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md)
 - [02_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/01_analyse_fonctionnelle/02_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md)
 - [03_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/01_analyse_fonctionnelle/03_MATRICE_RAPPROCHEMENT_ET_EPREUVES.md)

@@ -2,7 +2,7 @@
 
 Réutiliser [MODEL](../foundations/MODEL.md), [NUMERICS](../foundations/NUMERICS.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [HISTORY](../mechanisms/HISTORY.md), [TRANSMISSION](TRANSMISSION.md). Ne pas créer de moteur collectif par forme de regroupement.
 
-*Repères : MR02/04 ; PD09/10/11 ; V04/06 ; RT01/03/04/06/07/08/11. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
+*Repères opérationnels : PD09/10/11. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## 1. Communauté et participations collectives
 
