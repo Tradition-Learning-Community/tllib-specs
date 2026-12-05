@@ -5,3 +5,5 @@ This finalized Feature Handoff Package exposes the domain-30 Expansion feature *
 Compute source-local R_resistance as R_cult + R_soc + R_pol + R_eco from supplied components.
 
 Scientific status: `defined`. Execution status: `executable`. Scientific provider domains: `[]`. Runtime domain dependencies are empty. The package deliberately leaves unresolved every quantity, calibration, provider, numerical method, normalization, and theorem that the source does not define.
+
+The operation accepts all four source-backed resistance components (`R_cult`, `R_soc`, `R_pol`, `R_eco`) and returns their sum as `R_resistance`. The concrete numerical representation and compatible addition mechanism remain implementation choices. Missing or incompatible operands are rejected with `ResistanceOperandUnavailable` (no partial result). The numerical acceptance fixtures are illustrative test inputs, not scientific constants, units, weights or calibration.
