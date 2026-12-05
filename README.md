@@ -1,14 +1,27 @@
 <div align="center">
 
-<img src="docs/assets/tllib-specs-banner.svg" alt="tllib-specs — language-neutral specifications for the Tradition Learning library" width="100%" />
+<img src="docs/assets/tllib-specs-banner.svg" alt="tllib-specs — scientific sources, normative handoff and integrated realization guide leading to tllib" width="100%" />
 
 # tllib-specs
 
-**Scientific, mathematical, algorithmic, and engineering specifications for `tllib`.**
+**Scientific, mathematical, algorithmic and engineering specifications for `tllib`, from theory to integrated product realization.**
 
 [Scientific sources](maths/) · [Preparatory studies](docs/pre_implementation_design/) · [Feature handoff](handoff/) · [V1 implementation guide](implementation/) · [Global catalog](handoff/catalog.json) · [Contributor guide](CONTRIBUTING.md) · [Repository guide](docs/REPOSITORY-GUIDE.md) · [Validation](#validation) · [Security](SECURITY.md)
 
 </div>
+
+## Start here
+
+`tllib-specs` prepares the scientific and engineering foundations for building the Tradition Learning library. Its final operational reference is [`implementation/`](implementation/), supported by the normative contracts in [`handoff/`](handoff/). The two deliverables are complementary: one organizes realization; the other defines observable feature obligations.
+
+| What you want to do | Where to start |
+|---|---|
+| Understand Tradition Learning | [Scientific sources](maths/), [integrative texts](maths/integration/) and [preparatory studies](docs/pre_implementation_design/) |
+| Build or contribute to tllib | [Implementation guide](implementation/) → [development programme](implementation/delivery/PROGRAM.md) → applicable [handoff bundle](handoff/) |
+| Verify a scientific or engineering obligation | [Mathematical contracts](registry/math-contracts/), [algorithms](registry/algorithms/), [handoff catalog](handoff/catalog.json) and [conformance guide](implementation/verification/CONFORMANCE.md) |
+| Use or develop the software itself | [tllib repository](https://github.com/Tradition-Learning-Community/tllib) |
+
+**The specification is prepared; the product is being built.** V1 is the complete target, reached through successive v0.x deliveries. A completed specification is not a completed runtime.
 
 ## Project identity
 
@@ -34,7 +47,7 @@ Three version identifiers must not be conflated:
 | Feature Handoff Package v1.0 | Version of the language-neutral package model and contract format, independent of the product version. |
 | tllib V1 realization guide | Adopted design and development programme for the complete product target described in the downstream [Definition of Done](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/DEFINITION-OF-DONE.md); not a released product version. |
 
-The current implementation baseline is therefore v0.1.0, while V1 denotes the existing complete-product target. Changing that target requires a coordinated product and specification decision, not a renaming of the handoff format.
+The current product baseline is v0.1.0 (foundations). Subsequent v0.x releases progressively deliver and verify capabilities toward the complete V1 target. Integration stages I1–I4 below describe technical delivery objectives, not a predetermined mapping to version numbers. The handoff format and individual feature package versions are independent of the product release sequence.
 
 `tllib-specs` contains the complete specification model, validation, traceability, and language-neutral handoff packages for the 36-domain Tradition Learning corpus. It does not contain the downstream runtime library.
 
@@ -44,11 +57,15 @@ The current implementation baseline is therefore v0.1.0, while V1 denotes the ex
 | Feature Handoff Packages | **694** |
 | Shared structural contracts | **8** |
 | Standalone exports validated by CI | **694** |
+| Development lots mapped in the realization guide | **178** |
+| Design verification cases | **236** |
 | Runtime implementations in this repository | **0** |
 
 Feature Handoff Package v1.0 is structurally finalized. The [V1 realization guide](implementation/) was adopted on 5 December 2026, closing the documentary preparation for product realization. This is not a declaration of complete scientific resolution, runtime conformity, or a released tllib V1. The [recorded scientific and contractual reservations](implementation/verification/CONFORMANCE.md) remain applicable. The published model is independent of C++, Rust, Ruby, Python, or any other implementation language. Production runtime code, bindings, solvers, kernels, binary packages, and release archives belong in downstream implementation repositories.
 
 ## How the repositories relate
+
+<p align="center"><img src="docs/assets/repository-flow.svg" alt="Repository flow: scientific sources and intermediate pipeline lead to normative handoff; handoff and preparatory studies inform implementation; both handoff and implementation guide the downstream tllib product" width="100%" /></p>
 
 ```text
 Tradition Learning theory
@@ -59,10 +76,13 @@ Tradition Learning Community
 tllib-specs
   scientific and engineering specification
         ↓
-Feature Handoff Packages + V1 realization guide
+Normative handoff + preparatory studies
+        ↓
+implementation/ (integrated realization guide)
         ↓
 tllib
   downstream runtime library for AI systems
+  progressive v0.x deliveries → complete V1
 ```
 
 The repository boundary is intentional:
@@ -144,6 +164,7 @@ Tradition Learning scientific authority
     → acceptance oracles
     → Feature Handoff Packages
     → standalone implementation bundles
+    → integrated realization in implementation/ (with preparatory studies)
     → downstream tllib implementation
 ```
 
@@ -171,11 +192,17 @@ The realization guide complements the handoff; it does not replace it. Its main 
 | Verification | [Conformance](implementation/verification/CONFORMANCE.md), [experimentation](implementation/verification/EXPERIMENTATION.md), [design cases](implementation/verification/EPREUVES.md) |
 | Development and delivery | [Programme](implementation/delivery/PROGRAM.md), [build](implementation/delivery/BUILD.md), [usage](implementation/delivery/USAGE.md) |
 
-For V1, the guide adopts a single native C++20 scientific engine with C++ and Python APIs. It organizes 694 obligations into 178 development lots and provides 236 design cases. Maintainers and scientific-conformance reviewers qualify contributions against the pinned contracts and the actual product before work is assigned. Agreed interfaces permit independent preparation and parallel development; integration and conformity require real implementations and evidence. Proposed signatures are not automatically available APIs. The [organization guide](implementation/ORGANISATION.md) explains the mapping and reading landmarks.
+For the complete V1 target, the guide adopts a single native C++20 scientific engine with C++ and Python APIs. It organizes 694 obligations into 178 development lots and provides 236 design cases. Maintainers and scientific-conformance reviewers qualify contributions against the pinned contracts and the actual product before work is assigned. Agreed interfaces permit independent preparation and parallel development; integration and conformity require real implementations and evidence. Proposed signatures are not automatically available APIs. The [organization guide](implementation/ORGANISATION.md) explains the mapping and reading landmarks.
+
+<p align="center"><img src="docs/assets/realization-roadmap.svg" alt="Four integration stages I1 through I4, with parallel contributions and progressive v0.x deliveries toward the full V1 target" width="100%" /></p>
+
+The [development programme](implementation/delivery/PROGRAM.md#3-organisation-des-livraisons) describes the four integration stages and their evidence requirements. Work can proceed in parallel against agreed interfaces; an integration or release is qualified only when its applicable criteria are met.
 
 The preparatory studies remain accessible for deeper understanding and scientific or architectural review. They are not a second implementation programme and do not need to be reread for every contribution. The adopted realization guide is the operational starting point.
 
 ## Where downstream programmers start
+
+Begin with [`implementation/`](implementation/) to understand the work, locate its owning components and qualify the contribution. Use the exact feature bundle from the snapshot adopted by `tllib` to implement and verify the applicable observable obligations.
 
 A resolved standalone bundle contains exactly:
 
@@ -213,20 +240,20 @@ The authority order is documented in [`handoff/README.md`](handoff/README.md). R
 
 Unless a feature contract makes a property observable, an implementation remains free to choose:
 
-- programming language and naming;
+- programming language and naming at the language-neutral handoff level (the adopted product architecture uses C++20 and Python);
 - storage, allocation, ownership, aliasing, and layout;
 - copying, movement, retention, and lifetime strategy;
 - serialization representation;
 - concurrency, scheduling, and error transport;
 - internal architecture and algorithm decomposition.
 
-The handoff can express low-level obligations when required, but it does not select a language-specific mechanism without observable justification.
+The handoff can express low-level obligations when required, but it does not select a language-specific mechanism without observable justification. A mathematical abstraction need not be reproduced literally in code: a suitable graph, matrix, tensor or other representation, a numerical approximation or an estimator, and existing libraries may be used where the operation's meaning, assumptions and acceptance criteria are preserved. A numerical approximation is not an exact result or a scientific proof unless the relevant conditions justify that claim.
 
 ## Scientific boundary
 
 Structural finalization does not authorize scientific invention. A contributor or downstream implementation must not invent missing:
 
-- equations, solvers, convergence rules, domains, or types;
+- missing scientific equations, prescribed solver semantics, convergence claims, scientific domains or scientific types;
 - proof completion or truth values;
 - thresholds, scores, rankings, metrics, or categories;
 - state transitions, evaluators, providers, or causal meaning;
@@ -294,7 +321,7 @@ When two authoritative artifacts appear contradictory:
 5. request scientific or specification adjudication;
 6. do not choose the most convenient meaning.
 
-An unresolved item is a preserved boundary, not an invitation to create an implementation default.
+An unresolved item is a preserved boundary, not an invitation to create an implementation default. A local reservation restricts the affected operation, not independent implementation work or an entire domain. Corrected contracts are adopted through the snapshot and compatibility procedure. See [the Expansion and Community clarification](implementation/verification/CONFORMANCE.md#raccord-ciblé-expansion-et-communauté--révision-du-handoff).
 
 ## Domains
 
@@ -356,4 +383,4 @@ Global evidence is maintained under [`reports/`](reports/), including handoff va
 
 ## Repository boundary
 
-Changes are acceptable only when they preserve scientific identity, traceability, unresolved semantics, exact populations, deterministic validation, and language neutrality. Runtime implementation belongs in a separate downstream repository for `tllib`.
+Changes are acceptable only when they preserve scientific identity, traceability, unresolved semantics, the declared catalog population, deterministic validation, and language neutrality. The V1 preparation baseline is adopted; this repository is maintained through justified scientific or contractual corrections and future revisions. Runtime implementation, integration, product testing and release delivery belong in the separate downstream repository [`tllib`](https://github.com/Tradition-Learning-Community/tllib).

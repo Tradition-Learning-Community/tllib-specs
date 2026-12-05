@@ -2,7 +2,7 @@
 
 `handoff/` is the final, language-neutral output of `tllib-specs`. It contains 36 complete domain catalogs, 694 autonomous feature packages, eight shared structural contracts, and a deterministic global catalog.
 
-A programmer normally begins with a standalone exported bundle, not with `registry/` or the mathematical source texts.
+A tllib programmer starts with the [integrated realization guide](../implementation/) and its [development programme](../implementation/delivery/PROGRAM.md), then uses a standalone exported bundle from the adopted snapshot as the normative reference for the assigned feature. The guide does not replace the bundle. Routine implementation does not require reconstructing the contract from `registry/` or the mathematical source texts.
 
 ## Standalone bundle
 

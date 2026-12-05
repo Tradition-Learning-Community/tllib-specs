@@ -2,6 +2,10 @@
 
 **Public :** développeurs et mainteneurs de tllib. Ce dossier explique les choix communs, les comportements à construire et les points de raccordement. Ce n'est ni une seconde bibliothèque, ni une nouvelle spécification scientifique, ni un manuel exhaustif de programmation. Lire les sections utiles au travail choisi, pas nécessairement tout le dossier.
 
+<p align="center"><img src="../docs/assets/repository-flow.svg" alt="Articulation des sources scientifiques, du handoff normatif, des études préparatoires et du référentiel de réalisation vers tllib" width="100%" /></p>
+
+Ce référentiel est la sortie opérationnelle de tllib-specs pour le développement du produit. Il complète les contrats normatifs sans les remplacer. La cible V1 est complète ; les versions v0.x livrent progressivement les capacités réalisées et vérifiées.
+
 ## Autorités
 
 - [Contrats normatifs](../README.md) : maths/, registry/, handoff/ ; snapshot consommé par tllib : `07439babd59c657354e3200ed24c55e2e3eeb72c`.
@@ -39,7 +43,9 @@ Une interface commune convenue permet de préparer un travail indépendant ; son
 
 Adopté le 5 décembre 2026, ce guide clôt la préparation documentaire (réception R1–R7). La réalisation du produit suit [PROGRAM](delivery/PROGRAM.md#5-passage-effectif-au-produit) : harmonisation des documents directeurs, qualification des contributions, implémentation et preuves.
 
-Les [réserves scientifiques](verification/CONFORMANCE.md#4-réserves-scientifiques-et-contractuelles) restent applicables. EXPANSION-014 nécessite une révision normative avant son calcul conforme ; COMMUNITY-006 conserve son refus d'exécution scientifique. Les contrats du snapshot n'ont pas été modifiés.
+Les [réserves scientifiques](verification/CONFORMANCE.md#4-réserves-scientifiques-et-contractuelles) sont locales aux opérations concernées. EXPANSION-014 a été corrigé dans le handoff v1.0.1 ([PR #236](https://github.com/Tradition-Learning-Community/tllib-specs/pull/236), [issue #231 clôturée](https://github.com/Tradition-Learning-Community/tllib-specs/issues/231)) ; son utilisation conforme dans tllib exige l'adoption du nouveau snapshot et la migration du lock produit. COMMUNITY-006 conserve son refus d'exécution scientifique sans bloquer les autres travaux. Les copies et données du snapshot historique `07439babd59c657354e3200ed24c55e2e3eeb72c` restent inchangées.
+
+<p align="center"><img src="../docs/assets/realization-roadmap.svg" alt="Livraisons progressives v0.x, contributions parallèles, cible V1 complète" width="100%" /></p>
 
 La [matrice des sources](SOURCE-COVERAGE.tsv) conserve les 202 références et leurs empreintes ; 7 sources sont vérifiées en détail et 195 conservées comme références. Les contrôles de réception ne constituent ni une certification exhaustive des études et contrats ni une preuve de fonctionnement de tllib. Les 21 spécifications, 694 obligations, 178 lots de développement, 236 cas d'épreuve et 80 fichiers de données initiales restent accessibles.
 
