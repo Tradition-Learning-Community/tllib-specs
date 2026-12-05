@@ -1,9 +1,11 @@
 # Pré-implémentation — Conception et études expérimentales
 
-**Statut : documentation de travail non normative, en attente de revue et de décision de fusion.**\
+**Statut : études préparatoires non normatives, conservées pour la compréhension, la justification des choix et la recherche.**\
 **Périmètre :** les études préparatoires liées à Tradition Learning (TL) et aux modèles d'intelligence artificielle, rassemblées depuis le 15 novembre 2026.
 
 Ce répertoire conserve les idées, distinctions, hypothèses, questions ouvertes et **résultats expérimentaux sans TL** issus de nos travaux, afin de pouvoir les retrouver avant de décider ce qui mérite une formalisation scientifique ou une implémentation. Les textes de ce dossier ne changent ni la théorie, ni les contrats existants, ni les exigences de conformité.
+
+Le [référentiel de réalisation V1](../../implementation/), adopté le 5 décembre 2026, constitue le point de départ opérationnel du développement de tllib. Il consolide les orientations de réalisation retenues sans conférer une autorité normative à l'ensemble de ces études. Les études restent consultables pour comprendre les concepts, retrouver les alternatives et les résultats historiques, ou approfondir une question scientifique. Les contrats applicables de `handoff/` et les décisions du produit tllib conservent leurs responsabilités respectives.
 
 ## Organisation
 

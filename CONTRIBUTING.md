@@ -1,6 +1,6 @@
 # Contributing to `tllib-specs`
 
-`tllib-specs` is the authoritative specification repository preparing `tllib`, the principal software library of the Tradition Learning Community.
+`tllib-specs` is the authoritative specification repository preparing `tllib`, the principal software library of the Tradition Learning Community. The adopted [V1 realization guide](implementation/) connects the normative handoff to the downstream development programme.
 
 Tradition Learning is the theory and research programme. The Tradition Learning Community (TLC) is the community of people advancing it. `tllib` is the downstream AI library intended to complement machine learning, deep learning, reinforcement learning, and related methods. This repository is the upstream scientific and engineering specification workspace; it is not the runtime implementation repository.
 
@@ -16,20 +16,23 @@ Contributions are accepted when they improve scientific clarity, mathematical pr
 | Mathematician | `registry/math-contracts/`, source references, invariants | formal definition, domain/codomain, assumptions, proof obligation, counterexample | infer missing equations, types, domains, thresholds, or truth values |
 | Algorithm designer | `registry/algorithms/`, finalized IR, oracles | observable algorithmic obligation, admissible strategy family, partial-order constraint, complexity requirement when justified | turn an illustrative step list into a mandatory total order without authority |
 | Specification engineer | `registry/`, `handoff/`, schemas, validators | traceable contract transformation, consistency repair, deterministic tooling | merge distinct concepts because they share a representation |
-| Runtime implementer | exported bundle from `handoff/` | issue against an ambiguous or contradictory handoff package | add production C++, Rust, Ruby, Python, bindings, solvers, or runtime code here |
+| Runtime implementer | `implementation/delivery/PROGRAM.md`, qualified contribution and exported bundle from `handoff/` | issue against an ambiguous or contradictory handoff package | add production C++, Rust, Ruby, Python, bindings, solvers, or runtime code here |
 | Reviewer or auditor | changed feature chain and validation reports | contradiction report, traceability review, non-invention review, validation evidence | approve by directory count alone or ignore unresolved semantics |
 
 ## Repository layers
 
 ```text
 maths/          Tradition Learning scientific authority
+ir/             candidate representations and validation evidence
 registry/       compiler-like intermediate specification pipeline
 handoff/        final language-neutral programmer interface for tllib
+implementation/ adopted V1 realization guide
+docs/pre_implementation_design/ preparatory studies and design rationale
 reports/        audit evidence and reconciliation records
 tools/          deterministic validation, catalog, and export tooling
 ```
 
-A downstream `tllib` programmer normally starts with a resolved bundle containing `feature/`, `shared/`, and `bundle-lock.json`. The upstream layers remain available for audit and scientific review.
+A downstream `tllib` programmer normally starts with the [V1 realization guide](implementation/), the [development programme](implementation/delivery/PROGRAM.md), and a qualified contribution backed by a resolved bundle containing `feature/`, `shared/`, and `bundle-lock.json`. Maintainers and scientific-conformance reviewers prepare the applicable obligations and acceptance cases; product code and conformity evidence belong in tllib. The upstream layers and preparatory studies remain available for understanding, audit and scientific review. The guide and studies do not supersede the normative handoff.
 
 ## Contribution classes
 

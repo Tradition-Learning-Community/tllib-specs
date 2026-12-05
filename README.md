@@ -6,7 +6,7 @@
 
 **Scientific, mathematical, algorithmic, and engineering specifications for `tllib`.**
 
-[Feature handoff](handoff/) · [V1 implementation guide](implementation/) · [Global catalog](handoff/catalog.json) · [Contributor guide](CONTRIBUTING.md) · [Repository guide](docs/REPOSITORY-GUIDE.md) · [Validation](#validation) · [Security](SECURITY.md)
+[Scientific sources](maths/) · [Preparatory studies](docs/pre_implementation_design/) · [Feature handoff](handoff/) · [V1 implementation guide](implementation/) · [Global catalog](handoff/catalog.json) · [Contributor guide](CONTRIBUTING.md) · [Repository guide](docs/REPOSITORY-GUIDE.md) · [Validation](#validation) · [Security](SECURITY.md)
 
 </div>
 
@@ -18,11 +18,23 @@
 
 **`tllib`** is the principal software product prepared from these specifications: a scientific library intended for use in artificial intelligence as a complement to machine learning, deep learning, reinforcement learning, and related methods. Its intended role is comparable to that of a reusable AI library such as TensorFlow or PyTorch, while exposing concepts and capabilities specific to Tradition Learning.
 
-**`tllib-specs`** is the upstream specification repository where scientists, mathematicians, algorithm designers, and specification engineers define `tllib` before runtime implementation. It transforms the theory into traceable, testable, language-neutral Feature Handoff Packages.
+**`tllib-specs`** is the upstream specification repository where scientists, mathematicians, algorithm designers, and specification engineers prepare `tllib` for runtime implementation. It transforms the theory into traceable, testable, language-neutral Feature Handoff Packages and provides an adopted V1 realization guide for their integration into the downstream product.
+
+Tradition Learning studies learning through the relations between Master, Disciple and Community and eight fundamental objects: Message, Principles, Values, Virtues, Capacities, Competencies, Practice and Lived Experience. Its scope includes transmission, transformation, evaluation, regulation, memory, cohorts, generations and the development of a living Tradition. It can mobilize existing AI methods without being restricted to a particular model architecture or learning paradigm. See the [scientific sources](maths/) and their [integrative texts](maths/integration/) for the authoritative exposition.
 
 > The **Community** domain under `maths/02-community/community.md` is Domain 02 of the 36 Tradition Learning domains. It must not be confused with the Tradition Learning Community organization.
 
-## Production status
+## Specification and product version status
+
+Three version identifiers must not be conflated:
+
+| Identifier | Meaning |
+|---|---|
+| `tllib` 0.1.0 | Current product package version: foundations, not the completed scientific library. |
+| Feature Handoff Package v1.0 | Version of the language-neutral package model and contract format, independent of the product version. |
+| tllib V1 realization guide | Adopted design and development programme for the complete product target described in the downstream [Definition of Done](https://github.com/Tradition-Learning-Community/tllib/blob/main/docs/v1/DEFINITION-OF-DONE.md); not a released product version. |
+
+The current implementation baseline is therefore v0.1.0, while V1 denotes the existing complete-product target. Changing that target requires a coordinated product and specification decision, not a renaming of the handoff format.
 
 `tllib-specs` contains the complete specification model, validation, traceability, and language-neutral handoff packages for the 36-domain Tradition Learning corpus. It does not contain the downstream runtime library.
 
@@ -34,7 +46,7 @@
 | Standalone exports validated by CI | **694** |
 | Runtime implementations in this repository | **0** |
 
-Feature Handoff Package v1.0 is structurally finalized. The published model is independent of C++, Rust, Ruby, Python, or any other implementation language. Production runtime code, bindings, solvers, kernels, binary packages, and release archives belong in downstream implementation repositories.
+Feature Handoff Package v1.0 is structurally finalized. The [V1 realization guide](implementation/) was adopted on 5 December 2026, closing the documentary preparation for product realization. This is not a declaration of complete scientific resolution, runtime conformity, or a released tllib V1. The [recorded scientific and contractual reservations](implementation/verification/CONFORMANCE.md) remain applicable. The published model is independent of C++, Rust, Ruby, Python, or any other implementation language. Production runtime code, bindings, solvers, kernels, binary packages, and release archives belong in downstream implementation repositories.
 
 ## How the repositories relate
 
@@ -47,7 +59,7 @@ Tradition Learning Community
 tllib-specs
   scientific and engineering specification
         ↓
-Feature Handoff Packages
+Feature Handoff Packages + V1 realization guide
         ↓
 tllib
   downstream runtime library for AI systems
@@ -56,14 +68,14 @@ tllib
 The repository boundary is intentional:
 
 - this repository defines what `tllib` must mean and how conformity is tested;
-- downstream runtime repositories decide concrete languages, APIs, memory models, build systems, packaging, and optimization strategies;
+- the V1 realization guide establishes shared realization choices and contribution boundaries for tllib; final language-specific APIs, memory ownership, build, packaging and optimization decisions are qualified in the downstream product, without changing normative feature semantics;
 - unresolved scientific semantics remain unresolved until reviewed by the proper scientific authority.
 
 ## Choose your path
 
 ### Scientist or domain expert
 
-Start with the authoritative text under [`maths/`](maths/), then identify the affected feature IDs and scientific review records. Clarify meaning, evidence, unresolved questions, and scientific authority without introducing software defaults.
+Start with the authoritative text under [`maths/`](maths/), then identify the affected feature IDs and scientific review records. The [pre-implementation studies](docs/pre_implementation_design/) offer additional context, hypotheses, experiments and design rationale, without normative authority. Clarify meaning, evidence, unresolved questions, and scientific authority without introducing software defaults.
 
 ### Mathematician
 
@@ -79,7 +91,7 @@ Work across `registry/`, `handoff/`, schemas, catalogs, reports, and validators.
 
 ### Runtime implementer
 
-Start from the [V1 implementation guide](implementation/) for shared realization choices and contribution boundaries, then use a resolved standalone bundle exported from [`handoff/`](handoff/) as the normative contract. Ordinary implementation should not require interpretation of the mathematical sources or intermediate pipeline. Report handoff ambiguities with the feature ID and bundle fingerprint.
+Start from the [V1 implementation guide](implementation/) and its [development programme](implementation/delivery/PROGRAM.md) for shared realization choices, work allocation and contribution boundaries, then use a resolved standalone bundle exported from [`handoff/`](handoff/) as the normative contract. Ordinary implementation should not require interpretation of the mathematical sources or intermediate pipeline. Report handoff ambiguities with the feature ID and bundle fingerprint.
 
 ### Reviewer or auditor
 
@@ -91,6 +103,7 @@ Detailed role boundaries and workflows are in [`CONTRIBUTING.md`](CONTRIBUTING.m
 
 ```text
 maths/                         authoritative Tradition Learning source texts
+ir/                            candidate IRs, coverage and validation records
 registry/                      compiler-like intermediate specification pipeline
   math-contracts/              mathematical contracts
   ir/                          source intermediate representations
@@ -106,10 +119,18 @@ handoff/                       final language-neutral programmer interface
   domains/                     36 complete catalogs
   features/                    694 autonomous feature packages
   catalog.json                 deterministic global catalog
-reports/handoff/               domain and global audit evidence
-tools/handoff/                 official validation, catalog, and export tools
-implementation/                adopted V1 realization guide (non-normative)
+implementation/                adopted V1 realization guide (not a normative handoff)
 docs/                          contributor operations and decision records
+  pre_implementation_design/   preparatory studies, experiments and design rationale
+  assets/                      documentation illustrations and assets
+framework/                     scientific-review automation policy
+execution-manifests/           domain completion execution manifests
+reviews/                       review records
+reports/                       domain and global audit evidence
+  handoff/                     handoff audit evidence
+tools/                         specification pipeline and validation tooling
+  handoff/                     official handoff validation, catalog and export tools
+scripts/                       domain preparation and validation scripts
 ```
 
 The repository functions as a controlled transformation system:
@@ -126,7 +147,33 @@ Tradition Learning scientific authority
     → downstream tllib implementation
 ```
 
-`registry/` is the auditable intermediate pipeline. `handoff/` is the published programmer-facing result.
+`registry/` is the auditable intermediate pipeline. The root `ir/` retains candidate representations and related evidence; it is not the finalized engineering IR in `registry/optimized-ir/`. `handoff/` is the published normative programmer-facing result. Neither candidate IRs nor preparatory studies override a published feature contract.
+
+## From scientific understanding to product realization
+
+| Resource | Purpose | How to use it |
+|---|---|---|
+| [`maths/`](maths/) | Scientific authority | Establish definitions, relations and mathematical meaning. |
+| [`docs/pre_implementation_design/`](docs/pre_implementation_design/) | Preparatory studies | Understand computational interpretations, alternatives, hypotheses, experiments without TL and design rationale. These studies do not create obligations. |
+| [`registry/`](registry/) and [`ir/`](ir/) | Traceable specification preparation | Audit the transformation from science to contracts, including candidate and finalized representations. |
+| [`handoff/`](handoff/) | Normative feature contracts | Determine exact observable obligations and mandatory acceptance tests. |
+| [`implementation/`](implementation/) | Adopted V1 realization guide | Understand how the features fit together in one coherent library, qualify contributions and coordinate parallel development. |
+| [`tllib`](https://github.com/Tradition-Learning-Community/tllib) | Downstream product | Implement, integrate, test, optimize, document and release the library. |
+
+The realization guide complements the handoff; it does not replace it. Its main entry points are:
+
+| Area | Documents |
+|---|---|
+| Foundations | [Model](implementation/foundations/MODEL.md), [representations](implementation/foundations/REPRESENTATIONS.md), [numerics](implementation/foundations/NUMERICS.md), [resources](implementation/foundations/RESOURCES.md) |
+| Common mechanisms | [Activities](implementation/mechanisms/ACTIVITIES.md), [examination](implementation/mechanisms/EXAMINATION.md), [history](implementation/mechanisms/HISTORY.md), [search](implementation/mechanisms/SEARCH.md) |
+| TL system | [Constitution](implementation/system/CONSTITUTION.md), [transmission](implementation/system/TRANSMISSION.md), [collectives](implementation/system/COLLECTIVES.md), [Tradition](implementation/system/TRADITION.md), [operations](implementation/system/OPERATIONS.md) |
+| Engineering | [Engine](implementation/architecture/ENGINE.md), [interfaces and contracts](implementation/interfaces/CONTRACTS.md), [API](implementation/interfaces/API.md) |
+| Verification | [Conformance](implementation/verification/CONFORMANCE.md), [experimentation](implementation/verification/EXPERIMENTATION.md), [design cases](implementation/verification/EPREUVES.md) |
+| Development and delivery | [Programme](implementation/delivery/PROGRAM.md), [build](implementation/delivery/BUILD.md), [usage](implementation/delivery/USAGE.md) |
+
+For V1, the guide adopts a single native C++20 scientific engine with C++ and Python APIs. It organizes 694 obligations into 178 development lots and provides 236 design cases. Maintainers and scientific-conformance reviewers qualify contributions against the pinned contracts and the actual product before work is assigned. Agreed interfaces permit independent preparation and parallel development; integration and conformity require real implementations and evidence. Proposed signatures are not automatically available APIs. The [organization guide](implementation/ORGANISATION.md) explains the mapping and reading landmarks.
+
+The preparatory studies remain accessible for deeper understanding and scientific or architectural review. They are not a second implementation programme and do not need to be reread for every contribution. The adopted realization guide is the operational starting point.
 
 ## Where downstream programmers start
 
