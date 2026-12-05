@@ -1,6 +1,6 @@
 # implementation — référentiel de réalisation de tllib
 
-**Statut : lots 1–3, organisation, mécanismes et fonctionnement intégré.** Le nom et le principe du dossier ont été retenus par le porteur du projet ; les spécifications détaillées et leurs choix d'interface ne sont pas encore adoptés. Ce répertoire n'est pas une implémentation exécutée et ne constitue pas un nouveau freeze scientifique.
+**Statut : lots 1–4, organisation, mécanismes, fonctionnement intégré et architecture technique.** Le nom et le principe du dossier ont été retenus par le porteur du projet ; les spécifications détaillées et leurs choix d'interface ne sont pas encore adoptés. Ce répertoire n'est pas une implémentation exécutée et ne constitue pas un nouveau freeze scientifique.
 
 ## Objet et autorités
 
@@ -14,7 +14,7 @@ Ce référentiel est destiné à devenir le point d'entrée de réalisation de l
 ## Lire et contribuer
 
 1. [Organisation de réalisation](ORGANISATION.md) : découpage fonctionnel, frontières de contenu, progression des cinq lots et ancrage PC/RT/PD.
-2. [Couverture des sources](SOURCE-COVERAGE.tsv) : les 202 fichiers du corpus épinglé, avec identifiant de blob, destination(s) de réalisation prévue(s), mode de traitement et sujet. Les lignes restent à extraire ou vérifier ; `partial` indique une exploitation ciblée dans les lots 2–3, non une couverture sémantique intégrale. Aucune source n'est supprimée.
+2. [Couverture des sources](SOURCE-COVERAGE.tsv) : les 202 fichiers du corpus épinglé, avec identifiant de blob, destination(s) de réalisation prévue(s), mode de traitement et sujet. Les lignes restent à extraire ou vérifier ; `partial` indique une exploitation ciblée dans les lots 2–4, non une couverture sémantique intégrale. Aucune source n'est supprimée.
 3. Les spécifications cibles seront créées dans les lots suivants, sans fichiers vides. Pour chaque contribution, l'issue désignera la spécification précise, le périmètre de code, le composant responsable, les dépendances et les preuves attendues ; une spécification commune peut servir à plusieurs issues/composants.
 
 ## Règles de capitalisation
@@ -28,7 +28,7 @@ Ne pas calquer les documents sources. Relation plusieurs-à-plusieurs entre étu
 | 1 | Organisation et inventaire | Inventaire exhaustif au niveau fichiers, plan de destinations et ancrage des repères établis |
 | 2 | Fondations et mécanismes | Huit spécifications rédigées ; PC01–38 raccordées ; vérification sémantique exhaustive et interfaces précises à compléter |
 | 3 | Fonctionnement intégré | Cinq spécifications rédigées ; MR01–07 et PC39–41 raccordées ; couverture détaillée et acceptances à compléter |
-| 4 | Architecture et interfaces | À rédiger, vérifier et qualifier |
+| 4 | Architecture et interfaces | Trois spécifications rédigées ; 13 zones/31 arcs, AI01–09, F01–13 et API raccordés au produit ; adoption et tests à effectuer |
 | 5 | Vérification et programme | À rédiger et vérifier ; contrôle final de couverture |
 
 Le lot 1 n'autorise pas à ouvrir des travaux `status:ready` à partir de titres seuls. Les exigences de preuve, décisions AI/RV encore ouvertes, lecture précise des obligations et adoption du référentiel restent nécessaires. Aucune modification du produit, de ses issues ni des contrats normatifs.
@@ -55,3 +55,11 @@ PC39–41 sont maintenant spécifiées dans TRADITION au lot 3 ; PC40 pour les d
 - [system/OPERATIONS.md](system/OPERATIONS.md)
 
 Les 41 PC possèdent maintenant une destination de réalisation rédigée. Les cinq responsabilités développeur, les 30 types de relations, les sept phases, les sept compositions MR et les parcours V01–07 sont raccordés sans moteurs séparés. Les six simulations sont des études documentaires, pas des tests exécutés. Les sources sont exploitées partiellement et les décisions AI/RV restent à adopter/qualifier. Le lot 4 stabilisera l'architecture et les interfaces ; le lot 5 vérifiera les preuves et la complétude. Aucun changement scientifique normatif ni code produit.
+
+## Spécifications disponibles — lot 4
+
+- [architecture/ENGINE.md](architecture/ENGINE.md)
+- [interfaces/CONTRACTS.md](interfaces/CONTRACTS.md)
+- [interfaces/API.md](interfaces/API.md)
+
+Le produit main et son snapshot sont inchangés. Le graphe de 13 zones/31 arcs et la répartition des 41 PC ont été contrôlés contre les données du chantier 6 ; les 13 F et 22 RT sont raccordées aux interfaces. Les décisions techniques nouvelles restent proposées à l'adoption, dont la cible native, la surface System, l'extraction move-only de Result et le partage d'ownership du bridge CPython avec les nouveaux bindings. Aucun build ni test produit n'a été exécuté. La matrice conserve 84 sources partiellement exploitées et 118 en attente ; la vérification finale de couverture et le programme restent au lot 5.
