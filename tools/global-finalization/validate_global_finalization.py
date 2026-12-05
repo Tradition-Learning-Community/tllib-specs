@@ -431,7 +431,27 @@ def validate_changed_scope(changed: list[str], base: str) -> None:
     # to publish one. Scope guards apply to files that still exist at HEAD.
     present = [path for path in changed if (ROOT / path).exists()]
 
-    runtime_files = [path for path in present if path.endswith(FORBIDDEN_SUFFIXES)]
+    # Two archived, standalone qualification fixtures are not product runtime.
+    # Exempt only their exact reviewed content, not a directory or suffix.
+    archived_spikes = {
+        "docs/pre_implementation_design/consolidation_architecturale/03_qualification_reemploi/spikes/native.cpp":
+            "3f22049fe73b9678d43cc0a6b36101aaf0c87ec4",
+        "docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/spikes/effects.cpp":
+            "f6e4de7a3c5ebb27f64892c4596dad1b93948b2f",
+    }
+    runtime_files = []
+    for path in present:
+        if not path.endswith(FORBIDDEN_SUFFIXES):
+            continue
+        expected = archived_spikes.get(path)
+        if expected and not (ROOT / path).is_symlink():
+            actual = subprocess.run(
+                ["git", "hash-object", "--no-filters", str(ROOT / path)],
+                cwd=ROOT, check=True, text=True, capture_output=True,
+            ).stdout.strip()
+            if actual == expected:
+                continue
+        runtime_files.append(path)
     if runtime_files:
         fail(f"runtime implementation files are out of scope: {runtime_files}")
 
