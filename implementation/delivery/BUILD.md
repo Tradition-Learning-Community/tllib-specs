@@ -47,4 +47,3 @@ Conserver le socle existant et construire T-B comme extension de CMake, pas comm
 Pour chaque tranche : tests unitaires du fournisseur ; tests indépendants du consommateur sur le contrat ; build/link réel et tests de raccord ; consommateur CMake installé ; wheel installée dans un environnement propre si surface Python ; preuve de parité, d'ownership et d'erreurs. La CI doit signaler explicitement la partie non intégrée, sans prétendre qu'un test de façade prouve la science. Les commandes et presets sont ceux effectivement présents dans tllib, aucune commande de nouvelle cible n'est annoncée comme exécutée.
 
 Harmoniser les ADR et la documentation officielle de tllib avec le référentiel adopté. La sélection et la qualification des backends, la compatibilité CPython et les choix ABI relèvent du développement produit.
-

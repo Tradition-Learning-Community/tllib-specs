@@ -62,7 +62,7 @@ Pour préparer chaque contribution, le mainteneur et C05 relisent l'issue et les
 ## 5. Passage effectif au produit
 
 1. Harmoniser les documents directeurs et décisions produit dans tllib selon la transition ci-dessous, après autorisation de travailler dans le dépôt. Les contrats handoff restent l'autorité normative.
-2. Examiner T-A et préparer T-B/C/D/E/F/G selon leurs dépendances. Vérifier les signatures et acceptances avant ready ; ne pas repartir de zéro. 
+2. Examiner T-A et préparer T-B/C/D/E/F/G selon leurs dépendances. Vérifier les signatures et acceptances avant ready ; ne pas repartir de zéro.
 3. Réaliser le code, la parité et les tests au fil des tranches ; C05 collecte les preuves et réconcilie conformance. C06 mesure les coûts, C07 vérifie l'installation, C08 maintient les exemples correspondant aux comportements prouvés.
 4. Réception et intégration à main selon règles de revue. N'annoncer une issue réalisée qu'après intégration et preuve. Réconcilier programme si évolution scientifique adoptée (diff snapshot, lock, contrats, impacts et migrations).
 5. À chaque tranche, traiter les lacunes de couverture source pertinentes dans la matrice et les sections de référence ; conserver les réserves non pertinentes sans bloquer artificiellement une carte autonome. Consulter les détails utiles à la carte sans reprendre la réception générale des études.
