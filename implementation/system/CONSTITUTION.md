@@ -1,0 +1,73 @@
+# Constitution et évolution de la situation initiale
+
+**Statut : spécification de réalisation, lot 3 — à adopter avec le référentiel.** Snapshot scientifique de référence : `07439babd59c657354e3200ed24c55e2e3eeb72c`. Les règles du contrat applicable, ses entrées/sorties, erreurs et acceptances exactes priment sur les exemples et pistes de réalisation. Les formulations de conception ne deviennent pas des normes scientifiques par leur présence ici. Les noms d'opérations sont fonctionnels, non des signatures publiques adoptées ; interfaces et choix d'ABI au lot 4. Aucun test logiciel ou effet scientifique constaté par cette rédaction.
+
+MR01 ; PD02/03/05/07 ; V01/V03 ; RT01/02/07/08/10. S'appuyer sur [MODEL](../foundations/MODEL.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md), [RESOURCES](../foundations/RESOURCES.md), [EXAMINATION](../mechanisms/EXAMINATION.md) et [ACTIVITIES](../mechanisms/ACTIVITIES.md). L'unité constituée est un système TL, non l'application entière. Une application peut mobiliser plusieurs systèmes et Traditions.
+
+## 1. Entrée et formulation computationnelle
+
+La Mission est l'entreprise orientée E sur une population de référence P : Mission=(E,P). La représentation de conception est une théorie typée ouverte m_tau = <Sigma_tau, Gamma_tau^P, Gamma_tau^E>, propriétés de la Portée et de l'Horizon distinctes mais exploitables conjointement si le langage et le fragment logique sont définis. Cette proposition ne prescrit pas un DSL, un solveur logique obligatoire, ni la matérialisation de toutes les conséquences. La fermeture logique n'est pas nécessairement calculable. Une propriété recherchée n'est pas un fait établi.
+
+| Information à fournir ou retrouver | Représentation et comportement |
+|---|---|
+| Mission et Portée | Identité/formulation versionnée ; univers, conditions ou prédicats d'appartenance s'ils sont définis ; propriétés de l'Horizon distinguées des faits et hypothèses. P inclut les unités pertinentes non observées ou futures ; dataset ≠ P. |
+| Problème | Inconnues et relations à déterminer/examiner, conditions et représentation computationnelle fournie ; une solution peut être inconnue du Maître. Pas de réduction au manque de données ni à une fonction de perte. |
+| Travaux | Associations à Problème, Finalité, Tâche, modalités et ressources ; plusieurs travaux sous une Mission, plusieurs moyens par travail. |
+| Moyens | Références, accès, capacités et configuration selon RESOURCES ; seulement les ressources utiles et réellement offertes. |
+| Conditions | Exigences scientifiques pertinentes, preuves ou références disponibles, déclarations/hypothèses avec portée, manques explicites. |
+
+Les onze éléments IA sont indépendamment consultables : Problème, Finalité, Tâche, Ressources, Sources d'apprentissage, Configuration, Algorithme d'apprentissage, Critère d'apprentissage, Mécanisme de modification, Modèle, Évaluation. Ils peuvent être fournis à travers une ressource ou une configuration existante, sans onze champs obligatoires ni duplication. Sources ≠ Discours ≠ Message ; configuration/algorithme/critère/modification peuvent servir une Pratique, sans être celle-ci ; modèle ≠ acteur. Évaluation classique peut alimenter un examen TL sous conditions.
+
+Les six familles (régression, classification, clustering, génération, représentation, politique de décision) éprouvent cette entrée sans déterminer les types scientifiques. Un changement de modèle, tâche, modalité, variable ou source ne change pas automatiquement E ou P ; extension délibérée de la population ou remplacement de l'entreprise appelle un examen d'identité de la Mission. Révision de formulation conservée sans imposer une croissance monotone.
+
+## 2. Constitution : six responsabilités composables
+
+| Responsabilité | Travail dans tllib | Résultat/limite |
+|---|---|---|
+| Définir Mission et Problème | Conserver formulations fournies, résoudre références et vérifier leur cohérence dans la portée accessible | Formulation exploitable ou manque indispensable ; ne pas inventer le Problème/solution. |
+| Inventorier Ressources | Référencer supports et capacités, versions, accès, conditions ; réutiliser l'hôte | Moyens connus et limites ; pas de lecture destructive de flux ni de copie globale. |
+| Constituer rôles initiaux | Créer/référencer identités et associations de situation ; distinguer individu, rôle, candidat, qualification | Organisation fondatrice ; aucun rôle reconnu par simple instanciation. |
+| Associer Capacités | Relier possibilités scientifiques pertinentes, moyens opératoires et usages contextualisés | Association consultable ; disponibilité technique distincte de la Capacité TL établie. |
+| Vérifier conditions | Examiner règles et preuves applicables à la constitution et aux opérations envisagées | Conclusion portée par condition ; préflight informatif ne garantit pas la future invocation. |
+| Mettre à disposition | Publier les changements internes cohérents ; rendre situation identifiable et consultable | Système structurellement constitué si informations indispensables présentes ; dépendances, manques et possibilités visibles. |
+
+Ces responsabilités ne sont pas six étapes strictement séquentielles. Une absence de preuve de maîtrise peut limiter une opération sans interdire un travail indépendant. Un résultat de constitution fournit la situation ou l'impossibilité explicite de la constituer et les motifs pertinents, sans enum scientifique nouveau. Aucune exécution d'apprentissage au seul acte de constitution.
+
+## 3. Configurations d'entrée et rôles
+
+Les axes de configuration de conception sont indépendants : générale/ouverte par défaut ou cadrée par travaux/contraintes ; modalité non imposée ou uni/multimodale ; organisation initiale par défaut ou fournie ; moyens/Pratiques réemployés ou choisis explicitement ; constituants complémentaires fournis au besoin ; origine fondation, réemploi ou continuation. « Générale » n'étend pas automatiquement la Mission à tout problème. Un défaut produit ne doit pas fabriquer de propriété scientifique.
+
+- Fondation : préparer M0 et C0 de référence, avec candidats Apôtres initialement liés à M0. Apôtre est une appellation de conception produit pour Disciple de référence, non quatrième entité, rang, maturité, admission ou permission. Le parcours de constitution propose au moins un candidat pour un système destiné à fonctionner, deux références par défaut sauf choix explicite ; choix produit à adopter, pas constante TL. Un système partiel doit exposer ce qui manque. Un candidat peut encore être en Initiation. D'autres Disciples peuvent rejoindre, être associés ou devenir relais sous conditions ; aucune spécialisation imposée par famille.
+- Le Maître est un rôle scientifique de maîtrise et de guidage, peut apprendre ou ignorer la solution. C0 peut être connue par des représentations collectives et des acteurs matérialisés au besoin ; ne pas confondre communauté, population de référence et Cohorte. Un Disciple est une unité scientifique distincte du modèle. Identité stable et usages de ressources multiples sont dans MODEL. Un Maître/une Communauté préexistants peuvent être référencés ; hypothèses explicites d'un scénario ne sont pas des qualifications produit.
+- Les anatomies théoriques (Maître, Disciple, Communauté) n'imposent pas autant de champs/classes obligatoires. Conserver les descripteurs requis, réaliser localement les propriétés calculables avec REPRESENTATIONS/NUMERICS, garder les termes non définis. Maîtrise R1–R4, reconnaissance, capacités, niveaux, typologies, archétypes et relations sont distincts ; aucune conclusion par métrique ML. Les conditions d'admission et de relais sont traitées dans TRANSMISSION/COLLECTIVES, RV01/03/05.
+- Les huit objets, relations, Cohortes, Cadres pratiques, corpus et acquis apparaissent selon les besoins et conditions. Ne pas exiger toute l'anatomie à la fondation. Le développeur fournit les contenus et moyens requis ; tllib constitue les structures autorisées. Ne pas inférer un Principe, une Valeur, une Vertu ou une Compétence de l'existence d'un backend.
+
+## 4. Origine et évolution
+
+| Mode | Effet sur les identités | Travail à réaliser |
+|---|---|---|
+| Fondation | Nouvelle situation et rôles initiaux | Six responsabilités ; aucune Tradition présumée déjà développée. |
+| Réemploi d'une Tradition | Nouveau système ou usage associé, provenance d'héritage conservée | Sélectionner les contenus/acquis accessibles et dépendances ; aucune réactivation automatique des acteurs ni transfert de qualification. |
+| Continuation | Même système, identités et relations pertinentes conservées | Restituer/compléter la situation cohérente selon TRADITION ; ne pas reconstituer M0/C0/Apôtres par défaut. |
+
+Le complément utilise les mêmes associations, références, validations et publication locale ; ajout/retrait de moyens, participants, contenus ou liens ne reconstruit pas le registre gelé. Un retrait ne détruit pas arbitrairement le sujet ou son histoire. Une modification du Problème/Portée s'examine selon ses conditions et peut nécessiter un nouvel usage. Le résultat observable distingue toujours constitution, exécutabilité de l'opération, apprentissage constaté, développement de Tradition. Consulter et compléter restent possibles sans toutes les opérations exécutable.
+
+## 5. Réception
+
+V01/V03, E01–07/E15/E24–25 : Mission ouverte sans solution connue, portée indépendante de l'échantillon, configuration explicite à un candidat et défaut proposé à deux, M0/C0 représentés sans maîtrise reconnue, rôles et ressources partagées sans confusion, conditions manquantes visibles, absence d'opération scientifique exécutable sans échec arbitraire de toute constitution, complément local sans reset, continuation sans nouvelle identité. Tester les deux surfaces du même moteur lorsque disponibles. RV03 et les opérations structurelles restent soumis aux contrats ; ne pas annoncer de preuve de qualification.
+
+
+
+## Sources de réalisation et de vérification
+
+- [CONSTITUTION_ET_FRONTIERES.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/CONSTITUTION_ET_FRONTIERES.md)
+- [01_CONSTITUTION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/parcours_systeme_tl/01_CONSTITUTION.md)
+- [MISSION_PORTEE_ET_ARTICULATION_AVEC_LES_TRAVAUX.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/MISSION_PORTEE_ET_ARTICULATION_AVEC_LES_TRAVAUX.md)
+- [MISSION_REPRESENTATION_MATHEMATIQUE_UNIFIEE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/conception/MISSION_REPRESENTATION_MATHEMATIQUE_UNIFIEE.md)
+- [MISSION_ET_CONSTITUTION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/etudes_transversales/MISSION_ET_CONSTITUTION.md)
+- [MAITRE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/entities/MAITRE.md)
+- [DISCIPLE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/entities/DISCIPLE.md)
+- [COMMUNAUTE.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/etudes_appartenance_et_realisation/entities/COMMUNAUTE.md)
+- [COMPOSITIONS_ET_DECISIONS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/COMPOSITIONS_ET_DECISIONS.md)
+- [ARBITRAGES_CONTRACTUELS.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/ARBITRAGES_CONTRACTUELS.md)
+- [PARCOURS_ET_VALIDATION.md](https://github.com/Tradition-Learning-Community/tllib-specs/blob/f6a61247f18faafe2989f325b5c0ac1b42927754/docs/pre_implementation_design/consolidation_architecturale/06_architecture_integree/PARCOURS_ET_VALIDATION.md)
