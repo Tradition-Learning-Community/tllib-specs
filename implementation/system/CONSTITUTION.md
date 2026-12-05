@@ -2,7 +2,7 @@
 
 S'appuyer sur [MODEL](../foundations/MODEL.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md), [RESOURCES](../foundations/RESOURCES.md), [EXAMINATION](../mechanisms/EXAMINATION.md) et [ACTIVITIES](../mechanisms/ACTIVITIES.md). L'unité constituée est un système TL, non l'application entière. Une application peut mobiliser plusieurs systèmes et Traditions.
 
-*Repères : MR01 ; PD02/03/05/07 ; V01/V03 ; RT01/02/07/08/10. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
+*Repères opérationnels : PD02/03/05/07. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## 1. Entrée et formulation computationnelle
 
@@ -56,11 +56,11 @@ Le complément utilise les mêmes associations, références, validations et pub
 
 V01/V03, E01–07/E15/E24–25 : Mission ouverte sans solution connue, portée indépendante de l'échantillon, configuration explicite à un candidat et défaut proposé à deux, M0/C0 représentés sans maîtrise reconnue, rôles et ressources partagées sans confusion, conditions manquantes visibles, absence d'opération scientifique exécutable sans échec arbitraire de toute constitution, complément local sans reset, continuation sans nouvelle identité. Tester les deux surfaces du même moteur lorsque disponibles. RV03 et les opérations structurelles restent soumis aux contrats ; ne pas annoncer de preuve de qualification.
 
-## Constitution à partir des moyens communs (MR01 / F01 / F04)
+## Constitution à partir des moyens communs (F01, F04)
 
 Le travail T-G ne construit pas trois gestionnaires d'acteurs. Résoudre ou constituer d'abord les identités et associations communes de MODEL ; relier les rôles, preuves et ressources explicitement fournis à cette situation. Pour une fondation, produire les références de M0, C0 et candidats selon les choix de configuration retenus, avec les insuffisances de la situation ; ne pas certifier automatiquement maîtrise, admission ou légitimité. Pour un réemploi, distinguer les participants et ressources du nouveau système des références à l'héritage ; pour la continuation, préserver les identités et révisions de la situation poursuivie. Ces opérations ne sont pas un constructeur géant et ne constituent pas de nouvelles règles d'admission.
 
-C01 fournit le support vivant commun ; C02 raccorde l'inventaire et les capacités ; C04 garantit la résolution/lifetime ; C05 prépare les cas de réception V01 ; C03 expose le rapport et le propriétaire natif dès que F01/F04 sont définies. L'utilisateur apporte les formulations, moyens et preuves nécessaires ; le moteur compose les structures permises. Ajouter un participant après fondation utilise le même support ; ne pas recréer le catalogue de features. Le travail de façade peut préparer les types et tests avant la disponibilité des ports, mais la constitution réelle exige les ports intégrés et prouvés.
+C01 fournit le support vivant commun ; C02 raccorde l'inventaire et les capacités ; C04 garantit la résolution/lifetime ; C05 prépare les cas de réception de la fondation (V01) ; C03 expose le rapport et le propriétaire natif dès que F01/F04 sont définies. L'utilisateur apporte les formulations, moyens et preuves nécessaires ; le moteur compose les structures permises. Ajouter un participant après fondation utilise le même support ; ne pas recréer le catalogue de features. Le travail de façade peut préparer les types et tests avant la disponibilité des ports, mais la constitution réelle exige les ports intégrés et prouvés.
 
 Cas techniques discriminants : deux situations avec un identifiant local identique ; un acteur préexistant référencé avec rôles contextualisés ; communauté partiellement connue ; candidat non admis ; ressource absente, partagée ou remplacée ; constitution partielle avec limites explicites ; maintien de la Mission lors d'un nouveau travail. Les cas AF11/13/16 détaillés figurent dans EPREUVES. Aucun cas ne permet de produire une qualification faute de preuve.
 

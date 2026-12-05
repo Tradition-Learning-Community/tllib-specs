@@ -4,7 +4,7 @@ Architecture de réalisation adoptée. Référence produit : `ee41bfcb73621f297c
 
 Une frontière décrit données, garanties et effets entre responsabilités. Ce n'est ni une nouvelle obligation TLC-FC ni un module à créer. Les comportements de [MODEL](../foundations/MODEL.md), [RESOURCES](../foundations/RESOURCES.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [TRADITION](../system/TRADITION.md) restent les définitions fonctionnelles. Le graphe d'[ENGINE](../architecture/ENGINE.md) fixe les directions de dépendance.
 
-*Repères de traçabilité : AI02/05/06/07/08/09, F01–13, RT01–22.*
+*Repères opérationnels : F01–13. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## 1. Treize frontières : travail, données, garanties et réception
 

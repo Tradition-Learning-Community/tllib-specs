@@ -3,7 +3,7 @@
 
 ## 1. Ce que les études établissent
 
-Séparer microbenchmarks de composants, intégration du produit et expérience scientifique sur un système TL. Les essais P01–09 sont des oracles/fixtures indépendants du futur moteur ; les simulations S1–6 sont documentaires ; les expériences synthétiques de novembre/décembre sont sans TL. Aucun ne permet d'annoncer une économie due à TL, une robustesse établie, une qualification de Disciple ou une Tradition.
+Séparer microbenchmarks de composants, intégration du produit et expérience scientifique sur un système TL. Les neuf essais techniques sont des oracles/fixtures indépendants du futur moteur ; les six simulations sont documentaires ; les expériences synthétiques de novembre/décembre sont sans TL. Aucun ne permet d'annoncer une économie due à TL, une robustesse établie, une qualification de Disciple ou une Tradition.
 
 | Essai historique | Résultat et usage | Limite |
 |---|---|---|

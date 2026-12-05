@@ -2,7 +2,7 @@
 
 Composer [MODEL](../foundations/MODEL.md), [REPRESENTATIONS](../foundations/REPRESENTATIONS.md), [RESOURCES](../foundations/RESOURCES.md), [ACTIVITIES](../mechanisms/ACTIVITIES.md), [EXAMINATION](../mechanisms/EXAMINATION.md), [HISTORY](../mechanisms/HISTORY.md) et [SEARCH](../mechanisms/SEARCH.md). Les règles qui suivent désignent les fonctions à réaliser et leurs frontières, non un nouvel automate ni une équivalence normative entre activité informatique et transformation.
 
-*Repères : MR02/03/04 ; PD04/05/07/08 ; V02/03/04/05. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
+*Repères opérationnels : PD04/05/07/08. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## 1. Relations vivantes : 6 + 24 types
 

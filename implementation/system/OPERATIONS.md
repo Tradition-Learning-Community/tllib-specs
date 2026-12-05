@@ -2,7 +2,7 @@
 
 La bibliothèque offre des responsabilités d'utilisation, non une chronologie scientifique obligatoire. [CONSTITUTION](CONSTITUTION.md), [TRANSMISSION](TRANSMISSION.md), [COLLECTIVES](COLLECTIVES.md) et [TRADITION](TRADITION.md) définissent les comportements scientifiques et compositions ; les fondations et mécanismes communs en fournissent les moyens réutilisables, les ressources hôte apportant les capacités externes explicites. Les deux API C++ et Python utilisent le même moteur scientifique C++20. Les surfaces sont décrites dans API et restent à qualifier dans tllib.
 
-*Repères : MR01–07 ; PD02–12 ; V01–07. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation).*
+*Repères opérationnels : PD02–12. [Règles communes de réalisation](../README.md#règles-communes-de-réalisation). [Correspondances détaillées](../ORGANISATION.md#correspondances-de-réalisation).*
 
 ## 1. Cinq responsabilités, une situation vivante
 
@@ -32,13 +32,13 @@ Une sollicitation globale peut poursuivre les travaux dans la Mission à partir 
 
 | Composition source | Mobilisation intégrée | Résultat discriminant |
 |---|---|---|
-| MR01 Constitution et complément | CONSTITUTION → MODEL/RESOURCES → EXAMINATION/ACTIVITIES | Situation et références évolutives, limites exposées ; registry gelé inchangé. |
-| MR02 Travail et transmission | TRANSMISSION → ACTIVITIES/RESOURCES/NUMERICS → observations/examen/effets | Résultat technique et effets scientifiques séparés ; occurrence commune, relations distinctes. |
-| MR03 Examen et intervention | EXAMINATION + observations valides HISTORY → calcul/recherche → décision/activité → réexamen | Correction proposée, appliquée et constatée distinctes ; règles et portée conservées. |
-| MR04 Mémoire, Tradition et filiation | HISTORY → TRANSMISSION/COLLECTIVES/TRADITION → conditions/observations/reconnaissance | Acquis et filiations établis selon preuves, non par provenance technique. |
-| MR05 Capture et réutilisation | TRADITION → PC39–41 + ressources natives/effets | Usages différents, dépendances et reprise explicites, lecture sans activation. |
-| MR06 Cohérence locale | ACTIVITIES PC34 avec révisions MODEL et conditions EXAMINATION | Publication interne indivisible ou refus/réexamen ; callbacks hors verrou et pas de transaction distribuée. |
-| MR07 Effets externes | RESOURCES PC27 → ACTIVITIES PC35 → inspection explicite | Issue indéterminée préservée ; pas de réessai sans garantie ; compensation = nouvelle activité. |
+| Constitution et complément (MR01) | CONSTITUTION → MODEL/RESOURCES → EXAMINATION/ACTIVITIES | Situation et références évolutives, limites exposées ; registry gelé inchangé. |
+| Travail et transmission (MR02) | TRANSMISSION → ACTIVITIES/RESOURCES/NUMERICS → observations/examen/effets | Résultat technique et effets scientifiques séparés ; occurrence commune, relations distinctes. |
+| Examen et intervention (MR03) | EXAMINATION + observations valides HISTORY → calcul/recherche → décision/activité → réexamen | Correction proposée, appliquée et constatée distinctes ; règles et portée conservées. |
+| Mémoire, Tradition et filiation (MR04) | HISTORY → TRANSMISSION/COLLECTIVES/TRADITION → conditions/observations/reconnaissance | Acquis et filiations établis selon preuves, non par provenance technique. |
+| Capture et réutilisation (MR05) | TRADITION → PC39–41 + ressources natives/effets | Usages différents, dépendances et reprise explicites, lecture sans activation. |
+| Cohérence locale (MR06) | ACTIVITIES PC34 avec révisions MODEL et conditions EXAMINATION | Publication interne indivisible ou refus/réexamen ; callbacks hors verrou et pas de transaction distribuée. |
+| Effets externes (MR07) | RESOURCES PC27 → ACTIVITIES PC35 → inspection explicite | Issue indéterminée préservée ; pas de réessai sans garantie ; compensation = nouvelle activité. |
 
 Une dépendance de données, un appel de provider, une condition scientifique et une dépendance de compilation sont distincts. Les boucles de feedback et les cycles de références ne justifient pas une dépendance d'includes cyclique. Les calculs purs indépendants ne nécessitent pas la constitution de toute la situation ni de workflow. Une opération structurelle reste conservation/refus, une conditionnelle requiert ses opérandes/providers/conditions exacts, une exécutable réalise le modèle spécifié, pas la totalité de l'apprentissage. L'autorité scientifique reste dans les contrats ; ne pas inventer de résultat pour rendre un parcours complet.
 
@@ -63,19 +63,19 @@ Les six simulations sont documentaires, 230 événements et 93 identifiants de c
 
 Les six études n'établissent ni chaîne scientifique complète, ni gains TL, ni relais/Tradition effectivement reconnus. Ne pas attribuer une amélioration du témoin historique à TL. Pour évaluer un apport, réutiliser mêmes ressources et mécanismes hôte entre comparateur B (informé sans TL) et C (avec TL), mesurer coût complet et portée selon SEARCH. EXPERIMENTATION présente les résultats de référence et CONFORMANCE les conditions de preuve.
 
-## 7. Parcours de réception intégrée V01–07
+## 7. Parcours de réception intégrée
 
 | Parcours source | Critères minimaux de l'intégration |
 |---|---|
-| V01 Fondation et complément (MR01) | Constitution minimale, limites explicites, ajout de participant/ressource, pas d'admission ou maîtrise automatique. |
-| V02 Régression informée (MR02/03) | Modèle natif, Principes et moyens définis, calcul/activité attribuée, examen et effet autorisé ; score ≠ Compétence. |
-| V03 Mission ouverte, génération/décision (MR01/02/03) | Exploration sans solution connue, aucune cible inventée ni modèle déclaré acteur. |
-| V04 Relais et Cohortes évolutives (MR02/04) | Conditions de transmission et reconnaissance propres, quatre preuves selon contrat, coexistence, retrait local. |
-| V05 Régulation et effets externes (MR03/06/07) | Réponse invalide après effet possible, conserver ancien résultat et incertitude ; inspection et réexamen avant publication. |
-| V06 Simulation/comparaison frugale (MR03/04/05) | Isolation, ressources/moyens comparables, budget égal vs coût pour qualité comparable, aucun effet réel présumé. |
-| V07 Consultation historique/continuation/réemploi (MR04/05) | Reprise exacte distincte de lecture ; dépendances/manques, identités et provenance conservées ; pas de transfert de qualification. |
+| Fondation et complément (MR01) (V01) | Constitution minimale, limites explicites, ajout de participant/ressource, pas d'admission ou maîtrise automatique. |
+| Régression informée (MR02/03) (V02) | Modèle natif, Principes et moyens définis, calcul/activité attribuée, examen et effet autorisé ; score ≠ Compétence. |
+| Mission ouverte, génération/décision (MR01/02/03) (V03) | Exploration sans solution connue, aucune cible inventée ni modèle déclaré acteur. |
+| Relais et Cohortes évolutives (MR02/04) (V04) | Conditions de transmission et reconnaissance propres, quatre preuves selon contrat, coexistence, retrait local. |
+| Régulation et effets externes (MR03/06/07) (V05) | Réponse invalide après effet possible, conserver ancien résultat et incertitude ; inspection et réexamen avant publication. |
+| Simulation/comparaison frugale (MR03/04/05) (V06) | Isolation, ressources/moyens comparables, budget égal vs coût pour qualité comparable, aucun effet réel présumé. |
+| Consultation historique/continuation/réemploi (MR04/05) (V07) | Reprise exacte distincte de lecture ; dépendances/manques, identités et provenance conservées ; pas de transfert de qualification. |
 
-Cas de continuité transversal à V01–03/V04/V07 : un système constitué réalise un premier travail, puis accueille un autre travail, un participant ou un relais autorisé ; les identités, relations et acquis établis restent accessibles, sans recommencer l'Initiation. Une interruption locale ne réinitialise pas le système ; la reprise dépend des moyens et de la réconciliation nécessaires.
+Cas de continuité transversal à la fondation, aux premiers travaux, à la mission ouverte, aux relais et à la reprise (V01–03/V04/V07) : un système constitué réalise un premier travail, puis accueille un autre travail, un participant ou un relais autorisé ; les identités, relations et acquis établis restent accessibles, sans recommencer l'Initiation. Une interruption locale ne réinitialise pas le système ; la reprise dépend des moyens et de la réconciliation nécessaires.
 
 Ces critères reprennent les parcours de l'architecture intégrée, pas des acceptances nouvelles. Les gates G6, épreuves E, cas précis du snapshot et preuves natives/Python seront reliés aux interfaces et au programme. Le produit n'est pas « fonctionnellement livré » tant que ces comportements et les obligations applicables n'ont pas été réellement réalisés et vérifiés. Distinguer quatre niveaux de justification : constitution structurelle, opération exécutable, apprentissage constaté, développement de Tradition.
 
@@ -85,7 +85,7 @@ Un System possède une situation TL, mais tllib n'est ni cette situation ni l'ap
 
 Pour une activité donnée, le moteur résout les références et la portée, examine les conditions applicables, mobilise les moyens autorisés, distingue réponse technique, observation, qualification et effets, puis publie les changements admissibles ou les limites. Ce sont des responsabilités composables et non un ordre global imposé. Une action autonome n'est ni un thread autonome ni une autorisation de lire toute ressource ; aucune initiative inventée, propagation automatique ou planification imposée. Les opérations locales sans état vivant restent utilisables quand leur contrat le permet.
 
-Les scénarios de contribution C++ et Python peuvent être préparés sur des interfaces convenues ; leurs doubles de test ne prouvent que le comportement de façade, et aucun scénario (par exemple plusieurs participants, itérations et artefacts) n'établit une Tradition sans preuves scientifiques. Les parcours V01–07 restent le contrôle intégré des mécanismes réellement disponibles, et les cas détaillés d'EPREUVES sont les contre-épreuves de conception à sélectionner avant intégration.
+Les scénarios de contribution C++ et Python peuvent être préparés sur des interfaces convenues ; leurs doubles de test ne prouvent que le comportement de façade, et aucun scénario (par exemple plusieurs participants, itérations et artefacts) n'établit une Tradition sans preuves scientifiques. Les sept parcours de réception restent le contrôle intégré des mécanismes réellement disponibles, et les cas détaillés d'EPREUVES sont les contre-épreuves de conception à sélectionner avant intégration.
 
 ## Sources de réalisation et de vérification
 

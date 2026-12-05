@@ -27,7 +27,7 @@ Le contrat applicable prime sur les exemples. Une question scientifique non rés
 | Conformité et expérimentation | [CONFORMANCE](verification/CONFORMANCE.md), [EXPERIMENTATION](verification/EXPERIMENTATION.md) |
 | Développement, livraison et usage | [PROGRAM](delivery/PROGRAM.md), [BUILD](delivery/BUILD.md), [USAGE](delivery/USAGE.md) |
 
-[ORGANISATION](ORGANISATION.md) définit les responsabilités des documents et les correspondances de réalisation. Ses [repères de lecture](ORGANISATION.md#repères-de-lecture) expliquent les identifiants utilisés dans les spécifications et matrices. Ces identifiants servent à retrouver un besoin, une interface ou une épreuve ; ils n'imposent ni module ni classe.
+[ORGANISATION](ORGANISATION.md) définit les responsabilités des documents et les correspondances de réalisation. Ses [repères de lecture](ORGANISATION.md#repères-de-lecture) distinguent les six familles opérationnelles (PC, PD, C, F, RV, E) des références historiques et critères nommés. Les correspondances exactes restent accessibles. Ces identifiants servent à retrouver un besoin, une interface ou une épreuve ; ils n'imposent ni module ni classe.
 
 ## Contribuer
 
