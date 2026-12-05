@@ -1,0 +1,3874 @@
+{
+  "observed_on": "2026-12-04",
+  "product_commit": "ee41bfcb73621f297c805ae0249d5fd5dc535204",
+  "spec_commit": "07439babd59c657354e3200ed24c55e2e3eeb72c",
+  "scope": "issues API state=all pages 1-3 (100+100+86 entries including PRs); not milestone API",
+  "issues": [
+    {
+      "number": 1,
+      "title": "[SUPERSEDED] [Fondation] Finaliser l’architecture modulaire et les règles de dépendance",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 2,
+      "title": "[SUPERSEDED] [Fondation] Configurer l’environnement de développement, la qualité et la CI",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 3,
+      "title": "[SUPERSEDED] [Spécifications] Épingler et vérifier la version consommée de tllib-specs",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 4,
+      "title": "[SUPERSEDED] [Cœur] Concevoir les identifiants, statuts, résultats et erreurs communes",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 5,
+      "title": "[SUPERSEDED] [Contrats partagés] Implémenter les 8 contrats structurels de tllib-specs",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 6,
+      "title": "[SUPERSEDED] [Fournisseurs] Concevoir l’injection des capacités externes et conditionnelles",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 7,
+      "title": "[SUPERSEDED] [Conformité] Charger les bundles et exécuter les critères d’acceptation",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 8,
+      "title": "[SUPERSEDED] [Catalogue runtime] Créer le registre des domaines et fonctionnalités",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 9,
+      "title": "[SUPERSEDED] [Synchronisation] Détecter les évolutions de tllib-specs et générer le backlog",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 10,
+      "title": "[Documentation V1] Documenter l’API C++, l’API Python, les domaines et la contribution",
+      "state": "open",
+      "labels": [
+        "type:task",
+        "area:docs",
+        "component:docs"
+      ],
+      "milestone": {
+        "number": 8,
+        "title": "M08 - Qualification et Release V1",
+        "state": "open"
+      }
+    },
+    {
+      "number": 11,
+      "title": "[Release V1] Packager et publier tllib natif + Python de façon reproductible",
+      "state": "open",
+      "labels": [
+        "type:task",
+        "area:release",
+        "component:build"
+      ],
+      "milestone": {
+        "number": 8,
+        "title": "M08 - Qualification et Release V1",
+        "state": "open"
+      }
+    },
+    {
+      "number": 12,
+      "title": "[Performance V1] Définir benchmarks natifs, budgets et coût des bindings",
+      "state": "open",
+      "labels": [
+        "type:task",
+        "area:cpp",
+        "area:python",
+        "component:performance"
+      ],
+      "milestone": {
+        "number": 8,
+        "title": "M08 - Qualification et Release V1",
+        "state": "open"
+      }
+    },
+    {
+      "number": 13,
+      "title": "[Sécurité V1] Durcir runtime, specs build-time, providers et supply chain",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 14,
+      "title": "[Compatibilité V1] Définir SemVer, API C++, ABI, Python et compatibilité specs",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 15,
+      "title": "[Domaine 03] Implémenter Huit Dimensions",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 16,
+      "title": "[Domaine 04] Implémenter Invariants",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 17,
+      "title": "[Domaine 00] Implémenter Maître",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 18,
+      "title": "[Domaine 01] Implémenter Disciple",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 19,
+      "title": "[Domaine 08] Implémenter Principe",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 20,
+      "title": "[Domaine 10] Implémenter Vertus",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 21,
+      "title": "[Domaine 05] Implémenter Dynamiques",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 22,
+      "title": "[Domaine 06] Implémenter Théorèmes",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 23,
+      "title": "[Domaine 02] Implémenter Communauté",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 24,
+      "title": "[Domaine 09] Implémenter Valeurs",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 25,
+      "title": "[Domaine 07] Implémenter Message",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 26,
+      "title": "[Domaine 11] Implémenter Capacités",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 27,
+      "title": "[Domaine 17] Implémenter Transmission en cascade",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 28,
+      "title": "[Domaine 15] Implémenter Relations",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 29,
+      "title": "[Domaine 19] Implémenter Régulation",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 30,
+      "title": "[Domaine 18] Implémenter Évaluation",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 31,
+      "title": "[Domaine 13] Implémenter Pratique",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 32,
+      "title": "[Domaine 20] Implémenter Robustesse",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 33,
+      "title": "[Domaine 14] Implémenter Expérience vécue",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 34,
+      "title": "[Domaine 16] Implémenter Cohorte",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 35,
+      "title": "[Domaine 12] Implémenter Compétences",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 36,
+      "title": "[Domaine 21] Implémenter Équité",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 37,
+      "title": "[Domaine 23] Implémenter Mémoire",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 38,
+      "title": "[Domaine 22] Implémenter Temporalité",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 39,
+      "title": "[Domaine 29] Implémenter Propagation générationnelle",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 40,
+      "title": "[Domaine 30] Implémenter Expansion",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 41,
+      "title": "[Domaine 24] Implémenter Contexte",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 42,
+      "title": "[Domaine 25] Implémenter Culture",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 43,
+      "title": "[Domaine 26] Implémenter Identité",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 44,
+      "title": "[Domaine 28] Implémenter Finalité et téléologie évolutive",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 45,
+      "title": "[Domaine 27] Implémenter Réflexivité",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 46,
+      "title": "[Domaine 31] Implémenter Institutionnalisation",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 47,
+      "title": "[Domaine 32] Implémenter Dérive et correction",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 48,
+      "title": "[Domaine 33] Implémenter Architecture à faible volume de données",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 49,
+      "title": "[Domaine 35] Implémenter Fidélité au noyau invariant",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 50,
+      "title": "[Domaine 34] Implémenter Cycle de vie de la transmission",
+      "state": "open",
+      "labels": [
+        "type:domain",
+        "area:cpp",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 51,
+      "title": "[Contributeurs V1] Parcours C++, Python, tooling, docs et conformité",
+      "state": "closed",
+      "labels": [
+        "type:task",
+        "area:cpp",
+        "area:python",
+        "area:docs"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 52,
+      "title": "[EPIC V1] Construire tllib complet — runtime C++ + API Python + conformité tllib-specs",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:epic",
+        "area:specs",
+        "area:python"
+      ],
+      "milestone": {
+        "number": 8,
+        "title": "M08 - Qualification et Release V1",
+        "state": "open"
+      }
+    },
+    {
+      "number": 53,
+      "title": "[Codage 00.01] master — fonctionnalités 001, 002, 003",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 54,
+      "title": "[Codage 00.02] master — fonctionnalités 004, 005, 006",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 1,
+        "title": "M01 - Lot pilote",
+        "state": "open"
+      }
+    },
+    {
+      "number": 55,
+      "title": "[Codage 00.03] master — fonctionnalités 007, 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 56,
+      "title": "[Codage 00.04] master — fonctionnalités 010, 011, 012",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 57,
+      "title": "[Codage 00.05] master — fonctionnalités 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 58,
+      "title": "[Codage 00.06] master — fonctionnalités 016",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 59,
+      "title": "[Codage 01.01] disciple — fonctionnalités 001, 002, 003",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 60,
+      "title": "[Codage 01.02] disciple — fonctionnalités 004, 005, 006",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 61,
+      "title": "[Codage 01.03] disciple — fonctionnalités 007, 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 62,
+      "title": "[Codage 01.04] disciple — fonctionnalités 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 63,
+      "title": "[Codage 02.01] community — fonctionnalités 001, 003, 004",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 64,
+      "title": "[Codage 02.02] community — fonctionnalités 005, 006, 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 65,
+      "title": "[Codage 02.03] community — fonctionnalités 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 66,
+      "title": "[Codage 03.01] huit-dimensions — fonctionnalités 001, 002, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 67,
+      "title": "[Codage 03.02] huit-dimensions — fonctionnalités 006, 007, 008",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 68,
+      "title": "[Codage 03.03] huit-dimensions — fonctionnalités 009, 010, 011",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 69,
+      "title": "[Codage 03.04] huit-dimensions — fonctionnalités 012, 013",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 70,
+      "title": "[Codage 04.01] invariants — fonctionnalités 001, 002",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 71,
+      "title": "[Codage 04.02] invariants — fonctionnalités 003, 004",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 72,
+      "title": "[Codage 04.03] invariants — fonctionnalités 005, 006, 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 73,
+      "title": "[Codage 04.04] invariants — fonctionnalités 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 74,
+      "title": "[Codage 04.05] invariants — fonctionnalités 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 75,
+      "title": "[Codage 05.01] dynamics — fonctionnalités 001, 002, 003",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 76,
+      "title": "[Codage 05.02] dynamics — fonctionnalités 004, 005, 006",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 77,
+      "title": "[Codage 05.03] dynamics — fonctionnalités 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 78,
+      "title": "[Codage 06.01] theorems — fonctionnalités 001, 002, 003, 004",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 79,
+      "title": "[Codage 06.02] theorems — fonctionnalités 005, 006, 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 80,
+      "title": "[Codage 06.03] theorems — fonctionnalités 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 2,
+        "title": "M02 - Objets fondamentaux",
+        "state": "open"
+      }
+    },
+    {
+      "number": 81,
+      "title": "[Codage 07.01] message — fonctionnalités 001, 002, 003",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core",
+        "component:conformance"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 82,
+      "title": "[Codage 07.02] message — fonctionnalités 004, 005, 006",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 83,
+      "title": "[Codage 08.01] principle — fonctionnalités 001, 002, 003",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 84,
+      "title": "[Codage 08.02] principle — fonctionnalités 004, 005, 006",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 85,
+      "title": "[Codage 08.03] principle — fonctionnalités 007, 008, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 86,
+      "title": "[Codage 08.04] principle — fonctionnalités 011",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 87,
+      "title": "[Codage 09.01] values — fonctionnalités 001, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 88,
+      "title": "[Codage 09.02] values — fonctionnalités 006, 007, 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 89,
+      "title": "[Codage 09.03] values — fonctionnalités 010, 011, 012, 013",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 90,
+      "title": "[Codage 09.04] values — fonctionnalités 014, 018",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 91,
+      "title": "[Codage 10.01] virtues — fonctionnalités 001, 002, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 92,
+      "title": "[Codage 10.02] virtues — fonctionnalités 006, 007, 008",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 93,
+      "title": "[Codage 10.03] virtues — fonctionnalités 009, 010, 011",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 94,
+      "title": "[Codage 10.04] virtues — fonctionnalités 014",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 95,
+      "title": "[Codage 11.01] capacities — fonctionnalités 001, 002",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 96,
+      "title": "[Codage 11.02] capacities — fonctionnalités 003, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 97,
+      "title": "[Codage 11.03] capacities — fonctionnalités 006, 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 98,
+      "title": "[Codage 11.04] capacities — fonctionnalités 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 99,
+      "title": "[Codage 11.05] capacities — fonctionnalités 011, 012, 013",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 100,
+      "title": "[Codage 11.06] capacities — fonctionnalités 014, 015, 018",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 101,
+      "title": "[Codage 12.01] competencies — fonctionnalités 001, 002",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 102,
+      "title": "[Codage 12.02] competencies — fonctionnalités 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 103,
+      "title": "[Codage 12.03] competencies — fonctionnalités 006, 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 104,
+      "title": "[Codage 12.04] competencies — fonctionnalités 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 105,
+      "title": "[Codage 12.05] competencies — fonctionnalités 010, 011",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 106,
+      "title": "[Codage 12.06] competencies — fonctionnalités 012, 013",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 107,
+      "title": "[Codage 12.07] competencies — fonctionnalités 016",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 108,
+      "title": "[Codage 13.01] practice — fonctionnalités 001, 003, 004",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 109,
+      "title": "[Codage 13.02] practice — fonctionnalités 005, 006, 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 110,
+      "title": "[Codage 13.03] practice — fonctionnalités 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 111,
+      "title": "[Codage 13.04] practice — fonctionnalités 012",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 112,
+      "title": "[Codage 14.01] lived-experience — fonctionnalités 001, 002, 004",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 113,
+      "title": "[Codage 14.02] lived-experience — fonctionnalités 005, 006, 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 114,
+      "title": "[Codage 14.03] lived-experience — fonctionnalités 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 115,
+      "title": "[Codage 14.04] lived-experience — fonctionnalités 011, 012, 013",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 116,
+      "title": "[Codage 15.01] relations — fonctionnalités 002, 003",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 117,
+      "title": "[Codage 15.02] relations — fonctionnalités 004, 007",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 118,
+      "title": "[Codage 15.03] relations — fonctionnalités 008",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 119,
+      "title": "[Codage 16.01] cohort — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 120,
+      "title": "[Codage 16.02] cohort — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 121,
+      "title": "[Codage 16.03] cohort — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 122,
+      "title": "[Codage 16.04] cohort — fonctionnalités 016, 017",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 3,
+        "title": "M03 - Transmission et apprentissage individuel",
+        "state": "open"
+      }
+    },
+    {
+      "number": 123,
+      "title": "[Codage 23.01] memory — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 124,
+      "title": "[Codage 23.02] memory — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 125,
+      "title": "[Codage 22.01] temporality — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 126,
+      "title": "[Codage 22.02] temporality — fonctionnalités 006, 007, 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 127,
+      "title": "[Codage 26.01] identity — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 128,
+      "title": "[Codage 26.02] identity — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 129,
+      "title": "[Codage 26.03] identity — fonctionnalités 011, 012, 013",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 130,
+      "title": "[Codage 24.01] context — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 131,
+      "title": "[Codage 24.02] context — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 132,
+      "title": "[Codage 24.03] context — fonctionnalités 011, 012",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 133,
+      "title": "[Codage 25.01] culture — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 134,
+      "title": "[Codage 25.02] culture — fonctionnalités 006, 007, 008",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 135,
+      "title": "[Codage 27.01] reflexivity — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 136,
+      "title": "[Codage 27.02] reflexivity — fonctionnalités 006, 007, 008, 009",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 4,
+        "title": "M04 - État, mémoire et contexte",
+        "state": "open"
+      }
+    },
+    {
+      "number": 137,
+      "title": "[Codage 18.01] evaluation — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 138,
+      "title": "[Codage 18.02] evaluation — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 139,
+      "title": "[Codage 18.03] evaluation — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 140,
+      "title": "[Codage 18.04] evaluation — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 141,
+      "title": "[Codage 19.01] regulation — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 142,
+      "title": "[Codage 19.02] regulation — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 143,
+      "title": "[Codage 19.03] regulation — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 144,
+      "title": "[Codage 19.04] regulation — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 145,
+      "title": "[Codage 21.01] fairness — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 146,
+      "title": "[Codage 21.02] fairness — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 147,
+      "title": "[Codage 21.03] fairness — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 148,
+      "title": "[Codage 21.04] fairness — fonctionnalités 016, 017, 018",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 149,
+      "title": "[Codage 20.01] robustness — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 150,
+      "title": "[Codage 20.02] robustness — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 151,
+      "title": "[Codage 20.03] robustness — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 152,
+      "title": "[Codage 20.04] robustness — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 153,
+      "title": "[Codage 20.05] robustness — fonctionnalités 021, 022, 023, 024, 025",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 154,
+      "title": "[Codage 20.06] robustness — fonctionnalités 026, 027, 028, 029, 030",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 155,
+      "title": "[Codage 20.07] robustness — fonctionnalités 031, 032, 033, 034, 035",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 156,
+      "title": "[Codage 35.01] fidelity-to-invariant-core — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 157,
+      "title": "[Codage 35.02] fidelity-to-invariant-core — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 158,
+      "title": "[Codage 35.03] fidelity-to-invariant-core — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 159,
+      "title": "[Codage 35.04] fidelity-to-invariant-core — fonctionnalités 016, 017, 018",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 160,
+      "title": "[Codage 32.01] drift-and-correction — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 161,
+      "title": "[Codage 32.02] drift-and-correction — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 162,
+      "title": "[Codage 32.03] drift-and-correction — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 163,
+      "title": "[Codage 32.04] drift-and-correction — fonctionnalités 016, 017, 018",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 5,
+        "title": "M05 - Évaluation, régulation et robustesse",
+        "state": "open"
+      }
+    },
+    {
+      "number": 164,
+      "title": "[Codage 28.01] finality-and-evolutionary-teleology — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 165,
+      "title": "[Codage 28.02] finality-and-evolutionary-teleology — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 166,
+      "title": "[Codage 28.03] finality-and-evolutionary-teleology — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 167,
+      "title": "[Codage 28.04] finality-and-evolutionary-teleology — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 168,
+      "title": "[Codage 28.05] finality-and-evolutionary-teleology — fonctionnalités 021, 022",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 169,
+      "title": "[Codage 29.01] generational-propagation — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 170,
+      "title": "[Codage 29.02] generational-propagation — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 171,
+      "title": "[Codage 29.03] generational-propagation — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 172,
+      "title": "[Codage 29.04] generational-propagation — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 173,
+      "title": "[Codage 29.05] generational-propagation — fonctionnalités 021, 022, 023, 024, 025",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 174,
+      "title": "[Codage 29.06] generational-propagation — fonctionnalités 026, 027, 028",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 175,
+      "title": "[Codage 30.01] expansion — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 176,
+      "title": "[Codage 30.02] expansion — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 177,
+      "title": "[Codage 30.03] expansion — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "status:blocked",
+        "type:tlc-fc",
+        "component:core",
+        "component:conformance"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 178,
+      "title": "[Codage 30.04] expansion — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 179,
+      "title": "[Codage 30.05] expansion — fonctionnalités 021, 022, 023, 024, 025",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 180,
+      "title": "[Codage 30.06] expansion — fonctionnalités 026, 027, 028, 029",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 181,
+      "title": "[Codage 31.01] institutionalization — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 182,
+      "title": "[Codage 31.02] institutionalization — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 183,
+      "title": "[Codage 31.03] institutionalization — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 184,
+      "title": "[Codage 31.04] institutionalization — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 185,
+      "title": "[Codage 31.05] institutionalization — fonctionnalités 021, 022, 023, 024, 025",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 186,
+      "title": "[Codage 31.06] institutionalization — fonctionnalités 026, 027, 028, 029, 030",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 187,
+      "title": "[Codage 31.07] institutionalization — fonctionnalités 031, 032, 033, 034, 035",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 188,
+      "title": "[Codage 31.08] institutionalization — fonctionnalités 036, 037",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 189,
+      "title": "[Codage 17.01] cascade-transmission — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 190,
+      "title": "[Codage 17.02] cascade-transmission — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 191,
+      "title": "[Codage 17.03] cascade-transmission — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 192,
+      "title": "[Codage 17.04] cascade-transmission — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 193,
+      "title": "[Codage 17.05] cascade-transmission — fonctionnalités 021, 022, 023, 024, 025",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 194,
+      "title": "[Codage 17.06] cascade-transmission — fonctionnalités 026, 027, 028, 029, 030",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 195,
+      "title": "[Codage 17.07] cascade-transmission — fonctionnalités 031, 032, 033, 034, 035",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 196,
+      "title": "[Codage 17.08] cascade-transmission — fonctionnalités 036, 037, 038, 039, 040",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 197,
+      "title": "[Codage 17.09] cascade-transmission — fonctionnalités 041, 042, 043, 044, 045",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 198,
+      "title": "[Codage 17.10] cascade-transmission — fonctionnalités 046, 047, 048, 049, 050",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 199,
+      "title": "[Codage 17.11] cascade-transmission — fonctionnalités 051, 052, 053, 054, 055",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 200,
+      "title": "[Codage 17.12] cascade-transmission — fonctionnalités 056, 057, 058, 059, 060",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 201,
+      "title": "[Codage 17.13] cascade-transmission — fonctionnalités 061, 062, 063, 064",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 202,
+      "title": "[Codage 34.01] transmission-lifecycle — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 203,
+      "title": "[Codage 34.02] transmission-lifecycle — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 204,
+      "title": "[Codage 34.03] transmission-lifecycle — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 205,
+      "title": "[Codage 34.04] transmission-lifecycle — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 206,
+      "title": "[Codage 34.05] transmission-lifecycle — fonctionnalités 021, 022, 023, 024, 025",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 207,
+      "title": "[Codage 34.06] transmission-lifecycle — fonctionnalités 026, 027, 028, 029, 030",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 208,
+      "title": "[Codage 34.07] transmission-lifecycle — fonctionnalités 031, 032, 033, 034, 035",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 209,
+      "title": "[Codage 34.08] transmission-lifecycle — fonctionnalités 036, 037, 038, 039, 040",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 210,
+      "title": "[Codage 34.09] transmission-lifecycle — fonctionnalités 041, 042, 043, 044, 045",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 211,
+      "title": "[Codage 34.10] transmission-lifecycle — fonctionnalités 046, 047, 048, 049, 050",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 212,
+      "title": "[Codage 34.11] transmission-lifecycle — fonctionnalités 051, 052, 053, 054, 055",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 213,
+      "title": "[Codage 34.12] transmission-lifecycle — fonctionnalités 056, 057, 058, 059, 060",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 214,
+      "title": "[Codage 34.13] transmission-lifecycle — fonctionnalités 061, 062, 063, 064, 065",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 215,
+      "title": "[Codage 34.14] transmission-lifecycle — fonctionnalités 066, 067, 068, 069, 070",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 216,
+      "title": "[Codage 34.15] transmission-lifecycle — fonctionnalités 071, 072, 073, 074, 075",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 217,
+      "title": "[Codage 34.16] transmission-lifecycle — fonctionnalités 076, 077, 078, 079, 080",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 218,
+      "title": "[Codage 34.17] transmission-lifecycle — fonctionnalités 081, 082, 083, 084, 085",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 219,
+      "title": "[Codage 34.18] transmission-lifecycle — fonctionnalités 086, 087, 088, 089, 090",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 220,
+      "title": "[Codage 34.19] transmission-lifecycle — fonctionnalités 091, 092, 093, 094, 095",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 221,
+      "title": "[Codage 34.20] transmission-lifecycle — fonctionnalités 096, 097, 098, 099, 100",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 222,
+      "title": "[Codage 34.21] transmission-lifecycle — fonctionnalités 101, 102, 103, 104, 105",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 223,
+      "title": "[Codage 34.22] transmission-lifecycle — fonctionnalités 106, 107, 108, 109",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 224,
+      "title": "[Codage 33.01] low-data-architecture — fonctionnalités 001, 002, 003, 004, 005",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 225,
+      "title": "[Codage 33.02] low-data-architecture — fonctionnalités 006, 007, 008, 009, 010",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 226,
+      "title": "[Codage 33.03] low-data-architecture — fonctionnalités 011, 012, 013, 014, 015",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 227,
+      "title": "[Codage 33.04] low-data-architecture — fonctionnalités 016, 017, 018, 019, 020",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 228,
+      "title": "[Codage 33.05] low-data-architecture — fonctionnalités 021, 022, 023, 024, 025",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 229,
+      "title": "[Codage 33.06] low-data-architecture — fonctionnalités 026, 027, 028, 029, 030",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 230,
+      "title": "[Codage 33.07] low-data-architecture — fonctionnalités 031, 032",
+      "state": "open",
+      "labels": [
+        "area:cpp",
+        "type:tlc-fc",
+        "component:core"
+      ],
+      "milestone": {
+        "number": 7,
+        "title": "M07 - Intégration scientifique",
+        "state": "open"
+      }
+    },
+    {
+      "number": 231,
+      "title": "[Blocker specs] TLC-FC-30-EXPANSION-014 — entrées normatives manquantes",
+      "state": "open",
+      "labels": [
+        "area:specs",
+        "type:blocker",
+        "status:blocked",
+        "component:conformance"
+      ],
+      "milestone": {
+        "number": 6,
+        "title": "M06 - Propagation et expansion",
+        "state": "open"
+      }
+    },
+    {
+      "number": 234,
+      "title": "[EPIC Foundation V1] Établir le socle natif C++20 + Python de tllib",
+      "state": "closed",
+      "labels": [
+        "area:cpp",
+        "type:epic",
+        "area:runtime"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 235,
+      "title": "[Core V1] Implémenter l’API C++ fondamentale, identités, statuts, erreurs et sérialisation",
+      "state": "closed",
+      "labels": [
+        "component:core"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 236,
+      "title": "[EPIC Arrays V1] Mémoire, arrays, interop et backends numériques",
+      "state": "closed",
+      "labels": [
+        "area:cpp",
+        "type:epic",
+        "component:interop"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 237,
+      "title": "[Shared V1] Implémenter les 8 contrats structurels de tllib-specs dans le cœur C++",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 238,
+      "title": "[Runtime V1] Construire registry, dispatcher et ExecutionContext",
+      "state": "closed",
+      "labels": [
+        "component:runtime"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 239,
+      "title": "[Providers V1] Construire les providers natifs et l’adaptation Python",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 240,
+      "title": "[EPIC Specs V1] Snapshot, specs.lock, specgen et provenance",
+      "state": "closed",
+      "labels": [
+        "type:epic",
+        "area:specs"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 241,
+      "title": "[Conformance V1] Construire la conformité catalogue-complet et le rapport de couverture",
+      "state": "closed",
+      "labels": [
+        "component:conformance"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 242,
+      "title": "[EPIC Python V1] Bindings et API Python de première classe",
+      "state": "closed",
+      "labels": [
+        "type:epic",
+        "area:python",
+        "component:python"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 243,
+      "title": "[CI V1] Mettre en place la CI C++/Python progressive et impact-aware",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 244,
+      "title": "[Specs Sync V1] Comparer les snapshots tllib-specs et générer le plan de migration",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 246,
+      "title": "[Build V1] Initialiser CMake, C++20, presets et targets de base",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 247,
+      "title": "[Dependencies V1] Définir la politique de dépendances C++ et le mécanisme de résolution",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 248,
+      "title": "[C++ Packaging V1] Installer et exporter tllib comme package CMake consommable",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 249,
+      "title": "[Quality V1] Mettre en place tests C++, warnings, format et analyse statique",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 250,
+      "title": "[Arrays V1] Inventorier les besoins de données des 36 domaines",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 251,
+      "title": "[Arrays V1] Concevoir ArrayView, dtype, shape, strides, device et ownership",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 252,
+      "title": "[Arrays V1] Définir l’interop NumPy, buffer protocol et DLPack",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 253,
+      "title": "[Numerics V1] Choisir les backends numériques matures réellement nécessaires",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 254,
+      "title": "[Specs V1] Définir specs.lock et vérifier un snapshot immuable",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 255,
+      "title": "[Specs V1] Construire specgen déterministe depuis le handoff publié",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 256,
+      "title": "[Bindings V1] Comparer nanobind et pybind11 sur un spike tllib",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 257,
+      "title": "[Python V1] Initialiser le package Python piloté par CMake",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 258,
+      "title": "[Python V1] Définir conventions API, typing et parité C++/Python",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 259,
+      "title": "[Concurrency V1] Définir thread-safety, ExecutionContext, cancellation et parallélisme",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 260,
+      "title": "[Platforms V1] Définir la matrice officielle OS, compilateurs, architectures et Python",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    },
+    {
+      "number": 261,
+      "title": "[Governance V1] Taxonomie, dépendances et qualification des issues",
+      "state": "closed",
+      "labels": [
+        "type:task",
+        "area:docs"
+      ],
+      "milestone": null
+    },
+    {
+      "number": 263,
+      "title": "[Legal/Contributors V1] Décider et publier la licence du code tllib avant contributions",
+      "state": "closed",
+      "labels": [],
+      "milestone": null
+    }
+  ],
+  "open_pulls": [
+    {
+      "number": 286,
+      "title": "feat(core): conforming structural Message-002 claim with typed round-trip and JUnit evidence",
+      "state": "open"
+    }
+  ],
+  "domain_epics": [
+    {
+      "issue": 15,
+      "domain_index": 3,
+      "title": "[Domaine 03] Implémenter Huit Dimensions",
+      "state": "open",
+      "milestone": "M02 - Objets fondamentaux"
+    },
+    {
+      "issue": 16,
+      "domain_index": 4,
+      "title": "[Domaine 04] Implémenter Invariants",
+      "state": "open",
+      "milestone": "M02 - Objets fondamentaux"
+    },
+    {
+      "issue": 17,
+      "domain_index": 0,
+      "title": "[Domaine 00] Implémenter Maître",
+      "state": "open",
+      "milestone": "M02 - Objets fondamentaux"
+    },
+    {
+      "issue": 18,
+      "domain_index": 1,
+      "title": "[Domaine 01] Implémenter Disciple",
+      "state": "open",
+      "milestone": "M02 - Objets fondamentaux"
+    },
+    {
+      "issue": 19,
+      "domain_index": 8,
+      "title": "[Domaine 08] Implémenter Principe",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 20,
+      "domain_index": 10,
+      "title": "[Domaine 10] Implémenter Vertus",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 21,
+      "domain_index": 5,
+      "title": "[Domaine 05] Implémenter Dynamiques",
+      "state": "open",
+      "milestone": "M02 - Objets fondamentaux"
+    },
+    {
+      "issue": 22,
+      "domain_index": 6,
+      "title": "[Domaine 06] Implémenter Théorèmes",
+      "state": "open",
+      "milestone": "M02 - Objets fondamentaux"
+    },
+    {
+      "issue": 23,
+      "domain_index": 2,
+      "title": "[Domaine 02] Implémenter Communauté",
+      "state": "open",
+      "milestone": "M02 - Objets fondamentaux"
+    },
+    {
+      "issue": 24,
+      "domain_index": 9,
+      "title": "[Domaine 09] Implémenter Valeurs",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 25,
+      "domain_index": 7,
+      "title": "[Domaine 07] Implémenter Message",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 26,
+      "domain_index": 11,
+      "title": "[Domaine 11] Implémenter Capacités",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 27,
+      "domain_index": 17,
+      "title": "[Domaine 17] Implémenter Transmission en cascade",
+      "state": "open",
+      "milestone": "M07 - Intégration scientifique"
+    },
+    {
+      "issue": 28,
+      "domain_index": 15,
+      "title": "[Domaine 15] Implémenter Relations",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 29,
+      "domain_index": 19,
+      "title": "[Domaine 19] Implémenter Régulation",
+      "state": "open",
+      "milestone": "M05 - Évaluation, régulation et robustesse"
+    },
+    {
+      "issue": 30,
+      "domain_index": 18,
+      "title": "[Domaine 18] Implémenter Évaluation",
+      "state": "open",
+      "milestone": "M05 - Évaluation, régulation et robustesse"
+    },
+    {
+      "issue": 31,
+      "domain_index": 13,
+      "title": "[Domaine 13] Implémenter Pratique",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 32,
+      "domain_index": 20,
+      "title": "[Domaine 20] Implémenter Robustesse",
+      "state": "open",
+      "milestone": "M05 - Évaluation, régulation et robustesse"
+    },
+    {
+      "issue": 33,
+      "domain_index": 14,
+      "title": "[Domaine 14] Implémenter Expérience vécue",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 34,
+      "domain_index": 16,
+      "title": "[Domaine 16] Implémenter Cohorte",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 35,
+      "domain_index": 12,
+      "title": "[Domaine 12] Implémenter Compétences",
+      "state": "open",
+      "milestone": "M03 - Transmission et apprentissage individuel"
+    },
+    {
+      "issue": 36,
+      "domain_index": 21,
+      "title": "[Domaine 21] Implémenter Équité",
+      "state": "open",
+      "milestone": "M05 - Évaluation, régulation et robustesse"
+    },
+    {
+      "issue": 37,
+      "domain_index": 23,
+      "title": "[Domaine 23] Implémenter Mémoire",
+      "state": "open",
+      "milestone": "M04 - État, mémoire et contexte"
+    },
+    {
+      "issue": 38,
+      "domain_index": 22,
+      "title": "[Domaine 22] Implémenter Temporalité",
+      "state": "open",
+      "milestone": "M04 - État, mémoire et contexte"
+    },
+    {
+      "issue": 39,
+      "domain_index": 29,
+      "title": "[Domaine 29] Implémenter Propagation générationnelle",
+      "state": "open",
+      "milestone": "M06 - Propagation et expansion"
+    },
+    {
+      "issue": 40,
+      "domain_index": 30,
+      "title": "[Domaine 30] Implémenter Expansion",
+      "state": "open",
+      "milestone": "M06 - Propagation et expansion"
+    },
+    {
+      "issue": 41,
+      "domain_index": 24,
+      "title": "[Domaine 24] Implémenter Contexte",
+      "state": "open",
+      "milestone": "M04 - État, mémoire et contexte"
+    },
+    {
+      "issue": 42,
+      "domain_index": 25,
+      "title": "[Domaine 25] Implémenter Culture",
+      "state": "open",
+      "milestone": "M04 - État, mémoire et contexte"
+    },
+    {
+      "issue": 43,
+      "domain_index": 26,
+      "title": "[Domaine 26] Implémenter Identité",
+      "state": "open",
+      "milestone": "M04 - État, mémoire et contexte"
+    },
+    {
+      "issue": 44,
+      "domain_index": 28,
+      "title": "[Domaine 28] Implémenter Finalité et téléologie évolutive",
+      "state": "open",
+      "milestone": "M06 - Propagation et expansion"
+    },
+    {
+      "issue": 45,
+      "domain_index": 27,
+      "title": "[Domaine 27] Implémenter Réflexivité",
+      "state": "open",
+      "milestone": "M04 - État, mémoire et contexte"
+    },
+    {
+      "issue": 46,
+      "domain_index": 31,
+      "title": "[Domaine 31] Implémenter Institutionnalisation",
+      "state": "open",
+      "milestone": "M06 - Propagation et expansion"
+    },
+    {
+      "issue": 47,
+      "domain_index": 32,
+      "title": "[Domaine 32] Implémenter Dérive et correction",
+      "state": "open",
+      "milestone": "M05 - Évaluation, régulation et robustesse"
+    },
+    {
+      "issue": 48,
+      "domain_index": 33,
+      "title": "[Domaine 33] Implémenter Architecture à faible volume de données",
+      "state": "open",
+      "milestone": "M07 - Intégration scientifique"
+    },
+    {
+      "issue": 49,
+      "domain_index": 35,
+      "title": "[Domaine 35] Implémenter Fidélité au noyau invariant",
+      "state": "open",
+      "milestone": "M05 - Évaluation, régulation et robustesse"
+    },
+    {
+      "issue": 50,
+      "domain_index": 34,
+      "title": "[Domaine 34] Implémenter Cycle de vie de la transmission",
+      "state": "open",
+      "milestone": "M07 - Intégration scientifique"
+    }
+  ],
+  "lot_coverage": {
+    "ids": 694,
+    "unique_membership": true,
+    "issues": 178
+  }
+}

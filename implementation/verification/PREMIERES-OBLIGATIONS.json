@@ -1,0 +1,1300 @@
+{
+  "kind": "extraction_documentaire_non_normative",
+  "snapshot": "07439babd59c657354e3200ed24c55e2e3eeb72c",
+  "catalog_blob": "fbe69309402d9f261a16769da62710104f311b11",
+  "source_route": {
+    "path": "docs/pre_implementation_design/consolidation_architecturale/07_programme_developpement/RAPPROCHEMENT_CONTRATS.tsv",
+    "git_blob": "a91f12c1f92bfd122f086db6e701a709fe8dd2c8",
+    "commit": "9f84b2817ac269cc14de621df20d4fdb6f738b37"
+  },
+  "status": "Les obligations sont extraites sans modification. Les signatures logicielles, les fixtures insuffisamment explicites et les preuves restent à qualifier ; aucun statut ready ni conformité attribué.",
+  "cards": {
+    "T-A": [
+      "TLC-FC-07-MESSAGE-002"
+    ],
+    "T-C": [
+      "TLC-FC-16-COHORT-002",
+      "TLC-FC-18-EVALUATION-016"
+    ],
+    "T-D": [
+      "TLC-FC-21-FAIRNESS-017",
+      "TLC-FC-20-ROBUSTNESS-034"
+    ],
+    "T-E": [
+      "TLC-FC-00-MASTER-003"
+    ],
+    "T-F": [
+      "TLC-FC-30-EXPANSION-014"
+    ]
+  },
+  "dependencies_to_qualify": [
+    "TLC-FC-02-COMMUNITY-006"
+  ],
+  "blocked": [
+    "TLC-FC-30-EXPANSION-014"
+  ],
+  "features": [
+    {
+      "id": "TLC-FC-07-MESSAGE-002",
+      "route": {
+        "id": "TLC-FC-07-MESSAGE-002",
+        "domain": "message",
+        "package": "finalized",
+        "scientific": "external_provider_required",
+        "execution": "structural_only",
+        "disposition": "unimplemented",
+        "evidence": "0",
+        "lot": "81",
+        "milestone": "M03 - Transmission et apprentissage individuel",
+        "label": "implement unevaluated preexistence claim registration with unavailable oracle status",
+        "registry_nature": "declarative_claim_registration_ready",
+        "primary": "PD05",
+        "subfamily": "S4",
+        "context": "PD08",
+        "route": "representation_preserve_guard",
+        "pc_candidates": "PC06 PC10 PC40 PC29 PC30",
+        "rv": "",
+        "guard_target": "",
+        "purpose": "",
+        "operation": "",
+        "basis": "registry_and_first_pass_candidate",
+        "registry_source": "registry/domain-finalization/message/feature-status.yaml",
+        "registry_blob": "dfbb42a75fedc3c2a03e8b8bfe69eecf6c87ada8",
+        "contract_path": "handoff/features/TLC-FC-07-MESSAGE-002/contract.json",
+        "acceptance_path": "handoff/features/TLC-FC-07-MESSAGE-002/acceptance.json",
+        "contract_blob": "",
+        "package_sha256": "f6d9bbd0a1078b706b9f44d4b12822bcea5f9ad10e7627624198dd3f49e36ef7",
+        "readiness": "verify_contract_acceptance_dependencies_before_ready"
+      },
+      "catalog": {
+        "feature_id": "TLC-FC-07-MESSAGE-002",
+        "domain": "message",
+        "path": "handoff/features/TLC-FC-07-MESSAGE-002",
+        "package_version": "1.0.0",
+        "statuses": {
+          "package": "finalized",
+          "scientific": "external_provider_required",
+          "execution": "structural_only"
+        },
+        "examples_present": false,
+        "shared_dependencies": [
+          {
+            "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-FEATURE-ID",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-TRACEABILITY",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+            "version": "1.0.0"
+          }
+        ],
+        "package_sha256": "f6d9bbd0a1078b706b9f44d4b12822bcea5f9ad10e7627624198dd3f49e36ef7",
+        "manifest_path": "handoff/features/TLC-FC-07-MESSAGE-002/manifest.json",
+        "descriptor_sha256": "9859c584f0b68826313d59237d5a06f09dcbf52c68a14570d1af9249e2968d35",
+        "deprecation": null,
+        "substitution": null
+      }
+    },
+    {
+      "id": "TLC-FC-16-COHORT-002",
+      "route": {
+        "id": "TLC-FC-16-COHORT-002",
+        "domain": "cohort",
+        "package": "finalized",
+        "scientific": "defined",
+        "execution": "executable",
+        "disposition": "unimplemented",
+        "evidence": "0",
+        "lot": "119",
+        "milestone": "M03 - Transmission et apprentissage individuel",
+        "label": "Trait-profile similarity metrics",
+        "registry_nature": "metric",
+        "primary": "PD06",
+        "subfamily": "",
+        "context": "PD09",
+        "route": "source_local_calculation_or_check",
+        "pc_candidates": "PC08 PC09 PC13 PC14 PC15 PC16",
+        "rv": "",
+        "guard_target": "",
+        "purpose": "Evaluate the source Euclidean distance and cosine similarity for two validated twelve-coordinate profiles.",
+        "operation": "EVALUATE-COHORT-002",
+        "basis": "handoff_direct_and_registry",
+        "registry_source": "registry/domain-finalization/cohort/feature-status.yaml",
+        "registry_blob": "9eae7db821098831a56dffbdef1ff8bcdf0bf0ed",
+        "contract_path": "handoff/features/TLC-FC-16-COHORT-002/contract.json",
+        "acceptance_path": "handoff/features/TLC-FC-16-COHORT-002/acceptance.json",
+        "contract_blob": "f2b1f4b36381e5ce484060ded89ad56da898db76",
+        "package_sha256": "a3f1fe506a86cd055b4314cc2654ef7a93c8129227621e99e51049612b96c690",
+        "readiness": "verify_contract_acceptance_dependencies_before_ready"
+      },
+      "catalog": {
+        "feature_id": "TLC-FC-16-COHORT-002",
+        "domain": "cohort",
+        "path": "handoff/features/TLC-FC-16-COHORT-002",
+        "package_version": "1.0.0",
+        "statuses": {
+          "package": "finalized",
+          "scientific": "defined",
+          "execution": "executable"
+        },
+        "examples_present": false,
+        "shared_dependencies": [
+          {
+            "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-FEATURE-ID",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-TRACEABILITY",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+            "version": "1.0.0"
+          }
+        ],
+        "package_sha256": "a3f1fe506a86cd055b4314cc2654ef7a93c8129227621e99e51049612b96c690",
+        "manifest_path": "handoff/features/TLC-FC-16-COHORT-002/manifest.json",
+        "descriptor_sha256": "8f8231728fcc1cce6955a4555c1e6fbfc7703a8fd76936f42915ecc594ecbe07",
+        "deprecation": null,
+        "substitution": null
+      }
+    },
+    {
+      "id": "TLC-FC-18-EVALUATION-016",
+      "route": {
+        "id": "TLC-FC-18-EVALUATION-016",
+        "domain": "evaluation",
+        "package": "finalized",
+        "scientific": "defined",
+        "execution": "executable",
+        "disposition": "unimplemented",
+        "evidence": "0",
+        "lot": "140",
+        "milestone": "M05 - Évaluation, régulation et robustesse",
+        "label": "System health metric expression",
+        "registry_nature": "transform",
+        "primary": "PD06",
+        "subfamily": "",
+        "context": "PD07",
+        "route": "source_local_calculation_or_check",
+        "pc_candidates": "PC08 PC09 PC13 PC14 PC15 PC16",
+        "rv": "",
+        "guard_target": "",
+        "purpose": "Evaluate the exact five-term source system-health weighted sum.",
+        "operation": "EVALUATE-EVALUATION-016",
+        "basis": "handoff_direct_and_registry",
+        "registry_source": "registry/domain-finalization/evaluation/feature-status.yaml",
+        "registry_blob": "a512f9bce28e44e40b545dd49a9406bb8e14b5d8",
+        "contract_path": "handoff/features/TLC-FC-18-EVALUATION-016/contract.json",
+        "acceptance_path": "handoff/features/TLC-FC-18-EVALUATION-016/acceptance.json",
+        "contract_blob": "05c6a0ce36780179b8418c5772feb2ef50c3f2e4",
+        "package_sha256": "2c7a666ab3e87df8fd155299cfbe38a54620deb411aa7ad3cdc4d9f068409390",
+        "readiness": "verify_contract_acceptance_dependencies_before_ready"
+      },
+      "catalog": {
+        "feature_id": "TLC-FC-18-EVALUATION-016",
+        "domain": "evaluation",
+        "path": "handoff/features/TLC-FC-18-EVALUATION-016",
+        "package_version": "1.0.0",
+        "statuses": {
+          "package": "finalized",
+          "scientific": "defined",
+          "execution": "executable"
+        },
+        "examples_present": false,
+        "shared_dependencies": [
+          {
+            "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-FEATURE-ID",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-TRACEABILITY",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+            "version": "1.0.0"
+          }
+        ],
+        "package_sha256": "2c7a666ab3e87df8fd155299cfbe38a54620deb411aa7ad3cdc4d9f068409390",
+        "manifest_path": "handoff/features/TLC-FC-18-EVALUATION-016/manifest.json",
+        "descriptor_sha256": "bd270085ddb9afa75cb2e99a68b61964e7037cadfb205e7d5579827b837e952e",
+        "deprecation": null,
+        "substitution": null
+      }
+    },
+    {
+      "id": "TLC-FC-21-FAIRNESS-017",
+      "route": {
+        "id": "TLC-FC-21-FAIRNESS-017",
+        "domain": "fairness",
+        "package": "finalized",
+        "scientific": "defined",
+        "execution": "executable",
+        "disposition": "unimplemented",
+        "evidence": "0",
+        "lot": "148",
+        "milestone": "M05 - Évaluation, régulation et robustesse",
+        "label": "Contextual fairness threshold assessment",
+        "registry_nature": "validation",
+        "primary": "PD07",
+        "subfamily": "",
+        "context": "PD07",
+        "route": "source_local_calculation_or_check",
+        "pc_candidates": "PC29 PC30 PC32",
+        "rv": "",
+        "guard_target": "",
+        "purpose": "Evaluate the exact strict contextual threshold predicate using the source-declared constant 0.6.",
+        "operation": "ASSESS-FAIRNESS-017",
+        "basis": "handoff_direct_and_registry",
+        "registry_source": "registry/domain-finalization/fairness/feature-status.yaml",
+        "registry_blob": "8ad789439cef2f10bc1d3e156bd8bc1fbb1a7e4b",
+        "contract_path": "handoff/features/TLC-FC-21-FAIRNESS-017/contract.json",
+        "acceptance_path": "handoff/features/TLC-FC-21-FAIRNESS-017/acceptance.json",
+        "contract_blob": "188d814329c80160466d76402311afb2026b3319",
+        "package_sha256": "fa0203fc4bc86145073bbfb50c7ab275452f25fa12beaa777cb6b1d41411b2bd",
+        "readiness": "verify_contract_acceptance_dependencies_before_ready"
+      },
+      "catalog": {
+        "feature_id": "TLC-FC-21-FAIRNESS-017",
+        "domain": "fairness",
+        "path": "handoff/features/TLC-FC-21-FAIRNESS-017",
+        "package_version": "1.0.0",
+        "statuses": {
+          "package": "finalized",
+          "scientific": "defined",
+          "execution": "executable"
+        },
+        "examples_present": false,
+        "shared_dependencies": [
+          {
+            "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-FEATURE-ID",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-TRACEABILITY",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+            "version": "1.0.0"
+          }
+        ],
+        "package_sha256": "fa0203fc4bc86145073bbfb50c7ab275452f25fa12beaa777cb6b1d41411b2bd",
+        "manifest_path": "handoff/features/TLC-FC-21-FAIRNESS-017/manifest.json",
+        "descriptor_sha256": "233d6ddcd0e9fa528bc6581543939f62d72cac4129648dd06892355e2152acc6",
+        "deprecation": null,
+        "substitution": null
+      }
+    },
+    {
+      "id": "TLC-FC-20-ROBUSTNESS-034",
+      "route": {
+        "id": "TLC-FC-20-ROBUSTNESS-034",
+        "domain": "robustness",
+        "package": "finalized",
+        "scientific": "defined",
+        "execution": "executable",
+        "disposition": "unimplemented",
+        "evidence": "0",
+        "lot": "155",
+        "milestone": "M05 - Évaluation, régulation et robustesse",
+        "label": "Robustness health threshold predicate",
+        "registry_nature": "validation",
+        "primary": "PD07",
+        "subfamily": "",
+        "context": "PD07",
+        "route": "source_local_calculation_or_check",
+        "pc_candidates": "PC29 PC30 PC32",
+        "rv": "",
+        "guard_target": "",
+        "purpose": "Evaluate the exact strict source predicate Q_rob^T > 0.75.",
+        "operation": "EVALUATE-ROBUSTNESS-034",
+        "basis": "handoff_direct_and_registry",
+        "registry_source": "registry/domain-finalization/robustness/feature-status.yaml",
+        "registry_blob": "943fcfeca1b082bd1d292a64a54c1e88cf413589",
+        "contract_path": "handoff/features/TLC-FC-20-ROBUSTNESS-034/contract.json",
+        "acceptance_path": "handoff/features/TLC-FC-20-ROBUSTNESS-034/acceptance.json",
+        "contract_blob": "c3dc1e1eeb2e0089684e96638e3a9cb854f6abce",
+        "package_sha256": "9e08d078136700e772bfd763aa68ffbc094896624304e3bc2bbe5e901b3b7aa5",
+        "readiness": "verify_contract_acceptance_dependencies_before_ready"
+      },
+      "catalog": {
+        "feature_id": "TLC-FC-20-ROBUSTNESS-034",
+        "domain": "robustness",
+        "path": "handoff/features/TLC-FC-20-ROBUSTNESS-034",
+        "package_version": "1.0.0",
+        "statuses": {
+          "package": "finalized",
+          "scientific": "defined",
+          "execution": "executable"
+        },
+        "examples_present": false,
+        "shared_dependencies": [
+          {
+            "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-FEATURE-ID",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-TRACEABILITY",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+            "version": "1.0.0"
+          }
+        ],
+        "package_sha256": "9e08d078136700e772bfd763aa68ffbc094896624304e3bc2bbe5e901b3b7aa5",
+        "manifest_path": "handoff/features/TLC-FC-20-ROBUSTNESS-034/manifest.json",
+        "descriptor_sha256": "e279140b4a61f8163535e52c8645e71ec92628968d1bfd319ee1ce0ea67e6f6e",
+        "deprecation": null,
+        "substitution": null
+      }
+    },
+    {
+      "id": "TLC-FC-00-MASTER-003",
+      "route": {
+        "id": "TLC-FC-00-MASTER-003",
+        "domain": "master",
+        "package": "finalized",
+        "scientific": "external_provider_required",
+        "execution": "conditionally_executable",
+        "disposition": "unimplemented",
+        "evidence": "0",
+        "lot": "53",
+        "milestone": "M02 - Objets fondamentaux",
+        "label": "constraint (admissible)",
+        "registry_nature": "constraint_or_operation_candidate",
+        "primary": "PD07",
+        "subfamily": "",
+        "context": "PD02",
+        "route": "conditional_contract",
+        "pc_candidates": "PC29 PC30 PC32",
+        "rv": "",
+        "guard_target": "",
+        "purpose": "Validate the exact Admissible Master constraints references and expose conditional, provider-defined evaluation without interpreting scientific content.",
+        "operation": "EVALUATE-ADMISSIBLE-MASTER-CONSTRAINTS",
+        "basis": "handoff_direct_and_registry",
+        "registry_source": "registry/domain-finalization/master/feature-status.yaml",
+        "registry_blob": "2e86f7dce38abecd68ef9ab2b16d8456e4516366",
+        "contract_path": "handoff/features/TLC-FC-00-MASTER-003/contract.json",
+        "acceptance_path": "handoff/features/TLC-FC-00-MASTER-003/acceptance.json",
+        "contract_blob": "434afae977e63a916a0182e7465c69352e4d2433",
+        "package_sha256": "3b610c1f8c6d2b8654da4bc6b60583a7f8f6e8f33b13c3f5d26aa39c9ecf5ba8",
+        "readiness": "verify_contract_acceptance_dependencies_before_ready"
+      },
+      "catalog": {
+        "feature_id": "TLC-FC-00-MASTER-003",
+        "domain": "master",
+        "path": "handoff/features/TLC-FC-00-MASTER-003",
+        "package_version": "1.0.0",
+        "statuses": {
+          "package": "finalized",
+          "scientific": "external_provider_required",
+          "execution": "conditionally_executable"
+        },
+        "examples_present": false,
+        "shared_dependencies": [
+          {
+            "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-FEATURE-ID",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-TRACEABILITY",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+            "version": "1.0.0"
+          }
+        ],
+        "package_sha256": "3b610c1f8c6d2b8654da4bc6b60583a7f8f6e8f33b13c3f5d26aa39c9ecf5ba8",
+        "manifest_path": "handoff/features/TLC-FC-00-MASTER-003/manifest.json",
+        "descriptor_sha256": "2ea969572aa76f9d7fd3b0b1f94e6bf4a0251941cc7891ead24ed4626601213e",
+        "deprecation": null,
+        "substitution": null
+      }
+    },
+    {
+      "id": "TLC-FC-30-EXPANSION-014",
+      "route": {
+        "id": "TLC-FC-30-EXPANSION-014",
+        "domain": "expansion",
+        "package": "finalized",
+        "scientific": "defined",
+        "execution": "executable",
+        "disposition": "blocked-by-spec",
+        "evidence": "0",
+        "lot": "177",
+        "milestone": "M06 - Propagation et expansion",
+        "label": "Resistance aggregate evaluator",
+        "registry_nature": "transform",
+        "primary": "PD06",
+        "subfamily": "",
+        "context": "PD09",
+        "route": "blocked_by_current_decision",
+        "pc_candidates": "PC08 PC09 PC13 PC14 PC15 PC16",
+        "rv": "RV15",
+        "guard_target": "",
+        "purpose": "Compute source-local R_resistance as R_cult + R_soc + R_pol + R_eco from supplied components.",
+        "operation": "HANDLE-EXP-014",
+        "basis": "handoff_direct_and_registry",
+        "registry_source": "registry/domain-finalization/expansion/feature-status.yaml",
+        "registry_blob": "fc7681e316d10c6ed29f823a139c48046fa6fdd7",
+        "contract_path": "handoff/features/TLC-FC-30-EXPANSION-014/contract.json",
+        "acceptance_path": "handoff/features/TLC-FC-30-EXPANSION-014/acceptance.json",
+        "contract_blob": "98761e0d296b278f1c908507ccf3c8e446498c1d",
+        "package_sha256": "1fc59d8ce20dd70e61bebe49bd263d454b4b744bceacdd3d6ed97cacf6af8907",
+        "readiness": "verify_contract_acceptance_dependencies_before_ready"
+      },
+      "catalog": {
+        "feature_id": "TLC-FC-30-EXPANSION-014",
+        "domain": "expansion",
+        "path": "handoff/features/TLC-FC-30-EXPANSION-014",
+        "package_version": "1.0.0",
+        "statuses": {
+          "package": "finalized",
+          "scientific": "defined",
+          "execution": "executable"
+        },
+        "examples_present": false,
+        "shared_dependencies": [
+          {
+            "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-FEATURE-ID",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-TRACEABILITY",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+            "version": "1.0.0"
+          }
+        ],
+        "package_sha256": "1fc59d8ce20dd70e61bebe49bd263d454b4b744bceacdd3d6ed97cacf6af8907",
+        "manifest_path": "handoff/features/TLC-FC-30-EXPANSION-014/manifest.json",
+        "descriptor_sha256": "7034d45585247a37fa53354c99ec572d230841857418bfdd3336a1e6e0753066",
+        "deprecation": null,
+        "substitution": null
+      }
+    },
+    {
+      "id": "TLC-FC-02-COMMUNITY-006",
+      "route": {
+        "id": "TLC-FC-02-COMMUNITY-006",
+        "domain": "community",
+        "package": "finalized",
+        "scientific": "external_provider_required",
+        "execution": "structural_only",
+        "disposition": "unimplemented",
+        "evidence": "0",
+        "lot": "64",
+        "milestone": "M02 - Objets fondamentaux",
+        "label": "02-community: invariant (blocked_locally)",
+        "registry_nature": "structural_validation_traceability_and_structured_errors",
+        "primary": "PD05",
+        "subfamily": "S3",
+        "context": "PD02",
+        "route": "representation_preserve_guard",
+        "pc_candidates": "PC06 PC10 PC40 PC29",
+        "rv": "",
+        "guard_target": "",
+        "purpose": "",
+        "operation": "",
+        "basis": "registry_and_first_pass_candidate",
+        "registry_source": "registry/domain-finalization/community/feature-status.yaml",
+        "registry_blob": "2293e0377b900755f97212ab7bb6ff9c2fbff378",
+        "contract_path": "handoff/features/TLC-FC-02-COMMUNITY-006/contract.json",
+        "acceptance_path": "handoff/features/TLC-FC-02-COMMUNITY-006/acceptance.json",
+        "contract_blob": "",
+        "package_sha256": "078d2a9ea9583435a3387be80df4a4a44cc75a3f52ec25d3e5d225ce0210f804",
+        "readiness": "verify_contract_acceptance_dependencies_before_ready"
+      },
+      "catalog": {
+        "feature_id": "TLC-FC-02-COMMUNITY-006",
+        "domain": "community",
+        "path": "handoff/features/TLC-FC-02-COMMUNITY-006",
+        "package_version": "1.0.0",
+        "statuses": {
+          "package": "finalized",
+          "scientific": "external_provider_required",
+          "execution": "structural_only"
+        },
+        "examples_present": false,
+        "shared_dependencies": [
+          {
+            "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-FEATURE-ID",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-TRACEABILITY",
+            "version": "1.0.0"
+          },
+          {
+            "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+            "version": "1.0.0"
+          }
+        ],
+        "package_sha256": "078d2a9ea9583435a3387be80df4a4a44cc75a3f52ec25d3e5d225ce0210f804",
+        "manifest_path": "handoff/features/TLC-FC-02-COMMUNITY-006/manifest.json",
+        "descriptor_sha256": "17829724834112997d0e5b1ab54df594331d0ec3b5b170c531fc3b840deb3ea3",
+        "deprecation": null,
+        "substitution": null
+      }
+    }
+  ],
+  "shared_contracts": [
+    {
+      "shared_contract_id": "TLC-HC-DESCRIPTOR-ENVELOPE",
+      "version": "1.0.0",
+      "path": "handoff/shared/TLC-HC-DESCRIPTOR-ENVELOPE",
+      "status": "validated",
+      "dependencies": [
+        {
+          "shared_contract_id": "TLC-HC-FEATURE-ID",
+          "version": "1.0.0"
+        },
+        {
+          "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+          "version": "1.0.0"
+        },
+        {
+          "shared_contract_id": "TLC-HC-TRACEABILITY",
+          "version": "1.0.0"
+        },
+        {
+          "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+          "version": "1.0.0"
+        }
+      ],
+      "package_sha256": "b7843196014bc74e4a84d5f8d9c93b867fc917ee12e29d6d598ecfc097d62c98"
+    },
+    {
+      "shared_contract_id": "TLC-HC-FEATURE-ID",
+      "version": "1.0.0",
+      "path": "handoff/shared/TLC-HC-FEATURE-ID",
+      "status": "validated",
+      "dependencies": [],
+      "package_sha256": "1b3f832b0daf5d290e743f7e8fd3833d06bc0a689dece715c3bd5ebba52f67e5"
+    },
+    {
+      "shared_contract_id": "TLC-HC-OPAQUE-VALUE",
+      "version": "1.0.0",
+      "path": "handoff/shared/TLC-HC-OPAQUE-VALUE",
+      "status": "validated",
+      "dependencies": [
+        {
+          "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+          "version": "1.0.0"
+        }
+      ],
+      "package_sha256": "ebb4cf49354f9f345a14e7ccc0f5f198ae7c4c225a00020c49b84d0eab525c31"
+    },
+    {
+      "shared_contract_id": "TLC-HC-REFERENCE-COLLECTION",
+      "version": "1.0.0",
+      "path": "handoff/shared/TLC-HC-REFERENCE-COLLECTION",
+      "status": "validated",
+      "dependencies": [
+        {
+          "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+          "version": "1.0.0"
+        }
+      ],
+      "package_sha256": "cb90690497e2d77704e169fe63425e32fba94378001cac3e2f197fca9934237d"
+    },
+    {
+      "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+      "version": "1.0.0",
+      "path": "handoff/shared/TLC-HC-SCIENTIFIC-REFERENCE",
+      "status": "validated",
+      "dependencies": [],
+      "package_sha256": "08040e265afbe58a6673d9e5e4e12f001f2925e1fae3ac548013473a61c433cd"
+    },
+    {
+      "shared_contract_id": "TLC-HC-STRUCTURED-ERROR",
+      "version": "1.0.0",
+      "path": "handoff/shared/TLC-HC-STRUCTURED-ERROR",
+      "status": "validated",
+      "dependencies": [
+        {
+          "shared_contract_id": "TLC-HC-FEATURE-ID",
+          "version": "1.0.0"
+        }
+      ],
+      "package_sha256": "1300a94a8139ba7614d403b430e99e841b1fdaefd629b4380372abc7b00dcabe"
+    },
+    {
+      "shared_contract_id": "TLC-HC-TRACEABILITY",
+      "version": "1.0.0",
+      "path": "handoff/shared/TLC-HC-TRACEABILITY",
+      "status": "validated",
+      "dependencies": [
+        {
+          "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+          "version": "1.0.0"
+        }
+      ],
+      "package_sha256": "2bb2ac8011a22affe31df8fd4a1e9d795a3bbaa05b2bbd160b62787b737a7db1"
+    },
+    {
+      "shared_contract_id": "TLC-HC-UNRESOLVED-ITEM",
+      "version": "1.0.0",
+      "path": "handoff/shared/TLC-HC-UNRESOLVED-ITEM",
+      "status": "validated",
+      "dependencies": [
+        {
+          "shared_contract_id": "TLC-HC-SCIENTIFIC-REFERENCE",
+          "version": "1.0.0"
+        }
+      ],
+      "package_sha256": "9405c5dcdc9aa132e9df37b4e9d09a56e1ea275eedd98c6ae0f3f9cd63360bf8"
+    }
+  ],
+  "files": [
+    {
+      "source": "handoff/features/TLC-FC-07-MESSAGE-002/acceptance.json",
+      "git_blob": "cb6a884a56575a3b1c63457833673a0f754a5799",
+      "bytes": 3382,
+      "file": "donnees-initiales/TLC-FC-07-MESSAGE-002--acceptance.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-07-MESSAGE-002/contract.json",
+      "git_blob": "0ca6750d1d3fedc548e0b3ab21ab72c13a791e3e",
+      "bytes": 11731,
+      "file": "donnees-initiales/TLC-FC-07-MESSAGE-002--contract.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-07-MESSAGE-002/manifest.json",
+      "git_blob": "3e3f8316296da5778db4c74d1d7a40aca321add6",
+      "bytes": 1199,
+      "file": "donnees-initiales/TLC-FC-07-MESSAGE-002--manifest.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-07-MESSAGE-002/traceability.json",
+      "git_blob": "e520888200003ee9576e030887b457048bc5a4a5",
+      "bytes": 3032,
+      "file": "donnees-initiales/TLC-FC-07-MESSAGE-002--traceability.json"
+    },
+    {
+      "source": "registry/math-contracts/TLC-FC-07-MESSAGE-002/contract.yaml",
+      "git_blob": "836b03e26f2a98176d0c6f1b8629970a3b131b6f",
+      "bytes": 4726,
+      "file": "donnees-initiales/TLC-FC-07-MESSAGE-002--math-source--contract.yaml"
+    },
+    {
+      "source": "registry/oracles/message/TLC-FC-07-MESSAGE-002/oracle.yaml",
+      "git_blob": "f8fffaf0a46fae1df67aac50f1854cb556d5bd6e",
+      "bytes": 1238,
+      "file": "donnees-initiales/TLC-FC-07-MESSAGE-002--oracle-source--oracle.yaml"
+    },
+    {
+      "source": "handoff/features/TLC-FC-16-COHORT-002/acceptance.json",
+      "git_blob": "5e4da73c59473894ca6e833ac0139f2d47af9516",
+      "bytes": 1177,
+      "file": "donnees-initiales/TLC-FC-16-COHORT-002--acceptance.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-16-COHORT-002/contract.json",
+      "git_blob": "f2b1f4b36381e5ce484060ded89ad56da898db76",
+      "bytes": 5353,
+      "file": "donnees-initiales/TLC-FC-16-COHORT-002--contract.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-16-COHORT-002/manifest.json",
+      "git_blob": "a865fcfb06cd266ec0fe55cf24fde36788c8b34b",
+      "bytes": 1152,
+      "file": "donnees-initiales/TLC-FC-16-COHORT-002--manifest.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-16-COHORT-002/traceability.json",
+      "git_blob": "6f356196370981c4dff95ec8e86ad435f810ef45",
+      "bytes": 1170,
+      "file": "donnees-initiales/TLC-FC-16-COHORT-002--traceability.json"
+    },
+    {
+      "source": "registry/math-contracts/TLC-FC-16-COHORT-002/contract.yaml",
+      "git_blob": "650d0102d80b4c430289a3f6172f72eb075efa89",
+      "bytes": 1205,
+      "file": "donnees-initiales/TLC-FC-16-COHORT-002--math-source--contract.yaml"
+    },
+    {
+      "source": "registry/oracles/cohort/TLC-FC-16-COHORT-002/oracle.yaml",
+      "git_blob": "0eb2f954b1df0dcfb9b9a12b1263c3b6332e37c4",
+      "bytes": 400,
+      "file": "donnees-initiales/TLC-FC-16-COHORT-002--oracle-source--oracle.yaml"
+    },
+    {
+      "source": "handoff/features/TLC-FC-18-EVALUATION-016/acceptance.json",
+      "git_blob": "2eb0d75dba341da84eccc87a19fa9d45f08613d3",
+      "bytes": 1102,
+      "file": "donnees-initiales/TLC-FC-18-EVALUATION-016--acceptance.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-18-EVALUATION-016/contract.json",
+      "git_blob": "05c6a0ce36780179b8418c5772feb2ef50c3f2e4",
+      "bytes": 5197,
+      "file": "donnees-initiales/TLC-FC-18-EVALUATION-016--contract.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-18-EVALUATION-016/manifest.json",
+      "git_blob": "1ae4a30384f8de3d029a9a9e30fc6c3115d2ca0e",
+      "bytes": 1062,
+      "file": "donnees-initiales/TLC-FC-18-EVALUATION-016--manifest.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-18-EVALUATION-016/traceability.json",
+      "git_blob": "6a1626c33f207eed03ecefbe0ede6023953151ef",
+      "bytes": 1168,
+      "file": "donnees-initiales/TLC-FC-18-EVALUATION-016--traceability.json"
+    },
+    {
+      "source": "registry/math-contracts/TLC-FC-18-EVALUATION-016/contract.yaml",
+      "git_blob": "9eb097b6ab683204602faa65d8b2f940cceefb34",
+      "bytes": 1167,
+      "file": "donnees-initiales/TLC-FC-18-EVALUATION-016--math-source--contract.yaml"
+    },
+    {
+      "source": "registry/oracles/evaluation/TLC-FC-18-EVALUATION-016/oracle.yaml",
+      "git_blob": "ea8d4677218daa6d55d4ffc16fc0d5a588097762",
+      "bytes": 278,
+      "file": "donnees-initiales/TLC-FC-18-EVALUATION-016--oracle-source--oracle.yaml"
+    },
+    {
+      "source": "handoff/features/TLC-FC-21-FAIRNESS-017/acceptance.json",
+      "git_blob": "981d05c9b8d1b39511efc45f4c45256ea287bee5",
+      "bytes": 678,
+      "file": "donnees-initiales/TLC-FC-21-FAIRNESS-017--acceptance.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-21-FAIRNESS-017/contract.json",
+      "git_blob": "188d814329c80160466d76402311afb2026b3319",
+      "bytes": 4375,
+      "file": "donnees-initiales/TLC-FC-21-FAIRNESS-017--contract.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-21-FAIRNESS-017/manifest.json",
+      "git_blob": "4d342d10beb36fc15b79d7c817e90d971dc8bd9e",
+      "bytes": 1067,
+      "file": "donnees-initiales/TLC-FC-21-FAIRNESS-017--manifest.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-21-FAIRNESS-017/traceability.json",
+      "git_blob": "1f998e6542f6ee9c5e139fe6e79e4d7e59d2ea43",
+      "bytes": 1084,
+      "file": "donnees-initiales/TLC-FC-21-FAIRNESS-017--traceability.json"
+    },
+    {
+      "source": "registry/math-contracts/TLC-FC-21-FAIRNESS-017/contract.yaml",
+      "git_blob": "1b58efc5828e451e0c903753d930c2fc3e03c71d",
+      "bytes": 1251,
+      "file": "donnees-initiales/TLC-FC-21-FAIRNESS-017--math-source--contract.yaml"
+    },
+    {
+      "source": "registry/oracles/fairness/TLC-FC-21-FAIRNESS-017/oracle.yaml",
+      "git_blob": "5449fb38b21f885d037ed30108e91d3003dcbcdb",
+      "bytes": 319,
+      "file": "donnees-initiales/TLC-FC-21-FAIRNESS-017--oracle-source--oracle.yaml"
+    },
+    {
+      "source": "handoff/features/TLC-FC-20-ROBUSTNESS-034/acceptance.json",
+      "git_blob": "dc4ca0f923c512b742723f741829c0ef5d578462",
+      "bytes": 860,
+      "file": "donnees-initiales/TLC-FC-20-ROBUSTNESS-034--acceptance.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-20-ROBUSTNESS-034/contract.json",
+      "git_blob": "c3dc1e1eeb2e0089684e96638e3a9cb854f6abce",
+      "bytes": 4317,
+      "file": "donnees-initiales/TLC-FC-20-ROBUSTNESS-034--contract.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-20-ROBUSTNESS-034/manifest.json",
+      "git_blob": "60852dc8b7a1bb1272bfb12f46b9cedb7759037f",
+      "bytes": 1068,
+      "file": "donnees-initiales/TLC-FC-20-ROBUSTNESS-034--manifest.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-20-ROBUSTNESS-034/traceability.json",
+      "git_blob": "6891aabc57aeac30043b27a281e3f4542e57c2ba",
+      "bytes": 1200,
+      "file": "donnees-initiales/TLC-FC-20-ROBUSTNESS-034--traceability.json"
+    },
+    {
+      "source": "registry/math-contracts/TLC-FC-20-ROBUSTNESS-034/contract.yaml",
+      "git_blob": "928088e40ac2e7ed0e0e83efcf1ef76e10123189",
+      "bytes": 1093,
+      "file": "donnees-initiales/TLC-FC-20-ROBUSTNESS-034--math-source--contract.yaml"
+    },
+    {
+      "source": "registry/oracles/robustness/TLC-FC-20-ROBUSTNESS-034/oracle.yaml",
+      "git_blob": "d58d0f3c4aee5e7d4a3636c85e91e6ad3cc0836e",
+      "bytes": 268,
+      "file": "donnees-initiales/TLC-FC-20-ROBUSTNESS-034--oracle-source--oracle.yaml"
+    },
+    {
+      "source": "handoff/features/TLC-FC-00-MASTER-003/acceptance.json",
+      "git_blob": "a280f519ef7e9324f1cd1c704be58f2ed2fd04ea",
+      "bytes": 4639,
+      "file": "donnees-initiales/TLC-FC-00-MASTER-003--acceptance.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-00-MASTER-003/contract.json",
+      "git_blob": "434afae977e63a916a0182e7465c69352e4d2433",
+      "bytes": 17319,
+      "file": "donnees-initiales/TLC-FC-00-MASTER-003--contract.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-00-MASTER-003/manifest.json",
+      "git_blob": "34d16eb60ac3c10f773674c9f52668d3813fe38d",
+      "bytes": 1422,
+      "file": "donnees-initiales/TLC-FC-00-MASTER-003--manifest.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-00-MASTER-003/traceability.json",
+      "git_blob": "027d08e405925691adffa4d15636b69ea955491a",
+      "bytes": 3364,
+      "file": "donnees-initiales/TLC-FC-00-MASTER-003--traceability.json"
+    },
+    {
+      "source": "registry/math-contracts/TLC-FC-00-MASTER-003/contract.yaml",
+      "git_blob": "63816153085aaa1ce9e194e76354cac17b18e66a",
+      "bytes": 2088,
+      "file": "donnees-initiales/TLC-FC-00-MASTER-003--math-source--contract.yaml"
+    },
+    {
+      "source": "registry/oracles/master/TLC-FC-00-MASTER-003/oracle.yaml",
+      "git_blob": "572dc138e631b64a408eba845991b0a992422ecc",
+      "bytes": 1768,
+      "file": "donnees-initiales/TLC-FC-00-MASTER-003--oracle-source--oracle.yaml"
+    },
+    {
+      "source": "handoff/features/TLC-FC-30-EXPANSION-014/acceptance.json",
+      "git_blob": "2cad74c6d72ecba85a0d19ff81cad68091a96d39",
+      "bytes": 898,
+      "file": "donnees-initiales/TLC-FC-30-EXPANSION-014--acceptance.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-30-EXPANSION-014/contract.json",
+      "git_blob": "98761e0d296b278f1c908507ccf3c8e446498c1d",
+      "bytes": 4433,
+      "file": "donnees-initiales/TLC-FC-30-EXPANSION-014--contract.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-30-EXPANSION-014/manifest.json",
+      "git_blob": "79ed34dcf1547b96c59e83f5cbff72303f4b2159",
+      "bytes": 1058,
+      "file": "donnees-initiales/TLC-FC-30-EXPANSION-014--manifest.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-30-EXPANSION-014/traceability.json",
+      "git_blob": "94fcf175a125d00a5d450a69ebb5c3b737349740",
+      "bytes": 1024,
+      "file": "donnees-initiales/TLC-FC-30-EXPANSION-014--traceability.json"
+    },
+    {
+      "source": "registry/math-contracts/TLC-FC-30-EXPANSION-014/contract.yaml",
+      "git_blob": "56eb515efe61f76dc258e070b07adc5eb9e21c25",
+      "bytes": 1279,
+      "file": "donnees-initiales/TLC-FC-30-EXPANSION-014--math-source--contract.yaml"
+    },
+    {
+      "source": "registry/oracles/expansion/TLC-FC-30-EXPANSION-014/oracle.yaml",
+      "git_blob": "355e4ee421c4cbebbb29c0655e48195657c4df57",
+      "bytes": 287,
+      "file": "donnees-initiales/TLC-FC-30-EXPANSION-014--oracle-source--oracle.yaml"
+    },
+    {
+      "source": "handoff/features/TLC-FC-02-COMMUNITY-006/acceptance.json",
+      "git_blob": "bea88f598d0f58f1077bd32a60abbc2ff8ea86ba",
+      "bytes": 4179,
+      "file": "donnees-initiales/TLC-FC-02-COMMUNITY-006--acceptance.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-02-COMMUNITY-006/contract.json",
+      "git_blob": "eeda9d60675e1764ab1346a6a31737bd08c55765",
+      "bytes": 12670,
+      "file": "donnees-initiales/TLC-FC-02-COMMUNITY-006--contract.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-02-COMMUNITY-006/manifest.json",
+      "git_blob": "e8060cf4a30d684ae49bfd303383dc032efe8a68",
+      "bytes": 1180,
+      "file": "donnees-initiales/TLC-FC-02-COMMUNITY-006--manifest.json"
+    },
+    {
+      "source": "handoff/features/TLC-FC-02-COMMUNITY-006/traceability.json",
+      "git_blob": "dadf41d4975e55e2ae88563a8b0324baa4cc5daa",
+      "bytes": 2170,
+      "file": "donnees-initiales/TLC-FC-02-COMMUNITY-006--traceability.json"
+    },
+    {
+      "source": "registry/math-contracts/TLC-FC-02-COMMUNITY-006/contract.yaml",
+      "git_blob": "1e8085e479d70fe59c52bcb89abdee887858b863",
+      "bytes": 4436,
+      "file": "donnees-initiales/TLC-FC-02-COMMUNITY-006--math-source--contract.yaml"
+    },
+    {
+      "source": "registry/oracles/community/TLC-FC-02-COMMUNITY-006/oracle.yaml",
+      "git_blob": "1229c27d5f2f7d54429d2550f253726c541d6738",
+      "bytes": 2617,
+      "file": "donnees-initiales/TLC-FC-02-COMMUNITY-006--oracle-source--oracle.yaml"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-DESCRIPTOR-ENVELOPE/acceptance.json",
+      "git_blob": "891f36c8095d9345f5b35ecc025564344420bc06",
+      "bytes": 966,
+      "file": "donnees-initiales/TLC-HC-DESCRIPTOR-ENVELOPE--acceptance.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-DESCRIPTOR-ENVELOPE/contract.json",
+      "git_blob": "c1d97ca9802745f09a8bd0ff211dec3ecff5c239",
+      "bytes": 2949,
+      "file": "donnees-initiales/TLC-HC-DESCRIPTOR-ENVELOPE--contract.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-DESCRIPTOR-ENVELOPE/manifest.json",
+      "git_blob": "ec560bcd63f4e3ee52284f5ad738075771cfb1eb",
+      "bytes": 867,
+      "file": "donnees-initiales/TLC-HC-DESCRIPTOR-ENVELOPE--manifest.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-DESCRIPTOR-ENVELOPE/traceability.json",
+      "git_blob": "ff485269cf809b3a2b2c3066f491580e9d63d276",
+      "bytes": 930,
+      "file": "donnees-initiales/TLC-HC-DESCRIPTOR-ENVELOPE--traceability.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-FEATURE-ID/acceptance.json",
+      "git_blob": "97395b5e70d59d4b5a681efbadc71ba42e8e8cb0",
+      "bytes": 819,
+      "file": "donnees-initiales/TLC-HC-FEATURE-ID--acceptance.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-FEATURE-ID/contract.json",
+      "git_blob": "f0f5f245eaa8eed97cf340f8efe4740cd1b7f3e8",
+      "bytes": 1929,
+      "file": "donnees-initiales/TLC-HC-FEATURE-ID--contract.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-FEATURE-ID/manifest.json",
+      "git_blob": "adf863218138c5fe560d565f278552c6bb8a1bae",
+      "bytes": 562,
+      "file": "donnees-initiales/TLC-HC-FEATURE-ID--manifest.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-FEATURE-ID/traceability.json",
+      "git_blob": "77e2f7ddd7511952274f8c6f64f70d36db4c6986",
+      "bytes": 614,
+      "file": "donnees-initiales/TLC-HC-FEATURE-ID--traceability.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-OPAQUE-VALUE/acceptance.json",
+      "git_blob": "08c51ce4fe9987019cbcc24ff81f2c85c9d2ec61",
+      "bytes": 954,
+      "file": "donnees-initiales/TLC-HC-OPAQUE-VALUE--acceptance.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-OPAQUE-VALUE/contract.json",
+      "git_blob": "93e4d7d97d1f4119a8e279e0e61fa3e5a9e593f8",
+      "bytes": 2466,
+      "file": "donnees-initiales/TLC-HC-OPAQUE-VALUE--contract.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-OPAQUE-VALUE/manifest.json",
+      "git_blob": "f92ecc2337533be91262a868d581e66f727e6ce3",
+      "bytes": 643,
+      "file": "donnees-initiales/TLC-HC-OPAQUE-VALUE--manifest.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-OPAQUE-VALUE/traceability.json",
+      "git_blob": "426364c3ae0fe0f09a1024616bca0fb8f40d37aa",
+      "bytes": 677,
+      "file": "donnees-initiales/TLC-HC-OPAQUE-VALUE--traceability.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-REFERENCE-COLLECTION/acceptance.json",
+      "git_blob": "5720e112234040a42b05dcc9e75daa346bf1b5ac",
+      "bytes": 822,
+      "file": "donnees-initiales/TLC-HC-REFERENCE-COLLECTION--acceptance.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-REFERENCE-COLLECTION/contract.json",
+      "git_blob": "f98d5611d05a033c1723ce1da2f7202baca1db0f",
+      "bytes": 2152,
+      "file": "donnees-initiales/TLC-HC-REFERENCE-COLLECTION--contract.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-REFERENCE-COLLECTION/manifest.json",
+      "git_blob": "6ae23d04da41dc02412e591eb823eb0982923985",
+      "bytes": 647,
+      "file": "donnees-initiales/TLC-HC-REFERENCE-COLLECTION--manifest.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-REFERENCE-COLLECTION/traceability.json",
+      "git_blob": "370188244741fcec6e68cdfa4fe764abebdebc4c",
+      "bytes": 607,
+      "file": "donnees-initiales/TLC-HC-REFERENCE-COLLECTION--traceability.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-SCIENTIFIC-REFERENCE/acceptance.json",
+      "git_blob": "1c68d868ea014a670a03d4cbf4a369cbcff5f3ad",
+      "bytes": 931,
+      "file": "donnees-initiales/TLC-HC-SCIENTIFIC-REFERENCE--acceptance.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-SCIENTIFIC-REFERENCE/contract.json",
+      "git_blob": "75b8a0c0e0bd7938dbf3b88b0d6c0b62ecaf126e",
+      "bytes": 2474,
+      "file": "donnees-initiales/TLC-HC-SCIENTIFIC-REFERENCE--contract.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-SCIENTIFIC-REFERENCE/manifest.json",
+      "git_blob": "c79ffa92eead9eb622207017c43d67217e336671",
+      "bytes": 574,
+      "file": "donnees-initiales/TLC-HC-SCIENTIFIC-REFERENCE--manifest.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-SCIENTIFIC-REFERENCE/traceability.json",
+      "git_blob": "c835c11e48c7cf535820fba886f69cbce70a3b76",
+      "bytes": 631,
+      "file": "donnees-initiales/TLC-HC-SCIENTIFIC-REFERENCE--traceability.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-STRUCTURED-ERROR/acceptance.json",
+      "git_blob": "696bb81ea10aff5f9da55160ca0ed480f19af8aa",
+      "bytes": 891,
+      "file": "donnees-initiales/TLC-HC-STRUCTURED-ERROR--acceptance.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-STRUCTURED-ERROR/contract.json",
+      "git_blob": "378d5832b43df5ad4817ef218ee5e77e3d4b0704",
+      "bytes": 3380,
+      "file": "donnees-initiales/TLC-HC-STRUCTURED-ERROR--contract.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-STRUCTURED-ERROR/manifest.json",
+      "git_blob": "7dc61b10a2fa3b29e1de5cbb1b5ceefbfb143d5b",
+      "bytes": 629,
+      "file": "donnees-initiales/TLC-HC-STRUCTURED-ERROR--manifest.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-STRUCTURED-ERROR/traceability.json",
+      "git_blob": "ba41973717a1f61248b39dea997ed879b03e386f",
+      "bytes": 889,
+      "file": "donnees-initiales/TLC-HC-STRUCTURED-ERROR--traceability.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-TRACEABILITY/acceptance.json",
+      "git_blob": "2bdd2a1fe2ace9cdfdbdc91cf0e192b3ca9ad91e",
+      "bytes": 978,
+      "file": "donnees-initiales/TLC-HC-TRACEABILITY--acceptance.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-TRACEABILITY/contract.json",
+      "git_blob": "dd5256bafa517098d422201107dcbb5790a258e5",
+      "bytes": 3033,
+      "file": "donnees-initiales/TLC-HC-TRACEABILITY--contract.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-TRACEABILITY/manifest.json",
+      "git_blob": "79aefdc185474c3da48420391c004b9704a46dbb",
+      "bytes": 631,
+      "file": "donnees-initiales/TLC-HC-TRACEABILITY--manifest.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-TRACEABILITY/traceability.json",
+      "git_blob": "8f95677f01779b10e116323315913146d2892494",
+      "bytes": 616,
+      "file": "donnees-initiales/TLC-HC-TRACEABILITY--traceability.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-UNRESOLVED-ITEM/acceptance.json",
+      "git_blob": "cabac85ef7c89c9b98f3c02b7497b06753b73ec6",
+      "bytes": 831,
+      "file": "donnees-initiales/TLC-HC-UNRESOLVED-ITEM--acceptance.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-UNRESOLVED-ITEM/contract.json",
+      "git_blob": "be32eaa0ff13b305650ce65f56d171498731fea1",
+      "bytes": 2562,
+      "file": "donnees-initiales/TLC-HC-UNRESOLVED-ITEM--contract.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-UNRESOLVED-ITEM/manifest.json",
+      "git_blob": "345d8a443ed071c44c0322f0870a4027ed78bcd5",
+      "bytes": 643,
+      "file": "donnees-initiales/TLC-HC-UNRESOLVED-ITEM--manifest.json"
+    },
+    {
+      "source": "handoff/shared/TLC-HC-UNRESOLVED-ITEM/traceability.json",
+      "git_blob": "99dcc4ffde00814e0ebb040a6e8e94b8572b0e20",
+      "bytes": 797,
+      "file": "donnees-initiales/TLC-HC-UNRESOLVED-ITEM--traceability.json"
+    }
+  ]
+}

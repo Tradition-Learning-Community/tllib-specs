@@ -1,0 +1,6 @@
+boost=1_83
+gemm n=12 std_us=0.37509 blas_us=0.12581 max_abs_diff=1.77636e-15 four_arrays_bytes=4608
+gemm n=128 std_us=349.913 blas_us=89.2192 max_abs_diff=1.77636e-15 four_arrays_bytes=524288
+gemm n=512 std_us=21483.8 blas_us=5465.17 max_abs_diff=1.46549e-14 four_arrays_bytes=8388608
+lapack triangle=-1.11022e-16,3,3 info=0
+odeint x2=0.135335 abs_error=2.12511e-11 steps=43

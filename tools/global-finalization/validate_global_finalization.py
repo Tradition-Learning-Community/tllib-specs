@@ -230,13 +230,57 @@ def historical_domain_path(path: str) -> bool:
     return False
 
 
+def validate_documentary_copies() -> set[str]:
+    """Verify non-normative extracts against their immutable source blobs."""
+    directory = ROOT / "implementation/verification/donnees-initiales"
+    if not directory.exists():
+        return set()
+    index = load_json(directory.parent / "PREMIERES-OBLIGATIONS.json")
+    snapshot = index.get("snapshot")
+    if not isinstance(snapshot, str) or not re.fullmatch(r"[0-9a-f]{40}", snapshot):
+        fail("invalid documentary snapshot")
+    rows = index.get("files")
+    if not isinstance(rows, list):
+        fail("invalid documentary copy index")
+    verified: set[str] = set()
+    for row in rows:
+        source, blob, name = row["source"], row["git_blob"], row["file"]
+        relative = Path(name)
+        if (relative.parent.as_posix() != "donnees-initiales"
+                or not source.startswith(("handoff/", "registry/", "maths/"))
+                or ".." in Path(source).parts
+                or not re.fullmatch(r"[0-9a-f]{40}", blob)):
+            fail(f"invalid documentary copy entry: {row}")
+        copy = directory.parent / relative
+        require_file(copy)
+        key = copy.relative_to(ROOT).as_posix()
+        if key in verified or copy.is_symlink():
+            fail(f"duplicate or symbolic documentary copy: {key}")
+        original = subprocess.run(
+            ["git", "rev-parse", f"{snapshot}:{source}"],
+            cwd=ROOT, check=True, text=True, capture_output=True,
+        ).stdout.strip()
+        actual = subprocess.run(
+            ["git", "hash-object", "--no-filters", str(copy)],
+            cwd=ROOT, check=True, text=True, capture_output=True,
+        ).stdout.strip()
+        if original != blob or actual != blob or copy.stat().st_size != row["bytes"]:
+            fail(f"documentary copy differs from pinned source: {key}")
+        verified.add(key)
+    present = {p.relative_to(ROOT).as_posix() for p in directory.rglob("*") if p.is_file()}
+    if present != verified:
+        fail("documentary copy directory and index differ")
+    return verified
+
+
 def validate_historical_immutability(changed: list[str]) -> None:
+    documentary_copies = validate_documentary_copies()
     protected = []
     for path in changed:
         if path.startswith("maths/"):
             protected.append(path)
             continue
-        if historical_feature_path(path):
+        if historical_feature_path(path) and path not in documentary_copies:
             protected.append(path)
             continue
         if historical_domain_path(path):
@@ -387,7 +431,27 @@ def validate_changed_scope(changed: list[str], base: str) -> None:
     # to publish one. Scope guards apply to files that still exist at HEAD.
     present = [path for path in changed if (ROOT / path).exists()]
 
-    runtime_files = [path for path in present if path.endswith(FORBIDDEN_SUFFIXES)]
+    # Two archived, standalone qualification fixtures are not product runtime.
+    # Exempt only their exact reviewed content, not a directory or suffix.
+    archived_spikes = {
+        "docs/pre_implementation_design/consolidation_architecturale/03_qualification_reemploi/spikes/native.cpp":
+            "3f22049fe73b9678d43cc0a6b36101aaf0c87ec4",
+        "docs/pre_implementation_design/consolidation_architecturale/04_modes_realisation/spikes/effects.cpp":
+            "f6e4de7a3c5ebb27f64892c4596dad1b93948b2f",
+    }
+    runtime_files = []
+    for path in present:
+        if not path.endswith(FORBIDDEN_SUFFIXES):
+            continue
+        expected = archived_spikes.get(path)
+        if expected and not (ROOT / path).is_symlink():
+            actual = subprocess.run(
+                ["git", "hash-object", "--no-filters", str(ROOT / path)],
+                cwd=ROOT, check=True, text=True, capture_output=True,
+            ).stdout.strip()
+            if actual == expected:
+                continue
+        runtime_files.append(path)
     if runtime_files:
         fail(f"runtime implementation files are out of scope: {runtime_files}")
 

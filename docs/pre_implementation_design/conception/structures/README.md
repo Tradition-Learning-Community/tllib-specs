@@ -1,0 +1,11 @@
+# Dynamiques collectives — conception pré-implémentation
+
+Le dossier suit la **partie III du manuscrit développé** *TraditionLearning.pdf* : chapitre 3.14 (« Typologies of Disciples and Cohort Architectures ») et chapitre 3.15 (« The Cascade Transmission System »). Il comprend en complément une étude de la **Génération**, nécessaire pour représenter des appartenances générationnelles pouvant traverser plusieurs lignées. Ces études ne créent ni quatrième entité, ni neuvième objet TL.
+
+- [Typologies et Cohortes — représentation mathématique et computationnelle](COHORTE_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) : chapitre 3.14 ; profils à 12 traits, six archétypes, quintuplet, relations entre pairs, graphes, composition, dynamique, cohésion, synergie et santé collective.
+- [Cascade de transmission — représentation mathématique et computationnelle](CASCADE_TRANSMISSION_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) : chapitre 3.15 ; 12-uplet, cinq axiomes, graphes de lignée et doctrinal, quatre familles d'opérateurs, préservation/adaptation, théorèmes, dynamique couplée, six métriques et contrats du domaine 17.
+- [Génération — représentation mathématique et computationnelle](GENERATION_FORMALISATION_MATHEMATIQUE_ET_COMPUTATIONNELLE.md) : étude complémentaire de conception ; appartenance, transitions, coexistence, continuité, différenciation et preuve, sans assimiler génération à profondeur généalogique, année ou Cohorte.
+
+**Distinctions de travail :** Cohorte = collectif structuré de Disciples ; filiation = relations de provenance ; Génération = appartenance contextualisée dans la continuité d'une Tradition, dont l'opérateur de reconnaissance transversal n'est pas normativement défini ; Cascade = mécanisme scientifique de propagation, préservation, transformation, ramification et régulation. La reconnaissance générationnelle et les phénomènes de Cascade ne sont pas synonymes.
+
+**Mathématiques publiées :** [domaine 16 — Cohorte](../../../../maths/16-cohort/cohort.md), [domaine 17 — Cascade](../../../../maths/17-cascade-transmission/cascade-transmission-system.md), [domaine 29 — Propagation générationnelle](../../../../maths/29-generational-propagation/generational-propagation.md). Les contrats et handoffs de `tllib-specs/main` conservent leur autorité ; les études de design n'attestent aucune exécution scientifique.

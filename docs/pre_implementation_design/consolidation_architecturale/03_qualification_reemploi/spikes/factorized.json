@@ -1,0 +1,45 @@
+{
+  "kronecker": [
+    {
+      "n": 8,
+      "full_bytes": 32768,
+      "factor_bytes": 1024,
+      "dense_action_ms": 0.001453000010087635,
+      "factor_action_ms": 0.0021940000181075447,
+      "materialize_ms": 0.017717000019956686,
+      "max_abs_diff": 2.6645352591003757e-15
+    },
+    {
+      "n": 16,
+      "full_bytes": 524288,
+      "factor_bytes": 4096,
+      "dense_action_ms": 0.006771000016669859,
+      "factor_action_ms": 0.0027540000075987336,
+      "materialize_ms": 0.07537299998716662,
+      "max_abs_diff": 2.842170943040401e-14
+    },
+    {
+      "n": 32,
+      "full_bytes": 8388608,
+      "factor_bytes": 16384,
+      "dense_action_ms": 0.1131310000062058,
+      "factor_action_ms": 0.005048000019769461,
+      "materialize_ms": 0.7868280000025152,
+      "max_abs_diff": 9.947598300641403e-14
+    }
+  ],
+  "finite_pullback_pairs": [
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ]
+}
